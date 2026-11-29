@@ -1,0 +1,60 @@
+{"name": "Quadram Institute", "status": "confirmed", "programme": "https://quadram.ac.uk/about/student-opportunities/undergraduate-opportunities/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Babraham Institute", "status": "confirmed", "programme": "https://www.babraham.ac.uk/work-and-study/short-term-opportunities", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Earlham Institute", "status": "confirmed", "programme": "https://www.earlham.ac.uk/internships", "hires": ["internship"], "notes": "Year in Industry placements are for students on a UK undergraduate degree with a placement year", "evidence": "Eligible students are those enrolled on a UK undergraduate degree programme with a placement year"}
+{"name": "The James Hutton Institute", "status": "careers_only", "programme": "https://www.hutton.ac.uk/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Moredun Research Institute", "status": "careers_only", "programme": "https://moredun.org.uk/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "SRUC", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NIAB", "status": "confirmed", "programme": "https://www.niab.com/graduates-students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "High Value Manufacturing Catapult", "status": "careers_only", "programme": "https://hvm.catapult.org.uk/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Sheffield Advanced Manufacturing Research Centre", "status": "confirmed", "programme": "https://www.amrc.co.uk/pages/amrc-cymru-graduate-development-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Nuclear AMRC", "status": "careers_only", "programme": "https://www.amrc.co.uk/pages/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Advanced Forming Research Centre", "status": "careers_only", "programme": "https://www.strath.ac.uk/research/advancedformingresearchcentre/abouttheafrc/careeropportunities/", "hires": [], "notes": "", "evidence": ""}
+{"name": "WMG", "status": "confirmed", "programme": "https://warwick.ac.uk/fac/sci/wmg/about/careers/graduate-development-programme/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Connected Places Catapult", "status": "careers_only", "programme": "https://cp.catapult.org.uk/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Digital Catapult", "status": "careers_only", "programme": "https://apply.workable.com/digital-catapult/jobs/view/D633FA75DD", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Energy Systems Catapult", "status": "careers_only", "programme": "https://es.catapult.org.uk/about/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Offshore Renewable Energy Catapult", "status": "careers_only", "programme": "https://ore.catapult.org.uk/about-us/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Compound Semiconductor Applications Catapult", "status": "careers_only", "programme": "https://sc.catapult.org.uk/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Satellite Applications Catapult", "status": "confirmed", "programme": "https://sa.catapult.org.uk/space-sector-internships/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Fera Science", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "ECMWF", "status": "careers_only", "programme": "https://jobs.ecmwf.int/Home/Job", "hires": [], "notes": "", "evidence": ""}
+{"name": "SKA Observatory", "status": "careers_only", "programme": "https://recruitment.skao.int/vacancies.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cancer Research UK Scotland Institute", "status": "confirmed", "programme": "https://www.crukscotlandinstitute.ac.uk/study/internships/", "hires": ["internship"], "notes": "Undergraduate or master's students studying a life sciences subject", "evidence": "To be eligible to apply, you should be an undergraduate or masters student studying a life sciences subject"}
+{"name": "Cancer Research UK Manchester Institute", "status": "careers_only", "programme": "https://www.cruk.manchester.ac.uk/students/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal Botanic Gardens, Kew", "status": "confirmed", "programme": "https://careers.kew.org/stud-appr-intern.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Royal Botanic Garden Edinburgh", "status": "confirmed", "programme": "https://www.rbge.org.uk/learn/horticultural-internship-programme/", "hires": ["internship"], "notes": "Right to live, work or study in the UK required", "evidence": "we are only able to accept students who have the right to live, work or study in the UK on our horticultural internship programme"}
+{"name": "Natural History Museum", "status": "careers_only", "programme": "https://www.nhm.ac.uk/about-us/careers.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Marine Biological Association", "status": "no_intake", "programme": "https://www.mba.ac.uk/events/student-opportunities/", "hires": [], "notes": "", "evidence": ""}
+{"name": "ARIA", "status": "careers_only", "programme": "https://aria.pinpointhq.com/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Health Data Research UK", "status": "confirmed", "programme": "https://www.hdruk.ac.uk/study-and-train/health-data-science-black-internship-programme/apply-for-the-health-data-science-black-internship-programme/", "hires": ["internship"], "notes": "Right to work in the UK required", "evidence": "All applicants must have the Right to Work in the UK"}
+{"name": "National Centre for Atmospheric Science", "status": "careers_only", "programme": "https://ncas.ac.uk/category/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Liverpool School of Tropical Medicine", "status": "careers_only", "programme": "https://lstmed.ac.uk/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Institute of Development Studies", "status": "careers_only", "programme": "https://jobs.ids.ac.uk/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of the West of Scotland", "status": "careers_only", "programme": "https://www.uws.ac.uk/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Wales Trinity Saint David", "status": "careers_only", "programme": "https://www.uwtsd.ac.uk/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "Wrexham University", "status": "careers_only", "programme": "https://wrexham.ac.uk/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Liverpool Hope University", "status": "confirmed", "programme": "https://www.hope.ac.uk/careers/studentfuturesinternship/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "York St John University", "status": "confirmed", "programme": "https://www.yorksj.ac.uk/students/careers-and-student-opportunities/graduate-careers-support/graduate-internships/", "hires": ["graduate", "internship"], "notes": "Final-year students or recent graduates", "evidence": "Are you about to complete your final year or a recent graduate"}
+{"name": "St Mary's University, Twickenham", "status": "careers_only", "programme": "https://www.stmarys.ac.uk/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Buckinghamshire New University", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Cumbria", "status": "careers_only", "programme": "https://my.cumbria.ac.uk/Student-Life/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Greater Manchester", "status": "careers_only", "programme": "https://greatermanchester.ac.uk/join-us", "hires": [], "notes": "", "evidence": ""}
+{"name": "London Metropolitan University", "status": "careers_only", "programme": "https://www.londonmet.ac.uk/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of West London", "status": "confirmed", "programme": "https://uwl.ac.uk/current-students/support-students/jobs-advice/graduate-internship-programme", "hires": ["graduate", "internship"], "notes": "Open only to UWL graduates of summer 2025 who were classified as UK/Home domiciled at registration", "evidence": "Have been classified as UK/Home domiciled at the point of course registration."}
+{"name": "University of Suffolk", "status": "confirmed", "programme": "https://www.uos.ac.uk/life-at-suffolk/careers-employability-and-enterprise/micro-placements", "hires": ["internship"], "notes": "Current University of Suffolk students only; not open to PhD students", "evidence": "Micro-Placements are open to current University of Suffolk students studying in the following locations:"}
+{"name": "Falmouth University", "status": "careers_only", "programme": "https://jobs.falmouth.ac.uk/vacancies/vacancy-search-results.aspx", "hires": [], "notes": "", "evidence": ""}
+{"name": "Leeds Trinity University", "status": "careers_only", "programme": "https://www.leedstrinity.ac.uk/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of London", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Agri-Food and Biosciences Institute", "status": "confirmed", "programme": "https://www.afbini.gov.uk/page/work-experience-placements-afbi", "hires": ["internship"], "notes": "Undergraduate university students only (placements of one week up to one year)", "evidence": "for university students (undergraduate only) seeking work placements from one week up to one year"}
+{"name": "Forest Research", "status": "careers_only", "programme": "https://www.forestresearch.gov.uk/about-us/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Chichester", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Winchester", "status": "careers_only", "programme": "https://www.winchester.ac.uk/Student-Life/Careers-Support-and-Advice/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Bedfordshire", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Microsoft UK", "status": "careers_only", "programme": "https://careers.microsoft.com/v2/global/en/students", "hires": [], "notes": "", "evidence": ""}
+{"name": "IBM UK", "status": "careers_only", "programme": "https://www.ibm.com/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Oracle UK", "status": "confirmed", "programme": "https://www.oracle.com/uk/careers/students-grads/programs/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SAP UK", "status": "confirmed", "programme": "https://jobs.sap.com/job/Middlesex-Creative-SAP-UK-Intern-%2813-Month-Placement%29-TW148HD/1258722201", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Salesforce UK", "status": "careers_only", "programme": "https://www.salesforce.com/company/careers/university/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Adobe UK", "status": "careers_only", "programme": "https://www.adobe.com/careers/university.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Sage", "status": "confirmed", "programme": "https://www.sage.com/en-gb/company/digital-newsroom/2026/10/sage-invests-in-the-next-generation-of-technology-talent/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Autodesk UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}

@@ -1,0 +1,60 @@
+{"name": "Iyo Bank", "status": "confirmed", "programme": "https://www.iyobank.co.jp/sp/shinsotsu/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Ehime Bank", "status": "confirmed", "programme": "https://www.himegin.co.jp/recruit/fresher/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hyakujushi Bank", "status": "confirmed", "programme": "https://www.114bank.co.jp/recruit/graduates/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kagawa Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Awa Bank", "status": "confirmed", "programme": "https://www.awabank.co.jp/recruit/fresh/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Tokushima Taisho Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Shikoku Bank", "status": "confirmed", "programme": "https://www.shikokubank.co.jp/recruit/newgrads/recruit.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kochi Bank", "status": "confirmed", "programme": "https://www.kochi-bank.co.jp/recruit/new-graduate.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Bank of Fukuoka", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kumamoto Bank", "status": "confirmed", "programme": "https://www.kumamotobank.co.jp/employment/internship/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Juhachi-Shinwa Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Nishi-Nippon City Bank", "status": "confirmed", "programme": "https://www.ncbank.co.jp/saiyo_joho/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Nagasaki Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Chikuho Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Fukuoka Chuo Bank", "status": "confirmed", "programme": "https://www.fukuokachuo-bank.co.jp/employment/bosyuu_dai.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Saga Bank", "status": "confirmed", "programme": "https://www.sagabank.co.jp/saiyou/graduates/requirements.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Saga Kyoei Bank", "status": "confirmed", "programme": "https://www.kyogin.co.jp/recruit/graduate/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Higo Bank", "status": "careers_only", "programme": "https://hrmos.co/pages/higobank", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Oita Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hoyo Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Miyazaki Bank", "status": "confirmed", "programme": "https://www.miyagin.co.jp/jinji/pg3651184.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Miyazaki Taiyo Bank", "status": "confirmed", "programme": "https://www.taiyobank.co.jp/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Kagoshima Bank", "status": "confirmed", "programme": "https://idc.disc.co.jp/kagin/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Minami-Nippon Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bank of the Ryukyus", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bank of Okinawa", "status": "confirmed", "programme": "https://www.okinawa-bank.co.jp/saiyou/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Okinawa Kaiho Bank", "status": "careers_only", "programme": "https://www.kaiho-bank.co.jp/about/recruit/yoko/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kyoto Chuo Shinkin Bank", "status": "confirmed", "programme": "https://www.chushin.co.jp/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Kyoto Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Johnan Shinkin Bank", "status": "confirmed", "programme": "https://www.jsbank.co.jp/saiyo/recruit/guidelines.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Okazaki Shinkin Bank", "status": "confirmed", "programme": "https://www.okashin.co.jp/rec/new-graduates/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Tama Shinkin Bank", "status": "confirmed", "programme": "https://www.tamashin.jp/recruit/new_graduate/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hamamatsu Iwata Shinkin Bank", "status": "confirmed", "programme": "https://hamamatsu-iwata-recruit.jp/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Seto Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Saitamaken Shinkin Bank", "status": "confirmed", "programme": "https://www.saishin.co.jp/saiyo/freshman/recruitinformation/requirements/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Amagasaki Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Osaka Shinkin Bank", "status": "confirmed", "programme": "https://www.osaka-shinkin.co.jp/recruit/bosyu.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Osaka City Shinkin Bank", "status": "confirmed", "programme": "https://www.osaka-city-shinkin.co.jp/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hekikai Shinkin Bank", "status": "confirmed", "programme": "https://www.hekishin.jp/recruit/shinsotsu/recruiting/guideline.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Toyokawa Shinkin Bank", "status": "confirmed", "programme": "https://kawa-shin-recruit.jp/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sugamo Shinkin Bank", "status": "confirmed", "programme": "https://www.sugamo.co.jp/recruit/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Johoku Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Tokyo Higashi Shinkin Bank", "status": "confirmed", "programme": "https://www.higashin.co.jp/recruit/information/requirements/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Asahi Shinkin Bank", "status": "confirmed", "programme": "https://www.asahi-shinkin.co.jp/saiyo/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Seibu Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Shiba Shinkin Bank", "status": "confirmed", "programme": "https://www.shibashin.jp/recruit/sinsotu/information/guideline/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Tokyo Shinkin Bank", "status": "confirmed", "programme": "https://www.tokyo-shinkin.co.jp/recruit/fresh/document.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kawasaki Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Yokohama Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Shonan Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Shizuoka Yaizu Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Himeji Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hyogo Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Nagano Shinkin Bank", "status": "confirmed", "programme": "https://www.nagano-shinkin.jp/recruit/guideline.php", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Gifu Shinkin Bank", "status": "careers_only", "programme": "https://www.gifushin.co.jp/saiyo/index.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Okayama Shinkin Bank", "status": "confirmed", "programme": "https://www.shinkin.co.jp/okayama/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hiroshima Shinkin Bank", "status": "confirmed", "programme": "https://www.hiroshin.co.jp/saiyou/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Fukuoka Hibiki Shinkin Bank", "status": "confirmed", "programme": "https://www.fukuokahibiki.co.jp/recruit.php", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hokkaido Shinkin Bank", "status": "confirmed", "programme": "https://www.shinkin.co.jp/hokkaido/aboutus/15aboutus.php", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Asahikawa Shinkin Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}

@@ -52,6 +52,8 @@ they are allowed to apply at all is the fact they most need and least often find
   - Japan: "Japanese nationality required"; "Japanese at business level (JLPT N1) required"; "International students
     welcome on the same 新卒 schedule"; "Global (English) track open to international graduates". A 新卒採用 page
     (募集要項, 初任給, エントリー) or an インターンシップ page counts as a programme. Quote the Japanese sentence as is.
+    マイナビ, リクナビ, ONE CAREER, キャリタス and similar are job boards and don't count; a page only for 2025年卒 or
+    earlier is not current.
   - Germany: "Fluent German required (C1)"; "English-language trainee programme"; "EU citizenship required";
     "Work permit for Germany required"; "Security clearance required". A trainee programme, a direct-entry page for
     graduates (Direkteinstieg, Berufseinstieg), a Praktikum, Werkstudent or Abschlussarbeit page counts. Quote the
@@ -67,6 +69,8 @@ they are allowed to apply at all is the fact they most need and least often find
 
 - Never touch any file except your own `.out.jsonl`. Never edit `data/`.
 - Every employer in the input gets exactly one output line, in the input's order.
-- A page that is plainly another employer's, a job board, or a recruitment agency doesn't count.
+- A page that is plainly another employer's, a job board, or a recruitment agency doesn't count. A parent group's
+  programme counts only when its page names this employer. A single graduate-level job posting is not a programme:
+  write it as `careers_only` with `hires: ["experienced"]`. A password-protected page shows nothing and doesn't count.
 - Report at the end in a few lines: how many confirmed / no_intake / careers_only / unreachable, how many with
   notes, and how many employers got the step-1 look further.

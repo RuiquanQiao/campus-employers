@@ -5,12 +5,16 @@
 {"name": "North Cumbria Integrated Care", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Greater Manchester Mental Health", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Pennine Care", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Mersey Care", "status": "confirmed", "programme": "https://yourspace.merseycare.nhs.uk/preceptorship-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Cheshire and Wirral Partnership", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Lancashire and South Cumbria", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bridgewater Community Healthcare", "status": "confirmed", "programme": "https://northcheshireandmersey.nhs.uk/work-with-us/develop-your-career/non-medical-pre-registration-and-preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Wirral Community Health and Care", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "North West Ambulance Service", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Newcastle upon Tyne Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Northumbria Healthcare", "status": "confirmed", "programme": "https://www.northumbria.nhs.uk/about-us/our-people/non-clinical-university-placement-and-internship-opportunities", "hires": ["internship"], "notes": "University students only", "evidence": "At Northumbria Healthcare, we offer a wide range of placements and internship opportunities for university students"}
 {"name": "Gateshead Health", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "South Tyneside and Sunderland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "County Durham and Darlington", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "North Tees and Hartlepool", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "South Tees Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
@@ -20,10 +24,37 @@
 {"name": "Leeds Teaching Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Leeds and York Partnership", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Leeds Community Healthcare", "status": "confirmed", "programme": "https://leedscommunityhealthcare.nhs.uk/join-our-team1/newly-qualified-graduates/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Bradford Teaching Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Airedale NHS Foundation Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bradford District Care", "status": "confirmed", "programme": "https://www.bdct.nhs.uk/join-our-team/development-opportunities/centre-for-clinical-education-and-professional-development/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Calderdale and Huddersfield", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Mid Yorkshire Teaching", "status": "confirmed", "programme": "https://www.midyorks.nhs.uk/nursing-and-midwifery", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "South West Yorkshire Partnership", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Harrogate and District", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "York and Scarborough Teaching Hospitals", "status": "confirmed", "programme": "https://www.yorkscarboroughcareers.nhs.uk/opportunities/nursing-midwifery", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Hull University Teaching Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Northern Lincolnshire and Goole", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Humber Teaching", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Sheffield Teaching Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Sheffield Children's", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Sheffield Health and Social Care", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Doncaster and Bassetlaw Teaching Hospitals", "status": "confirmed", "programme": "https://www.dbth.nhs.uk/news/local-hospitals-accredited-national-quality-mark-for-training-and-supporting-new-healthcare-professionals/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Barnsley Hospital", "status": "confirmed", "programme": "https://www.barnsleyhospital.nhs.uk/careers/nursing", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "The Rotherham NHS Foundation Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Rotherham Doncaster and South Humber", "status": "confirmed", "programme": "https://www.rdash.nhs.uk/policies/multi-professional-preceptorship-and-educator-policy/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Yorkshire Ambulance Service", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "North Bristol", "status": "confirmed", "programme": "https://www.nbt.nhs.uk/welcome-north-bristol-nhs-trust/your-training-development/preceptorship-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "University Hospitals Bristol and Weston", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal United Hospitals Bath", "status": "confirmed", "programme": "https://www.ruh.nhs.uk/careers/proud_to_be_a_nurse/nurse_graduates.asp?menu_id=11", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Salisbury NHS Foundation Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Great Western Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Gloucestershire Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Gloucestershire Health and Care", "status": "confirmed", "programme": "https://www.ghc.nhs.uk/get-involved/jobs/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Somerset NHS Foundation Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal Cornwall Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cornwall Partnership", "status": "confirmed", "programme": "https://www.cornwallft.nhs.uk/education-learning-development", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "University Hospitals Plymouth", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Torbay and South Devon", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal Devon University Healthcare", "status": "confirmed", "programme": "https://www.royaldevon.nhs.uk/careers/training-and-development/preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Devon Partnership", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University Hospitals Dorset", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}

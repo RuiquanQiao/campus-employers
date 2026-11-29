@@ -1,0 +1,60 @@
+{"name": "Agilisys", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "SCC", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Phoenix Software", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "TPXimpact", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Murex UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "SmartStream", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Learning Pool", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kerridge Commercial Systems", "status": "confirmed", "programme": "https://www.klipboard.com/careers", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Mayden", "status": "confirmed", "programme": "https://www.mayden.com/about/working-here/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Onfido", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Signal AI", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Tractable", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Snyk", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "FreeAgent", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Luminance", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "MathWorks UK", "status": "confirmed", "programme": "https://uk.mathworks.com/company/jobs/opportunities/25611-multiple-openings-software-development-internship", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Codeplay Software", "status": "confirmed", "programme": "https://codeplay.com/company/careers/76qjjbdx5i-sycl-mlir-compiler-internship", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Slalom UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Datatonic", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Mesh-AI", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "XMA", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Trustmarque", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Pegasystems UK", "status": "confirmed", "programme": "https://www.pega.com/about/careers/interns", "hires": ["internship"], "notes": "Does not sponsor visas", "evidence": "International students with appropriate work authorization are eligible for an internship with Pega. However, we do not provide sponsorship."}
+{"name": "Quorum Cyber", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Jaguar Land Rover", "status": "confirmed", "programme": "https://careers.jlr.com/early-careers/early-careers/our-guide-to-early-careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Nissan Motor Manufacturing UK", "status": "confirmed", "programme": "https://careersatnissan.co.uk/nissan-graduate-scheme-placements/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Nissan Technical Centre Europe", "status": "confirmed", "programme": "https://careersatnissan.co.uk/nissan-graduate-scheme-placements/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Toyota Manufacturing UK", "status": "confirmed", "programme": "https://recruitment.toyotauk.com/graduates/", "hires": ["graduate", "internship"], "notes": "Graduates who completed their degree within the last three years", "evidence": "Our graduate programme is aimed at individuals that have completed their undergraduate degree or degree with integrated masters within the last 3 years"}
+{"name": "Toyota (GB)", "status": "confirmed", "programme": "https://www.toyota.co.uk/discover-toyota/careers/emerging-talent", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "BMW Group UK", "status": "confirmed", "programme": "https://www.bmwgroup.jobs/gb/en/future-talent/graduates.html", "hires": ["graduate", "internship"], "notes": "Right to work in the UK required", "evidence": "Applicants must be able to provide us with evidence of their eligibility to work in the UK."}
+{"name": "Rolls-Royce Motor Cars", "status": "confirmed", "programme": "https://www.rolls-roycemotorcars.com/futuretalent", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Bentley Motors", "status": "confirmed", "programme": "https://careers.bentleymotors.com/content/Early-Careers/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Aston Martin", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "McLaren Automotive", "status": "confirmed", "programme": "https://careers.mclaren.com/early-careers", "hires": ["internship"], "notes": "Industrial placements open only to students at a UK university", "evidence": "Our industrial placements are open to students aged 18 or over who are studying at a UK university."}
+{"name": "McLaren Racing", "status": "confirmed", "programme": "https://racingcareers.mclaren.com/early-careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Lotus Cars", "status": "no_intake", "programme": "https://uslot.lotuscars.com/pages/early-careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stellantis UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ford of Britain", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Honda UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Volkswagen Group UK", "status": "confirmed", "programme": "https://www.volkswagen.co.uk/en/careers.html/__cslider/n/sectiongroup/groupParsys/contentslidersection/2.cslider", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Mercedes-Benz UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Mercedes-AMG Petronas F1 Team", "status": "confirmed", "programme": "https://www.mercedesamgf1.com/careers/graduate-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Mercedes-AMG High Performance Powertrains", "status": "confirmed", "programme": "https://www.mercedes-amg-hpp.com/early-careers/", "hires": ["graduate", "internship"], "notes": "Right to work in the UK required; does not sponsor visas", "evidence": "we can only accept applications from those who hold the right to work in the UK as we cannot provide visa sponsorship"}
+{"name": "Red Bull Racing", "status": "confirmed", "programme": "https://www.redbullracing.com/int-en/red-bull-engineering-academy-red-bull-powertrains", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Williams Racing", "status": "confirmed", "programme": "https://careers.williamsf1.com/early-careers", "hires": ["graduate", "internship"], "notes": "Sponsors visas for certain programmes only, assessed case by case", "evidence": "UK Government regulations mean we can only sponsor visas for certain programmes, and eligibility is assessed on a case-by-case basis"}
+{"name": "Aston Martin Aramco F1 Team", "status": "confirmed", "programme": "https://www.astonmartinf1.com/en-GB/careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Alpine F1 Team", "status": "confirmed", "programme": "https://www.alpine-cars.co.uk/careers/alpine-f1-careers.html", "hires": ["graduate", "internship"], "notes": "Placements for students in the penultimate year of their degree; graduate programme for recent graduates", "evidence": "for students in their penultimate year of their degree"}
+{"name": "Haas F1 Team UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ricardo", "status": "confirmed", "programme": "https://www.ricardo.com/careers/early-careers", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Cosworth", "status": "confirmed", "programme": "https://www.cosworth.com/careers/graduates/", "hires": ["graduate"], "notes": "A 2:1 degree or above in a relevant subject required", "evidence": "2.1 degree or above in a relevant subject"}
+{"name": "Prodrive", "status": "confirmed", "programme": "https://www.prodrive.com/graduates/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Morgan Motor Company", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "INEOS Automotive", "status": "no_intake", "programme": "https://ineosgrenadier.com/en/gb/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "LEVC", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "MG Motor UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Alexander Dennis", "status": "confirmed", "programme": "https://www.alexander-dennis.com/careers/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Wrightbus", "status": "confirmed", "programme": "https://wrightbus.com/en-gb/career/department/apprenticeship", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Leyland Trucks", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Volvo Group UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "GKN Automotive", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}

@@ -38,3 +38,23 @@
 {"name": "Oxford Health", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Berkshire Healthcare", "status": "careers_only", "programme": "", "hires": [], "notes": "Applicants requiring visa sponsorship are considered, though not all roles are eligible", "evidence": "Applications will be considered from candidates requiring sponsorship alongside all other applications."}
 {"name": "Surrey and Borders Partnership", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cambridge University Hospitals", "status": "confirmed", "programme": "https://careers.cuh.nhs.uk/working-with-us/preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Royal Papworth Hospital", "status": "confirmed", "programme": "https://royalpapworth.nhs.uk/working-here/education-and-training", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "North West Anglia", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Norfolk and Norwich University Hospitals", "status": "confirmed", "programme": "https://www.nnuh.nhs.uk/training-education/nursing/newly-qualified-nurses/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "James Paget University Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Queen Elizabeth Hospital King's Lynn", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "East Suffolk and North Essex", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "West Suffolk", "status": "confirmed", "programme": "https://www.wsh.nhs.uk/join-us/student-programmes", "hires": ["internship"], "notes": "Second- and third-year pharmacy undergraduates only", "evidence": "We offer short vacation placements to second and third year pharmacy undergraduate students during the Easter and Summer holidays"}
+{"name": "Mid and South Essex", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "The Princess Alexandra Hospital", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "East and North Hertfordshire", "status": "confirmed", "programme": "https://www.enherts-tr.nhs.uk/careers/nursing-recruitment/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "West Hertfordshire Teaching Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bedfordshire Hospitals", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "East of England Ambulance Service", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cambridgeshire and Peterborough", "status": "confirmed", "programme": "https://www.cpft.nhs.uk/join-us", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Norfolk and Suffolk", "status": "confirmed", "programme": "https://www.nsft.nhs.uk/development-opportunites", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Essex Partnership University", "status": "confirmed", "programme": "https://www.eput.nhs.uk/careers/working-with-us/preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hertfordshire Partnership University", "status": "confirmed", "programme": "https://www.hpft.nhs.uk/careers/hpft-people/katie-preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hertfordshire Community", "status": "confirmed", "programme": "https://www.hct.nhs.uk/careers-with-us", "hires": ["graduate"], "notes": "Final-year nursing, physiotherapy and occupational therapy students may apply for band 5 posts", "evidence": "We would love to hear from soon to qualify students in nursing, physiotherapy and occupational therapy."}
+{"name": "Norfolk Community Health and Care", "status": "confirmed", "programme": "https://eastofenglandcommunityhealthandcare.nhs.uk/working-with-us/professional-development-opportunities/", "hires": ["graduate"], "notes": "", "evidence": ""}

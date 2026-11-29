@@ -12,3 +12,49 @@
 {"name": "NHS Grampian", "status": "confirmed", "programme": "https://www.nhsgrampian.org/work-with-us/professionals/nmahp/vacancies/new-graduate-opportunities/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "NHS Tayside", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "NHS Fife", "status": "confirmed", "programme": "https://www.nhsfife.org/practice-and-professional-development/practice-and-professional-development-ppd-education-programme/flying-start-introduction-and-support-programme-for-newly-qualified-practitioners/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NHS Forth Valley", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Ayrshire and Arran", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Highland", "status": "confirmed", "programme": "https://www.nhshighland.scot.nhs.uk/staff-and-partners/flying-start-nhs-programme/flying-start-nhs-programme-at-nhs-highland/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NHS Dumfries and Galloway", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Borders", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Orkney", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Shetland", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Western Isles", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Scottish Ambulance Service", "status": "confirmed", "programme": "https://www.scottishambulance.com/news/increase-in-numbers-of-nqps/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NHS 24", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Education for Scotland", "status": "confirmed", "programme": "https://www.mts.scot.nhs.uk/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NHS National Services Scotland", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Golden Jubilee", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "The State Hospital", "status": "careers_only", "programme": "", "hires": [], "notes": "Does not sponsor visas", "evidence": "The State Hospital does not hold a sponsorship license for skilled workers at this time."}
+{"name": "Public Health Scotland", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Healthcare Improvement Scotland", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cardiff and Vale University Health Board", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Aneurin Bevan University Health Board", "status": "confirmed", "programme": "https://www.abuhb-jobs.co.uk/working-for-us/careers/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Betsi Cadwaladr University Health Board", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Swansea Bay University Health Board", "status": "careers_only", "programme": "", "hires": [], "notes": "Right to work in the UK required", "evidence": "In order to commence in the post, the applicants must prove their Right to Work in the UK"}
+{"name": "Cwm Taf Morgannwg University Health Board", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hywel Dda University Health Board", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Powys Teaching Health Board", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Welsh Ambulance Services", "status": "no_intake", "programme": "https://ambulance.nhs.wales/get-involved/working-for-us/studentgraduate-paramedics/", "hires": [], "notes": "No newly qualified paramedic posts in 2026", "evidence": "Regrettably, as things stand, we are not in a position to employ newly qualified paramedics this year."}
+{"name": "Velindre University NHS Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Public Health Wales", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Health Education and Improvement Wales", "status": "confirmed", "programme": "https://heiw.nhs.wales/updates/news/heiws-2025-summer-intern-cohort/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Digital Health and Care Wales", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Belfast Health and Social Care Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Northern Health and Social Care Trust", "status": "confirmed", "programme": "https://www.northerntrust.hscni.net/newly-qualified-nurses-benefit-from-charitable-trust-funds-support/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "South Eastern Health and Social Care Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Southern Health and Social Care Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Western Health and Social Care Trust", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Northern Ireland Ambulance Service", "status": "confirmed", "programme": "https://nias.hscni.net/?p=9443", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Business Services Organisation", "status": "confirmed", "programme": "https://bso.hscni.net/current-vacancies/bso-career-avenues/bso-undergraduate-placement-scheme/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Public Health Agency Northern Ireland", "status": "confirmed", "programme": "https://www.publichealth.hscni.net/about-pha/working-pha", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NHS Business Services Authority", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Blood and Transplant", "status": "confirmed", "programme": "https://careers.nhsbt.nhs.uk/roles/early-careers/", "hires": ["graduate", "internship"], "notes": "Trainee biomedical scientist placement open to students on IBMS-accredited BSc degrees", "evidence": "This scheme is available to students from Institute of Biomedical Science (IBMS) accredited BSc degrees."}
+{"name": "NHS Resolution", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHS Property Services", "status": "confirmed", "programme": "https://www.property.nhs.uk/careers/early-careers/graduate-programme/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NHS Supply Chain", "status": "confirmed", "programme": "https://www.supplychain.nhs.uk/about-us/vacancies/careers-information/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NHS Shared Business Services", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Spire Healthcare", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Circle Health Group", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Nuffield Health", "status": "confirmed", "programme": "https://www.nuffieldhealth.com/about-us/sustainability/healthy-work/nursing-excellence-begins-with-our-award-winning-preceptorship-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Ramsay Health Care UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}

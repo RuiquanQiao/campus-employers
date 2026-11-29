@@ -10,7 +10,9 @@ For each line write one line to `dist/checks/<cc>-flag-NN.out.tsv` (same NN), wi
 
 - `yes`: you know this employer runs a graduate, intern, summer/vacation, cadet or early-careers programme **in this
   country** (Australia: a graduate program, a summer vacation program, a cadetship; United States: a summer
-  internship, a new-grad or rotational programme). A global firm counts only when its programme takes people in this
+  internship, a new-grad or rotational programme; United Kingdom: a graduate scheme, a summer internship, a spring week,
+  an industrial placement, a training contract or vacation scheme, a pupillage, an NHS preceptorship; Japan: 新卒採用 or
+  an インターンシップ; Germany: a Traineeprogramm, Direkteinstieg for graduates, Praktikum or Werkstudent roles). A global firm counts only when its programme takes people in this
   country.
 - `no`: you know it has none here (a one-office boutique, a fund with ten staff, a firm that hires only experienced
   people, an employer that has closed or merged into another).

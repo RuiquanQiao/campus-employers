@@ -26,7 +26,7 @@
 {"name": "Dukosi", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Semefab", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Clas-SiC Wafer Fab", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
-{"name": "Plessey", "status": "confirmed", "programme": "https://plessey.com/careers/", "hires": ["graduate"], "notes": "Visa sponsorship available for eligible roles (listed as a careers-page benefit; the eligible roles are not named)", "evidence": "Visa sponsorship available for eligible roles"}
+{"name": "Plessey", "status": "confirmed", "programme": "https://plessey.com/careers/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Lime Microsystems", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "AccelerComm", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Blu Wireless", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}

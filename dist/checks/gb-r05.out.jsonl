@@ -1,0 +1,13 @@
+{"name": "Mid Cheshire Hospitals", "status": "careers_only", "programme": "https://www.mcht.nhs.uk/work-us", "hires": [], "notes": "", "evidence": "Careers pages list no preceptorship or graduate programme; the only preceptorship page found is a news article dated 16 February 2024."}
+{"name": "Lancashire Teaching Hospitals", "status": "careers_only", "programme": "https://www.lancsteachinghospitals.nhs.uk/join-our-workforce", "hires": [], "notes": "", "evidence": ""}
+{"name": "Blackpool Teaching Hospitals", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "East Lancashire Hospitals", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University Hospitals of Morecambe Bay", "status": "careers_only", "programme": "https://www.uhmb.nhs.uk/get-involved/jobs-uhmbt", "hires": [], "notes": "", "evidence": "Careers page names no preceptorship or graduate programme; preceptorship midwife adverts appear only on NHS Jobs, which refused the fetch (403)."}
+{"name": "North Cumbria Integrated Care", "status": "confirmed", "programme": "https://www.ncic.nhs.uk/careers/your-future-ncic", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Greater Manchester Mental Health", "status": "confirmed", "programme": "https://www.gmmh.nhs.uk/camhs-preceptorship-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Pennine Care", "status": "confirmed", "programme": "https://www.penninecare.nhs.uk/preceptorship", "hires": ["graduate"], "notes": "Recently graduated students or apprentices, or international practitioners newly registered in the UK", "evidence": "You must be a recently graduated student or apprentice"}
+{"name": "Cheshire and Wirral Partnership", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Lancashire and South Cumbria", "status": "confirmed", "programme": "https://www.lscft.nhs.uk/recruitment/working-us/preceptorship-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Wirral Community Health and Care", "status": "confirmed", "programme": "https://www.wchc.nhs.uk/careers/preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "North West Ambulance Service", "status": "confirmed", "programme": "https://www.nwas.nhs.uk/careers/roles/paramedic/", "hires": ["graduate"], "notes": "Final-year paramedic students due to qualify this year may apply", "evidence": "a current paramedic student due to qualify this year"}
+{"name": "Newcastle upon Tyne Hospitals", "status": "confirmed", "programme": "https://www.newcastle-hospitals.nhs.uk/about/working-for-us/preceptorships/", "hires": ["graduate"], "notes": "", "evidence": ""}

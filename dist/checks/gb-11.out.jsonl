@@ -20,10 +20,10 @@
 {"name": "Inditex UK", "status": "careers_only", "programme": "https://www.inditex.com/itxcomweb/es/en/talent/life-at-inditex", "hires": [], "notes": "", "evidence": ""}
 {"name": "adidas UK", "status": "confirmed", "programme": "https://jobs.adidas-group.com/job/London-Internship-PRSocial/1282000401", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Gymshark", "status": "confirmed", "programme": "https://www.gymshark.com/pages/careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
-{"name": "Reiss", "status": "confirmed", "programme": "http://careers.reiss.com/p/d18f074b7036-trainee-merchandiser-menswear", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Reiss", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": "only a single trainee merchandiser job posting was found, not a programme"}
 {"name": "AllSaints", "status": "careers_only", "programme": "https://careers.allsaints.com/", "hires": [], "notes": "", "evidence": ""}
 {"name": "White Stuff", "status": "confirmed", "programme": "https://careers.whitestuff.com/jobs/8198139-print-design-internship-12-months", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "FatFace", "status": "confirmed", "programme": "https://careers.fatface.com/job/trainee-merchandiser", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "FatFace", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": "only a single trainee merchandiser job posting was found, not a programme"}
 {"name": "Boden", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Mountain Warehouse", "status": "careers_only", "programme": "https://www.mountainwarehouse.com/careers/", "hires": [], "notes": "", "evidence": ""}
 {"name": "Watches of Switzerland Group", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}

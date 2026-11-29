@@ -1,0 +1,60 @@
+{"name": "Birmingham City University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Lancashire", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Teesside University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Sunderland", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "London School of Hygiene & Tropical Medicine", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "The Institute of Cancer Research", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal Veterinary College", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal College of Art", "status": "confirmed", "programme": "https://www.rca.ac.uk/study/apply-to-study/funding-your-studies/funding-for-mphil-and-phd-students/epsrc-vacation-internships/", "hires": ["internship"], "notes": "Undergraduates in the middle years of a first degree at a UK institution only; final-year students are not eligible", "evidence": "Registered for a first degree at a UK institution in a subject that falls within the remit of EPSRC"}
+{"name": "University of the Arts London", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Derby", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Staffordshire University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Wolverhampton", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Edge Hill University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Chester", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Worcester", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Gloucestershire", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bath Spa University", "status": "confirmed", "programme": "https://www.bathspa.ac.uk/students/careers/", "hires": ["graduate", "internship"], "notes": "Bath Spa University graduates only", "evidence": "more exclusive job options exclusive for BSU graduates through our very own Graduate Scheme, an internship programme"}
+{"name": "Canterbury Christ Church University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Roehampton", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "London South Bank University", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of East London", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Anglia Ruskin University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Solent University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Northampton", "status": "confirmed", "programme": "https://www.northampton.ac.uk/student-life/student-futures/employability-promise/", "hires": ["internship"], "notes": "Right to work in the UK required", "evidence": "To receive a paid internship through the Employability Promise, you'll need to have the legal right to work in the UK"}
+{"name": "Harper Adams University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "London Business School", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of South Wales", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cardiff Metropolitan University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Abertay University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of the Highlands and Islands", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Queen Margaret University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal Agricultural University", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University of Buckingham", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "UK Research and Innovation", "status": "confirmed", "programme": "https://www.ukri.org/what-we-do/developing-people-and-skills/research-skills-initiatives/apprenticeships-internships-and-placements/", "hires": ["graduate", "internship"], "notes": "Right to work in the UK required; minimum 2:1 degree for the graduate programme", "evidence": "have the right to live and work in the UK at the time of starting employment"}
+{"name": "Science and Technology Facilities Council", "status": "confirmed", "programme": "https://www.ukri.org/what-we-do/developing-people-and-skills/research-skills-initiatives/apprenticeships-internships-and-placements/", "hires": ["graduate", "internship"], "notes": "Right to work in the UK required; minimum 2:1 degree for the graduate programme", "evidence": "have the right to live and work in the UK at the time of starting employment"}
+{"name": "Diamond Light Source", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "National Physical Laboratory", "status": "confirmed", "programme": "https://www.npl.co.uk/careers/graduates", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "UK Atomic Energy Authority", "status": "confirmed", "programme": "https://careers.ukaea.uk/early-careers/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "National Nuclear Laboratory", "status": "confirmed", "programme": "https://uknnl.com/careers/early-careers/graduates/current-vacancies/", "hires": ["graduate"], "notes": "Security clearance required", "evidence": "Please only apply to a role if you have the relevant degree discipline and where you can meet the necessary security clearance requirements"}
+{"name": "Defence Science and Technology Laboratory", "status": "confirmed", "programme": "https://www.gov.uk/guidance/become-a-dstl-graduate-or-student", "hires": ["graduate", "internship"], "notes": "UK nationals only (security vetting, SC/DV)", "evidence": "Our work in defence, security and intelligence requires our employees to be British citizens"}
+{"name": "Francis Crick Institute", "status": "confirmed", "programme": "https://www.crick.ac.uk/careers-and-study/students/sandwich-students", "hires": ["internship"], "notes": "Right to work in the UK required; students at universities outside the UK are not eligible", "evidence": "have the legal right to work in the UK"}
+{"name": "Wellcome Sanger Institute", "status": "confirmed", "programme": "https://www.sanger.ac.uk/about/careers/early-careers/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "The Alan Turing Institute", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Rosalind Franklin Institute", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "UK Dementia Research Institute", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "EMBL-EBI", "status": "confirmed", "programme": "https://www.ebi.ac.uk/about/jobs/internships/", "hires": ["internship"], "notes": "Internships are only for French citizens or Master's students at French or Dutch universities (embassy schemes)", "evidence": "We welcome applications from any French citizen or anyone registered and studying at a French higher-education establishment at the Master's level or equivalent"}
+{"name": "Henry Royce Institute", "status": "confirmed", "programme": "https://www.royce.ac.uk/students/internship-scheme/2027-internship-scheme/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "The Faraday Institution", "status": "confirmed", "programme": "https://www.faraday.ac.uk/fuse-internships-2026/", "hires": ["internship"], "notes": "Undergraduates only; not open to final-year or Master's students", "evidence": "Undertake the internship within the years of their undergraduate study (i.e., not in final year or during a subsequent Masters' programme)"}
+{"name": "MRC Laboratory of Molecular Biology", "status": "confirmed", "programme": "https://mrclmb.ac.uk/careers-and-people/student-placements/", "hires": ["internship"], "notes": "Open to overseas students enrolled full time at a UK university with a valid student visa", "evidence": "Overseas students who are enrolled full time at a UK university with a valid student visa for the period of the placement"}
+{"name": "MRC Laboratory of Medical Sciences", "status": "confirmed", "programme": "https://lms.mrc.ac.uk/work-and-study/graduate-training-programme/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "MRC Harwell", "status": "confirmed", "programme": "https://www.har.mrc.ac.uk/about-us/jobs/the-mlc-graduate-development-programme/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "British Antarctic Survey", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "British Geological Survey", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "National Oceanography Centre", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "UK Centre for Ecology & Hydrology", "status": "confirmed", "programme": "https://www.ceh.ac.uk/careers/studentships", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Plymouth Marine Laboratory", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Scottish Association for Marine Science", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Rothamsted Research", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "John Innes Centre", "status": "confirmed", "programme": "https://jic.ac.uk/training-careers/summer-schools/international-undergraduate/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "The Pirbright Institute", "status": "confirmed", "programme": "https://www.pirbright.ac.uk/careers-and-learning/education-programme/internships", "hires": ["internship"], "notes": "", "evidence": ""}

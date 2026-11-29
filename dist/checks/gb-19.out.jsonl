@@ -24,6 +24,7 @@
 {"name": "AXA Investment Managers", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Sarasin & Partners", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Troy Asset Management", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Morgan Stanley Investment Management", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Universities Superannuation Scheme", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Railpen", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Nest", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
@@ -33,3 +34,27 @@
 {"name": "St. James's Place", "status": "confirmed", "programme": "https://www.sjp.co.uk/careers/students-and-graduates", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Quilter", "status": "confirmed", "programme": "https://careers.quilter.com/early-careers/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Rathbones", "status": "confirmed", "programme": "https://yourcareer.rathbones.com/content/Early-Careers/?locale=en_GB", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "RBC Brewin Dolphin", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Evelyn Partners", "status": "confirmed", "programme": "https://www.evelyn.com/careers/early-careers/", "hires": ["graduate", "internship"], "notes": "Summer internships and 12-month placements are for penultimate-year university students", "evidence": "summer internships and 12-month placements to penultimate-year university students"}
+{"name": "Charles Stanley", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Brooks Macdonald", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "J. M. Finn", "status": "confirmed", "programme": "https://www.jmfinn.com/careers-page/", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}
+{"name": "Julius Baer International", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Killik & Co", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Partners Capital", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "3i Group", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Permira", "status": "confirmed", "programme": "https://job-boards.eu.greenhouse.io/permiraexternalprivate", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "CVC Capital Partners", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Apax Partners", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cinven", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "BC Partners", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bridgepoint", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hg", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Inflexion", "status": "confirmed", "programme": "https://www.inflexion.com/news-and-insights/insights/2025/inflexion-internship-programme-2025/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Livingbridge", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "LDC", "status": "confirmed", "programme": "https://www.ldc.co.uk/careers/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "ECI Partners", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Phoenix Equity Partners", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Vitruvian Partners", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Exponent", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Oakley Capital", "status": "confirmed", "programme": "https://www.oakleycapital.com/news-and-insights/launch-of-the-oakley-capital-2027-mba-internship-programme", "hires": ["internship"], "notes": "", "evidence": ""}
