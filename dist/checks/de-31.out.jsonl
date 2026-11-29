@@ -1,0 +1,60 @@
+{"name": "Leuze", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Heidenhain", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Schmersal", "status": "confirmed", "programme": "https://www.schmersal.com/karriere/praktikanten-und-studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Euchner", "status": "confirmed", "programme": "https://www.euchner.com/en-us/careers/opportunities-for-students-and-pupils/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Maschinenfabrik Reinhausen", "status": "confirmed", "programme": "https://www.reinhausen.com/career/graduates", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hager Germany", "status": "confirmed", "programme": "https://careers.hager.com/de/werkstudent", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Gira", "status": "confirmed", "programme": "https://www.gira.de/unternehmen/arbeitgeber/traineeprogramm", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Jung", "status": "confirmed", "programme": "https://jobs.jung.de/job/Schalksm%C3%BChle-INITIATIVBEWERBUNG-im-Bereich-Entwicklung-%28mwd%29-NW-58579/1130340501/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "OBO Bettermann", "status": "confirmed", "programme": "https://www.obo.de/de-de/karriere/praktikum-bei-obo", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "DEHN", "status": "confirmed", "programme": "https://www.dehn.de/de/jobs-und-karriere", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Bender", "status": "confirmed", "programme": "https://www.bender.de/karriere/schuelerinnen-und-studierende/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Trilux", "status": "confirmed", "programme": "https://jobs.trilux.com/go/studenten-absolventen/3997701/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Pfisterer", "status": "confirmed", "programme": "https://pfisterer.mhm.jobs/1616-werkstudent-corporate-communications-m-w-d/de/job.html?persisted_lang=de", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "WIKA", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Testo", "status": "confirmed", "programme": "https://jobs.testo.com/4004-initiativbewerbung-praktikum-praxissemester/de/job.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "ZwickRoell", "status": "confirmed", "programme": "https://www.zwickroell.com/de/karriere/praktika-abschlussarbeiten/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Mahr", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "HBK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Physik Instrumente", "status": "confirmed", "programme": "https://www.physikinstrumente.com/en/about/careers/eschbach/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Bizerba", "status": "careers_only", "programme": "https://www.bizerba.com/int/en/family-owned-and-operated-company-since-1866/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "KUKA", "status": "confirmed", "programme": "https://www.kuka.com/en-de/company/careers/students/internship-for-students", "hires": ["internship"], "notes": "Enrolled university students only", "evidence": "The precondition for an internship with us is that you are registered as a student."}
+{"name": "Dürr", "status": "confirmed", "programme": "https://www.durr.com/de/karriere/absolventen", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "HOMAG", "status": "confirmed", "programme": "https://www.homag.com/en/career/graduates", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Agile Robots", "status": "confirmed", "programme": "https://job-boards.eu.greenhouse.io/agilerobotsse", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "NEURA Robotics", "status": "careers_only", "programme": "https://jobs.neura-robotics.com/", "hires": [], "notes": "", "evidence": ""}
+{"name": "RobCo", "status": "careers_only", "programme": "https://www.rob.co/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Trumpf", "status": "confirmed", "programme": "https://www.trumpf.com/de_DE/karriere/studierende/studierende-in-deutschland/", "hires": ["internship"], "notes": "Work permit for Germany required: applicants from non-EU/EEA countries need a residence permit and, where applicable, a work permit", "evidence": "Bei Bewerbern aus Nicht-EU / Nicht-EWR-Ländern ist eine Aufenthaltsgenehmigung und gegebenenfalls eine Arbeitserlaubnis notwendig."}
+{"name": "DMG Mori", "status": "confirmed", "programme": "https://recruiting.dmgmori.com/Jobs/All?lang=ger&searchFunction=10050&searchLink=1", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "GROB", "status": "confirmed", "programme": "https://karriere.grobgroup.com/studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Chiron Group", "status": "confirmed", "programme": "https://chiron-group.com/career/getting-started/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "INDEX", "status": "confirmed", "programme": "https://www.index-group.com/de/unternehmen/jobs-karriere/studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "EMAG", "status": "confirmed", "programme": "https://www.emag.com/company/career/college-students/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Heller", "status": "confirmed", "programme": "https://www.heller.biz/de/karriere/studium", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Hermle", "status": "confirmed", "programme": "https://www.hermle.de/de/karriere/stellenangebote/alle_stellen/?reset_search=1", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Junker Group", "status": "confirmed", "programme": "https://www.junker-usa.com/karriere/abschlussarbeiten/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Schuler", "status": "confirmed", "programme": "https://career.schulergroup.com/de/karrierelevel/studierende/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Arburg", "status": "confirmed", "programme": "https://www.arburg.com/de/de/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "KraussMaffei", "status": "confirmed", "programme": "https://jobs.kraussmaffei.com/job/Parsdorf-bei-M%C3%BCnchen-Praktikanten-Werkstudenten-%28mwd%29-Group-Transformation/1369127333/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Reifenhäuser", "status": "confirmed", "programme": "https://reifenhauser.com/de/unternehmen/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Windmöller & Hölscher", "status": "confirmed", "programme": "https://www.wh.group/de/karriere/einstiege/studierende/", "hires": ["internship"], "notes": "German and English language skills required", "evidence": "Deutsche und englische Sprachkenntnisse"}
+{"name": "Brückner", "status": "confirmed", "programme": "https://jobs.brueckner-group.com/brueckner-maschinenbau/job/Siegsdorf-Praktikum-Praxissemester-Engineering-Mechanics-83313/392-de_DE/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Heidelberger Druckmaschinen", "status": "confirmed", "programme": "https://www.heidelberg.com/global/de/about_heidelberg/career/career_overview.jsp", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Koenig & Bauer", "status": "confirmed", "programme": "https://jobs.koenig-bauer.com/go/Studenten-&-Absolventen/3647201/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "EOS", "status": "confirmed", "programme": "https://www.eos.info/hr/careers/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Nikon SLM Solutions", "status": "careers_only", "programme": "https://hr.slm-solutions.com/prospects.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Aumann", "status": "confirmed", "programme": "https://www.aumann.com/en/careers/internship/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Schunk", "status": "confirmed", "programme": "https://schunk.com/cn/zh/zhi-ye-fa-zhan/xue-sheng", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Zimmer Group", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Schmalz", "status": "confirmed", "programme": "https://www.schmalz.com/de-nl/karriere-unternehmen/karriere/thesis-werkstudententaetigkeit", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Wittenstein", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Gühring", "status": "confirmed", "programme": "https://guehring.com/karriere/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "MAPAL", "status": "confirmed", "programme": "https://mapal.com/en-us/mapal-career/joining-us/opportunities-students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Walter", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hoffmann Group", "status": "careers_only", "programme": "https://career.hoffmann-group.com/stellenangebote.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Krones", "status": "confirmed", "programme": "https://www.krones.com/de/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "KHS", "status": "confirmed", "programme": "https://www.khs.com/en/career/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "GEA Group", "status": "confirmed", "programme": "https://www.gea.com/en/careers/apply-now/item/?job=JR-0035059", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Körber", "status": "confirmed", "programme": "https://jobs.koerber.com/go/Jobs-f%C3%BCr-Absolventen/3926001/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "MULTIVAC", "status": "confirmed", "programme": "https://multivac.com/de/de/career/students/student-work", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Syntegon", "status": "confirmed", "programme": "https://jobs.syntegon.com/schueler-studierende", "hires": ["internship"], "notes": "", "evidence": ""}

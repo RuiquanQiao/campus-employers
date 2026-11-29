@@ -18,3 +18,43 @@
 {"name": "Hellweg", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "IKEA Deutschland", "status": "careers_only", "programme": "https://www.ikea.com/de/de/this-is-ikea/work-with-us/", "hires": [], "notes": "", "evidence": ""}
 {"name": "Thalia", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Fressnapf", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Decathlon Deutschland", "status": "careers_only", "programme": "https://joinus.decathlon-karriere.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Intersport Deutschland", "status": "confirmed", "programme": "https://karriere.intersport.de", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SportScheck", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Depot", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Woolworth Deutschland", "status": "confirmed", "programme": "https://woolworth.de/karriere/verkauf/stellenangebote", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Fielmann", "status": "confirmed", "programme": "https://www.fielmann-group.com", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Apollo-Optik", "status": "confirmed", "programme": "https://karriere.apollo.de/direkteinstieg/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Gebr. Heinemann", "status": "confirmed", "programme": "https://www.gebr-heinemann.com/careers/graduates", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Philip Morris Deutschland", "status": "confirmed", "programme": "https://www.pmi.com/markets/germany/de/presse/graduate-programm-philip-morris", "hires": ["graduate"], "notes": "University graduates with up to three years of work experience", "evidence": "Das Programm richtet sich an Hochschulabsolventen mit bis zu drei Jahren Berufserfahrung"}
+{"name": "BAT Germany", "status": "confirmed", "programme": "https://careers.bat.com/en/job/hamburg/marketing-management-trainee-m-w-d/1045/43989628224", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Reemtsma", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "JTI Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Vitakraft", "status": "careers_only", "programme": "https://vitakraft.dvinci.de/de/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "TUI", "status": "confirmed", "programme": "https://careers.tuigroup.com/de/Ausbildung-Studium-Praktikum", "hires": ["graduate", "internship"], "notes": "Current university enrolment required for the student internship (Hochschulpraktikum)", "evidence": "Für ein Hochschulpraktikum benötigst du eine aktuelle Immatrikulation an einer Hochschule."}
+{"name": "TUI Deutschland", "status": "careers_only", "programme": "https://careers.tuigroup.com/de/Ausbildung-Studium-Praktikum", "hires": [], "notes": "", "evidence": ""}
+{"name": "Robinson Club", "status": "confirmed", "programme": "https://jobs.robinson.com/jobs/trainee-fb/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "TUI Cruises", "status": "confirmed", "programme": "https://corporate.tuicruises.com/de/career/on-land/internship", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Hapag-Lloyd Cruises", "status": "careers_only", "programme": "https://corporate.tuicruises.com/de/career/on-land/internship", "hires": [], "notes": "", "evidence": ""}
+{"name": "AIDA Cruises", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "DER Touristik", "status": "confirmed", "programme": "https://www.dertour-jobs.com/deine-moeglichkeiten/berufseinsteigende-trainees/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Schauinsland-Reisen", "status": "confirmed", "programme": "https://karriere.schauinsland-reisen.de/praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "alltours", "status": "careers_only", "programme": "https://jobs.alltours.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Studiosus", "status": "careers_only", "programme": "https://www.studiosus.com/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Hospitality", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Motel One", "status": "confirmed", "programme": "https://jobs.motel-one.com/de/dein-einstieg/early-careers/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Dorint Hotels", "status": "confirmed", "programme": "https://karriere.dorint.com/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Maritim Hotels", "status": "confirmed", "programme": "https://karriere.maritim.de/de/schueler-studenten", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Lindner Hotels", "status": "confirmed", "programme": "https://lindner.avature.net/de_DE/careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Leonardo Hotels Central Europe", "status": "confirmed", "programme": "https://jobs.leonardo-hotels.com/jobs?tms-lang=de", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "25hours Hotels", "status": "careers_only", "programme": "https://careers.ennismore.com/job/f2527ba9-cf3e-489d-90e4-395c3964359f/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ruby Hotels", "status": "careers_only", "programme": "https://www.ruby-hotels.com/de/karriere/stories", "hires": [], "notes": "", "evidence": ""}
+{"name": "a&o Hostels", "status": "confirmed", "programme": "https://www.aohostels.com/en/career/ao-jobs/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Meininger Hotels", "status": "confirmed", "programme": "https://www.meininger-hotels.com/de/karriere/programme-fuer-future-talents/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "H-Hotels", "status": "confirmed", "programme": "https://your.career.hrg-hotels.com/jobalert.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Novum Hospitality", "status": "careers_only", "programme": "https://www.novum-hospitality.com/karriere.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Best Western Hotels Central Europe", "status": "confirmed", "programme": "https://www.bestwestern.de/karriere-einstieg", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Accor Deutschland", "status": "careers_only", "programme": "https://careers.accor.com/global/en/graduate-opportunities", "hires": [], "notes": "", "evidence": ""}
+{"name": "Europa-Park", "status": "confirmed", "programme": "https://jobs.europapark.de/en", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "McDonald's Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}

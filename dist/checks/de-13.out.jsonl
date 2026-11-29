@@ -1,0 +1,60 @@
+{"name": "Hamburger Energiewerke", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hamburger Energienetze", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hamburg Wasser", "status": "confirmed", "programme": "https://www.hamburgwasser.de/karriere/einstiegsmoeglichkeiten/studium-karriereeinstieg", "hires": ["graduate", "internship"], "notes": "Fluent German required", "evidence": "Analytisches Denken, Kommunikationsstärke, Teamorientierung und sehr gute Deutschkenntnisse"}
+{"name": "Berliner Wasserbetriebe", "status": "confirmed", "programme": "https://www.bwb.de/de/karriere.php", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stromnetz Berlin", "status": "confirmed", "programme": "https://www.stromnetz.berlin/karriere/student_innen/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "BEW Berliner Energie und Wärme", "status": "careers_only", "programme": "https://www.bew.berlin/karriere/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "GASAG", "status": "confirmed", "programme": "https://www.gasag-gruppe.de/karriere/studentenjobs-praktika/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SachsenEnergie", "status": "confirmed", "programme": "https://www.sachsenenergie.de/wps/portal/energie/cms/menu_main/karriere/studierende-trainees/team/jobs", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Leipziger Stadtwerke", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "enercity", "status": "confirmed", "programme": "https://www.enercity.de/karriere/jobsuche/werkstudent-in-development-transformation-bereich-people-organization-J2026589", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "DEW21", "status": "confirmed", "programme": "https://www.dew21.de/ueber-uns/karriere/traineeprogramm", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Gelsenwasser", "status": "confirmed", "programme": "https://www.gelsenwasser.de/unternehmen/arbeiten-bei-gelsenwasser/stellenangebote", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Bochum", "status": "confirmed", "programme": "https://www.stadtwerke-bochum.de/karriere/ausbildung/traineeprogramm", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Duisburg", "status": "confirmed", "programme": "https://karriere.dvv.de/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Essen", "status": "confirmed", "programme": "https://www.stadtwerke-essen.de/karriere/ausbildung-bei-den-stadtwerken", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Bielefeld", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Münster", "status": "confirmed", "programme": "https://www.stadtwerke-muenster.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Karlsruhe", "status": "confirmed", "programme": "https://jobs.stadtwerke-karlsruhe.de/Vacancies/414/Description/1?lang=ger", "hires": ["internship"], "notes": "Fluent German required", "evidence": "Sehr gute Deutschkenntnisse in Wort und Schrift sowie Verfügbarkeit bis zu 20 Std./Woche"}
+{"name": "Stadtwerke Stuttgart", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Augsburg", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Kiel", "status": "confirmed", "programme": "https://www.stadtwerke-kiel.de/karriere/praktika-trainees-mehr", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "swb", "status": "confirmed", "programme": "https://www.swb.de/ueber-swb/karriere/berufseinstieg", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Bonn", "status": "confirmed", "programme": "https://www.swb-karriere.de/studierende/studentisches-praktikum/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Mainzer Stadtwerke", "status": "confirmed", "programme": "https://www.mainzer-stadtwerke.de/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "ESWE Versorgung", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "ENTEGA", "status": "confirmed", "programme": "https://www.entega.ag/karriere/schuelerinnen-schueler/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "badenova", "status": "confirmed", "programme": "https://www.badenova.de/karriere/dein-einstieg/berufseinstieg", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Pfalzwerke", "status": "confirmed", "programme": "https://www.pfalzwerke.de/karriere/studium", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Thüringer Energie", "status": "confirmed", "programme": "https://www.teag.de/ueber_uns/karriere/studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "WEMAG", "status": "careers_only", "programme": "https://wemag.jobs.hr.cloud.sap/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Lechwerke", "status": "confirmed", "programme": "https://www.lew.de/lew-karriere/unsere-karrieremoeglichkeiten/trainee/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Süwag", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "EAM", "status": "confirmed", "programme": "https://www.eam.de/karriere/stellenangebote/alle-angebote/", "hires": ["internship", "experienced"], "notes": "", "evidence": ""}
+{"name": "Energie Südbayern", "status": "confirmed", "programme": "https://www.esb.de/ueber-uns/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Erfurt", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Halle", "status": "confirmed", "programme": "https://karriere.swh.de/deine-karriere-bei-der-swh/du-bist/berufseinsteiger-in/trainee-programm", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Städtische Werke Magdeburg", "status": "confirmed", "programme": "https://www.sw-magdeburg.de/jobs/Initiativstelle-de-f164.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Rostock", "status": "confirmed", "programme": "https://karriere.swrag.de/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Städtische Werke Kassel", "status": "careers_only", "programme": "https://www.sw-kassel.de/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "WVV Würzburg", "status": "confirmed", "programme": "https://jobs.wvv.de/", "hires": ["internship", "experienced"], "notes": "", "evidence": ""}
+{"name": "REWAG", "status": "confirmed", "programme": "https://karriere.rewag.de/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Ulm/Neu-Ulm", "status": "confirmed", "programme": "https://www.swu.de/privatkunden/karriere/praktikum-und-werkstudenten", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Heidelberg", "status": "confirmed", "programme": "https://sowillicharbeiten.de/praktika/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Osnabrück", "status": "confirmed", "programme": "https://www.swo.de/jobs-karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "WSW Wuppertaler Stadtwerke", "status": "confirmed", "programme": "https://www.wsw-online.de/ueber-uns/karriere/studierende/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "SWK Stadtwerke Krefeld", "status": "confirmed", "programme": "https://konzern.swk.de/de/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "STAWAG", "status": "confirmed", "programme": "https://www.stawag.de/ueber-uns/deine-karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "energis", "status": "careers_only", "programme": "https://energis.de/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Lübeck", "status": "confirmed", "programme": "https://www.swhl.de/karriere/berufseinstieg/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "BS|ENERGY", "status": "confirmed", "programme": "https://www.bs-energy.de/karriere/studierende", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "NEW", "status": "confirmed", "programme": "https://jobs.new.de/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Potsdam", "status": "careers_only", "programme": "https://www.swp-potsdam.de/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "eins energie in sachsen", "status": "confirmed", "programme": "https://karriere.eins.de/studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "EVO Energieversorgung Offenbach", "status": "confirmed", "programme": "https://www.evo-ag.de/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Flensburg", "status": "confirmed", "programme": "https://www.stadtwerke-flensburg.de/karriere/ausbildung", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "erdgas schwaben", "status": "confirmed", "programme": "https://www.es-jobs.de/traineeprogramm/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "evm", "status": "confirmed", "programme": "https://karriere.evm.de/jobs.feed.json", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Emschergenossenschaft und Lippeverband", "status": "confirmed", "programme": "https://www.eglv.de/karriere/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Ruhrverband", "status": "confirmed", "programme": "https://ruhrverband.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Remondis", "status": "confirmed", "programme": "https://www.remondis-karriere.de/en/career-options/students-work-placements/", "hires": ["internship"], "notes": "", "evidence": ""}

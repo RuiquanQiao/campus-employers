@@ -1,0 +1,60 @@
+{"name": "KSB", "status": "careers_only", "programme": "https://www.ksb.com:443/en-global/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Wilo", "status": "careers_only", "programme": "https://wilo.com/ba/hr/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Busch Vacuum Solutions", "status": "confirmed", "programme": "https://jobs.buschvacuum.com/busch/search/?q=Praktikum&optionsFacetsDD_country=DE", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Leybold", "status": "confirmed", "programme": "https://www.leybold.com/en/careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Gebr. Becker", "status": "confirmed", "programme": "https://www.becker-international.com/de/de/karriere/jobboerse.htm", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "LEWA", "status": "careers_only", "programme": "https://www.lewa-karriere.de", "hires": [], "notes": "", "evidence": ""}
+{"name": "GEMÜ", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "HYDAC", "status": "confirmed", "programme": "https://software.hydac.com/home/en/?p=3973", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "HAWE Hydraulik", "status": "confirmed", "programme": "https://www.hawe.com/de-de/unternehmen/karriere/einstiegsmoeglichkeiten/studierende/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Flender", "status": "confirmed", "programme": "https://flender.com/en/career/university-students/de-praxisphase-bachelorarbeit-werkstudenten", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "NORD Drivesystems", "status": "confirmed", "programme": "https://www.nord.com/en/career/start-at-nord/internship/internship.jsp", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SKF Germany", "status": "confirmed", "programme": "https://career.skf.com/search/?q=Werkstudent&locationsearch=Germany", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "igus", "status": "confirmed", "programme": "https://karriere.igus.de/ausbildung/category/praktikum", "hires": ["internship"], "notes": "Good written and spoken German required (stated in a Werkstudent posting)", "evidence": "Du verfügst über gute Deutschkenntnisse in Wort und Schrift"}
+{"name": "ebm-papst", "status": "confirmed", "programme": "https://career.ebmpapst.com/de/en/process-questionary.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Ziehl-Abegg", "status": "confirmed", "programme": "https://karriere.ziehl-abegg.de/zukunft-sein/studierende", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "TROX", "status": "confirmed", "programme": "https://karriere.trox.de/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Viessmann", "status": "confirmed", "programme": "https://www.viessmann-climatesolutions.com/en/career/young-talents.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Vaillant", "status": "careers_only", "programme": "https://jobs.vaillant-group.com/?locale=de_DE", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stiebel Eltron", "status": "confirmed", "programme": "https://www.stiebel-eltron.de/stellenangebote", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Airbus", "status": "confirmed", "programme": "https://www.airbus.com/en/careers/students-and-graduates/interns/internships-and-working-students-in-germany", "hires": ["internship"], "notes": "Enrolled university students only", "evidence": "To qualify for an internship and/or working student position in Germany, you must be enrolled in a university."}
+{"name": "Airbus Defence and Space", "status": "confirmed", "programme": "https://www.airbus.com/en/careers/students-and-graduates/interns/internships-and-working-students-in-germany", "hires": ["internship"], "notes": "Enrolled university students only", "evidence": "To qualify for an internship and/or working student position in Germany, you must be enrolled in a university."}
+{"name": "Airbus Helicopters Deutschland", "status": "confirmed", "programme": "https://www.airbus.com/en/careers/students-and-graduates/interns/internships-and-working-students-in-germany", "hires": ["internship"], "notes": "Enrolled university students only", "evidence": "To qualify for an internship and/or working student position in Germany, you must be enrolled in a university."}
+{"name": "Premium Aerotec", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "MTU Aero Engines", "status": "confirmed", "programme": "https://www.mtu.de/de/karriere/studierende/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Rolls-Royce Deutschland", "status": "confirmed", "programme": "https://careers.rolls-royce.com/en/students-and-graduates/germany", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Rolls-Royce Power Systems", "status": "confirmed", "programme": "https://careers.rolls-royce.com/en/students-and-graduates/germany", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Liebherr-Aerospace", "status": "confirmed", "programme": "https://www.liebherr.com/en-de/j/careers/job-vacancies/82125-de-3364214", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Diehl", "status": "confirmed", "programme": "https://new.diehl.com/career/de/einsteigen-bei-diehl/studierende-absolventen/berufseinsteiger", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Diehl Aviation", "status": "confirmed", "programme": "https://www.diehl.com/vacancy/80274/pdf/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "OHB", "status": "confirmed", "programme": "https://www.ohb.de/karriere/studierende", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "MT Aerospace", "status": "confirmed", "programme": "https://www.mt-aerospace.de/karriere.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Isar Aerospace", "status": "confirmed", "programme": "https://job-boards.eu.greenhouse.io/isaraerospace", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Rocket Factory Augsburg", "status": "confirmed", "programme": "https://job-boards.eu.greenhouse.io/rocketfactoryaugsburgag", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "The Exploration Company", "status": "confirmed", "programme": "https://www.exploration.space/internships", "hires": ["internship"], "notes": "Students enrolled in a bachelor's, master's or PhD programme, or graduated within the last 6 months", "evidence": "To be eligible, candidates must be currently enrolled in a bachelor's, master's, or PhD program or a recent graduate within 6 months post-graduation"}
+{"name": "ArianeGroup Germany", "status": "careers_only", "programme": "https://www.ariane.group/en/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Aircraft", "status": "careers_only", "programme": "https://www.deutscheaircraft.com/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Grob Aircraft", "status": "careers_only", "programme": "https://jobs.grob-aircraft.com", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Elbe Flugzeugwerke", "status": "confirmed", "programme": "https://www.elbeflugzeugwerke.com/de/karriere/einstiegsmoeglichkeiten/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Jena-Optronik", "status": "confirmed", "programme": "https://www.jena-optronik.de/en/career.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Tesat-Spacecom", "status": "confirmed", "programme": "https://www.tesat.de/career", "hires": ["internship"], "notes": "Enrolled students only", "evidence": "Wir bieten unsere Praktika für immatrikulierte Studenten an - ob im Rahmen eines freiwilligen Praktikums oder als Teil eines Vor- oder Pflichtpraktikums"}
+{"name": "Everllence", "status": "confirmed", "programme": "https://www.everllence.com/career/career-path/graduate-program", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Framatome Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Linde Engineering", "status": "careers_only", "programme": "https://www.linde-engineering.com/en/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Rheinmetall", "status": "confirmed", "programme": "https://www.rheinmetall.com/de/karriere/einstiegsmoeglichkeiten/berufseinstieg/berufseinstieg", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "KNDS Deutschland", "status": "confirmed", "programme": "https://jobs.knds.de/content/direkteinstieg/?locale=de_DE", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hensoldt", "status": "confirmed", "programme": "https://www.hensoldt.net/career/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "ESG", "status": "confirmed", "programme": "https://www.hensoldt.net/career/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Diehl Defence", "status": "confirmed", "programme": "https://www.diehl.com/vacancy/80587/pdf/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "MBDA Deutschland", "status": "confirmed", "programme": "https://www.mbda-careers.de/karriere/einstiegsmoeglichkeiten/berufseinsteiger/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "TKMS", "status": "confirmed", "programme": "https://www.tkmsgroup.com/de/karriere/studierende-absolventinnen-und-absolventen", "hires": ["graduate", "internship"], "notes": "Working students must be enrolled at a university and not yet have graduated", "evidence": "Du musst an einer Hochschule eingeschrieben sein und dein Studium noch nicht abgeschlossen haben."}
+{"name": "Atlas Elektronik", "status": "confirmed", "programme": "https://www.tkmsgroup.com/de/karriere/studierende-absolventinnen-und-absolventen", "hires": ["graduate", "internship"], "notes": "Working students must be enrolled at a university and not yet have graduated", "evidence": "Du musst an einer Hochschule eingeschrieben sein und dein Studium noch nicht abgeschlossen haben."}
+{"name": "RENK", "status": "confirmed", "programme": "https://www.renk.com/de/karriere/career-at-renk", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Heckler & Koch", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Thales Deutschland", "status": "confirmed", "programme": "https://careers.thalesgroup.com/global/en/germany-internship-and-thesis", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "IABG", "status": "confirmed", "programme": "https://www.iabg.de/karriere/studenten", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Quantum Systems", "status": "careers_only", "programme": "https://career.quantum-systems.com/l/en/how-we-hire-2", "hires": [], "notes": "", "evidence": ""}
+{"name": "ARX Robotics", "status": "confirmed", "programme": "https://job-boards.eu.greenhouse.io/arxroboticsgmbh", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "FFG", "status": "confirmed", "programme": "https://www.ffg-flensburg.de/en/career/career-opportunities/pupils-and-students/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Dynamit Nobel Defence", "status": "confirmed", "programme": "https://dn-defence.com/de/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "NVL Group", "status": "confirmed", "programme": "https://www.rheinmetall.com/de/job/werkstudent__m_w_d__berechnung_der_verfuegbarkeit_von_marineschiffen/1222505", "hires": ["internship"], "notes": "Very good German and good English required (stated in a Werkstudent posting)", "evidence": "Sehr gute Deutschkenntnisse sowie gute Englischkenntnisse in Wort und Schrift."}

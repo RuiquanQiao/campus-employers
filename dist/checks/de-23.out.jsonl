@@ -1,0 +1,60 @@
+{"name": "City of Saarbrücken", "status": "confirmed", "programme": "http://www.saarbruecken.de/rathaus/stadtverwaltung/arbeitgeberin_stadt/praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Hamm", "status": "confirmed", "programme": "https://www.hamm.de/bedeutend-besser", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Ludwigshafen", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Oldenburg", "status": "confirmed", "programme": "https://karriere.oldenburg.de/ausbildung/praktika-und-fsj/praktika-1", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Mülheim an der Ruhr", "status": "confirmed", "programme": "https://cms.muelheim-ruhr.de/rathaus/karriere/infos-ausbildung", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Osnabrück", "status": "confirmed", "programme": "https://informiert.osnabrueck.de/de/stellenangebote-und-karriere-1/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Leverkusen", "status": "confirmed", "programme": "https://www.leverkusen.de/themen/karriere/faq/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Darmstadt", "status": "confirmed", "programme": "https://www.darmstadt.de/rathaus/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Heidelberg", "status": "confirmed", "programme": "https://www.heidelberg.de/HD/Rathaus/Personal_+und+Organisationsamt.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Regensburg", "status": "confirmed", "programme": "https://www.regensburg.de/rathaus/karriere-und-ausbildung", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Würzburg", "status": "confirmed", "programme": "https://www.wuerzburg.de/praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Ingolstadt", "status": "confirmed", "programme": "https://www.ingolstadt.de/Rathaus/Verwaltung-Beteiligung/Karriere/Praktikum/", "hires": ["internship"], "notes": "Internships only as part of a degree programme, a vocational support measure or further training", "evidence": "im Rahmen eines Studiums, einer Berufsförderungsmaßnahme oder einer Weiterbildung"}
+{"name": "City of Ulm", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Wolfsburg", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Göttingen", "status": "careers_only", "programme": "https://www.goettingen.de/rathaus/arbeitgeberin-stadt/", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Heilbronn", "status": "careers_only", "programme": "https://www.heilbronn.de/rathaus/karriere.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Pforzheim", "status": "confirmed", "programme": "https://www.ausbildungpforzheim.de/allgemeine-infos/praktikum.html", "hires": ["internship"], "notes": "Compulsory student internships are currently not arranged; only the practical phase of the B.A. Public Management is offered", "evidence": "Derzeit können keine Schulpraktika (BOGY/BORS), studentische Pflichtpraktika und Maßnahmenpraktika vermittelt werden."}
+{"name": "City of Offenbach", "status": "careers_only", "programme": "https://www.offenbach.de/buerger_innen/rathaus-politik/arbeit-und-ausbildung/ausbildung.php", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Bremerhaven", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Jena", "status": "confirmed", "programme": "https://karriere.jena.de/de", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Trier", "status": "careers_only", "programme": "https://www.trier.de/karriere/ausbildungsberufe/2600.Probier-dich-aus---Praktikum.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "City of Erlangen", "status": "confirmed", "programme": "https://erlangen.de/en/themenseite/karriere/praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Koblenz", "status": "confirmed", "programme": "https://www.koblenz.de/jobs-und-karriere/praktikum/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Paderborn", "status": "confirmed", "programme": "https://www.paderborn.de/microsite/karriere/aktuelle_stellenangebote/index.php", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "City of Schwerin", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Infineon Technologies", "status": "confirmed", "programme": "https://www.infineon.com/careers/students-graduates", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Bosch Semiconductors", "status": "careers_only", "programme": "https://www.bosch.de/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "GlobalFoundries Dresden", "status": "confirmed", "programme": "https://gf.com/de/careers/early-career/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "ESMC", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "X-FAB", "status": "careers_only", "programme": "https://www.xfabulous.com", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Elmos Semiconductor", "status": "careers_only", "programme": "https://elmos.career.softgarden.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Siltronic", "status": "confirmed", "programme": "https://www.siltronic.com/de/karriere/studierende.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Aixtron", "status": "confirmed", "programme": "https://www.aixtron.com/de/karriere/stellenangebote", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SUSS MicroTec", "status": "confirmed", "programme": "https://www.suss.com/de/karriere/einstiegsmoeglichkeiten/studierende?languageChanged=de", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Jenoptik", "status": "confirmed", "programme": "https://www.jenoptik.com/career-and-job-offers/starting-work-at-jenoptik/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Zeiss", "status": "confirmed", "programme": "https://www.zeiss.com/career/de/standorte/deutschland/berufseinstieg/studierende.html", "hires": ["internship"], "notes": "Work permit for Germany required: non-EU applicants must submit a valid residence permit and work authorisation", "evidence": "eine gültige Aufenthaltserlaubnis sowie eine Arbeitsbescheinigung zu hinterlegen."}
+{"name": "ams OSRAM", "status": "confirmed", "programme": "https://careers.ams-osram.com/en/university-college-students-and-graduates", "hires": ["graduate", "internship"], "notes": "Enrolment at a university or college required for working student roles", "evidence": "You must be enrolled at a university or college."}
+{"name": "Nexperia Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NXP Semiconductors Germany", "status": "confirmed", "programme": "https://www.nxp.com/company/about-nxp/careers/students-and-new-graduates:STUDENT", "hires": ["internship"], "notes": "Must be registered as a student for the entire working student assignment", "evidence": "To be considered a working student assignment, you need to be registered as a student during the entire period."}
+{"name": "Texas Instruments Germany", "status": "careers_only", "programme": "https://careers.ti.com/en/sites/CX", "hires": [], "notes": "", "evidence": ""}
+{"name": "Intel Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "AMD Germany", "status": "careers_only", "programme": "https://www.amd.com/en/corporate/careers/student-programs.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "NVIDIA Germany", "status": "careers_only", "programme": "https://www.nvidia.com/en-eu/about-nvidia/careers/university-recruiting/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Qualcomm Germany", "status": "careers_only", "programme": "https://www.qualcomm.com/company/careers/internships-and-early-in-career-opportunities/emea", "hires": [], "notes": "", "evidence": ""}
+{"name": "Apple (Munich silicon design centre)", "status": "confirmed", "programme": "https://jobs.apple.com/de-de/search?team=Internships-STDNT-INTRN", "hires": ["internship"], "notes": "Full-time Bachelor's, Master's or PhD students only", "evidence": "Komm zu uns, wenn du in technischen oder nicht-technischen Fächern einen Bachelor-, Master- oder Promotionsstudiengang in Vollzeit machst."}
+{"name": "STMicroelectronics Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Analog Devices Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Renesas Electronics Germany", "status": "careers_only", "programme": "https://jobs.renesas.com/interns-and-graduates", "hires": [], "notes": "", "evidence": ""}
+{"name": "TDK-Micronas", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Vishay Germany", "status": "careers_only", "programme": "https://jobs.vishay.com/early-careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Semikron Danfoss", "status": "confirmed", "programme": "https://www.semikron-danfoss.com/career/who-we-are-looking-for/students-graduates", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Freiberger Compound Materials", "status": "careers_only", "programme": "https://www.freiberger.com/karriere/index.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "SiCrystal", "status": "careers_only", "programme": "https://sicrystal.dvinci-easy.com/de/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "iC-Haus", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Inova Semiconductors", "status": "careers_only", "programme": "https://alt.inova-semiconductors.de/careers.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Dream Chip Technologies", "status": "careers_only", "programme": "https://www.dreamchip.de/career", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Racyics", "status": "confirmed", "programme": "https://racyics.de/career/jobs/werksstudent-marketing/", "hires": ["internship"], "notes": "Good written and spoken German and English required (marketing working student)", "evidence": "Gute schriftliche und mündliche Kommunikationsfähigkeit in Deutsch und Englisch"}
+{"name": "Ferroelectric Memory Company", "status": "careers_only", "programme": "https://www.ferroelectric-memory.com/career/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Black Semiconductor", "status": "careers_only", "programme": "https://black-semiconductor.jobs.personio.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "SpiNNcloud Systems", "status": "careers_only", "programme": "https://spinncloud.career.softgarden.de", "hires": ["experienced"], "notes": "", "evidence": ""}

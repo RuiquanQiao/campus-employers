@@ -1,0 +1,60 @@
+{"name": "HUK-COBURG", "status": "confirmed", "programme": "https://www.huk.de/karriere/einstieg.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Signal Iduna", "status": "confirmed", "programme": "https://karriere.signal-iduna.de/studium-direkteinstieg/praktikum-werkstudierendentaetigkeit/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Gothaer", "status": "confirmed", "programme": "https://karriere.barmeniagothaer.de", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Barmenia", "status": "confirmed", "programme": "https://karriere.barmeniagothaer.de", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Zurich Gruppe Deutschland", "status": "confirmed", "programme": "https://www.zurich.de/de-de/ueber-uns/karriere/studenten", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Versicherungskammer Bayern", "status": "confirmed", "programme": "https://www.vkb.de/content/ueber-uns/karriere/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "SV SparkassenVersicherung", "status": "confirmed", "programme": "https://www.sparkassenversicherung.de/karriere/jobs-innendienst.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Provinzial", "status": "confirmed", "programme": "https://karriere-provinzial.de/?brand=1", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Continentale", "status": "confirmed", "programme": "https://www.continentale.de/karriere-absolventinnen-und-absolventen", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "ALH Gruppe", "status": "confirmed", "programme": "https://www.alh.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Nürnberger Versicherung", "status": "confirmed", "programme": "https://www.nuernberger.com/karriere/studenten/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "W&W", "status": "confirmed", "programme": "https://www.ww-ag.com/de/karriere/berufseinsteiger", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "LVM Versicherung", "status": "confirmed", "programme": "https://karriere.lvm.de/in-der-zentrale/studenten", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "VHV Gruppe", "status": "confirmed", "programme": "https://www.vhv-gruppe.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "DEVK", "status": "confirmed", "programme": "https://jobs.devk.de/studierende/werkstudent-innen/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Swiss Life Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "HanseMerkur", "status": "confirmed", "programme": "https://karriere.hansemerkur.de/karrierechancen", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Concordia Versicherungen", "status": "confirmed", "programme": "https://www.concordia.de/karriere/stellenangebote/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Mecklenburgische Versicherungsgruppe", "status": "careers_only", "programme": "https://www.mecklenburgische.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "WGV Versicherungen", "status": "confirmed", "programme": "https://karriere.wgv.de/karriere/direkteinstieg/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Itzehoer Versicherungen", "status": "confirmed", "programme": "https://www.itzehoer.de/karriere/offene-stellen/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Die Bayerische", "status": "confirmed", "programme": "https://diebayerische.recruitee.com/o/werkstudent-vertriebsunterstutzung-mwd", "hires": ["internship"], "notes": "Fluent German required (C2)", "evidence": "Verhandlungssichere Deutschkenntnisse in Wort und Schrift (mindestens C2-Niveau) sowie ein sicherer Umgang mit Microsoft Office, insbesondere Excel, Outlook und PowerPoint, gehören zu deinem Profil"}
+{"name": "uniVersa Versicherungen", "status": "confirmed", "programme": "https://www.universa.de/ueber-uns/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "INTER Versicherungsgruppe", "status": "confirmed", "programme": "https://www.inter.de/ueber-uns/schueler-und-studenten/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "IDEAL Versicherung", "status": "careers_only", "programme": "https://www.ideal-versicherung.de/Unternehmen/Karriere/Stellenangebote", "hires": [], "notes": "", "evidence": ""}
+{"name": "Volkswohl Bund", "status": "confirmed", "programme": "https://www.volkswohl-bund.de/karriere/starten-sie-bei-uns/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stuttgarter Lebensversicherung", "status": "confirmed", "programme": "https://jobs.guidecom.de/jobportal/stuttgarter/viewAusschreibungen.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Canada Life Deutschland", "status": "confirmed", "programme": "https://www.canadalife.de/unternehmen/jobs-und-karrieremoeglichkeiten/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Helvetia Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "VGH Versicherungen", "status": "confirmed", "programme": "https://karriere.vgh.de/fuer-studenten-und-absolventen", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Öffentliche Versicherung Braunschweig", "status": "confirmed", "programme": "https://www.oeffentliche.de/karriereportal/oeffentliche.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Sparkassen-Versicherung Sachsen", "status": "confirmed", "programme": "https://www.sv-sachsen.de/karriere.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Gen Re Germany", "status": "confirmed", "programme": "https://www.genre.com/int/careers/pc-graduate-scheme", "hires": ["graduate"], "notes": "Good German and English required", "evidence": "Good German, English language skills"}
+{"name": "Swiss Re Germany", "status": "confirmed", "programme": "https://careers.swissre.com/go/Internships/2744401/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SCOR Germany", "status": "careers_only", "programme": "https://www.scor.com/en/careers/your-role", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Rück", "status": "confirmed", "programme": "https://karriere.deutscherueck.de/anonymous/jobs/overview.do?curNavItem=33&syssnbrlk=", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Allianz Trade", "status": "confirmed", "programme": "https://internal-careers.allianz.com/job/Hamburg-Working-Student-in-Group-Actuarial-%28mfd%29/1416117533/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Allianz Commercial", "status": "careers_only", "programme": "https://careers.allianz.com/global/en/allianz-commercial", "hires": [], "notes": "", "evidence": ""}
+{"name": "Chubb Germany", "status": "careers_only", "programme": "https://www.chubb.com/de-de/karriere.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "AIG Germany", "status": "careers_only", "programme": "https://www.aig.de/home/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hiscox Germany", "status": "confirmed", "programme": "https://www.hiscox.de/ueber-hiscox/karriere/hiscox-als-arbeitgeber/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Coface Germany", "status": "careers_only", "programme": "https://www.coface.de/ueber-uns/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Atradius Germany", "status": "careers_only", "programme": "https://careers.atradius.com/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Verti Versicherung", "status": "careers_only", "programme": "https://www.verti.de/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Familienversicherung", "status": "careers_only", "programme": "https://www.deutsche-familienversicherung.de/ueber-uns/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Markel Germany", "status": "careers_only", "programme": "https://www.markel.com/about-us/careers/early-careers/international", "hires": [], "notes": "", "evidence": ""}
+{"name": "Mannheimer Versicherung", "status": "confirmed", "programme": "https://www.mannheimer.de/studierende", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Clark", "status": "careers_only", "programme": "https://www.clark.de/ueber-uns/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "wefox", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Getsafe", "status": "careers_only", "programme": "https://getsafe.jobs.personio.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "ottonova", "status": "confirmed", "programme": "https://ottonova.jobs.personio.de/job/2883440", "hires": ["internship"], "notes": "Very good German and English required", "evidence": "Du verfügst über sehr gute Deutsch- und Englischkenntnisse"}
+{"name": "Element Insurance", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Aon Germany", "status": "confirmed", "programme": "https://karriere.aon.com/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Marsh Germany", "status": "confirmed", "programme": "https://careers.marsh.com/eu/en/marsh-germany-graduate-programs", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "WTW Germany", "status": "careers_only", "programme": "https://careers.wtwco.com/de/early-careers-application-process-faqs", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ecclesia Gruppe", "status": "confirmed", "programme": "https://www.ecclesia.com/de/karriere/offene-stellen/studierende-absolventen", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Funk Gruppe", "status": "confirmed", "programme": "https://www.funk-gruppe.de/de/karriere-bei-funk/stellenangebote/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Südvers", "status": "confirmed", "programme": "https://www.suedvers.de/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "MLP", "status": "confirmed", "programme": "https://mlp-se.de", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "FERI", "status": "confirmed", "programme": "https://www.feri.de/studierende/", "hires": ["internship"], "notes": "", "evidence": ""}

@@ -1,0 +1,517 @@
+employer	page	file
+MUFG	https://www.mufg.jp/careers/index.html	banking-01.jsonl
+SMBC Group	https://www.smfg-careers.com/	banking-01.jsonl
+Resona Holdings	https://hrmos.co/pages/resonagroup	banking-01.jsonl
+SBI Sumishin Net Bank	https://recruit.netbk.co.jp/	banking-01.jsonl
+GMO Aozora Net Bank	https://gmo-aozora.com/recruit/	banking-01.jsonl
+Daiwa Next Bank	https://www.bank-daiwa.co.jp/faq/detail/5006.html	banking-02.jsonl
+Lawson Bank	https://www.lawsonbank.jp/recruit/entry/	banking-02.jsonl
+PayPay	https://about.paypay.ne.jp/career/	banking-02.jsonl
+Higo Bank	https://hrmos.co/pages/higobank	banking-05.jsonl
+Okinawa Kaiho Bank	https://www.kaiho-bank.co.jp/about/recruit/yoko/	banking-05.jsonl
+Gifu Shinkin Bank	https://www.gifushin.co.jp/saiyo/index.html	banking-06.jsonl
+Kanazawa Shinkin Bank	https://www.shinkin.co.jp/kanazawa/recruit/	banking-07.jsonl
+Infroneer Holdings	https://recruit.infroneer.com	built-01.jsonl
+Takamatsu Construction Group	https://www.takamatsu-cg.co.jp/employment/index.html	built-02.jsonl
+Comsys Holdings	https://www.comsys-hd.co.jp/recruit.html	built-03.jsonl
+Polus Group		built-04.jsonl
+Iida Group Holdings		built-04.jsonl
+Tokyu Fudosan Holdings		built-05.jsonl
+Nomura Real Estate Holdings	https://www.nomura-re-hd.co.jp/company/recruit.html	built-05.jsonl
+MIRARTH Holdings		built-06.jsonl
+Leopalace21	https://www.leopalace21.co.jp/career_recruitment/information/	built-06.jsonl
+Kanamoto	https://www.kanamoto.co.jp/employment/	built-06.jsonl
+JLL Japan	https://jll.wd1.myworkdayjobs.com/jllcareers	built-06.jsonl
+Savills Japan	https://www.savills.co.jp/talk-to-us/careers.aspx	built-06.jsonl
+Katahira & Engineers International		built-08.jsonl
+Mitsubishi Estate Property Management	https://hrmos.co/pages/mjpm/jobs	built-08.jsonl
+ESR Japan	https://www.esr.co.jp/careers/jobs/	built-09.jsonl
+Tange Associates	https://www.tangeweb.com/career/	built-09.jsonl
+Asahi Group Holdings		consumer-01.jsonl
+Sapporo Holdings		consumer-01.jsonl
+Itoham Yonekyu Holdings		consumer-01.jsonl
+Yakult Honsha	https://hrmos.co/pages/yakult	consumer-02.jsonl
+Coca-Cola Japan	https://www.coca-cola.com/jp/ja/media-center/careers	consumer-02.jsonl
+Otsuka Foods	https://www.otsukafoods.co.jp/recruit/	consumer-02.jsonl
+Maruha Nichiro	https://www.umios.com/jp/recruitment/	consumer-02.jsonl
+Kotobuki Spirits	https://www.kotobukispirits.co.jp/ja/recruit.html	consumer-03.jsonl
+Ishiya	https://ishiya-saiyou.net/jobfind-pc/	consumer-03.jsonl
+Shiseido	https://corp.shiseido.com/jp/careers/	consumer-04.jsonl
+Kanebo Cosmetics	https://www.kanebo-cosmetics.co.jp/company/recruit/	consumer-04.jsonl
+Sunstar	https://www.sunstar.com/jp/careers/career-opportunities	consumer-04.jsonl
+Estée Lauder Japan	https://www.elcompanies.com/ja-jp/careers/students/full-time-programs	consumer-04.jsonl
+Onward Holdings	https://www.onward-hd.co.jp/recruit/	consumer-05.jsonl
+Stripe International	https://staff-recruit.stripe-intl.com/jobfind-pc/	consumer-05.jsonl
+ABC-Mart	https://abc-mart-saiyou.net/recruit/information/	consumer-06.jsonl
+Tasaki	https://careers.tasaki.co.jp/	consumer-06.jsonl
+LVMH Japan	https://www.lvmh.com/jp/採用情報	consumer-06.jsonl
+Hermès Japon	https://talents.hermes.com/fr-FR/sites/CX/	consumer-06.jsonl
+Richemont Japan	https://www.richemont.com/talent/students-graduates/early-career-programmes/	consumer-06.jsonl
+Kering Japan	https://www.kering.com/jp/talent/job-offers-jp/	consumer-06.jsonl
+Nike Japan	https://careers.nike.com/	consumer-06.jsonl
+IKEA Japan	https://www.ikea.com/jp/ja/this-is-ikea/work-with-us/	consumer-06.jsonl
+Francfranc	https://www.francfranc.co.jp/NewGraduate/	consumer-06.jsonl
+Seven & i Holdings	https://hrmos.co/pages/2291097139190030336	consumer-07.jsonl
+Arcs	https://www.arcs-g.co.jp/recruit/career/index.html	consumer-07.jsonl
+Valor Holdings	https://valorholdings.co.jp/recruit/	consumer-07.jsonl
+Heiwado	https://www.heiwado.jp/recruit	consumer-07.jsonl
+Seria	https://www.seria-group.com/corp/recruit/	consumer-08.jsonl
+Welcia Holdings	https://www.welcia.co.jp/ja/company/groupcompany/recruit.html	consumer-08.jsonl
+Culture Convenience Club	https://www.ccc.co.jp/recruit/career/	consumer-08.jsonl
+Toridoll Holdings	https://www.toridoll.com/recruit/	consumer-09.jsonl
+Mos Food Services	https://mos-recruit.jp/recruit	consumer-09.jsonl
+Gourmet Kineya	https://gourmet-kineya-job.net/jobfind-pc/	consumer-09.jsonl
+Pepper Food Service	https://www.pepper-fs.co.jp/recruit/index.php	consumer-09.jsonl
+Kappa Create	https://www.kappa-create.co.jp/recruit/	consumer-09.jsonl
+Route Inn Japan	https://route-inn-job.net/jobfind-pc/	consumer-10.jsonl
+Take and Give Needs	https://www.tgn.co.jp/recruit/	consumer-11.jsonl
+Hotel Monterey	https://hotelmonterey-recruit.net/jobfind-pc/	consumer-11.jsonl
+Okuwa	https://www.okuwa.net/recruit/category/	consumer-11.jsonl
+Shiseido Japan	https://corp.shiseido.com/jp/careers/japan/	consumer-11.jsonl
+Kansai Transmission and Distribution	https://www.kansai-td.co.jp/corporate/recruit.html	energy-01.jsonl
+Cosmo Energy Holdings	https://recruit.cosmo-energy.co.jp/	energy-02.jsonl
+INPEX	https://www.inpex.com/recruit/	energy-02.jsonl
+Looop	https://hrmos.co/pages/looop/jobs	energy-02.jsonl
+Nitto Denko	https://hrmos.co/pages/nitto-group/jobs	energy-03.jsonl
+DIC	https://hrmos.co/pages/dic/jobs	energy-03.jsonl
+Nippon Paint	https://recruit.nipponpaint-holdings.com/	energy-03.jsonl
+Air Water	https://www.awi.co.jp/ja/recruit.html	energy-03.jsonl
+NOF Corporation	https://hrmos.co/pages/nof-recruit	energy-04.jsonl
+Kureha	https://www.kureha.co.jp/recruit/index.html	energy-04.jsonl
+Osaka Soda	https://www.osaka-soda.co.jp/ja/recruit.html	energy-04.jsonl
+Fujimi Incorporated	https://recruit.fujimiinc.co.jp/recruit/	energy-04.jsonl
+Nippon Chemical Industrial	https://www.nippon-chem.co.jp/recruit/	energy-05.jsonl
+Proterial	https://www.proterial.com/rcrt/indx_rcrt.html	energy-06.jsonl
+Pacific Metals	https://www.pacific-metals.co.jp/recruit/	energy-06.jsonl
+Toho Zinc	https://www.toho-zinc.co.jp/recruit/	energy-06.jsonl
+Nippon Electric Glass	https://www.saiyo.neg.co.jp/	energy-07.jsonl
+T&D Holdings	https://www.td-holdings.co.jp/company/job.php	finance-01.jsonl
+PGF Life		finance-01.jsonl
+Zurich Life Japan		finance-01.jsonl
+Neo First Life		finance-01.jsonl
+Nippon Wealth Life		finance-01.jsonl
+Hanasaku Life		finance-01.jsonl
+Rakuten Life Insurance		finance-02.jsonl
+Tokio Marine Holdings		finance-02.jsonl
+Rakuten General Insurance		finance-02.jsonl
+SBI Insurance		finance-02.jsonl
+Swiss Re Japan		finance-02.jsonl
+Munich Re Japan		finance-02.jsonl
+Aon Japan	https://www.aon.com/careers/early-careers	finance-03.jsonl
+Morgan Stanley MUFG Securities	https://www.morganstanley.com/people-opportunities/students-graduates	finance-03.jsonl
+Mitsubishi UFJ eSmart Securities	https://career.kabu.com/	finance-04.jsonl
+PayPay Securities	https://job-boards.greenhouse.io/paypaysec	finance-04.jsonl
+Credit Agricole CIB Japan	https://jobs.ca-cib.com/offre-de-emploi/liste-toutes-offres.aspx?LCID=2057	finance-04.jsonl
+Natixis Japan Securities	https://apme.cib.natixis.com/careers	finance-04.jsonl
+Jefferies Japan	https://www.jefferies.com/careers/students-and-graduates/	finance-04.jsonl
+Lazard Japan	https://www.lazard.com/careers/	finance-04.jsonl
+Houlihan Lokey Japan	https://hl.com/careers/for-students	finance-04.jsonl
+Tokyo Financial Exchange	https://www.tfx.co.jp/recruit/recruit.html	finance-04.jsonl
+Japan Credit Rating Agency	https://www.jcr.co.jp/service/company/recruit	finance-05.jsonl
+Moody's Japan	https://careers.moodys.com/en/early-careers	finance-05.jsonl
+Sompo Asset Management	https://www.sompo-am.co.jp/recruit/	finance-05.jsonl
+T&D Asset Management	https://www.tdasset.co.jp/company/job/	finance-05.jsonl
+Okasan Asset Management	https://hrmos.co/pages/sbiokasan-am	finance-05.jsonl
+J.P. Morgan Asset Management Japan	https://am.jpmorgan.com/jp/	finance-05.jsonl
+Invesco Asset Management Japan	https://www.invesco.com/jp/ja/about-us/InvescoJapan/career.html	finance-05.jsonl
+PIMCO Japan	https://www.pimco.com/jp/ja/about-us/careers	finance-05.jsonl
+Schroder Investment Management Japan	https://www.schroders.com/en/global/individual/careers/graduates/	finance-05.jsonl
+Franklin Templeton Japan	https://www.franklintempleton.co.jp/about/careers/index.html	finance-05.jsonl
+Amundi Japan	https://www.amundi.co.jp/company/careers	finance-06.jsonl
+Pictet Asset Management Japan	https://www.pictet.co.jp/company/recruit.html	finance-06.jsonl
+State Street Global Advisors Japan	https://www.ssga.com/jp/ja/institutional/about-us/careers	finance-06.jsonl
+Capital Group Japan	https://www.capitalgroup.com/about-us/careers.html	finance-06.jsonl
+Rheos Capital Works	https://hrmos.co/pages/rheos	finance-06.jsonl
+SBI Asset Management	https://en-gage.net/sbiam_saiyo/	finance-06.jsonl
+Rakuten Investment Management	https://hrmos.co/pages/rakuten-toushin	finance-06.jsonl
+Sparx Group	https://www.sparx.jp/recruit/	finance-06.jsonl
+Sawakami Asset Management	https://www.sawakami.co.jp/company/recruit/	finance-06.jsonl
+SBI Investment	https://www.sbinvestment.co.jp/recruit/	finance-06.jsonl
+Nissay Capital		finance-06.jsonl
+WiL	https://herp.careers/v1/wilab	finance-06.jsonl
+Japan Investment Corporation	https://www.j-ic.co.jp/jp/recruit	finance-06.jsonl
+Japan Industrial Partners	https://jipinc.com/recruit/	finance-06.jsonl
+J-STAR	https://www.j-star.co.jp/recruit	finance-06.jsonl
+Carlyle Japan	https://www.carlyle.com/careers	finance-06.jsonl
+KKR Japan	https://www.kkr.com/careers/student-careers/student-career-opportunities	finance-06.jsonl
+Bain Capital Japan	https://www.baincapital.com/careers	finance-06.jsonl
+Sumitomo Mitsui Finance and Leasing	https://www.smfl.co.jp/saiyo/careers/recruit/	finance-07.jsonl
+J Trust	https://www.jt-corp.co.jp/recruit/	finance-07.jsonl
+ARUHI	https://www.sbiaruhi-group.jp/recruit	finance-07.jsonl
+Coincheck	https://herp.careers/v1/coincheckinc	finance-07.jsonl
+bitbank	https://hrmos.co/pages/bitbank/jobs	finance-07.jsonl
+SBI VC Trade	https://www.sbivc.co.jp/adoption	finance-07.jsonl
+Moneytree	https://getmoneytree.com/careers	finance-08.jsonl
+Tokai Tokyo Securities	https://www.tokaitokyo.co.jp/company/recruit/index.html	finance-08.jsonl
+SBI Life Insurance	https://job.axol.jp/bx/c/sbiig/job/category/cGrkDH85Yx0o-	finance-08.jsonl
+au Insurance	https://www.au-sonpo.co.jp/corporate/recruit/	finance-08.jsonl
+Reconstruction Agency	https://www.reconstruction.go.jp/topics/cat-93/sub-cat9-3/	government-01.jsonl
+Consumer Affairs Agency	https://www.caa.go.jp/about_us/recruitment/	government-01.jsonl
+City of Hachioji	https://www.city.hachioji.tokyo.jp/recruit.html	government-05.jsonl
+City of Nishinomiya	https://www.nishi.or.jp/shisei/saiyo/index.html	government-05.jsonl
+Japan Expressway Holding and Debt Repayment Agency	https://www.jehdra.go.jp/kiko/rinji_bosyuu.html	government-06.jsonl
+Health Insurance Claims Review & Reimbursement Services	https://www.hpdx.or.jp/about/saiyou/shokuin/index.html	government-06.jsonl
+Japan Agency for Medical Research and Development	https://www.amed.go.jp/saiyou/index.html	government-06.jsonl
+National Center for Industrial Property Information and Training	https://www.inpit.go.jp/kobo/saiyou/index.html	government-06.jsonl
+Nuclear Damage Compensation and Decommissioning Facilitation Corporation	https://www.ndf.go.jp/saiyo/saiyo_top.html	government-07.jsonl
+Council of Local Authorities for International Relations	https://www.clair.or.jp/j/clair/shokuinboshu.html	government-07.jsonl
+Organization for Workers' Retirement Allowance Mutual Aid	https://www.taisyokukin.go.jp/saiyou/index.html	government-07.jsonl
+Sumida	https://www.sumida.com/careers/	hardware-04.jsonl
+Japan Display	https://www.j-display.com/recruit/graduates/	hardware-05.jsonl
+OM Digital Solutions	https://www.om-digitalsolutions.com/ja/company/recruit/	hardware-05.jsonl
+Roland DG	https://corporate.rolanddg.com/ja/recruit.html	hardware-05.jsonl
+Optex Group	https://www.optexgroup.co.jp/recruit/details.html	hardware-05.jsonl
+Wacom	https://www.wacom.com/ja-jp/about-wacom/careers-at-wacom	hardware-06.jsonl
+Texas Instruments Japan		hardware-07.jsonl
+Lam Research Japan		hardware-07.jsonl
+ASML Japan		hardware-07.jsonl
+AMD Japan		hardware-07.jsonl
+NVIDIA Japan		hardware-07.jsonl
+Qualcomm Japan		hardware-07.jsonl
+Infineon Technologies Japan		hardware-07.jsonl
+NXP Japan		hardware-07.jsonl
+Sandisk Japan		hardware-07.jsonl
+Dell Technologies Japan		hardware-07.jsonl
+Ericsson Japan		hardware-07.jsonl
+Corning Japan		hardware-07.jsonl
+Axell		hardware-08.jsonl
+Arm Japan		hardware-08.jsonl
+Kobe City Hospital Organization		healthcare-01.jsonl
+Fukuoka City Hospital Organization		healthcare-01.jsonl
+Okinawa Prefectural Hospitals		healthcare-01.jsonl
+Musashino Red Cross Hospital		healthcare-02.jsonl
+St. Luke's International Hospital	https://hospital.luke.ac.jp/recruit/senior/index.html	healthcare-03.jsonl
+Cancer Institute Hospital of JFCR	https://www.jfcr.or.jp/hospital/medical_personnel/recruit/	healthcare-03.jsonl
+Toda Central Medical Group	https://www.tmg.or.jp/recruit-jimu/	healthcare-03.jsonl
+Heisei Medical Welfare Group	https://hmw.gr.jp/career/recruit	healthcare-03.jsonl
+Nagoya University Hospital	https://www.med.nagoya-u.ac.jp/hospital/recruit/	healthcare-04.jsonl
+St. Marianna University Hospital		healthcare-04.jsonl
+Kurume University Hospital	https://www.hosp.kurume-u.ac.jp/recruit/	healthcare-04.jsonl
+Yokohama City University Hospital	https://www.yokohama-cu.ac.jp/fukuhp/recruit/nurse/index.html	healthcare-04.jsonl
+Care Service	https://care-service.co.jp/pages/6/	healthcare-05.jsonl
+Sophia Medi	https://www.sophiamedi.co.jp/recruit/	healthcare-05.jsonl
+Best Life	https://www.bestlife-net.co.jp/recruit.html	healthcare-05.jsonl
+Kohoen	https://kohoen.jp/	healthcare-05.jsonl
+Ship Healthcare Holdings	https://www.shiphd.co.jp/recruit/	healthcare-05.jsonl
+Nagoya City University Hospital	https://w3hosp.med.nagoya-cu.ac.jp/recruit/	healthcare-06.jsonl
+Daifuku	https://www.daifuku.com/jp/career/	industrial-01.jsonl
+Koki Holdings	https://www.koki-recruit.com/	industrial-02.jsonl
+Yuken Kogyo		industrial-04.jsonl
+Telexistence		industrial-04.jsonl
+Cyberdyne		industrial-04.jsonl
+Tsudakoma		industrial-05.jsonl
+Sumitomo Construction Machinery	https://www.sumitomokenki.co.jp/recruit/	industrial-05.jsonl
+Nikko	https://www.nikko-net.co.jp/re/	industrial-05.jsonl
+Astroscale	https://hrmos.co/pages/astroscale/jobs	industrial-06.jsonl
+iQPS	https://i-qps.net/recruitment/recruit/	industrial-06.jsonl
+ACSL	https://www.acsl.co.jp/recruit/	industrial-06.jsonl
+Siemens K.K.	https://www.siemens.com/ja-jp/company/jobs/growth-careers/siemens-graduate-program/	industrial-07.jsonl
+Hilti Japan	https://careers.hilti.group/en/jobs/?search&country=20000323	industrial-07.jsonl
+Toshiba Infrastructure Systems & Solutions	https://www.global.toshiba/jp/recruit/infrastructure/newgraduates.html	industrial-07.jsonl
+Mitsubishi Shipbuilding	https://www.mhi.com/jp/group/mhimsb/recruit	industrial-07.jsonl
+Mitsubishi Heavy Industries Engine & Turbocharger	https://www.mhi.com/jp/group/mhiet/recruit	industrial-07.jsonl
+Indeed Japan	https://www.indeed.com/careers	internet-01.jsonl
+Kakaku.com	https://hrmos.co/pages/kakakucom/jobs	internet-01.jsonl
+SmartNews	https://careers.smartnews.com/ja/	internet-01.jsonl
+BASE	https://binc.jp/jobs	internet-02.jsonl
+Demae-can	https://recruit.demae-can.co.jp	internet-02.jsonl
+Retty	https://hrmos.co/pages/915429488026730497/jobs/2072208398819299344	internet-02.jsonl
+Ateam	https://www.a-tm.co.jp/recruit/news/	internet-02.jsonl
+Google Japan	https://www.google.com/about/careers/applications/students/	internet-02.jsonl
+dely	https://kurashiru.co.jp/careers	internet-03.jsonl
+Atrae	https://open.talentio.com/r/1/c/atrae/homes/4050	internet-03.jsonl
+U-NEXT	https://hrmos.co/pages/unext/jobs	internet-03.jsonl
+Jimoty	https://jmty.co.jp/recruit_top/	internet-03.jsonl
+GameWith	https://herp.careers/v1/gamewith	internet-03.jsonl
+i-mobile	https://www.i-mobile.co.jp/recruit/index.html	internet-03.jsonl
+Ikyu	https://www.ikyu.co.jp/recruit	internet-03.jsonl
+Hamee	https://hamee.co.jp/recruit	internet-03.jsonl
+DMM.com	https://dmm-corp.com/recruit/	internet-03.jsonl
+eureka	https://career.pairs.lv/jobs	internet-03.jsonl
+Makuake	https://hrmos.co/pages/makuake	internet-03.jsonl
+XServer	https://www.xserver.co.jp/recruit/	internet-03.jsonl
+Sony Interactive Entertainment		internet-04.jsonl
+Konami Digital Entertainment	https://www.konami.com/jobs/ja/jk/	internet-04.jsonl
+GungHo Online Entertainment	https://hrmos.co/pages/gungho/jobs	internet-04.jsonl
+gumi	https://gu3.co.jp/recruit/	internet-04.jsonl
+KLab	https://www.klab.com/jp/recruit/	internet-04.jsonl
+Intelligent Systems	https://www.intsys.co.jp/recruit/requirement/	internet-05.jsonl
+Spike Chunsoft	https://www.spike-chunsoft.co.jp/recruit/	internet-05.jsonl
+Taito	https://www.taito.co.jp/corporate/recruitment/	internet-05.jsonl
+Happy Elements Japan	https://recruitment.happyelements.co.jp/recruit/entry	internet-05.jsonl
+Yostar Japan	https://hrmos.co/pages/yostar/jobs	internet-05.jsonl
+Nexon	https://recruit.nexon.co.jp/job/	internet-05.jsonl
+CAVE	https://www.cave.co.jp/recruit/recruit/faq/	internet-05.jsonl
+Kojima Productions	https://www.kojimaproductions.jp/en/careers	internet-05.jsonl
+Toylogic	https://www.toylogic.co.jp/recruit/	internet-05.jsonl
+Konami Amusement	https://www.konami.com/jobs/ja/jk/	internet-05.jsonl
+OpenWork		internet-05.jsonl
+NAVITIME JAPAN	https://recruit.navitime.co.jp/	internet-05.jsonl
+Astellas Pharma	https://www.astellas.com/jp/careers	lifesci-01.jsonl
+Otsuka Holdings	https://www.otsuka.com/jp/company/recruit/	lifesci-01.jsonl
+Taisho Pharmaceutical	https://www.taisho.co.jp/recruit/	lifesci-01.jsonl
+Fuso Pharmaceutical Industries	https://www.fuso-pharm.co.jp/recruit/	lifesci-02.jsonl
+Nxera Pharma		lifesci-02.jsonl
+PeptiDream		lifesci-02.jsonl
+Asahi Kasei Pharma		lifesci-02.jsonl
+Takara Bio		lifesci-02.jsonl
+Healios		lifesci-02.jsonl
+SanBio		lifesci-02.jsonl
+Mani		lifesci-03.jsonl
+PHC Holdings		lifesci-03.jsonl
+LSI Medience		lifesci-04.jsonl
+EPS Holdings	https://www.eps-holdings.co.jp/recruit/	lifesci-04.jsonl
+IQVIA Services Japan	https://jobs.iqvia.com/en/internships	lifesci-04.jsonl
+Parexel International Japan	https://jobs.parexel.com/en/search-jobs/Japan	lifesci-04.jsonl
+ICON Japan	https://careers.iconplc.com/early-careers	lifesci-04.jsonl
+Fortrea Japan	https://careers.fortrea.com/us/en/early-careers-and-internships	lifesci-04.jsonl
+PPD Japan (Thermo Fisher)	https://jobs.thermofisher.com/jp/ja/students-new-grads	lifesci-04.jsonl
+Medpace Japan	https://www.medpace.com/careers/profiles/new-graduates-interns/	lifesci-04.jsonl
+Thermo Fisher Scientific Japan	https://jobs.thermofisher.com/jp/ja/students-new-grads	lifesci-04.jsonl
+Roche Diagnostics Japan	https://www.roche-diagnostics.jp/career	lifesci-04.jsonl
+Boston Scientific Japan	https://www.bostonscientific.com/jp-JP/careers.html	lifesci-04.jsonl
+GSK Japan	https://jp.gsk.com/ja-jp/careers/	lifesci-05.jsonl
+Bristol Myers Squibb Japan	https://careers.bms.com/student-opportunities/	lifesci-05.jsonl
+AbbVie Japan	https://careers.abbvie.com/ja	lifesci-05.jsonl
+Amgen Japan	https://www.amgen.co.jp/careers	lifesci-05.jsonl
+UCB Japan	https://www.ucbjapan.com/recruit	lifesci-05.jsonl
+Gilead Sciences Japan	https://www.gilead.com/ja-jp/careers	lifesci-05.jsonl
+Biogen Japan	https://www.biogen.co.jp/careers.html	lifesci-05.jsonl
+Alexion Pharma Japan	https://alexionpharma.jp/careers	lifesci-05.jsonl
+Moderna Japan	https://www.modernatx.com/ja-JP/careers	lifesci-05.jsonl
+Zimmer Biomet Japan	https://www.zimmerbiomet.jp/ja/company-overview/recruit/recruit.html	lifesci-05.jsonl
+Edwards Lifesciences Japan	https://www.edwards.com/jp/careers/university-recruiting	lifesci-05.jsonl
+Baxter Japan	https://www.baxter.co.jp/ja/careers	lifesci-05.jsonl
+Alcon Japan	https://www.alcon.com/jp-JP/careers/	lifesci-05.jsonl
+Ohara Pharmaceutical	https://www.ohara-ch.co.jp/recruit/	lifesci-06.jsonl
+Bausch & Lomb Japan	https://www.bausch.co.jp/ja-jp/our-company/careers/	lifesci-06.jsonl
+Philips Japan	https://www.careers.philips.com/aun/en	lifesci-06.jsonl
+NTT Docomo Business	https://www.ntt.com/about-us/recruit/scout/job02.html	media-01.jsonl
+NHK Enterprises	https://recruit.nhk-ep.co.jp/	media-02.jsonl
+BS-TBS	https://bs.tbs.co.jp/company/recruit/	media-02.jsonl
+BS TV Tokyo	https://www.tv-tokyo.co.jp/tx_career/	media-02.jsonl
+Chiba TV	https://www.chiba-tv.com/support/4732	media-02.jsonl
+TVQ Kyushu Broadcasting	https://www.tvq.co.jp/recruit2028/	media-03.jsonl
+Shizuoka Daiichi Television	https://www.tv-sdt.co.jp/company/recruit/	media-03.jsonl
+MRO Hokuriku Broadcasting	https://www.mro.co.jp/corporate/recruit/	media-04.jsonl
+QAB Ryukyu Asahi Broadcasting	https://www.qab.co.jp/about/recruit/	media-04.jsonl
+Nippon Television Holdings	https://www.ntvhd.co.jp/recruit/	media-04.jsonl
+Mainichi Shimbun	https://www.mainichi.co.jp/saiyou/staff/Ono.html	media-05.jsonl
+Hokkoku Shimbun	https://hokkoku-saiyo.jp/job/-/info/list	media-06.jsonl
+Akita Sakigake Shimpo	https://corp.sakigake.jp/recruit/	media-06.jsonl
+Takarajimasha		media-07.jsonl
+Iwanami Shoten		media-07.jsonl
+Chikuma Shobo		media-07.jsonl
+Gentosha		media-07.jsonl
+Hayakawa Publishing		media-07.jsonl
+Tokuma Shoten	https://www.tokuma.jp/company/cc1927.html	media-07.jsonl
+Discover 21		media-07.jsonl
+Shufunotomo	https://shufunotomo.co.jp/recruit/	media-07.jsonl
+Kawade Shobo Shinsha	https://www.kawade.co.jp/saiyo/	media-07.jsonl
+Yuhikaku		media-07.jsonl
+Ohmsha		media-07.jsonl
+Seibundo Shinkosha		media-07.jsonl
+Yama-Kei Publishers		media-07.jsonl
+Daiichi Kikaku	https://www.dik.co.jp/news/recruit202610/	media-08.jsonl
+Asmik Ace	https://www.asmik-ace.co.jp/recruit/	media-09.jsonl
+Gaga	https://www.gaga.co.jp/employment/	media-09.jsonl
+Kyoto Animation	https://www.kyotoanimation.co.jp/recruit/outline/	media-09.jsonl
+Eplus	https://hrmos.co/pages/eplus/jobs	media-10.jsonl
+TBS Holdings	https://www.tbsholdings.co.jp/recruit/	media-10.jsonl
+Fukushima Minyu	https://www.minyu-net.com/article/saiyo	media-10.jsonl
+Space Shower Networks	https://hrmos.co/pages/spaceshower/jobs	media-10.jsonl
+Ichijinsha	https://www.ichijinsha.co.jp/company/employment/	media-10.jsonl
+Japan Platform	https://www.japanplatform.org/recruit/index.html	nonprofit-01.jsonl
+Japan Center for International Exchange	https://jcie.or.jp/news/recruit/20251207.html	nonprofit-01.jsonl
+Sasakawa Peace Foundation	https://www.spf.org/careers/	nonprofit-01.jsonl
+Save the Children Japan	https://www.savechildren.or.jp/faq/work-with-us/092.html	nonprofit-01.jsonl
+World Vision Japan	https://www.worldvision.jp/recruit/index.html	nonprofit-01.jsonl
+Plan International Japan	https://www.plan-international.jp/recruit/	nonprofit-01.jsonl
+AAR Japan	https://aarjapan.gr.jp/recruit/	nonprofit-01.jsonl
+Peace Winds Japan	https://peace-winds.org/recruit	nonprofit-01.jsonl
+Japan International Volunteer Center	https://www.ngo-jvc.net/support/join.html	nonprofit-01.jsonl
+Shapla Neer	https://www.shaplaneer.org/category/news/recruit/	nonprofit-01.jsonl
+SHARE	https://share.or.jp/news/resource/tk_recruit2026.html	nonprofit-01.jsonl
+ADRA Japan	https://www.adrajpn.org/recruit/	nonprofit-01.jsonl
+Médecins Sans Frontières Japan	https://www.msf.or.jp/work/staff/recruit/	nonprofit-01.jsonl
+Amnesty International Japan	https://www.amnesty.or.jp/about_us/aij/recruit/	nonprofit-01.jsonl
+WWF Japan	https://www.wwf.or.jp/recinfo/	nonprofit-01.jsonl
+Second Harvest Japan	https://2hj.org/recruit/	nonprofit-02.jsonl
+JEN	https://www.jen-npo.org/jp/recruit/	nonprofit-02.jsonl
+ETIC.		nonprofit-02.jsonl
+Kids Door	https://kidsdoor.net/recruit	nonprofit-02.jsonl
+Médecins du Monde Japon	https://www.mdm.or.jp/recruit/	nonprofit-02.jsonl
+JOICFP	https://www.joicfp.or.jp/jpn/volunteer/	nonprofit-02.jsonl
+Kokkyo naki Kodomotachi	https://knk.or.jp/contact/recruit/	nonprofit-02.jsonl
+Hunger Free World	https://www.hungerfree.net/about/recruit/	nonprofit-02.jsonl
+ACE	https://acejapan.org/information/recruit	nonprofit-02.jsonl
+Peace Boat		nonprofit-02.jsonl
+Nature Conservation Society of Japan	https://www.nacsj.or.jp/recruit/	nonprofit-02.jsonl
+Renewable Energy Institute	https://www.renewable-ei.org/activities/information/recruit.php	nonprofit-02.jsonl
+Japan Institute of International Affairs	https://www.jiia.or.jp/jpn/	nonprofit-02.jsonl
+NIRA	https://nira.or.jp/about/overview/	nonprofit-02.jsonl
+Keidanren	https://www.keidanren.or.jp/announce/202311-saiyo.html	nonprofit-03.jsonl
+Japan Automobile Manufacturers Association	https://www.jama.or.jp/operation/about/	nonprofit-03.jsonl
+JEITA	https://www.jeita.or.jp/japanese/recruit/	nonprofit-03.jsonl
+Asian Development Bank Institute	https://www.adb.org/adbi/about/opportunities	nonprofit-04.jsonl
+Asian Productivity Organization	https://www.apo-tokyo.org/careers/	nonprofit-04.jsonl
+ASEAN-Japan Centre	https://www.asean.or.jp/about-us/recruit/	nonprofit-04.jsonl
+World Bank Tokyo Office	https://www.worldbank.org/ja/country/japan/brief/current-job-openings	nonprofit-04.jsonl
+UNHCR Representation in Japan		nonprofit-04.jsonl
+IOM Japan	https://japan.iom.int/recruitment	nonprofit-04.jsonl
+ILO Office for Japan	https://jobs.ilo.org/go/All-Jobs/2842101/	nonprofit-04.jsonl
+WFP Japan Office	https://ja.wfp.org/careers/tokyo	nonprofit-04.jsonl
+Japan Football Association	https://career-user.blm.co.jp/registration/jfa	nonprofit-04.jsonl
+Osaka YMCA	https://www.osakaymca.or.jp/recruit/	nonprofit-04.jsonl
+Japan Educational Exchanges and Services	https://www.jees.or.jp/association/recruit/	nonprofit-04.jsonl
+Japan NPO Center	https://www.jnpoc.ne.jp/about/recruitment/	nonprofit-05.jsonl
+Japan Fundraising Association	https://jfra.jp/news/40993	nonprofit-05.jsonl
+Civic Force	https://www.civic-force.org/recruit/index.html	nonprofit-05.jsonl
+Japan Guide Dog Association	https://www.moudouken.net/recruit/detail/	nonprofit-05.jsonl
+AFS Japan	https://www.afs.or.jp/saiyo/	nonprofit-05.jsonl
+Japan Overseas Educational Services	https://www.joes.or.jp/collection/jinzai	nonprofit-05.jsonl
+Kawaijuku	https://www.kawaijuku.jp/jp/recruit/kawaijuku/	nonprofit-05.jsonl
+Mode Gakuen (Japan Educational Foundation)	https://www.mode.ac.jp/recruit	nonprofit-05.jsonl
+B.League	https://www.bleague.jp/recruit/information/	nonprofit-05.jsonl
+Japan Rugby Football Union	https://www.rugby-japan.jp/recruit/	nonprofit-05.jsonl
+Green Coop	https://kyujin.greencoop.or.jp/	nonprofit-06.jsonl
+Japan Overseas Christian Medical Cooperative Service	https://www.jocs.or.jp/staff-recruitment/2026-2	nonprofit-06.jsonl
+Deloitte Tohmatsu Consulting		pro-01.jsonl
+Deloitte Tohmatsu Financial Advisory		pro-01.jsonl
+Oliver Wyman Japan		pro-02.jsonl
+Simon-Kucher Japan		pro-02.jsonl
+Industrial Growth Platform		pro-02.jsonl
+AlixPartners Japan		pro-02.jsonl
+Mori Hamada & Matsumoto		pro-03.jsonl
+Jones Day Tokyo		pro-03.jsonl
+Hogan Lovells Tokyo		pro-03.jsonl
+Nakamura & Partners		pro-03.jsonl
+Yuasa and Hara		pro-03.jsonl
+Hibiya Park Law Offices	https://www.hibiyapark.net/ja/recruit	pro-03.jsonl
+Yano Research Institute	https://www.yano.co.jp/recruit/	pro-04.jsonl
+Kantar Japan		pro-04.jsonl
+NielsenIQ Japan		pro-04.jsonl
+Mercer Japan		pro-04.jsonl
+Korn Ferry Japan		pro-04.jsonl
+Milliman Japan		pro-04.jsonl
+Infcurion		pro-04.jsonl
+Dentsu Consulting		pro-04.jsonl
+Forvis Mazars Japan		pro-04.jsonl
+Grant Thornton Taiyo Tax		pro-04.jsonl
+Japan Economic Research Institute		pro-05.jsonl
+ZS Associates Japan		pro-05.jsonl
+Tokyo Kyodo Accounting Office		pro-05.jsonl
+GMO Research & AI		pro-05.jsonl
+NIES		research-01.jsonl
+JIRCAS	https://www.jircas.go.jp/ja/recruitment	research-01.jsonl
+NIBIOHN	https://www.nibn.go.jp/recruitment/index.html	research-01.jsonl
+Japan Institute for Health Security	https://www.niid.jihs.go.jp/recruitment/appeal.html	research-01.jsonl
+National Cerebral and Cardiovascular Center	https://www.ncvc.go.jp/recruit/	research-01.jsonl
+National Center of Neurology and Psychiatry	https://www.ncnp.go.jp/recruitment/index.php	research-01.jsonl
+National Center for Child Health and Development	https://www.ncchd.go.jp/recruitment/adoption/	research-01.jsonl
+Building Research Institute	https://www.kenken.go.jp/japanese/information/information/employment/index.html	research-01.jsonl
+JNIOSH	https://www.jniosh.johas.go.jp/jobs/jobs.html	research-01.jsonl
+National Institute of Informatics	https://www.nii.ac.jp/about/recruit/	research-01.jsonl
+National Astronomical Observatory of Japan	https://www.nao.ac.jp/about-naoj/employment/careers.html	research-01.jsonl
+National Institute of Genetics	https://www.nig.ac.jp/career/	research-02.jsonl
+National Institute of Polar Research	https://www.nipr.ac.jp/recruit/	research-02.jsonl
+Institute of Statistical Mathematics	https://www.ism.ac.jp/jobs/index_j.html	research-02.jsonl
+National Institute for Basic Biology	https://www.nibb.ac.jp/about/recruit/	research-02.jsonl
+National Institute for Physiological Sciences	https://www.nips.ac.jp/recruit/	research-02.jsonl
+Institute for Molecular Science	https://www.ims.ac.jp/recruit/	research-02.jsonl
+NINJAL	https://www.ninjal.ac.jp/info/jobs/	research-02.jsonl
+International Research Center for Japanese Studies	https://www.nichibun.ac.jp/ja/employment/	research-02.jsonl
+Research Institute for Humanity and Nature	https://www.chikyu.ac.jp/rihn/careers/	research-02.jsonl
+JASRI	https://www.jasri.jp/human-resources/	research-02.jsonl
+RITE	https://www.rite.or.jp/news/recruitments/	research-02.jsonl
+Kazusa DNA Research Institute	https://www.kazusa.or.jp/archive-recruitment/	research-02.jsonl
+Tokyo Metropolitan Institute of Medical Science	https://www.igakuken.or.jp/careers/careers.html	research-02.jsonl
+Japan Fine Ceramics Center	https://www.jfcc.or.jp/recruit/	research-02.jsonl
+ORIST	https://orist.jp/orist/recruit/fulltime/2026/	research-03.jsonl
+National Museum of Nature and Science	https://www.kahaku.go.jp/disclosure/adoption/	research-03.jsonl
+National Institutes for Cultural Heritage	https://www.nich.go.jp/information/recruit/	research-03.jsonl
+RIETI	https://www.rieti.go.jp/jp/jobs/	research-03.jsonl
+National Institute of Public Health	https://www.niph.go.jp/staff-recruit/	research-03.jsonl
+Meteorological Research Institute	https://www.mri-jma.go.jp/Dep/soumu/job_info.html	research-03.jsonl
+National Research Institute of Police Science	https://www.npa.go.jp/nrips/jp/recruit/index.html	research-03.jsonl
+Foundation for Biomedical Research and Innovation at Kobe	https://www.fbri-kobe.org/about/recruitment/	research-03.jsonl
+Niigata University	https://www.niigata-u.ac.jp/wp-content/uploads/2026/03/R8youryou_.pdf	research-04.jsonl
+Nagasaki University	https://www.nagasaki-u.ac.jp/ja/guidance/career/file/jimu_annai20260306.pdf	research-04.jsonl
+Shizuoka University	https://www.shizuoka.ac.jp/recruit/	research-05.jsonl
+University of Toyama	https://www.u-toyama.ac.jp/outline/faculty_member/full-time_employee/	research-05.jsonl
+Tottori University	https://www.tottori-u.ac.jp/1221.htm	research-05.jsonl
+Kyoto Institute of Technology	https://www.kit.ac.jp/uni_index/teacher-employment/	research-05.jsonl
+Muroran Institute of Technology	https://muroran-it.ac.jp/guidance/bid/recruitment_fm/recruitment_fmja_gs/	research-05.jsonl
+Yokohama City University	https://www.yokohama-cu.ac.jp/recruit/index.html	research-05.jsonl
+Nagoya City University	https://www.nagoya-cu.ac.jp/recruit/	research-05.jsonl
+Kyoto Prefectural University of Medicine	https://www.kpu-m.ac.jp/doc/about/recruit.html	research-05.jsonl
+Kochi University of Technology	https://www.kochi-tech.ac.jp/disclosure/corporate/post_4.html	research-05.jsonl
+Sapporo Medical University	https://web.sapmed.ac.jp/jp/public/job/	research-05.jsonl
+Akita International University	https://web.aiu.ac.jp/news/96441/	research-05.jsonl
+University of Kitakyushu	https://www.kitakyu-u.ac.jp/outline/recruit/	research-05.jsonl
+Doshisha University	https://recruitadm.doshisha.ac.jp	research-06.jsonl
+Aoyama Gakuin University	https://www.aoyama.ac.jp/recruit/	research-06.jsonl
+International Christian University	https://www.icu.ac.jp/recruit/	research-06.jsonl
+Tokyo Denki University	https://www.dendai.ac.jp/recruit/	research-06.jsonl
+Toyota Technological Institute	https://www.toyota-ti.ac.jp/recruit/staff/staff.html	research-06.jsonl
+Meijo University	https://www.meijo-u.ac.jp/employ/	research-06.jsonl
+Nanzan University	https://www.nanzan.ac.jp/recruit/sennin/	research-06.jsonl
+Komazawa University	https://herp.careers/v1/komazawa	research-07.jsonl
+Kokugakuin University	https://www.kokugakuin.ac.jp/offer	research-07.jsonl
+Osaka Institute of Technology	https://www.josho.ac.jp/recruit/	research-07.jsonl
+Ryukoku University	https://www.ryukoku.ac.jp/employment/	research-07.jsonl
+Meiji Gakuin University	https://www.meijigakuin.ac.jp/personnel/	research-07.jsonl
+Chiba Institute of Technology	https://chibatech.jp/about/institute/dl53f300000014e2-att/20260707_kagaku.pdf	research-07.jsonl
+Kanazawa Institute of Technology	https://www.kanazawa-it.ac.jp/about_kit/recruitment.html	research-07.jsonl
+Tsuda University	https://www.tsuda.ac.jp/aboutus/employment.html	research-07.jsonl
+Konan University	https://www.konan-u.ac.jp/saiyou/	research-07.jsonl
+Showa Medical University	https://www.showa-u.ac.jp/recruit/	research-07.jsonl
+Tokyo University of the Arts		research-07.jsonl
+NTT Data Intellilink	https://www.intellilink.co.jp/recruit.aspx	software-01.jsonl
+ServiceNow Japan	https://careers.servicenow.com/locations/apj/japan/	software-03.jsonl
+Adobe Japan	https://www.adobe.com/jp/careers.html	software-03.jsonl
+Dassault Systemes Japan	https://www.3ds.com/ja/careers/students-graduates	software-03.jsonl
+HCLTech Japan	https://www.hcltech.com/ja-jp/careers/japan	software-04.jsonl
+Avanade Japan	https://www.avanade.com/ja-jp/career	software-04.jsonl
+Trend Micro	https://www.trendmicro.com/ja_jp/about/careers.html	software-04.jsonl
+Cresco	https://www.cresco.co.jp/ja/recruit.html	software-05.jsonl
+WingArc1st	https://hrmos.co/pages/wingarc1st	software-05.jsonl
+Ubiquitous AI	https://www.ubiquitous-ai.com/recruit/	software-06.jsonl
+Digital Hearts	https://corp.digitalhearts.com/recruit/	software-06.jsonl
+SB Technology	https://www.softbanktech.co.jp/recruit/	software-06.jsonl
+Appier	https://job-boards.greenhouse.io/appier	software-07.jsonl
+Kakehashi	https://herp.careers/v1/kakehashiinc	software-07.jsonl
+CADDi	https://apply.workable.com/caddi/	software-07.jsonl
+HEROZ	https://bloomworks-heroz.ai/recruit/	software-07.jsonl
+FRONTEO	https://recruit.fronteo.com	software-07.jsonl
+atama plus	https://corp.atama.plus/recruit/	software-07.jsonl
+Photosynth	https://hrmos.co/pages/photosynth	software-07.jsonl
+SAS Institute Japan	https://www.sas.com/ja_jp/careers/students-and-graduates/internships-and-fellowships.html	software-08.jsonl
+Red Hat Japan	https://www.redhat.com/ja/jobs/career-paths/emerging-talent	software-08.jsonl
+TeamSpirit	https://corp.teamspirit.com/recruit/	software-08.jsonl
+Yumemi	https://www.yumemi.co.jp/category/recruit	software-08.jsonl
+Morpho	https://www.morphoinc.com/careers	software-08.jsonl
+Systems Engineering Consultants	https://www.sec.co.jp/ja/recruit.html	software-09.jsonl
+Mitsubishi Corporation Plastics	https://www.mcplas.co.jp/recruit/	trading-01.jsonl
+Marubeni Chemix		trading-02.jsonl
+KPP Group Holdings		trading-05.jsonl
+Astemo		transport-02.jsonl
+Marelli		transport-02.jsonl
+Osaka Metro	https://hrmos.co/pages/osakametro/jobs	transport-04.jsonl
+Nagoya City Transportation Bureau	https://www.kotsu.city.nagoya.jp/recruit/saiyo/	transport-04.jsonl
+Hankyu Corporation	https://dentetsu.hankyu.co.jp/jinji/index.html	transport-04.jsonl
+Iyotetsu	https://www.iyotetsu.co.jp/recruit/recruit/	transport-05.jsonl
+Zipair Tokyo	https://zipairtokyo.com/ja/recruit/	transport-05.jsonl
+J-Air	https://www.jair.co.jp/about/recruit/jimu/apply_top.html	transport-05.jsonl
+Mitsui O.S.K. Lines	https://www.mol.co.jp/saiyou/	transport-06.jsonl
+Ocean Network Express Japan	https://www.one-line.com/en/careers	transport-06.jsonl
+Tokai Kisen	https://tokaikisen-recruit.jp/job/-/info/list	transport-06.jsonl
+Meimon Taiyo Ferry	https://www.cityline.co.jp/recruit/	transport-06.jsonl
+Hankyu Ferry	https://www.han9f.co.jp/recruit/	transport-06.jsonl
+Nippon Express Holdings	https://www.nipponexpress-holdings.com/ja/recruit/	transport-07.jsonl
+Yamato Holdings	https://www.yamato-hd.co.jp/recruit/	transport-07.jsonl
+Seino Holdings		transport-07.jsonl
+AZ-COM Maruwa Holdings		transport-07.jsonl
+Shibusawa Warehouse	https://www.shibusawa.co.jp/recruit/	transport-07.jsonl
+Kuehne+Nagel Japan	https://jobs.kuehne-nagel.com/global/en/japan	transport-08.jsonl
+Toyoda Iron Works	https://hrmos.co/pages/toyotetsu	transport-08.jsonl

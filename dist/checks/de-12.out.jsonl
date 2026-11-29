@@ -18,3 +18,43 @@
 {"name": "Erdinger Weißbräu", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Lorenz Snack-World", "status": "confirmed", "programme": "https://lorenz-snacks.de/karriere-dein-einstiegsjob", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Griesson - de Beukelaer", "status": "confirmed", "programme": "https://www.griesson-debeukelaer.de/de/de/karriere/jobs.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Seeberger", "status": "confirmed", "programme": "https://gruppe.seeberger.de/de/karriere/ausbildung-schueler-studenten/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Hengstenberg", "status": "confirmed", "programme": "https://www.hengstenberg.de/ausbildung-und-karriere/schueler-und-studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Brandt Zwieback", "status": "confirmed", "programme": "https://jobs.brandt-gruppe.de/Werkstudent-mwd-Praktikant-mwd-Produktionsorganisation-und-de-j271.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Galeria", "status": "confirmed", "programme": "https://karriere.galeria.de/Trainee-Programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Bogner", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kneipp", "status": "confirmed", "programme": "https://www.kneipp.com/de_de/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Phantasialand", "status": "confirmed", "programme": "https://unsere-welt-ist-phantastisch.de/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "E.ON", "status": "confirmed", "programme": "https://careers.eon.com/deutschland/job/Essen-Trainee-Smart-Energy-Grid-International-Graduate-Program-%28fmd%29/1264442201", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "RWE", "status": "confirmed", "programme": "https://www.rwe.com/karriere-bei-rwe/berufseinsteiger/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "EnBW", "status": "confirmed", "programme": "https://www.enbw.com/karriere/bewerben/onboarding/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Uniper", "status": "confirmed", "programme": "https://www.uniper.energy/de/karriere/dein-einstieg-bei-uniper/studentinnen-und-absolventinnen", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Vattenfall Germany", "status": "confirmed", "programme": "https://careers.vattenfall.com/internships", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "LEAG", "status": "confirmed", "programme": "https://jobs.leag.de/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "STEAG", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Amprion", "status": "confirmed", "programme": "https://jobs.amprion.net/studierende-absolvierende", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "TenneT Germany", "status": "confirmed", "programme": "https://karriere.tennet.eu/trainees", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "50Hertz", "status": "confirmed", "programme": "https://career.50hertz.com/trainee-programme", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "TransnetBW", "status": "confirmed", "programme": "https://www.transnetbw.de/de/karriere/studierende-und-berufseinsteiger", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Westenergie", "status": "confirmed", "programme": "https://jobs.westenergie.de/de", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Westnetz", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bayernwerk", "status": "confirmed", "programme": "https://jobs.bayernwerk.de/de", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "E.DIS", "status": "confirmed", "programme": "https://jobs.e-dis.de/de", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Avacon", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Schleswig-Holstein Netz", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "envia Mitteldeutsche Energie", "status": "confirmed", "programme": "https://jobs.enviam-gruppe.de/content/berufseinstieg/?locale=de_DE", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Netze BW", "status": "confirmed", "programme": "https://careers.netze-bw.de/de/de/berufseinsteiger", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Open Grid Europe", "status": "confirmed", "programme": "https://www.oge.net/en/career/your-career/students/trainee-programme", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "GASCADE", "status": "confirmed", "programme": "https://karriere.gascade.de/karrierelevel/absolventinnen-und-absolventen", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Thyssengas", "status": "confirmed", "programme": "https://karriere.thyssengas.com/trainees-und-berufseinsteiger", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "ONTRAS", "status": "confirmed", "programme": "https://www.ontras.com/de/studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "terranets bw", "status": "confirmed", "programme": "https://www.terranets-bw.de/karriere/fuer-praktikantinnen-auszubildende-und-studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Thüga", "status": "confirmed", "programme": "https://thuegaaktiengesellschaft.career.softgarden.de/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "EWE", "status": "confirmed", "programme": "https://www.ewe.com/de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "MVV Energie", "status": "confirmed", "programme": "https://www.mvv.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Mainova", "status": "confirmed", "programme": "https://www.mainova.de/de/ihre-mainova/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "RheinEnergie", "status": "confirmed", "programme": "https://www.rheinenergie.com/de/karriere/trainees___studenten/praktika/praktika.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke München", "status": "confirmed", "programme": "https://www.swm.de/karriere/bewerbung", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Trianel", "status": "confirmed", "programme": "https://www.trianel.com/karriere/berufseinsteiger", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "N-ERGIE", "status": "confirmed", "programme": "https://karriere.n-ergie.de/studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stadtwerke Düsseldorf", "status": "confirmed", "programme": "https://jobs.swd-ag.de/content/praktika/", "hires": ["internship"], "notes": "", "evidence": ""}

@@ -1,0 +1,60 @@
+{"name": "Medizinischer Dienst Baden-Württemberg", "status": "careers_only", "programme": "https://www.md-bw.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Medizinischer Dienst Westfalen-Lippe", "status": "careers_only", "programme": "https://www.md-wl.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Medizinischer Dienst Niedersachsen", "status": "careers_only", "programme": "https://www.md-niedersachsen.de/karrierebereich", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kassenärztliche Bundesvereinigung", "status": "careers_only", "programme": "https://www.karriere.kbv.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Kassenärztliche Vereinigung Bayerns", "status": "confirmed", "programme": "https://jobs.kvb.de/alle-jobs", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Kassenärztliche Vereinigung Nordrhein", "status": "careers_only", "programme": "https://karriere.kvno.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kassenärztliche Vereinigung Westfalen-Lippe", "status": "confirmed", "programme": "https://www.karriere-kvwl.de/stellenangebote/praktikum/", "hires": ["internship"], "notes": "Very good written and spoken German required", "evidence": "Sehr gute Deutschkenntnisse in Wort und Schrift"}
+{"name": "Kassenärztliche Vereinigung Baden-Württemberg", "status": "confirmed", "programme": "https://www.kvbawue.de/ueber-uns/karriere/praktikum-referendariat", "hires": ["internship", "graduate"], "notes": "Internships are for students during their studies; the Referendariat station is for law trainees", "evidence": "Wir bieten Studentinnen und Studenten während ihres Studiums die Möglichkeit"}
+{"name": "Kassenärztliche Vereinigung Hessen", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kassenärztliche Vereinigung Niedersachsen", "status": "careers_only", "programme": "https://www.kvn.de/Karriere.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Gemeinsamer Bundesausschuss", "status": "confirmed", "programme": "https://www.g-ba.de/ueber-den-gba/geschaeftsstelle/stellenangebote/", "hires": ["internship", "graduate"], "notes": "Only compulsory internships required by a university or training regulation, at most three months and unpaid; Rechtsreferendariat in the administrative or elective station", "evidence": "Wir bieten ausschließlich Pflichtpraktika an, die aufgrund einer (hoch)schulrechtlichen Bestimmung oder der Ausbildungsordnung zu leisten sind"}
+{"name": "IQWiG", "status": "careers_only", "programme": "https://www.iqwig.de/ueber-uns/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "gematik", "status": "confirmed", "programme": "https://www.gematik.de/ueber-uns/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Deutsche Krankenhausgesellschaft", "status": "careers_only", "programme": "https://www.dkgev.de/dkg/karriere/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "DKV", "status": "confirmed", "programme": "https://www.dkv.com/unternehmen-dkv-12908.html", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Allianz Private Krankenversicherung", "status": "careers_only", "programme": "https://careers.allianz.com/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Central Krankenversicherung", "status": "careers_only", "programme": "https://www.generali.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hallesche Krankenversicherung", "status": "careers_only", "programme": "https://www.alh.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Union Krankenversicherung", "status": "confirmed", "programme": "https://www.ukv.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Alte Oldenburger", "status": "careers_only", "programme": "https://alte-oldenburger.de/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Medicproof", "status": "careers_only", "programme": "https://www.medicproof.de", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "compass private pflegeberatung", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "PKV-Verband", "status": "careers_only", "programme": "https://www.pkv.de/verband/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Knappschaft Kliniken", "status": "confirmed", "programme": "https://www.knappschaft-kliniken.de/akademie/berufs-und-karrierewege/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Siemens", "status": "confirmed", "programme": "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/%23siemensgraduateprogram/?listFilterMode=1&folderRecordsPerPage=6&folderOffset=0&folderId=", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Siemens Energy", "status": "confirmed", "programme": "https://jobs.siemens-energy.com/en_US/jobs/Jobs/?29457=102154&29457_format=11384&listFilterMode=1&folderRecordsPerPage=20&", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Siemens Gamesa", "status": "careers_only", "programme": "https://jobs.siemens-energy.com/en_US/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "ABB Germany", "status": "confirmed", "programme": "https://careers.abb/dach/de/nachhaltigkeits-challenge", "hires": ["internship"], "notes": "Sustainability Challenge (leading to internships, working-student roles or theses): students at a German university with German at C1 level", "evidence": "Du sprichst Deutsch auf C1-Niveau."}
+{"name": "Schneider Electric Germany", "status": "confirmed", "programme": "https://www.se.com/de/de/about-us/careers/overview/", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Eaton Germany", "status": "careers_only", "programme": "https://eaton.eightfold.ai/careers?lang=de-de", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hitachi Energy Germany", "status": "confirmed", "programme": "https://www.hitachienergy.com/de/de/careers/about-us/early-career/landing-page-early-talents", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Mitsubishi Electric Europe", "status": "careers_only", "programme": "https://www.mitsubishielectric-jobs.de/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Yaskawa Europe", "status": "confirmed", "programme": "https://career.yaskawa.eu.com/initiativbewerbung-aushilfenwerkstuengnten-eng-j146.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Honeywell Germany", "status": "careers_only", "programme": "https://www.honeywell.com/us/en/careers/your-career-journey/early-career", "hires": [], "notes": "", "evidence": ""}
+{"name": "Parker Hannifin Germany", "status": "careers_only", "programme": "https://discover.parker.com/EMEA_GraduateProgram_IT", "hires": [], "notes": "", "evidence": ""}
+{"name": "Phoenix Contact", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "WAGO", "status": "confirmed", "programme": "https://www.wago.com/de/studentische-praktika-werkstudenten", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Weidmüller", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Harting", "status": "confirmed", "programme": "https://www.harting.com/de-DE/studierende", "hires": ["internship", "graduate"], "notes": "Internships for students of a technical or business degree programme", "evidence": "Studierende eines technischen oder wirtschaftswissenschaftlichen Studiengangs"}
+{"name": "Lapp", "status": "confirmed", "programme": "https://www.lapp.com/de/de/unternehmen/karriere/studierende/e/000063", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Friedhelm Loh Group", "status": "confirmed", "programme": "https://career.friedhelm-loh-group.com/en/jobcategory/internships-thesis", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Rittal", "status": "confirmed", "programme": "https://career.friedhelm-loh-group.com/praktikum-abschlussarbeit/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Festo", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Pilz", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Sick", "status": "confirmed", "programme": "https://www.sick.com/de/de/faq/s/bewerber-faq", "hires": ["internship", "graduate"], "notes": "Internships and theses for full-time Bachelor or Master students; non-EU citizens need a valid work permit", "evidence": "Sie besitzen als Nicht-EU-Bürger:in eine gültige Arbeitserlaubnis."}
+{"name": "Pepperl+Fuchs", "status": "careers_only", "programme": "https://pepperlfuchs.wd103.myworkdayjobs.com/en-US/PepperlFuchs", "hires": [], "notes": "", "evidence": ""}
+{"name": "ifm", "status": "confirmed", "programme": "https://jobs.ifm.com/de/job/Praktikant,-Bachelorand-oder-Masterand-in-der-technischen-Entwicklung-(mwd)/610-de_DE/", "hires": ["internship"], "notes": "Enrolled students; very good German and good English required", "evidence": "Sehr gute Deutschkenntnisse und gute Englischkenntnisse"}
+{"name": "Balluff", "status": "careers_only", "programme": "https://jobs.balluff.com/Jobs/All", "hires": [], "notes": "", "evidence": ""}
+{"name": "Beckhoff Automation", "status": "confirmed", "programme": "https://www.beckhoff.com/en-en/company/students/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Lenze", "status": "confirmed", "programme": "https://www.lenze.com/de-de/unternehmen/karriere/angebote-fuer-studenten/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SEW-Eurodrive", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Bosch Rexroth", "status": "confirmed", "programme": "https://www.boschrexroth.com/de/de/jobs-und-karriere/einstiegsmoeglichkeiten/studentinnen-und-studenten/praktikum/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Endress+Hauser Germany", "status": "careers_only", "programme": "https://careers.endress.com/Germany/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Krohne", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "VEGA", "status": "confirmed", "programme": "https://www.vega.com/de-DE/karriere/Arbeiten-bei-VEGA", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Turck", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Murrelektronik", "status": "confirmed", "programme": "https://my.murrelektronik.com/home/de/unternehmen/karriere/abschlussarbeiten", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "JUMO", "status": "confirmed", "programme": "https://www.jumo.group/de/de/career/internship", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Samson", "status": "confirmed", "programme": "https://jobs.samsongroup.com/go/Studentische-T%C3%A4tigkeit/9217555/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Bürkert", "status": "confirmed", "programme": "https://www.buerkert.de/de/unternehmen-karriere/karriere/studierende", "hires": ["internship"], "notes": "", "evidence": ""}

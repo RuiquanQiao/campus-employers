@@ -1,0 +1,60 @@
+{"name": "VENRO", "status": "careers_only", "programme": "https://venro.org/servicebereich/stellenangebote", "hires": [], "notes": "", "evidence": ""}
+{"name": "DSW", "status": "careers_only", "programme": "https://www.dsw.org/jobs/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "AGEH", "status": "careers_only", "programme": "https://www.agiamondo.de/bewerber/stellenmarkt/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "forumZFD", "status": "careers_only", "programme": "https://www.propeace.de/en/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "EIRENE", "status": "careers_only", "programme": "https://eirene.org/jetzt-mitmachen/arbeiten-im-eirene-haus", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "ONE Deutschland", "status": "careers_only", "programme": "https://job-boards.greenhouse.io/onegermanyboard", "hires": [], "notes": "", "evidence": ""}
+{"name": "Viva con Agua", "status": "confirmed", "programme": "https://vivaconagua.org/vivaconagua/jobs", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Amnesty International Deutschland", "status": "confirmed", "programme": "https://amnesty-international-deutschland.jobs.personio.de/job/2888506", "hires": ["internship"], "notes": "Enrolled students only (internship alongside university or vocational studies); confident German and English required", "evidence": "die begleitend zu einer Berufs- oder Hochschulausbildung geleistet werden"}
+{"name": "Human Rights Watch Germany", "status": "careers_only", "programme": "https://job-boards.greenhouse.io/humanrightswatch", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Transparency International", "status": "confirmed", "programme": "https://www.transparency.org/en/career-tender-opportunities", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Transparency Deutschland", "status": "confirmed", "programme": "https://www.transparency.de/ueber-uns/stellenangebote", "hires": ["internship"], "notes": "Mandatory internship (Pflichtpraktikum) for students enrolled at a German university only; very good German required", "evidence": "Immatrikulation an einer deutschen Hochschule"}
+{"name": "Reporter ohne Grenzen", "status": "careers_only", "programme": "https://www.reporter-ohne-grenzen.de/ueber-uns/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Deutsches Institut für Menschenrechte", "status": "confirmed", "programme": "https://www.institut-fuer-menschenrechte.de/das-institut/jobs/praktika", "hires": ["internship"], "notes": "Work permit for Germany required; German at B2 or above required", "evidence": "Arbeitserlaubnis für Deutschland"}
+{"name": "ECCHR", "status": "confirmed", "programme": "https://www.ecchr.eu/fall/critical-legal-training/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Gesellschaft für Freiheitsrechte", "status": "confirmed", "programme": "https://freiheitsrechte.org/jobs", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Amadeu Antonio Stiftung", "status": "confirmed", "programme": "https://www.amadeu-antonio-stiftung.de/ueber-uns/praktikum-in-der-stiftung/", "hires": ["internship"], "notes": "Enrolled students only, ideally with a completed Bachelor's degree", "evidence": "Bewerber*innen müssen sich noch im Studium befinden und sollten ihren Bachelor abgeschlossen haben."}
+{"name": "HateAid", "status": "confirmed", "programme": "https://hateaid.jobs.personio.de/", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "AlgorithmWatch", "status": "careers_only", "programme": "https://algorithmwatch.org/de/jobs/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Wikimedia Deutschland", "status": "careers_only", "programme": "https://wikimedia-deutschland.career.softgarden.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Open Knowledge Foundation Deutschland", "status": "careers_only", "programme": "https://okfn.de/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "LobbyControl", "status": "confirmed", "programme": "https://www.lobbycontrol.de/ueber-uns/jobs/", "hires": ["internship"], "notes": "Enrolled students only", "evidence": "LobbyControl bietet für eingeschriebene Studierende regelmäßig Praktikumsplätze in Berlin oder Köln an."}
+{"name": "abgeordnetenwatch.de", "status": "careers_only", "programme": "https://www.abgeordnetenwatch.de/ueber-uns/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "CORRECTIV", "status": "confirmed", "programme": "https://correctiv.org/stellenangebote/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Campact", "status": "careers_only", "programme": "https://www.campact.de/jobs/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "foodwatch", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Verbraucherzentrale Bundesverband", "status": "confirmed", "programme": "https://www.vzbv.de/ueber-uns/karriere", "hires": ["internship", "graduate"], "notes": "Unpaid mandatory internships (Pflichtpraktikum) within school, vocational or university studies only", "evidence": "Im Rahmen einer Schul-, Berufsschul- oder Hochschulausbildung bietet der vzbv die Möglichkeit, ein unbezahltes Pflichtpraktikum zu absolvieren"}
+{"name": "Stiftung Warentest", "status": "careers_only", "programme": "https://karriere.test.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "WWF Deutschland", "status": "confirmed", "programme": "https://wwf.onlyfy.jobs/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Greenpeace Deutschland", "status": "confirmed", "programme": "https://www.greenpeace.de/jobs/praktika-foej", "hires": ["internship"], "notes": "Enrolled students only (proof of enrolment for the whole internship)", "evidence": "Ein Praktikum kann nur an eingeschriebene Studierende vergeben werden"}
+{"name": "NABU", "status": "confirmed", "programme": "https://www.nabu.de/wir-ueber-uns/nabu-jobboerse", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "BUND", "status": "careers_only", "programme": "https://bund.jobs.personio.com/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Deutsche Umwelthilfe", "status": "confirmed", "programme": "https://www.duh-jobs.de/jobs.feed.json", "hires": ["internship"], "notes": "Enrolled students only (Werkstudent)", "evidence": "Immatrikulation an einer (Fach-)Hochschule"}
+{"name": "Germanwatch", "status": "confirmed", "programme": "https://www.germanwatch.org/de/studentische-mitarbeit", "hires": ["internship"], "notes": "Mandatory internships, or voluntary internships alongside studies (proof of enrolment required)", "evidence": "Freiwilliges Praktikum während des Studiums : Das Praktikum ist begleitend zu einer Berufs- oder Hochschulausbildung"}
+{"name": "Deutscher Naturschutzring", "status": "careers_only", "programme": "https://www.dnr.de/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Wildtier Stiftung", "status": "confirmed", "programme": "https://www.deutschewildtierstiftung.de/ueber-uns/stellenangebote", "hires": ["internship", "experienced"], "notes": "Enrolled students with at least one more year of study only (Werkstudent)", "evidence": "Du bist immatrikulierter Student (w/m/d) im Bereich Biologie, Umweltwissenschaften, Marketing, Kommunikation"}
+{"name": "CDP Europe", "status": "careers_only", "programme": "https://cdpworldwide.teamtailor.com/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "atmosfair", "status": "confirmed", "programme": "https://www.atmosfair.de/de/jobs/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Deutsche Bundesstiftung Umwelt", "status": "careers_only", "programme": "https://www.dbu.de/en/service/vacancies/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Robert Bosch Stiftung", "status": "confirmed", "programme": "https://bosch-stiftung.de/karriere", "hires": ["graduate", "internship"], "notes": "Graduates (voluntary internship for graduates)", "evidence": "Freiwilliges Praktikum für Absolventen (w/m/div.) für den Bereich Zukunftsperspektiven und Netzwerke"}
+{"name": "Stiftung Mercator", "status": "careers_only", "programme": "https://stiftung-mercator.jobs.personio.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Körber-Stiftung", "status": "confirmed", "programme": "https://jobs.koerber-stiftung.de/", "hires": ["internship", "experienced"], "notes": "", "evidence": ""}
+{"name": "VolkswagenStiftung", "status": "careers_only", "programme": "https://www.volkswagenstiftung.de/de/stiftung/wie-wir-arbeiten/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Klaus Tschira Stiftung", "status": "careers_only", "programme": "https://klaus-tschira-stiftung.de/jobs/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Carl-Zeiss-Stiftung", "status": "careers_only", "programme": "https://www.carl-zeiss-stiftung.de/stiftung/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Else Kröner-Fresenius-Stiftung", "status": "careers_only", "programme": "https://ekfs.de/ueber-uns/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hertie-Stiftung", "status": "careers_only", "programme": "https://www.ghst.de/komm-zu-hertie", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Joachim Herz Stiftung", "status": "confirmed", "programme": "https://www.joachim-herz-stiftung.de/ueber-uns/karriere", "hires": ["graduate"], "notes": "Graduates with a completed degree and first practical experience (trainee programme)", "evidence": "Sie haben Ihr Studium erfolgreich abgeschlossen und bereits erste praktische Erfahrungen gesammelt?"}
+{"name": "ZEIT STIFTUNG BUCERIUS", "status": "careers_only", "programme": "https://zeit-stiftung.de/stiftung/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stifterverband", "status": "confirmed", "programme": "https://www.stifterverband.org/karriere", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Vodafone Stiftung Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Telekom Stiftung", "status": "careers_only", "programme": "https://www.telekom-stiftung.de/stiftung/stellenangebote", "hires": [], "notes": "", "evidence": ""}
+{"name": "BMW Foundation Herbert Quandt", "status": "no_intake", "programme": "https://www.bmw-foundation.org/about-us/work-with-us", "hires": [], "notes": "", "evidence": ""}
+{"name": "Allianz Foundation", "status": "careers_only", "programme": "https://allianzfoundation.org/de/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Dieter Schwarz Stiftung", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Kinder- und Jugendstiftung", "status": "careers_only", "programme": "https://www.dkjs.de/jobs/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stiftung Lesen", "status": "no_intake", "programme": "https://www.stiftunglesen.de/ueber-uns/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stiftung Kinder forschen", "status": "careers_only", "programme": "https://www.stiftung-kinder-forschen.de/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Stiftung Denkmalschutz", "status": "careers_only", "programme": "https://www.denkmalschutz.de/ueber-uns/jobs-und-karriere.html", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Bundesverband Deutscher Stiftungen", "status": "careers_only", "programme": "https://www.stiftungen.org/service/jobs.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Krebshilfe", "status": "careers_only", "programme": "https://www.krebshilfe.de/informieren/ueber-uns/stellenangebote/", "hires": ["experienced"], "notes": "", "evidence": ""}
