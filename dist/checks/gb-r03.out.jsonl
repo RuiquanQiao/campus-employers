@@ -14,3 +14,27 @@
 {"name": "Royal Surrey", "status": "careers_only", "programme": "https://www.royalsurrey.nhs.uk/careers", "hires": [], "notes": "", "evidence": "Only a news item of 30 November 2023 on a preceptorship cohort; no current programme page found."}
 {"name": "Surrey and Sussex Healthcare", "status": "careers_only", "programme": "https://www.surreyandsussex.nhs.uk/work-us/nursing-recruitment", "hires": [], "notes": "", "evidence": ""}
 {"name": "Royal Berkshire", "status": "careers_only", "programme": "https://www.royalberkshire.nhs.uk/work-with-us", "hires": [], "notes": "", "evidence": ""}
+{"name": "Buckinghamshire Healthcare", "status": "careers_only", "programme": "https://careers.buckshealthcare.nhs.uk/bright-futures/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Oxford University Hospitals", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Milton Keynes University Hospital", "status": "careers_only", "programme": "https://jobs.mkuh.nhs.uk/", "hires": [], "notes": "", "evidence": ""}
+{"name": "University Hospital Southampton", "status": "confirmed", "programme": "https://careers.uhs.nhs.uk/blog/supporting-newly-qualified-professionals-impact-preceptorship-uhs-godas-story", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Isle of Wight NHS Trust", "status": "careers_only", "programme": "https://www.iow.nhs.uk/get-involved/work-us/careers-information/early-careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hampshire and Isle of Wight Healthcare", "status": "confirmed", "programme": "https://academy.hiowhealthcare.nhs.uk/training/preceptorship-getting-involved", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "University Hospitals Sussex", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "East Sussex Healthcare", "status": "confirmed", "programme": "https://www.esht.nhs.uk/allied-health-care-professionals-and-support-workers/ahp-preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Queen Victoria Hospital", "status": "confirmed", "programme": "https://www.qvh.nhs.uk/about-us/education-at-qvh-2/education-at-qvh/nurse-education-and-development/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sussex Partnership", "status": "confirmed", "programme": "https://careers.sussexpartnership.nhs.uk/career-pathways-and-development/preceptorships", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sussex Community", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Maidstone and Tunbridge Wells", "status": "careers_only", "programme": "https://www.mtw.nhs.uk/jobs", "hires": [], "notes": "", "evidence": "Only a January 2024 news item (now removed) on a preceptorship quality mark; no current programme page found."}
+{"name": "East Kent Hospitals University", "status": "confirmed", "programme": "https://www.ekhuft.nhs.uk/careers/preceptorship-programme", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Dartford and Gravesham", "status": "careers_only", "programme": "https://www.dgt.nhs.uk/recruitment", "hires": [], "notes": "", "evidence": "Only a news item of 9 November 2023 on a preceptorship quality mark; no current programme page found."}
+{"name": "Medway NHS Foundation Trust", "status": "careers_only", "programme": "https://www.medway.nhs.uk/work-with-us/professional-development/", "hires": [], "notes": "", "evidence": "Only a news item of 25 March 2024 on a preceptorship quality mark; no current programme page found."}
+{"name": "Kent and Medway Mental Health", "status": "careers_only", "programme": "https://www.kentmedwaymentalhealth.nhs.uk/learn-with-us/", "hires": [], "notes": "", "evidence": "Only a news item of 14 January 2024 on preceptorship; the 2026 NQN scheme advert on NHS Jobs could not be opened."}
+{"name": "Kent Community Health", "status": "careers_only", "programme": "https://www.kentcht.nhs.uk/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "South East Coast Ambulance Service", "status": "no_intake", "programme": "https://www.secamb.nhs.uk/careers/our-roles/newly-qualified-paramedic/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Oxford Health", "status": "confirmed", "programme": "https://careers.oxfordhealth.nhs.uk/early-careers", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Berkshire Healthcare", "status": "confirmed", "programme": "https://www.berkshirehealthcare.nhs.uk/work-with-us/our-preceptorships", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Surrey and Borders Partnership", "status": "careers_only", "programme": "https://www.mentalhealthcareers.co.uk/career-pathways", "hires": [], "notes": "", "evidence": ""}
+{"name": "North West Anglia", "status": "careers_only", "programme": "https://www.nwangliaft.nhs.uk/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "James Paget University Hospitals", "status": "careers_only", "programme": "https://www.jpaget.nhs.uk/join-our-team/nurse-recruitment/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Queen Elizabeth Hospital King's Lynn", "status": "careers_only", "programme": "https://www.qehkl.nhs.uk/working-for-us/", "hires": [], "notes": "", "evidence": ""}

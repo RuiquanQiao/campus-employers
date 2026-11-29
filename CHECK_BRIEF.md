@@ -56,7 +56,9 @@ they are allowed to apply at all is the fact they most need and least often find
     earlier is not current.
   - Germany: "Fluent German required (C1)"; "English-language trainee programme"; "EU citizenship required";
     "Work permit for Germany required"; "Security clearance required". A trainee programme, a direct-entry page for
-    graduates (Direkteinstieg, Berufseinstieg), a Praktikum, Werkstudent or Abschlussarbeit page counts. Quote the
+    graduates (Direkteinstieg, Berufseinstieg), a Praktikum, Werkstudent or Abschlussarbeit page counts; a
+    Schülerpraktikum (for school pupils), an Ausbildung or a duales Studium does not, and StepStone, Indeed,
+    Absolventa, karriere.de, XING and similar are job boards. Quote the
     German sentence as is.
   - Add a degree or timing condition only when it decides who can apply ("Final-year students or graduated within
     the last two years").

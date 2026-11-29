@@ -1,11 +1,60 @@
+{"name": "Imperial Household Agency", "status": "confirmed", "programme": "https://www.kunaicho.go.jp/kunaicho/saiyo/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "National Tax Agency", "status": "confirmed", "programme": "https://www.nta.go.jp/about/recruitment/index.htm", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Customs", "status": "confirmed", "programme": "https://www.customs.go.jp/saiyou/saiyo.htm", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Immigration Services Agency of Japan", "status": "confirmed", "programme": "https://www.moj.go.jp/isa/about/recruitment/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Public Security Intelligence Agency", "status": "confirmed", "programme": "https://www.moj.go.jp/psia/kouan_saiyo_index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Japan Patent Office", "status": "confirmed", "programme": "https://www.jpo.go.jp/news/saiyo/kokka/tokkyo/saiyo-info/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Agency for Natural Resources and Energy", "status": "confirmed", "programme": "https://www.meti.go.jp/information/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Small and Medium Enterprise Agency", "status": "confirmed", "programme": "https://www.meti.go.jp/information/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Tourism Agency", "status": "confirmed", "programme": "https://www.mlit.go.jp/saiyojoho/saiyopanfu.pdf", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Meteorological Agency", "status": "confirmed", "programme": "https://www.jma.go.jp/jma/kishou/intro/recruit/index1.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Japan Coast Guard", "status": "confirmed", "programme": "https://www.kaiho.mlit.go.jp/recruitment/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Sports Agency", "status": "confirmed", "programme": "https://www.mext.go.jp/content/20260427-mxt_jinjisou02-000045582_17-1.pdf", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Agency for Cultural Affairs", "status": "confirmed", "programme": "https://www.mext.go.jp/content/20260427-mxt_jinjisou02-000045664_18.pdf", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Forestry Agency", "status": "confirmed", "programme": "https://www.rinya.maff.go.jp/j/kanri/saiyou/internship.html", "hires": ["internship"], "notes": "Japanese nationality required", "evidence": "実習対象： 応募書類提出時点で、 卒業・修了前年度ないし卒業・修了年度の大学・大学院等の学生（日本国籍を有する方）"}
+{"name": "Fisheries Agency", "status": "confirmed", "programme": "https://careers.maff.go.jp/recruit/events/internship/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Nuclear Regulation Authority", "status": "confirmed", "programme": "https://www.nra.go.jp/nra/employ/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Fire and Disaster Management Agency", "status": "confirmed", "programme": "https://www.fdma.go.jp/about/saiyo/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Acquisition, Technology & Logistics Agency", "status": "confirmed", "programme": "https://www.mod.go.jp/atla/saiyou.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Board of Audit of Japan", "status": "confirmed", "programme": "https://www.jbaudit.go.jp/recruit/case01.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Courts of Japan", "status": "confirmed", "programme": "https://www.courts.go.jp/saiyo/setumeikai/index.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Secretariat of the House of Representatives", "status": "confirmed", "programme": "https://www.shugiin.go.jp/internet/itdb_annai.nsf/html/statics/osirase/internship.htm", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Secretariat of the House of Councillors", "status": "confirmed", "programme": "https://www.sangiin.go.jp/jpn/saiyou/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "National Diet Library", "status": "confirmed", "programme": "https://www.ndl.go.jp/employ/employ_exam", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Self-Defense Forces", "status": "confirmed", "programme": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/jieitaikambukoho.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Ground Self-Defense Force", "status": "confirmed", "programme": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/jieitaikambukoho.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Maritime Self-Defense Force", "status": "confirmed", "programme": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/jieitaikambukoho.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Air Self-Defense Force", "status": "confirmed", "programme": "https://www.mod.go.jp/gsdf/jieikanbosyu/about/recruit/jieitaikambukoho.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Bank of Japan", "status": "confirmed", "programme": "https://www.boj.or.jp/about/recruit/fresh/information/point.htm", "hires": ["graduate", "internship"], "notes": "No nationality restriction; native-level Japanese required", "evidence": "なお、応募される方の国籍に制限はありませんが、通常職場で使用する日本語については、母国語並みのレベルが求められます。"}
+{"name": "JET Programme", "status": "confirmed", "programme": "https://jetprogramusa.org/eligibility/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Tokyo Special Wards", "status": "confirmed", "programme": "https://www.union.tokyo23city.lg.jp/jinji/jinjiiinkaitop/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Tokyo Metropolitan Government", "status": "confirmed", "programme": "https://www.digital-recruit.metro.tokyo.lg.jp/job/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Tokyo Metropolitan Police Department", "status": "confirmed", "programme": "https://www.keishicho.metro.tokyo.lg.jp/saiyo/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Tokyo Fire Department", "status": "confirmed", "programme": "https://www.tfd.metro.tokyo.lg.jp/bsy/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Osaka Prefectural Police", "status": "confirmed", "programme": "https://www.police.pref.osaka.lg.jp/saiyo_info/saiyo_police_guid/saiyo_police_02/testguid/22960.html", "hires": ["graduate"], "notes": "Japanese nationality required", "evidence": "日本国籍を有しない人"}
+{"name": "Kanagawa Prefectural Police", "status": "confirmed", "programme": "https://www.police.pref.kanagawa.jp/saiyo/saiyo_annai/mesb0001.html", "hires": ["graduate"], "notes": "Japanese nationality required", "evidence": "ただし、次のいずれかに該当する場合は、この試験を受けることができません。 日本国籍を有しない人"}
+{"name": "Aichi Prefectural Police", "status": "confirmed", "programme": "https://policesaiyo-aichi.lg.jp/information/exam/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Saitama Prefectural Police", "status": "confirmed", "programme": "https://www.police.pref.saitama.lg.jp/saiyo/kesatsukan/index.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Chiba Prefectural Police", "status": "confirmed", "programme": "https://www.police.pref.chiba.jp/keimuka/recruit_adoption-guidance.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hokkaido Prefectural Police", "status": "confirmed", "programme": "https://www.police.pref.hokkaido.lg.jp/info/keimu/saiyou/police/recruitment.html", "hires": ["graduate"], "notes": "Japanese nationality required", "evidence": "上記の基準を満たしている場合であっても、「日本国籍を有しない者」や地方公務員法に規定する欠格事項に該当する場合は、試験を受けることができません。"}
+{"name": "Fukuoka Prefectural Police", "status": "confirmed", "programme": "https://www.police.pref.fukuoka.jp/saiyou/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hyogo Prefectural Police", "status": "confirmed", "programme": "https://www.police.pref.hyogo.lg.jp/saiyo/index.htm", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Hokkaido Government", "status": "confirmed", "programme": "https://www.pref.hokkaido.lg.jp/sm/jnj/255111.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Aomori Prefecture", "status": "confirmed", "programme": "https://www.pref.aomori.lg.jp/saiyo_shokuin/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Iwate Prefecture", "status": "confirmed", "programme": "https://www2.pref.iwate.jp/~hp0741/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Miyagi Prefecture", "status": "confirmed", "programme": "https://www.pref.miyagi.jp/soshiki/zinzi/w-internship.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Akita Prefecture", "status": "confirmed", "programme": "https://www.pref.akita.lg.jp/pages/archive/93239", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Yamagata Prefecture", "status": "confirmed", "programme": "https://www.pref.yamagata.jp/930001/kensei/recruit/saiyoujouhou/kennoshokuin/saiyosikentop/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Fukushima Prefecture", "status": "confirmed", "programme": "https://www.pref.fukushima.lg.jp/site/saiyou/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Ibaraki Prefecture", "status": "confirmed", "programme": "https://www.pref.ibaraki.jp/somu/jinji/internship/2026internship.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Tochigi Prefecture", "status": "confirmed", "programme": "https://www.pref.tochigi.lg.jp/k02/pref/saiyou/kenshokuin/top.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Gunma Prefecture", "status": "confirmed", "programme": "https://www.pref.gunma.jp/page/757900.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Saitama Prefecture", "status": "confirmed", "programme": "https://www.pref.saitama.lg.jp/f1903/saiyou/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Chiba Prefecture", "status": "confirmed", "programme": "https://www.pref.chiba.lg.jp/jinji/ninyou/saiyoushiken/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kanagawa Prefecture", "status": "confirmed", "programme": "https://www.pref.kanagawa.jp/osirase/9111/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Niigata Prefecture", "status": "confirmed", "programme": "https://www.pref.niigata.lg.jp/life/7/33/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Toyama Prefecture", "status": "confirmed", "programme": "https://www.pref.toyama.jp/1104/internship/r7_internship.html", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Ishikawa Prefecture", "status": "confirmed", "programme": "https://www.pref.ishikawa.lg.jp/jinjika/internship.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Fukui Prefecture", "status": "confirmed", "programme": "https://www.pref.fukui.lg.jp/doc/jinji/saiyou/internship2026_d/fil/007.pdf", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Yamanashi Prefecture", "status": "confirmed", "programme": "https://www.pref.yamanashi.jp/jinji/2022-2interrn.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Nagano Prefecture", "status": "confirmed", "programme": "https://www.i-note.jp/naganopref/saiyo/top.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}

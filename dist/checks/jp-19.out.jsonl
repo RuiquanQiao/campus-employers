@@ -10,6 +10,7 @@
 {"name": "SMBC Nikko Securities", "status": "confirmed", "programme": "https://www.smbcnikko.co.jp/recruit/student/workshop/internship/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Mizuho Securities", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Mitsubishi UFJ Morgan Stanley Securities", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Morgan Stanley MUFG Securities", "status": "careers_only", "programme": "https://www.morganstanley.com/people-opportunities/students-graduates", "hires": [], "notes": "", "evidence": ""}
 {"name": "Okasan Securities Group", "status": "confirmed", "programme": "https://www.okasan.co.jp/recruit/apply/new-graduates/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Tokai Tokyo Financial Holdings", "status": "confirmed", "programme": "https://www.tokaitokyo-fh.jp/recruit/saiyo/internship/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "IwaiCosmo Holdings", "status": "confirmed", "programme": "https://www.iwaicosmo.co.jp/corporate/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
@@ -17,3 +18,43 @@
 {"name": "Ichiyoshi Securities", "status": "confirmed", "programme": "https://www.ichiyoshi-recruit.jp/fresh", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Mito Securities", "status": "confirmed", "programme": "https://www.mito.co.jp/recruit/fresh/mito_3min.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Toyo Securities", "status": "confirmed", "programme": "https://www.toyo-sec.co.jp/recruit/fresh/requirements/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kyokuto Securities", "status": "confirmed", "programme": "https://www.kyokuto-sec.co.jp/recruit/essential/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Aizawa Securities", "status": "confirmed", "programme": "https://www.aizawa.co.jp/recruit/fresh/field/keyword/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "SBI Holdings", "status": "confirmed", "programme": "https://www.sbigroup.co.jp/company/recruit/fresh/guideline.html", "hires": ["graduate"], "notes": "Open to graduates of Japanese or overseas four-year universities or graduate schools able to join between October 2026 and September 2027", "evidence": "上記の期間までに4年生またはそれに相当する国内外の大学、もしくは大学院を卒業予定の方"}
+{"name": "SBI Securities", "status": "confirmed", "programme": "https://www.sbisec.co.jp/company/recruit/new-graduate/internship/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Rakuten Securities", "status": "confirmed", "programme": "https://www.rakuten-sec.co.jp/newgrads/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Monex Group", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Matsui Securities", "status": "confirmed", "programme": "https://www.matsui.co.jp/company/recruit/freshman/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Mitsubishi UFJ eSmart Securities", "status": "careers_only", "programme": "https://career.kabu.com/", "hires": [], "notes": "", "evidence": ""}
+{"name": "GMO Financial Holdings", "status": "confirmed", "programme": "https://recruit.jobcan.jp/gmofh-saiyou/list", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}
+{"name": "PayPay Securities", "status": "careers_only", "programme": "https://job-boards.greenhouse.io/paypaysec", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Chibagin Securities", "status": "confirmed", "programme": "https://www.chibabank.co.jp/s/special/job/new_graduates/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hirogin Securities", "status": "confirmed", "programme": "https://www.hirogin-sec.co.jp/company/recruit/recruitinfo/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hamagin Tokai Tokyo Securities", "status": "confirmed", "programme": "https://www.hamagintt.co.jp/company/recruit/new_graduates.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Goldman Sachs Japan", "status": "confirmed", "programme": "https://higher.gs.com/roles/183403", "hires": ["graduate"], "notes": "Final-year undergraduate and graduate students", "evidence": "Our New Analyst Program is a full-time program for final year undergraduate and graduate students."}
+{"name": "J.P. Morgan Securities Japan", "status": "confirmed", "programme": "https://careers.jpmorgan.com/jp/ja/students/programs/finance-fulltime-analyst", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "BofA Securities Japan", "status": "confirmed", "programme": "https://business.bofa.com/content/boaml/ja_jp/campusrecruiting.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Citigroup Global Markets Japan", "status": "confirmed", "programme": "https://jobs.citi.com/job/chiyoda/%e5%9b%bd%e5%86%85%e6%96%b0%e5%8d%92%e6%8e%a1%e7%94%a8%e6%9c%ac%e9%81%b8%e8%80%83-%e6%8a%95%e8%b3%87%e9%8a%80%e8%a1%8c%e9%83%a8%e9%96%80-%e3%83%95%e3%83%ab%e3%82%bf%e3%82%a4%e3%83%a0-%e3%82%a2%e3%83%8a%e3%83%aa%e3%82%b9%e3%83%88-28%e5%8d%92-investment-banking-full-time-analyst-tokyo-japan-class-of-2028/287/100430333024", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Barclays Securities Japan", "status": "confirmed", "programme": "https://search.jobs.barclays/job/tokyo/2028-operations-analyst-graduate-programme-tokyo/13015/100161910912", "hires": ["graduate"], "notes": "Undergraduates graduating between September 2027 and March 2028 with a minimum GPA of 3.2", "evidence": "you must be an undergraduate student with an anticipated graduation date between September 2027 - March 2028 and a minimum GPA of 3.2"}
+{"name": "UBS Securities Japan", "status": "confirmed", "programme": "https://www.ubs.com/jp/ja/careers/graduate/domestic.html", "hires": ["graduate"], "notes": "Domestic 2028 新卒 route open to students graduating from universities or graduate schools in Japan", "evidence": "日本国内の大学・大学院を卒業予定の学生"}
+{"name": "Deutsche Bank Group Japan", "status": "confirmed", "programme": "https://country.db.com/japan/careers/early-career/graduate-programme?language_id=3", "hires": ["graduate"], "notes": "International students welcome on the same 新卒 schedule", "evidence": "海外大学・大学院をご卒業予定の方で、日本オフィスへの応募を希望の方は"}
+{"name": "BNP Paribas Japan", "status": "confirmed", "programme": "https://www.bnpparibas.jp/ja/work-with-us/newgrad/details/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Societe Generale Securities Japan", "status": "confirmed", "programme": "https://www.societegenerale.asia/jp/%E3%82%AD%E3%83%A3%E3%83%AA%E3%82%A2-1/%E6%8E%A1%E7%94%A8%E6%83%85%E5%A0%B1/", "hires": ["internship"], "notes": "Internships and traineeships for students holding a bachelor's or master's degree", "evidence": "学士号または修士号を取得した学生を対象に、あらゆる分野で年間を通じてインターン/トレイニーの機会を提供しています。"}
+{"name": "Credit Agricole CIB Japan", "status": "careers_only", "programme": "https://jobs.ca-cib.com/offre-de-emploi/liste-toutes-offres.aspx?LCID=2057", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Natixis Japan Securities", "status": "careers_only", "programme": "https://apme.cib.natixis.com/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "HSBC Japan", "status": "confirmed", "programme": "https://apply.careers.hsbc.com/job/Tokyo-Graduate%2C-CIB-Banking-Japan-Toky-1030027/1354761857/", "hires": ["graduate"], "notes": "Fluent English and Japanese required", "evidence": "Fluent in English and Japanese, both written and verbal."}
+{"name": "Macquarie Capital Securities Japan", "status": "confirmed", "programme": "https://www.macquarie.com/jp/en/careers/graduates-and-interns.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Jefferies Japan", "status": "careers_only", "programme": "https://www.jefferies.com/careers/students-and-graduates/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Lazard Japan", "status": "careers_only", "programme": "https://www.lazard.com/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Rothschild & Co Japan", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Houlihan Lokey Japan", "status": "careers_only", "programme": "https://hl.com/careers/for-students", "hires": [], "notes": "", "evidence": ""}
+{"name": "Nihon M&A Center Holdings", "status": "confirmed", "programme": "https://recruit.nihon-ma.co.jp/recruitment/new-graduates/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Strike", "status": "confirmed", "programme": "https://www.strike.co.jp/graduate/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "M&A Capital Partners", "status": "confirmed", "programme": "https://www.ma-cp.com/recruit/newgraduates/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Recof", "status": "confirmed", "programme": "https://www.recof.co.jp/recruit_sp/", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}
+{"name": "Japan Exchange Group", "status": "confirmed", "programme": "https://www.jpx.co.jp/corporate/about-jpx/recruit/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Securities Depository Center", "status": "confirmed", "programme": "https://www.jasdec.com/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Tokyo Financial Exchange", "status": "careers_only", "programme": "https://www.tfx.co.jp/recruit/recruit.html", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Nagoya Stock Exchange", "status": "confirmed", "programme": "https://www.nse.or.jp/recruit/requirements/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Securities Finance", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "QUICK", "status": "confirmed", "programme": "https://corporate.quick.co.jp/recruit/", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}

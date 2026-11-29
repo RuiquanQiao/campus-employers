@@ -44,12 +44,16 @@
 {"name": "Osaka Soda", "status": "careers_only", "programme": "https://www.osaka-soda.co.jp/ja/recruit.html", "hires": [], "notes": "", "evidence": ""}
 {"name": "Kanto Denka Kogyo", "status": "confirmed", "programme": "https://www.kantodenka.co.jp/recruit/information/detail.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Tokyo Ohka Kogyo", "status": "confirmed", "programme": "https://www.job.tok.co.jp/recruit/index.html", "hires": ["graduate"], "notes": "International students welcome on the same 新卒 schedule", "evidence": "また、選考基準についても、国籍で不利になることは一切ありません。"}
+{"name": "Fujimi Incorporated", "status": "careers_only", "programme": "https://recruit.fujimiinc.co.jp/recruit/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "Lintec", "status": "confirmed", "programme": "https://www.lintec.co.jp/recruit/info/guideline.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Tokai Carbon", "status": "confirmed", "programme": "https://www.tokaicarbon.co.jp/recruitment/entry/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Nippon Carbon", "status": "confirmed", "programme": "https://www.carbon.co.jp/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Ishihara Sangyo Kaisha", "status": "confirmed", "programme": "https://www.iskweb.co.jp/saiyo/new-graduate/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sakai Chemical Industry", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Dainichiseika Color & Chemicals", "status": "confirmed", "programme": "https://www.daicolor.co.jp/recruit/entry/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Nihon Parkerizing", "status": "confirmed", "programme": "https://www.parker.co.jp/recruit/recruitment/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Takasago International", "status": "confirmed", "programme": "https://www.takasago.com/ja/recruit/recruitment/newgraduate.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "T. Hasegawa", "status": "confirmed", "programme": "https://www.t-hasegawa.co.jp/recruit", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Sanyo Chemical Industries", "status": "confirmed", "programme": "https://www.sanyo-chemical.co.jp/recruit/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Toyobo", "status": "confirmed", "programme": "https://www.toyobo.co.jp/recruit/fresh/about/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Unitika", "status": "confirmed", "programme": "https://www.unitika.co.jp/recruit/adoption/application/", "hires": ["graduate"], "notes": "", "evidence": ""}

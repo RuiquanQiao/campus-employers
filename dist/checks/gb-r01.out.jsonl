@@ -1,7 +1,40 @@
 {"name": "Nationwide Building Society", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ulster Bank", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Coutts", "status": "careers_only", "programme": "https://www.coutts.com/join-us.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Visa", "status": "confirmed", "programme": "https://www.visa.com/en-gb/careers/next-gen-careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Mastercard", "status": "careers_only", "programme": "https://careers.mastercard.com/us/en/early-careers", "hires": [], "notes": "", "evidence": ""}
 {"name": "JPMorgan Chase", "status": "confirmed", "programme": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802065", "hires": ["internship"], "notes": "Graduating between July 2026 and August 2028", "evidence": "Graduation date from July 2026 to August 2028."}
 {"name": "Wells Fargo", "status": "careers_only", "programme": "https://www.wellsfargojobs.com/en/early-careers/international-programs/emea-programs/", "hires": [], "notes": "", "evidence": ""}
 {"name": "State Street", "status": "careers_only", "programme": "https://careers.statestreet.com/global/en/state-street-early-careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "BNP Paribas", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "UBS", "status": "confirmed", "programme": "https://www.ubs.com/global/en/careers/early-careers/graduate-talent-program.html", "hires": ["graduate"], "notes": "Graduated within the last 24 months", "evidence": "You’re a recent graduate (graduated in the last 24 months)"}
 {"name": "Multiplex", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Crest Nicholson", "status": "careers_only", "programme": "https://corporate.crestnicholson.com/careers", "hires": [], "notes": "", "evidence": ""}
 {"name": "Sanderson Weatherall", "status": "confirmed", "programme": "https://www.sw.co.uk/working-at-sanderson-weatherall/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Jacobs UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "RPS", "status": "careers_only", "programme": "https://www.rpsgroup.com/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "PepsiCo UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Associated British Foods", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "McCain Foods GB", "status": "careers_only", "programme": "https://careers.mccain.com/us/en/early-talent", "hires": [], "notes": "", "evidence": ""}
+{"name": "Haleon", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Procter & Gamble UK", "status": "confirmed", "programme": "https://www.pgcareers.com/eu/en/job/R000161362/Research-Development-Summer-Internship-2027", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "TK Maxx", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "SSEN", "status": "confirmed", "programme": "https://www.ssen-transmission.co.uk/about-us/careers/placements-and-graduate-programmes/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Jefferies", "status": "confirmed", "programme": "https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Centerview Partners", "status": "careers_only", "programme": "https://www.centerviewpartners.com/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Stifel", "status": "confirmed", "programme": "https://stifelinstitutional.com/careers/eu-campus-entry-level/", "hires": ["graduate", "internship"], "notes": "Summer internships: students who have completed their penultimate year of university", "evidence": "Applicants must have completed their penultimate year of university before the internship begins."}
+{"name": "Citadel", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Jump Trading", "status": "confirmed", "programme": "https://job-boards.greenhouse.io/jumptrading/jobs/8050772", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hudson River Trading", "status": "confirmed", "programme": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "XTX Markets", "status": "careers_only", "programme": "https://job-boards.greenhouse.io/xtxmarketstechnologies", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Qube Research & Technologies", "status": "confirmed", "programme": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "IG Group", "status": "careers_only", "programme": "https://www.iggroup.com/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hargreaves Lansdown", "status": "careers_only", "programme": "https://careers.hl.co.uk/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Vanguard UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ninety One", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Invesco", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Morgan Stanley Investment Management", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Partners Capital", "status": "careers_only", "programme": "https://partners-cap.com/about-us/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Blackstone", "status": "confirmed", "programme": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183", "hires": ["internship"], "notes": "Currently enrolled undergraduate or master's students graduating in summer 2028", "evidence": "Currently enrolled as an undergraduate or master's student"}
+{"name": "AXA UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Vitality", "status": "careers_only", "programme": "https://recruit.vitality.co.uk/vacancies/vacancy-search-results.aspx?query=graduate", "hires": [], "notes": "", "evidence": ""}

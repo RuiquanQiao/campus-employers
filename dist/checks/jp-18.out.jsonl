@@ -50,7 +50,11 @@
 {"name": "AXA General Insurance", "status": "confirmed", "programme": "https://www.axa-direct.co.jp/company/recruitment/students/", "hires": ["graduate"], "notes": "Year-round hiring; graduates of any month and graduates with under two years of work experience may apply", "evidence": "3月に大学・大学院などを卒業見込の方だけではなく、それ以外の月に卒業される方、既卒の就業経験2年未満の方についても対象としています。"}
 {"name": "Zurich Insurance Japan", "status": "confirmed", "programme": "https://www.zurich.co.jp/aboutus/recruit/newgraduates/special/throughout/introduction/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Kyoei Fire & Marine Insurance", "status": "confirmed", "programme": "https://www.kyoeikasai.co.jp/recruit/adopt/message.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Rakuten General Insurance", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "SBI Insurance", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "Toa Reinsurance", "status": "confirmed", "programme": "https://toare-recruiting.com/fresh/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Swiss Re Japan", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Munich Re Japan", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "JA Kyosai (Zenkyoren)", "status": "confirmed", "programme": "https://ja-kyosai-recruit.jp/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Zenrosai (Kokumin Kyosai co-op)", "status": "confirmed", "programme": "https://www.zenrosai.coop/zenrosai/saiyou/newgrads.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Nippon Export and Investment Insurance", "status": "confirmed", "programme": "https://www.nexi.go.jp/corporate/job/recruit/info/faq.html", "hires": ["graduate"], "notes": "Those with prior full-time employment at another company are in principle not considered for 新卒 hiring", "evidence": "他社での正社員としての就業経験がある方は、原則として新卒採用の対象として想定しておりません。"}

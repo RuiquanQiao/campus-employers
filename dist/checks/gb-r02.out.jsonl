@@ -1,7 +1,40 @@
 {"name": "Chubb", "status": "confirmed", "programme": "https://about.chubb.com/careers/early-careers/europe-middle-east-africa-careers.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Guy Carpenter", "status": "careers_only", "programme": "https://careers.marsh.com/global/en/guy-carpenter", "hires": [], "notes": "", "evidence": ""}
 {"name": "Scottish Widows", "status": "confirmed", "programme": "https://lloydsbankinggrouptalent.com/our-opportunities/graduates/graduates-faqs/", "hires": ["graduate", "internship"], "notes": "Does not sponsor visas", "evidence": "No. Sponsorship is not offered for graduate schemes."}
 {"name": "S&P Global", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "FactSet", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Government Communication Service", "status": "careers_only", "programme": "https://www.communications.gov.uk/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "National Cyber Security Centre", "status": "careers_only", "programme": "https://www.ncsc.gov.uk/cyberfirst/overview", "hires": [], "notes": "", "evidence": ""}
+{"name": "MI5", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Department of Health and Social Care", "status": "careers_only", "programme": "https://www.gov.uk/government/organisations/department-of-health-and-social-care/about/recruitment", "hires": [], "notes": "", "evidence": ""}
+{"name": "Department for Science, Innovation and Technology", "status": "careers_only", "programme": "https://www.gov.uk/government/organisations/department-for-science-innovation-and-technology/about/recruitment", "hires": [], "notes": "", "evidence": ""}
+{"name": "Department for Business and Trade", "status": "careers_only", "programme": "https://www.gov.uk/government/organisations/department-for-business-and-trade/about/recruitment", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ministry of Housing, Communities and Local Government", "status": "careers_only", "programme": "https://www.gov.uk/government/organisations/ministry-of-housing-communities-local-government/about/recruitment", "hires": [], "notes": "", "evidence": ""}
+{"name": "Department for Culture, Media and Sport", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "HM Revenue and Customs", "status": "confirmed", "programme": "https://careers.hmrc.gov.uk/tax-graduates", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "British Army", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Health and Safety Executive", "status": "careers_only", "programme": "https://www.hse.gov.uk/careers/careers-in-hse.htm", "hires": [], "notes": "", "evidence": ""}
+{"name": "Metropolitan Police Service", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "West Midlands Police", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "West Yorkshire Police", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cisco UK", "status": "careers_only", "programme": "https://careers.cisco.com/global/en/internships-and-co-ops", "hires": [], "notes": "", "evidence": ""}
+{"name": "Dell Technologies UK", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Barts Health", "status": "confirmed", "programme": "https://www.bartshealth.nhs.uk/career-development/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Guy's and St Thomas'", "status": "confirmed", "programme": "https://www.guysandstthomas.nhs.uk/education/education-and-training", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "King's College Hospital", "status": "confirmed", "programme": "https://www.kch.nhs.uk/careers/training-and-development/professional-development/newly-qualified-nurses-and-midwives-preceptorship/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Imperial College Healthcare", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "University College London Hospitals", "status": "careers_only", "programme": "https://www.uclh.nhs.uk/work-with-us", "hires": [], "notes": "", "evidence": ""}
+{"name": "Royal Free London", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "St George's University Hospitals", "status": "confirmed", "programme": "https://www.stgeorges.nhs.uk/work-with-us/your-nursing-career-at-st-georges/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Epsom and St Helier University Hospitals", "status": "careers_only", "programme": "https://www.nhscareerssouthwestlondon.nhs.uk/epsom-and-st-helier", "hires": [], "notes": "", "evidence": ""}
+{"name": "Chelsea and Westminster Hospital", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "only a Preceptorship link behind a staff login was found; no programme page could be read"}
+{"name": "Croydon Health Services", "status": "confirmed", "programme": "https://www.croydonhealthservices.nhs.uk/could-you-be-a-croydon-nurse", "hires": ["graduate"], "notes": "Newly qualified nurses who join the Trust", "evidence": "All newly qualified nurses who join the Trust are enrolled in our preceptorship scheme"}
+{"name": "Lewisham and Greenwich", "status": "confirmed", "programme": "https://www.lewishamandgreenwich.nhs.uk/nurses-and-nursing-associates", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Homerton Healthcare", "status": "confirmed", "programme": "https://www.homerton.nhs.uk/preceptorship", "hires": ["graduate"], "notes": "Newly registered nurses and midwives, or nurses returning to acute care", "evidence": "It is available for all newly registered nurses and midwives or those returning to acute care after a period of time."}
+{"name": "Barking, Havering and Redbridge University Hospitals", "status": "confirmed", "programme": "https://www.bhrhospitals.nhs.uk/staff-education-and-learning", "hires": ["graduate"], "notes": "Newly qualified nurses, nursing associates, AHPs and midwives", "evidence": "Newly Qualified Nurses, Nursing Associates, AHPs and Midwives."}
+{"name": "London North West University Healthcare", "status": "confirmed", "programme": "https://www.lnwh.nhs.uk/nursing-careers", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "The Hillingdon Hospitals", "status": "confirmed", "programme": "https://thh.nhs.uk/preceptorship", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kingston Hospital", "status": "careers_only", "programme": "https://www.kingstonandrichmond.nhs.uk/careers/training-and-development", "hires": [], "notes": "", "evidence": ""}
+{"name": "Whittington Health", "status": "confirmed", "programme": "https://www.whittington.nhs.uk/default.asp?c=44108", "hires": ["graduate"], "notes": "Allied health professionals on the HCPC register (newly qualified, return to practice or international)", "evidence": "Newly qualified AHPs, return to practice AHPs and international AHPs who have successfully joined the HCPC register are eligible for our Preceptorship programme."}
+{"name": "Great Ormond Street Hospital", "status": "confirmed", "programme": "https://www.gosh.nhs.uk/learning/gosh-learning-academy/education-and-training/clinical-and-professional-education/nursing-and-non-medical-education/newly-registered-practitioners/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Moorfields Eye Hospital", "status": "careers_only", "programme": "https://www.moorfields.nhs.uk/about-us/join-our-team/career-development", "hires": [], "notes": "", "evidence": ""}

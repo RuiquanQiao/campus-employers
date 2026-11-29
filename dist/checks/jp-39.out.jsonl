@@ -1,0 +1,60 @@
+{"name": "Minophagen Pharmaceutical", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Fujimoto Pharmaceutical", "status": "confirmed", "programme": "https://www.fujimoto-pharm.co.jp/recruit", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kyoto Pharmaceutical Industries", "status": "confirmed", "programme": "https://www.kyoto-pharm.co.jp/recruit/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Iwaki Seiyaku", "status": "confirmed", "programme": "https://www.iwakiseiyaku.co.jp/company/recruit.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Toray Medical", "status": "confirmed", "programme": "https://www.toray-medical.com/recruit/fresh/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Senko Medical Instrument", "status": "confirmed", "programme": "https://www.mera.co.jp/recruit/job-list/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sakura Finetek Japan", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Nacalai Tesque", "status": "confirmed", "programme": "https://www.nacalai.co.jp/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Tissue Engineering", "status": "confirmed", "programme": "https://www.jpte.co.jp/careers/outline/internship/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Bausch & Lomb Japan", "status": "careers_only", "programme": "https://www.bausch.co.jp/ja-jp/our-company/careers/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Philips Japan", "status": "careers_only", "programme": "https://www.careers.philips.com/aun/en", "hires": [], "notes": "", "evidence": ""}
+{"name": "NTT", "status": "confirmed", "programme": "https://group.ntt/en/careers_rd/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "NTT Docomo", "status": "confirmed", "programme": "https://www.docomo.ne.jp/corporate/recruit/?icid=CRP_menu_to_CRP_CORP_recruit", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "NTT Docomo Business", "status": "careers_only", "programme": "https://www.ntt.com/about-us/recruit/scout/job02.html", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "NTT East", "status": "confirmed", "programme": "https://recruit.ntt-east.co.jp/", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}
+{"name": "NTT West", "status": "confirmed", "programme": "https://www.ntt-west.co.jp/newgrad/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "NTT PC Communications", "status": "confirmed", "programme": "https://www.nttpc.co.jp/company/recruit/graduates.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "KDDI", "status": "confirmed", "programme": "https://career.kddi.com/andkddi/category/recruitment/26043002.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "SoftBank Corp.", "status": "confirmed", "programme": "https://www.softbank.jp/recruit/graduate/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Rakuten Mobile", "status": "confirmed", "programme": "https://corp.mobile.rakuten.co.jp/recruit/fresh/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "JCOM", "status": "confirmed", "programme": "https://recruit.jcom.co.jp/recruit/requirements.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "SKY Perfect JSAT", "status": "confirmed", "programme": "https://newgraduate.sptvjsat-recruit.com/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Arteria Networks", "status": "confirmed", "programme": "https://www.arteria-net.com/recruit/newgrads/internship/", "hires": ["graduate", "internship"], "notes": "Open to graduating students of any nationality (国籍問わず)", "evidence": "大学院・大学・高専・専門学校・短大 卒業予定者（国籍問わず）"}
+{"name": "Optage", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "QTnet", "status": "confirmed", "programme": "https://www.qtnet.co.jp/recruit/information/graduate/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "STNet", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Energia Communications", "status": "confirmed", "programme": "https://www.enecom.co.jp/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Chubu Telecommunications", "status": "confirmed", "programme": "https://www.ctc.co.jp/recruit/information/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hokkaido Telecommunication Network", "status": "confirmed", "programme": "https://www.hotnet.co.jp/recruit/job/new-graduate/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "TOHKnet", "status": "confirmed", "programme": "https://www.tohknet.co.jp/recruit/info.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Wire and Wireless", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "its communications", "status": "confirmed", "programme": "https://www.itscom.co.jp/corporate/recruit/fresh/business/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "TOKAI Communications", "status": "confirmed", "programme": "https://www.recruit.tokaiholdings.co.jp/internship/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Starcat Cable Network", "status": "confirmed", "programme": "https://www.starcat.co.jp/recruit/new-graduate.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Okinawa Cellular Telephone", "status": "confirmed", "programme": "https://corp.okinawa-cellular.jp/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Freebit", "status": "confirmed", "programme": "https://www.freebit.com/recruit/newgrad/info/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Communications", "status": "confirmed", "programme": "https://www.rct.j-com.co.jp/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NTT Broadband Platform", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NHK Enterprises", "status": "careers_only", "programme": "https://recruit.nhk-ep.co.jp/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Nippon TV", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "TV Asahi", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "TBS Television", "status": "confirmed", "programme": "https://www.tbs.co.jp/job/graduate/", "hires": ["graduate"], "notes": "A separate entry route (Boston Career Forum) is open to full-time students at overseas universities and exchange students at Japanese universities", "evidence": "海外大学の正規留学生、または国内大学の交換留学生向けに、エントリーを下記の通り受け付けます。"}
+{"name": "TV Tokyo", "status": "confirmed", "programme": "https://www.tv-tokyo.co.jp/jinji/internship.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Fuji Television", "status": "confirmed", "programme": "https://www.fujitv.co.jp/recruit/internship/technique.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "WOWOW", "status": "confirmed", "programme": "https://recruit.wowow.co.jp:443/newgraduate/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "BS Nippon", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "BS Asahi", "status": "confirmed", "programme": "https://recruit.bs-asahi.co.jp/", "hires": ["internship", "experienced"], "notes": "", "evidence": ""}
+{"name": "BS-TBS", "status": "careers_only", "programme": "https://bs.tbs.co.jp/company/recruit/", "hires": [], "notes": "", "evidence": ""}
+{"name": "BS TV Tokyo", "status": "careers_only", "programme": "https://www.tv-tokyo.co.jp/tx_career/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "BS Fuji", "status": "confirmed", "programme": "https://www.bsfuji.tv/top/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "MBS", "status": "confirmed", "programme": "https://www.mbs.jp/recruit/news/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "ABC TV", "status": "confirmed", "programme": "https://www.asahi.co.jp/saiyo/newgrad/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Kansai TV", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Yomiuri TV", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "TV Osaka", "status": "confirmed", "programme": "https://www.tv-osaka.co.jp/qzin/saiyo/lib/2028/summary/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Sun TV", "status": "confirmed", "programme": "https://www.sun-tv.co.jp/recruit/technical", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}
+{"name": "KBS Kyoto", "status": "confirmed", "programme": "https://www.kbs-kyoto.co.jp/corp/info/info_144856.htm", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "CBC Television", "status": "confirmed", "programme": "https://hicbc.com/tv/corporation/saiyou/new/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Tokai TV", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}

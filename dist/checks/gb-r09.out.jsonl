@@ -1,6 +1,6 @@
 {"name": "Shaw Gibbs", "status": "careers_only", "programme": "https://www.shawgibbs.com/careers/", "hires": [], "notes": "", "evidence": ""}
 {"name": "Thomas Westcott", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
-{"name": "French Duncan", "status": "confirmed", "programme": "https://aab.uk/about/careers/early-careers/graduates/", "hires": ["graduate"], "notes": "Right to work in the UK required", "evidence": "at the time your employment commences, you must have the legal right to work in the UK."}
+{"name": "French Duncan", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the site redirects to AAB, whose graduate page does not name French Duncan"}
 {"name": "Stevens Hewlett & Perkins", "status": "careers_only", "programme": "https://www.shandp.com/careers/", "hires": [], "notes": "", "evidence": ""}
 {"name": "BDB Pitmans", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Bindmans", "status": "no_intake", "programme": "https://www.bindmans.com/careers/students-and-graduates/", "hires": [], "notes": "", "evidence": "we do not recruit externally for trainee solicitors"}
@@ -9,6 +9,31 @@
 {"name": "Rosenblatt", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Diamond Light Source", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "The Alan Turing Institute", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
-{"name": "Microsoft UK", "status": "careers_only", "programme": "https://careers.microsoft.com/v2/global/en/students", "hires": [], "notes": "", "evidence": ""}
-{"name": "IBM UK", "status": "careers_only", "programme": "https://www.ibm.com/uk-en/careers/internships", "hires": [], "notes": "", "evidence": ""}
+{"name": "Microsoft UK", "status": "confirmed", "programme": "https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/internships/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "IBM UK", "status": "careers_only", "programme": "https://www.ibm.com/uk-en/careers/career-opportunities", "hires": [], "notes": "", "evidence": ""}
 {"name": "Salesforce UK", "status": "careers_only", "programme": "https://www.salesforce.com/company/careers/university/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Darktrace", "status": "careers_only", "programme": "https://www.darktrace.com/early-careers-pathway", "hires": [], "notes": "", "evidence": ""}
+{"name": "Sophos", "status": "careers_only", "programme": "https://www.sophos.com/en-us/careers/new-graduates", "hires": [], "notes": "", "evidence": ""}
+{"name": "BJSS", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Sopra Steria UK", "status": "careers_only", "programme": "https://careers.soprasteria.co.uk/uk/en", "hires": [], "notes": "", "evidence": ""}
+{"name": "NTT DATA UK", "status": "careers_only", "programme": "https://www.nttdata.com/en-gb/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Atos UK", "status": "careers_only", "programme": "https://jobs.atos.net/search/?q=graduate", "hires": [], "notes": "", "evidence": ""}
+{"name": "Tata Consultancy Services UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Netcompany UK", "status": "careers_only", "programme": "https://netcompany.com/careers/vacancies/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Made Tech", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Softwire", "status": "confirmed", "programme": "https://www.softwire.com/careers/open-roles/graduate-consultant-software-engineer-2027", "hires": ["graduate"], "notes": "Sponsors visas for non-UK nationals", "evidence": "Softwire offers visa sponsorship for non-UK nationals."}
+{"name": "Ten10", "status": "confirmed", "programme": "https://careers.scalefactory.com/pages/about-the-academy", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "CDW UK", "status": "careers_only", "programme": "https://jobs.jobvite.com/cdw/search?q=graduate", "hires": [], "notes": "", "evidence": ""}
+{"name": "NCC Group", "status": "careers_only", "programme": "https://nccgroup.pinpointhq.com/", "hires": [], "notes": "", "evidence": ""}
+{"name": "dunnhumby", "status": "careers_only", "programme": "https://job-boards.greenhouse.io/dunnhumby", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Publicis Sapient UK", "status": "careers_only", "programme": "https://careers.publicissapient.com/early-career", "hires": [], "notes": "", "evidence": ""}
+{"name": "AND Digital", "status": "careers_only", "programme": "https://and.digital/join/early-careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Avanade UK", "status": "careers_only", "programme": "https://www.avanade.com/en-gb/career/students", "hires": [], "notes": "", "evidence": ""}
+{"name": "NEC Software Solutions UK", "status": "careers_only", "programme": "https://www.necsws.com/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "SCC", "status": "careers_only", "programme": "https://www.scc-careers.com", "hires": [], "notes": "", "evidence": ""}
+{"name": "Aston Martin", "status": "confirmed", "programme": "https://astonmartincareers.com/graduates", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Ford of Britain", "status": "careers_only", "programme": "https://www.careers.ford.com/en/search-jobs/United+Kingdom?orgIds=48560&alp=2635167&alt=2", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "GKN Automotive", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "FirstGroup", "status": "careers_only", "programme": "https://careers.firstgroup.co.uk/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Go-Ahead Group", "status": "careers_only", "programme": "https://www.go-ahead.com/careers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Lloyd's Register", "status": "careers_only", "programme": "https://jobs.lr.org/search/?q=graduate", "hires": ["experienced"], "notes": "", "evidence": ""}

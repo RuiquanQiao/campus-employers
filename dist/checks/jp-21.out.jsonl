@@ -1,20 +1,60 @@
 {"name": "Tokyo Century", "status": "confirmed", "programme": "https://www.tokyocentury.co.jp/recruit/information/guideline/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Sumitomo Mitsui Finance and Leasing", "status": "careers_only", "programme": "https://www.smfl.co.jp/saiyo/careers/recruit/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "JA Mitsui Leasing", "status": "confirmed", "programme": "https://www.jamitsuilease.co.jp/recruit/fresh/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Mizuho Leasing", "status": "confirmed", "programme": "https://recruit.mizuho-ls.co.jp/recruit/guideline/", "hires": ["graduate"], "notes": "Graduating from university or graduate school in March 2027, or graduated within the last three years with no work experience", "evidence": "応募資格 2027年3月に大学・大学院を卒業見込みの者 大学・大学院を卒業後3年以内で、就業経験のない方"}
 {"name": "Fuyo General Lease", "status": "confirmed", "programme": "https://www.fgl.co.jp/saiyou/newgraduate/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "NEC Capital Solutions", "status": "confirmed", "programme": "https://www.saiyo.necap.co.jp/", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}
 {"name": "Ricoh Leasing", "status": "confirmed", "programme": "https://www.r-lease.co.jp/recruit/recruitpage/information/requirements.html", "hires": ["graduate"], "notes": "Nationality is not a selection criterion", "evidence": "応募者ご本人の適性や能力のみを評価し、性別、年齢、障がいの有無、国籍、宗教、性的指向/性自認等は問いません。"}
 {"name": "Showa Leasing", "status": "confirmed", "programme": "https://www.sbishinseibank-recruit.com/showaleasing/recruit/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sumitomo Mitsui Trust Panasonic Finance", "status": "confirmed", "programme": "https://www.smtbl-recruit.jp/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sumitomo Mitsui Auto Service", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Mitsubishi Auto Leasing", "status": "confirmed", "programme": "https://www.mitsubishi-autolease.com/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Honda Finance", "status": "confirmed", "programme": "https://www.honda.co.jp/HFC/about/recruit/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "J Trust", "status": "careers_only", "programme": "https://www.jt-corp.co.jp/recruit/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "ARUHI", "status": "careers_only", "programme": "https://www.sbiaruhi-group.jp/recruit", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deposit Insurance Corporation of Japan", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Money Forward", "status": "confirmed", "programme": "https://recruit.moneyforward.com/students", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "WealthNavi", "status": "confirmed", "programme": "https://recruit.wealthnavi.com/newgrads", "hires": ["graduate", "internship"], "notes": "No nationality restriction; selection and all work communication are conducted in Japanese", "evidence": "国籍による制限は設けておりませんが、採用選考および業務上のコミュニケーションは全て日本語で行われます。"}
+{"name": "Finatext Holdings", "status": "confirmed", "programme": "https://herp.careers/v1/finatexthd/288-lTdURgEq", "hires": ["graduate"], "notes": "Ability to communicate in Japanese required", "evidence": "日本語でのコミュニケーションが可能な方"}
+{"name": "bitFlyer", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Coincheck", "status": "careers_only", "programme": "https://herp.careers/v1/coincheckinc", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "bitbank", "status": "careers_only", "programme": "https://hrmos.co/pages/bitbank/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "SBI VC Trade", "status": "careers_only", "programme": "https://www.sbivc.co.jp/adoption", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "GMO Coin", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Gaitame.com", "status": "confirmed", "programme": "https://www.gaitame.com/recruit/graduate.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Moneytree", "status": "careers_only", "programme": "https://getmoneytree.com/careers", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "FOLIO", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Tokai Tokyo Securities", "status": "careers_only", "programme": "https://www.tokaitokyo.co.jp/company/recruit/index.html", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Monex Securities", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "GMO Click Securities", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "SBI Life Insurance", "status": "careers_only", "programme": "https://job.axol.jp/bx/c/sbiig/job/category/cGrkDH85Yx0o-", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Chubb Life Japan", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "au Insurance", "status": "careers_only", "programme": "https://www.au-sonpo.co.jp/corporate/recruit/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Daido Fire & Marine Insurance", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Japan Earthquake Reinsurance", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Okasan Securities", "status": "confirmed", "programme": "https://www.okasan.co.jp/recruit/apply/new-graduates/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "IwaiCosmo Securities", "status": "confirmed", "programme": "https://www.iwaicosmo.co.jp/corporate/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Daiwa Real Estate Asset Management", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "National Personnel Authority", "status": "confirmed", "programme": "https://www.jinji.go.jp/syoukai/jinjika-saiyo.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Cabinet Office", "status": "confirmed", "programme": "https://www8.cao.go.jp/jinji/saiyo/index1.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Cabinet Secretariat", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Cabinet Legislation Bureau", "status": "confirmed", "programme": "https://www.clb.go.jp/about/recruitment/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Reconstruction Agency", "status": "careers_only", "programme": "https://www.reconstruction.go.jp/topics/cat-93/sub-cat9-3/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "Digital Agency", "status": "confirmed", "programme": "https://www.digital.go.jp/recruitment/newgraduates", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Ministry of Internal Affairs and Communications", "status": "confirmed", "programme": "https://www.soumu.go.jp/menu_syokai/saiyou/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Ministry of Justice", "status": "confirmed", "programme": "https://www.moj.go.jp/jinji/shomu/jinji02_00023.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Ministry of Foreign Affairs", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ministry of Finance", "status": "confirmed", "programme": "https://www.mof.go.jp/about_mof/recruit/mof/index.htm", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Ministry of Education, Culture, Sports, Science and Technology", "status": "confirmed", "programme": "https://www.mext.go.jp/b_menu/internship/index.htm", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Ministry of Health, Labour and Welfare", "status": "confirmed", "programme": "https://www.mhlw.go.jp/kouseiroudoushou/saiyou/tokusetsu/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Ministry of Agriculture, Forestry and Fisheries", "status": "confirmed", "programme": "https://careers.maff.go.jp/recruit/events/internship/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Ministry of Economy, Trade and Industry", "status": "confirmed", "programme": "https://www.meti.go.jp/information/recruit/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Ministry of Land, Infrastructure, Transport and Tourism", "status": "confirmed", "programme": "https://www.mlit.go.jp/saiyojoho/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Ministry of the Environment", "status": "confirmed", "programme": "https://www.env.go.jp/guide/saiyo/cat_g1/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Ministry of Defense", "status": "confirmed", "programme": "https://careers.mod.go.jp/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "National Police Agency", "status": "confirmed", "programme": "https://www.npa.go.jp/about/recruitment/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Financial Services Agency", "status": "confirmed", "programme": "https://www.fsa.go.jp/common/recruit/internship.html", "hires": ["graduate", "internship"], "notes": "Japanese nationality required", "evidence": "大学または大学院（以下「大学等」という）の学生（日本国籍を有する者に限る）"}
+{"name": "Consumer Affairs Agency", "status": "careers_only", "programme": "https://www.caa.go.jp/about_us/recruitment/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Children and Families Agency", "status": "confirmed", "programme": "https://www.cfa.go.jp/recruitment/sougou", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Japan Fair Trade Commission", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Personal Information Protection Commission", "status": "confirmed", "programme": "https://www.ppc.go.jp/news/recruit/internship/", "hires": ["internship"], "notes": "", "evidence": ""}

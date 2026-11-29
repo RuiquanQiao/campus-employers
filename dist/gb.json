@@ -3276,7 +3276,7 @@
 "listed": "NYSE V",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.visa.com/en-gb/careers/next-gen-careers",
 "system": "",
 "hires": [
 "graduate",
@@ -3284,8 +3284,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.visa.com/en-gb/careers/next-gen-careers"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.visa.co.uk"
 },
@@ -18087,7 +18089,6 @@
 "campus_site": "https://www.pgcareers.com/apac/en",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
@@ -18100,7 +18101,8 @@
 ],
 "notes": "",
 "sources": [
-"https://www.pgcareers.com/apac/en"
+"https://www.pgcareers.com/apac/en",
+"https://www.pgcareers.com/eu/en/job/R000161362/Research-Development-Summer-Internship-2027"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -25740,7 +25742,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.ssen.co.uk/about-ssen/careers/"
+"https://www.ssen.co.uk/about-ssen/careers/",
+"https://www.ssen-transmission.co.uk/about-us/careers/placements-and-graduate-programmes/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -30506,7 +30509,8 @@
 ],
 "notes": "",
 "sources": [
-"https://www.jefferies.com/careers/"
+"https://www.jefferies.com/careers/",
+"https://jefferies.tal.net/vx/lang-en-GB/mobile-0/appcentre-ext/brand-4/xf-016c915b0a67/candidate/jobboard/vacancy/2/adv/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -31222,12 +31226,14 @@
 "campus_site": "https://careers-stifel.icims.com/jobs/search?mode=job&iis=Company+Website",
 "system": "iCIMS",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
-"notes": "",
+"notes": "Summer internships: students who have completed their penultimate year of university",
 "sources": [
-"https://careers-stifel.icims.com/jobs/search?mode=job&iis=Company+Website"
+"https://careers-stifel.icims.com/jobs/search?mode=job&iis=Company+Website",
+"https://stifelinstitutional.com/careers/eu-campus-entry-level/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -31785,7 +31791,8 @@
 ],
 "notes": "",
 "sources": [
-"https://job-boards.greenhouse.io/talent_community/jobs/7138319"
+"https://job-boards.greenhouse.io/talent_community/jobs/7138319",
+"https://job-boards.greenhouse.io/jumptrading/jobs/8050772"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -31808,7 +31815,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062",
 "system": "",
 "hires": [
 "graduate",
@@ -31819,8 +31826,10 @@
 "Software Engineer"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.hudsonrivertrading.com/careers/job/?gh_jid=7964062"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.hudsonrivertrading.com"
 },
@@ -32036,10 +32045,9 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
@@ -32047,8 +32055,10 @@
 "Software Developer"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8773084002"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.qube-rt.com"
 },
@@ -36265,18 +36275,19 @@
 "listed": "NYSE BX",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
 "Analyst"
 ],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Currently enrolled undergraduate or master's students graduating in summer 2028",
+"sources": [
+"https://blackstone.wd1.myworkdayjobs.com/en-US/Blackstone_Campus_Careers/job/XMLNAME-2027-Blackstone-Private-Wealth-Summer-Analyst--London-_43183"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.blackstone.com"
 },
@@ -43827,8 +43838,7 @@
 "campus_site": "https://www.civil-service-careers.gov.uk/hmrc-internal-audit/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "Tax Specialist Programme",
@@ -43838,7 +43848,8 @@
 ],
 "notes": "Civil Service nationality rules apply",
 "sources": [
-"https://www.civil-service-careers.gov.uk/hmrc-internal-audit/"
+"https://www.civil-service-careers.gov.uk/hmrc-internal-audit/",
+"https://careers.hmrc.gov.uk/tax-graduates"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -56497,7 +56508,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.stgeorges.nhs.uk/work-with-us/jobs-stgeorges-nhs-uk/"
+"https://www.stgeorges.nhs.uk/work-with-us/jobs-stgeorges-nhs-uk/",
+"https://www.stgeorges.nhs.uk/work-with-us/your-nursing-career-at-st-georges/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -56563,7 +56575,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.chelwest.nhs.uk/about-us/work-with-us/recruitment-process"
+"https://www.chelwest.nhs.uk/about-us/work-with-us/recruitment-process",
+"https://www.chelwest.nhs.uk/professionals/clinical-learning-development/nmodp-career-pathways/nursing-career-pathways/clinical-nursing"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -56592,9 +56605,10 @@
 "graduate"
 ],
 "roles": [],
-"notes": "",
+"notes": "Newly qualified nurses who join the Trust",
 "sources": [
-"http://jobs.croydonhealthservices.nhs.uk/"
+"http://jobs.croydonhealthservices.nhs.uk/",
+"https://www.croydonhealthservices.nhs.uk/could-you-be-a-croydon-nurse"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -56627,7 +56641,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.lewishamandgreenwich.nhs.uk/why-join-us"
+"https://www.lewishamandgreenwich.nhs.uk/why-join-us",
+"https://www.lewishamandgreenwich.nhs.uk/nurses-and-nursing-associates"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -56656,9 +56671,10 @@
 "graduate"
 ],
 "roles": [],
-"notes": "",
+"notes": "Newly registered nurses and midwives, or nurses returning to acute care",
 "sources": [
-"https://www.homerton.nhs.uk/careers"
+"https://www.homerton.nhs.uk/careers",
+"https://www.homerton.nhs.uk/preceptorship"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -56684,15 +56700,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.bhrhospitals.nhs.uk/staff-education-and-learning",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Newly qualified nurses, nursing associates, AHPs and midwives",
+"sources": [
+"https://www.bhrhospitals.nhs.uk/staff-education-and-learning"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.bhrhospitals.nhs.uk"
 },
@@ -56724,7 +56742,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.lnwh.nhs.uk/jobs"
+"https://www.lnwh.nhs.uk/jobs",
+"https://www.lnwh.nhs.uk/nursing-careers"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -56750,15 +56769,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://thh.nhs.uk/preceptorship",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://thh.nhs.uk/preceptorship"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.thh.nhs.uk"
 },
@@ -56812,15 +56833,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.whittington.nhs.uk/default.asp?c=44108",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Allied health professionals on the HCPC register (newly qualified, return to practice or international)",
+"sources": [
+"https://www.whittington.nhs.uk/default.asp?c=44108"
+],
+"checked": "2026-11",
 "site_candidates": [
 "https://www.whittington.nhs.uk/default.asp?c=44105",
 "https://www.whittington.nhs.uk/default.asp?c=43244",
@@ -56856,7 +56879,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.gosh.nhs.uk/careers-at-gosh/"
+"https://www.gosh.nhs.uk/careers-at-gosh/",
+"https://www.gosh.nhs.uk/learning/gosh-learning-academy/education-and-training/clinical-and-professional-education/nursing-and-non-medical-education/newly-registered-practitioners/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -57627,15 +57651,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://careers.uhs.nhs.uk/blog/supporting-newly-qualified-professionals-impact-preceptorship-uhs-godas-story",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://careers.uhs.nhs.uk/blog/supporting-newly-qualified-professionals-impact-preceptorship-uhs-godas-story"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.uhs.nhs.uk"
 },
@@ -57732,7 +57758,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://hiowhealthcare.nhs.uk/jobs/careers"
+"https://hiowhealthcare.nhs.uk/jobs/careers",
+"https://academy.hiowhealthcare.nhs.uk/training/preceptorship-getting-involved"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -57792,15 +57819,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.esht.nhs.uk/allied-health-care-professionals-and-support-workers/ahp-preceptorship/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.esht.nhs.uk/allied-health-care-professionals-and-support-workers/ahp-preceptorship/"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.esht.nhs.uk"
 },
@@ -57821,15 +57850,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.qvh.nhs.uk/about-us/education-at-qvh-2/education-at-qvh/nurse-education-and-development/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.qvh.nhs.uk/about-us/education-at-qvh-2/education-at-qvh/nurse-education-and-development/"
+],
+"checked": "2026-11",
 "site_candidates": [
 "http://www.nhscareers.nhs.uk/",
 "https://www.jobs.nhs.uk/xi/search_vacancy/",
@@ -57865,7 +57896,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://careers.sussexpartnership.nhs.uk/recruitment-campaigns"
+"https://careers.sussexpartnership.nhs.uk/recruitment-campaigns",
+"https://careers.sussexpartnership.nhs.uk/career-pathways-and-development/preceptorships"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -57966,7 +57998,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.ekhuft.nhs.uk/careers/international-nurses/"
+"https://www.ekhuft.nhs.uk/careers/international-nurses/",
+"https://www.ekhuft.nhs.uk/careers/preceptorship-programme"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -58219,15 +58252,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.berkshirehealthcare.nhs.uk/work-with-us/our-preceptorships",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.berkshirehealthcare.nhs.uk/work-with-us/our-preceptorships"
+],
+"checked": "2026-11",
 "site_candidates": [
 "https://nexus.berkshirehealthcare.nhs.uk/secondments"
 ],
@@ -58952,7 +58987,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.eastofenglandcommunityhealthandcare.nhs.uk/working-with-us/job-application-process/"
+"https://www.eastofenglandcommunityhealthandcare.nhs.uk/working-with-us/job-application-process/",
+"https://www.eastofenglandcommunityhealthandcare.nhs.uk/working-with-us/professional-development-opportunities/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -59119,7 +59155,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.dgft.nhs.uk/careers-at-dudley/apprenticeships-and-early-careers/"
+"https://www.dgft.nhs.uk/careers-at-dudley/apprenticeships-and-early-careers/",
+"https://www.dgft.nhs.uk/careers-at-dudley/learning-and-development/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -59184,7 +59221,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://royalwolverhampton.nhs.uk/work-with-us/starting-your-career/"
+"https://royalwolverhampton.nhs.uk/work-with-us/starting-your-career/",
+"https://royalwolverhampton.nhs.uk/newspost/pride-at-national-awards-shortlist/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -59438,15 +59476,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.uhnm.nhs.uk/working-here/education/nursing-and-midwifery/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.uhnm.nhs.uk/working-here/education/nursing-and-midwifery/"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.uhnm.nhs.uk"
 },
@@ -59571,15 +59611,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sfh-tr.nhs.uk/staff-zone/healthcare-students/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sfh-tr.nhs.uk/staff-zone/healthcare-students/"
+],
+"checked": "2026-11",
 "site_candidates": [
 "https://www.healthcareers.nhs.uk/",
 "https://www.sfh-tr.nhs.uk/work-with-us/our-vacancies/"
@@ -59838,7 +59880,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.covwarkpt.nhs.uk/all-jobs"
+"https://www.covwarkpt.nhs.uk/all-jobs",
+"https://www.covwarkpt.nhs.uk/learning-and-development"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -60398,7 +60441,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.tamesideandglossopicft.nhs.uk/working-us/recruitment-and-careers/international-recruitment"
+"https://www.tamesideandglossopicft.nhs.uk/working-us/recruitment-and-careers/international-recruitment",
+"https://www.tamesideandglossopicft.nhs.uk/working-us/learning-development-and-apprenticeships"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -61405,7 +61449,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.gatesheadhealth.nhs.uk/careers/"
+"https://www.gatesheadhealth.nhs.uk/careers/",
+"https://www.gatesheadhealth.nhs.uk/careers/nursing-at-gateshead-health/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -61598,15 +61643,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.cntw.nhs.uk/about-us/work-us/accredited-preceptorship",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.cntw.nhs.uk/about-us/work-us/accredited-preceptorship"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.cntw.nhs.uk"
 },
@@ -61629,7 +61676,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.neas.nhs.uk/join-team-neas/careers/paramedic",
 "system": "",
 "hires": [
 "graduate"
@@ -61637,9 +61684,11 @@
 "roles": [
 "Newly qualified paramedic"
 ],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "HCPC registration as a paramedic required",
+"sources": [
+"https://www.neas.nhs.uk/join-team-neas/careers/paramedic"
+],
+"checked": "2026-11",
 "site_candidates": [
 "https://www.jobs.nhs.uk/",
 "https://www.healthjobsuk.com/",
@@ -61676,7 +61725,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.leedsth.nhs.uk/careers/student-placements/"
+"https://www.leedsth.nhs.uk/careers/student-placements/",
+"https://www.leedsth.nhs.uk/careers/careers-at-leeds-childrens-hospital/nursing-careers-at-leeds-childrens-hospital/education-and-training/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -61708,7 +61758,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.leedsandyorkpft.nhs.uk/careers/"
+"https://www.leedsandyorkpft.nhs.uk/careers/",
+"https://www.leedsandyorkpft.nhs.uk/careers/professions/preceptorship-programme/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -61794,15 +61845,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.airedale-trust.nhs.uk/jobs/careers/nursing/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.airedale-trust.nhs.uk/jobs/careers/nursing/"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.airedale-trust.nhs.uk"
 },
@@ -61936,7 +61989,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.careers.southwestyorkshire.nhs.uk/"
+"https://www.careers.southwestyorkshire.nhs.uk/",
+"https://www.southwestyorkshire.nhs.uk/south-west-yorkshire-nhs-foundation-trust-why-choose-us/preceptorship/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -62553,7 +62607,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.jobs.nhs.uk/candidate/jobadvert/C9318-26-00049?employerCode=C9318&language=en&sort=publicationDateDesc"
+"https://www.jobs.nhs.uk/candidate/jobadvert/C9318-26-00049?employerCode=C9318&language=en&sort=publicationDateDesc",
+"https://careers.gloshospitals.nhs.uk/nursing-at-ghft/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -62914,7 +62969,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://careers.dorsethealthcare.nhs.uk/roles-and-career-pathways/international-medical-graduates"
+"https://careers.dorsethealthcare.nhs.uk/roles-and-career-pathways/international-medical-graduates",
+"https://careers.dorsethealthcare.nhs.uk/roles-and-career-pathways/career-development"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -63170,7 +63226,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://careers.nhslothian.scot/careers-site/"
+"https://careers.nhslothian.scot/careers-site/",
+"https://staff.nhslothian.scot/cet/newly-qualified-registered-nurse-midwife-pathway/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -67382,13 +67439,13 @@
 "campus_site": "https://mbda.wd3.myworkdayjobs.com/it-IT/MBDA-Italy",
 "system": "Workday",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "Most roles require eligibility for UK security clearance",
 "sources": [
-"https://mbda.wd3.myworkdayjobs.com/it-IT/MBDA-Italy"
+"https://mbda.wd3.myworkdayjobs.com/it-IT/MBDA-Italy",
+"https://www.mbdacareers.co.uk/early-careers/graduates/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -68567,7 +68624,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://jobs.siemens-energy.com/en_US/jobs"
+"https://jobs.siemens-energy.com/en_US/jobs",
+"https://jobs.siemens-energy.com/en_US/jobs/FolderDetail/Graduate-Electrical-Engineer/306614"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -69273,7 +69331,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.doosanbabcock.com"
+"website": ""
 },
 {
 "name": "GE Aerospace UK",
@@ -102280,15 +102338,15 @@
 "campus_site": "https://www.lek.com/careers/lek-difference",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
 "Associate"
 ],
-"notes": "",
+"notes": "Penultimate-year students only",
 "sources": [
-"https://www.lek.com/careers/lek-difference"
+"https://www.lek.com/careers/lek-difference",
+"https://lek.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-2/candidate/so/pm/1/pl/1/opp/4121-London-Office-Summer-Associate-2027/en-GB"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -105565,9 +105623,10 @@
 "roles": [
 "Trainee patent attorney"
 ],
-"notes": "",
+"notes": "Does not sponsor visas",
 "sources": [
-"https://www.appleyardlees.com/careers/"
+"https://www.appleyardlees.com/careers/",
+"https://www.appleyardlees.com/career-faq/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -108568,18 +108627,20 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://earlytalenteme.winstontaylor.com/eme/opportunities",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"internship",
+"graduate"
 ],
 "roles": [
 "Trainee solicitor"
 ],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Right to work in the UK required for the Vacation Scheme; sponsors work visas for the Training Contract",
+"sources": [
+"https://earlytalenteme.winstontaylor.com/eme/opportunities"
+],
+"checked": "2026-11",
 "site_candidates": [
 "https://www.winstontaylor.com/careers/early-careers",
 "https://www.winstontaylor.com/careers"
@@ -120625,7 +120686,6 @@
 "campus_site": "https://careers.microsoft.com/v2/global/en/home.html",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
@@ -120635,7 +120695,8 @@
 ],
 "notes": "",
 "sources": [
-"https://careers.microsoft.com/v2/global/en/home.html"
+"https://careers.microsoft.com/v2/global/en/home.html",
+"https://www.microsoft.com/en-us/research/lab/microsoft-research-cambridge/internships/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -121990,16 +122051,16 @@
 "campus_site": "https://www.softwire.com/careers/open-roles",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "Software developer",
 "Tester"
 ],
-"notes": "",
+"notes": "Sponsors visas for non-UK nationals",
 "sources": [
-"https://www.softwire.com/careers/open-roles"
+"https://www.softwire.com/careers/open-roles",
+"https://www.softwire.com/careers/open-roles/graduate-consultant-software-engineer-2027"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -122100,7 +122161,8 @@
 ],
 "notes": "",
 "sources": [
-"https://careers.scalefactory.com/"
+"https://careers.scalefactory.com/",
+"https://careers.scalefactory.com/pages/about-the-academy"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -125748,7 +125810,7 @@
 "listed": "LSE AML",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://astonmartincareers.com/graduates",
 "system": "",
 "hires": [
 "graduate",
@@ -125756,8 +125818,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://astonmartincareers.com/graduates"
+],
+"checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.astonmartin.com"
 },

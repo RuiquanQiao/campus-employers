@@ -1,0 +1,60 @@
+{"name": "Toho University Omori Medical Center", "status": "confirmed", "programme": "https://nurse.toho-u.ac.jp/recruit/bosyu.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Dokkyo Medical University Hospital", "status": "confirmed", "programme": "https://www.dokkyomed.ac.jp/hosp-m/recruit-nurse/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Saitama Medical University Hospital", "status": "confirmed", "programme": "https://www.saitama-med.ac.jp/hospital/nurse/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Osaka Medical and Pharmaceutical University Hospital", "status": "confirmed", "programme": "https://www.omp.ac.jp/nurse-recruit/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hyogo Medical University Hospital", "status": "confirmed", "programme": "https://www.hosp.hyo-med.ac.jp/nu-recruit/recruit/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kawasaki Medical School Hospital", "status": "confirmed", "programme": "https://k.kawasaki-m.ac.jp/data/saiyou/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Iwate Medical University Hospital", "status": "confirmed", "programme": "https://iwatemed-kango.jp/recruit/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Sapporo Medical University Hospital", "status": "confirmed", "programme": "https://sapmed-nurse.jp/recruit/nurse", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Nagoya City University Hospital", "status": "careers_only", "programme": "https://w3hosp.med.nagoya-cu.ac.jp/recruit/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Osaka Metropolitan University Hospital", "status": "confirmed", "programme": "https://www.hosp.omu.ac.jp/doc/nursing_staff-202602.pdf", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "University Hospital Kyoto Prefectural University of Medicine", "status": "confirmed", "programme": "https://www.h.kpu-m.ac.jp/kangobu/saiyou/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Nara Medical University Hospital", "status": "confirmed", "programme": "https://nurse.naramed-u.ac.jp/wp-content/uploads/2025/03/ns2026.pdf", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Mitsubishi Heavy Industries", "status": "confirmed", "programme": "https://www.mhi.com/jp/recruit/shinsotsu/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Kawasaki Heavy Industries", "status": "confirmed", "programme": "https://www.khi-saiyo.jp/recruit/newgraduate.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "IHI", "status": "confirmed", "programme": "https://www.ihi.co.jp/recruit/ihi/employment/", "hires": ["graduate", "internship"], "notes": "International students welcome on the same 新卒 schedule", "evidence": "技術系・事務系とも、海外からの留学生の方を積極的に採用しています。"}
+{"name": "Fuji Electric", "status": "confirmed", "programme": "https://www.fujielectric.co.jp/recruit/graduates/index.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Yaskawa Electric", "status": "confirmed", "programme": "https://www.yaskawa.co.jp/recruit/recruit/faq.html", "hires": ["graduate", "internship"], "notes": "International students welcome on the same 新卒 schedule; Japanese at business level required", "evidence": "国籍にかかわらず通常の選考フローにて採用を行っております。ただし、日本語での採用選考になりますので、ビジネスレベルの日本語能力が必要となります。"}
+{"name": "Meidensha", "status": "confirmed", "programme": "https://www.meidensha.co.jp/recruit/info/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Fanuc", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "SMC", "status": "confirmed", "programme": "https://www.smcworld.com/about/recruit/ja-jp/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Daikin Industries", "status": "confirmed", "programme": "https://www.daikin.co.jp/recruit/cnt/info/gradu", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Komatsu", "status": "confirmed", "programme": "https://www.komatsu.jp/ja/recruit/newgrads/requirements", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hitachi Construction Machinery", "status": "confirmed", "programme": "https://www.hitachicm.com/global/ja/recruit/newgraduate/world/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Kubota", "status": "confirmed", "programme": "https://www.kubota.co.jp/recruit/graduate/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Kobelco Construction Machinery", "status": "confirmed", "programme": "https://www.kobelco-kenki.co.jp/jp/recruit/fresh/internship/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Sumitomo Heavy Industries", "status": "confirmed", "programme": "https://www.shi.co.jp/saiyo/internship/index.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Mitsui E&S", "status": "confirmed", "programme": "https://www.mes.co.jp/recruit/new_grad/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Japan Steel Works", "status": "confirmed", "programme": "https://saiyo.jsw.co.jp/recruit/information/graduate/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Ebara", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Makino Milling Machine", "status": "confirmed", "programme": "https://recruit.makino.co.jp/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Okuma", "status": "confirmed", "programme": "https://www.okuma-saiyou.jp/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "DMG Mori", "status": "confirmed", "programme": "https://www.dmgmori.co.jp/corporate/recruit/jobs/fresh/guideline2027.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Amada", "status": "confirmed", "programme": "https://www.amada.co.jp/ja/recruit/newgrads/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Yamazaki Mazak", "status": "confirmed", "programme": "https://www.mazak.co.jp/recruit/recruitment/new-graduate/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Daifuku", "status": "careers_only", "programme": "https://www.daifuku.com/jp/career/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Nabtesco", "status": "confirmed", "programme": "https://www.nabtesco.com/recruit/recruitinginformation/fresh.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Harmonic Drive Systems", "status": "confirmed", "programme": "https://www.hds.co.jp/recruit/information/internship/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "THK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "NSK", "status": "confirmed", "programme": "https://www.nsk.com/jp-ja/company/career/graduate/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "NTN", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "JTEKT", "status": "confirmed", "programme": "https://www.jtekt.co.jp/recruit/new-graduate/job_description/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Nachi-Fujikoshi", "status": "confirmed", "programme": "https://www.nachi-fujikoshi.co.jp/recruit/newcomer.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Tsubakimoto Chain", "status": "confirmed", "programme": "https://www.tsubakimoto.jp/recruit/fresh/environment/recruitment.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Hoshizaki", "status": "confirmed", "programme": "https://www.hoshizaki.co.jp/saiyou/requirement/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Miura", "status": "confirmed", "programme": "https://www.miuraz.co.jp/saiyo/recruit/entry/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Azbil", "status": "confirmed", "programme": "https://www.azbil.com/jp/recruit/recruiting/graduate.html", "hires": ["graduate"], "notes": "International students welcome on the same 新卒 schedule; selection is held in Japanese", "evidence": "国籍に関わらず、応募いただくことが可能です。選考は原則、日本語となります。"}
+{"name": "Yokogawa Electric", "status": "confirmed", "programme": "https://www.yokogawa.co.jp/recruit/newgrad/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Tadano", "status": "confirmed", "programme": "https://www.tadano.co.jp/ja/recruit/ng-recruitment/application-guideline/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Aichi Corporation", "status": "confirmed", "programme": "https://www.aichi-corp.co.jp/recruit/guideline", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Takeuchi Manufacturing", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Yanmar", "status": "confirmed", "programme": "https://www.yanmar.com/jp/recruit/new_graduate/info/faq/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Iseki", "status": "confirmed", "programme": "https://recruit.iseki.co.jp/newgraduates/requirements/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Shibaura Machine", "status": "confirmed", "programme": "https://www.shibaura-machine.co.jp/recruit/ng/info/boshu.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Tsugami", "status": "confirmed", "programme": "https://www.tsugami.co.jp/recruit/careers/index.html", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sodick", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Makita", "status": "confirmed", "programme": "https://www.makita.co.jp/recruit/new_graduate/info/", "hires": ["graduate"], "notes": "International students welcome on the same 新卒 schedule (2027年3月 graduates, any degree)", "evidence": "募集資格 2027年3月卒業予定の方。学部・学科および国籍は問いません。"}
+{"name": "Koki Holdings", "status": "careers_only", "programme": "https://www.koki-recruit.com/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Sinfonia Technology", "status": "confirmed", "programme": "https://www.sinfonia-recruit.com/recruitment/information/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Nissin Electric", "status": "confirmed", "programme": "http://nissin.jp/recruit/newgrads/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Toyo Denki Seizo", "status": "confirmed", "programme": "https://toyodenki-saiyo.com/new-graduate/", "hires": ["graduate"], "notes": "", "evidence": ""}
