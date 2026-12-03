@@ -1,0 +1,40 @@
+{"name": "Eckert & Ziegler", "status": "confirmed", "programme": "https://www.karriere.ezag.de/berufseinsteigende/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Miltenyi Biotec", "status": "confirmed", "programme": "https://www.miltenyibiotec.com/DE-en/about-us/careers/job-profiles.html", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Catalent Germany", "status": "careers_only", "programme": "https://careers.catalent.com/us/en", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Karl Storz", "status": "confirmed", "programme": "https://career.karlstorz.com/content/Apprenticeship/?locale=de_DE", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Stryker Germany", "status": "confirmed", "programme": "https://careers.stryker.com/students-and-graduates", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Johnson & Johnson MedTech (Germany)", "status": "careers_only", "programme": "https://www.careers.jnj.com/de-de/early-career-programs/internships/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Philips Germany", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the internship page names Germany only in testimonials"}
+{"name": "GE HealthCare Germany", "status": "careers_only", "programme": "https://www.gehealthcare.com/de-de/about/early-talents", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Boston Scientific Germany", "status": "careers_only", "programme": "https://jobs.bostonscientific.com/search/?q=&locationsearch=Germany", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Getinge Germany (Maquet)", "status": "confirmed", "programme": "https://careers.getinge.com/search/?q=Werkstudent&locale=de_DE", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "WS Audiology (Germany)", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the graduate programme names Germany only as a possible rotation"}
+{"name": "Dentsply Sirona Germany", "status": "confirmed", "programme": "https://www.dentsplysirona.com/de-de/unternehmen/karriere/fruehe-karriere.html", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "Dürr Dental", "status": "confirmed", "programme": "https://www.duerrdental.com/de/DE/karriere/stellenangebote/", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Bauerfeind", "status": "confirmed", "programme": "https://jobs.bauerfeind.de/search/?q=Praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Heraeus Medical", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the group entry page does not name Heraeus Medical"}
+{"name": "Heidelberg Engineering", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Agilent Germany", "status": "careers_only", "programme": "https://careers.agilent.com/graduates-students/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "EUROIMMUN", "status": "careers_only", "programme": "https://www.euroimmun.de/karriere/jobboerse", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Parexel Germany", "status": "careers_only", "programme": "https://jobs.parexel.com/germany-spotlight-location", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Medpace Germany", "status": "careers_only", "programme": "https://www.medpace.com/careers/profiles/new-graduates-interns/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Macherey-Nagel", "status": "careers_only", "programme": "https://www.mn-net.com/stellenangebote-NEU", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Rottendorf Pharma", "status": "confirmed", "programme": "https://www.rottendorf.com/de/karriere/rottendorf-als-arbeitgeber", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Bausch + Lomb Germany", "status": "confirmed", "programme": "https://careers.bauschlomb.com/search/?q=Werkstudent", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Carl Roth", "status": "confirmed", "programme": "https://karriere.carlroth.de/Praktikant-mwd-de-j53.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "IKA", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Telekom", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Telekom Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Telekom Technik", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "EWE TEL", "status": "confirmed", "programme": "https://www.ewe.com/de/karriere/studenten-und-absolventen/praktika-und-abschlussarbeiten", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
+{"name": "NetCologne", "status": "careers_only", "programme": "https://netcologne-unternehmen.de/karriere/stellenangebote/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Sky Deutschland", "status": "careers_only", "programme": "https://jobsearch.createyourowncareer.com/RTL", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "NetCom BW", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Telekom Security", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Deutsche Welle", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Saarländischer Rundfunk", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Westdeutscher Rundfunk", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "ARTE Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "ARD Degeto", "status": "careers_only", "programme": "https://www.degeto.de/offene-stellen", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "ARD", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "ZDF Studios", "status": "careers_only", "programme": "https://www.zdf-studios.com/de/unternehmen/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}

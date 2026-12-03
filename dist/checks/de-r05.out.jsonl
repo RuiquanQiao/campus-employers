@@ -1,0 +1,40 @@
+{"name": "Barmherzige Brüder Bayern", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "SRH", "status": "confirmed", "programme": "https://www.srh-karriere.de/du-und-deine-srh", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Deutsches Rotes Kreuz", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Arbeiter-Samariter-Bund", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "AWO", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Caritas", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Diakonie Deutschland", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Der Paritätische", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Augustinum", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Varisano", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum St. Georg Leipzig", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Chemnitz", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Ernst von Bergmann", "status": "confirmed", "programme": "https://www.evb-gesundheit.de/praktikum-und-freiwilliges-soziales-jahr-fsj", "hires": ["internship"], "notes": "Enrolled university students only (Master's placements in psychology)", "evidence": "eine Immatrikulation ist Voraussetzung"}
+{"name": "Westpfalz-Klinikum", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Fulda", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Bielefeld", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Oldenburg", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "RKH Kliniken", "status": "confirmed", "programme": "https://www.rkh-karriere.de/ausbildung/praktika-und-freiwillige-dienste/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SLK-Kliniken", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikverbund Südwest", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Saarbrücken", "status": "confirmed", "programme": "https://www.klinikum-saarbruecken.de/karriere/praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Klinikum Lippe", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Osnabrück", "status": "confirmed", "programme": "https://www.karriere-klinikum.de/ihr-einstieg/freiwilligendienst-/-praktika", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Klinikum Leverkusen", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Main-Kinzig-Kliniken", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Fürth", "status": "confirmed", "programme": "https://www.klinikum-fuerth.de/de/karriere/jobprogramme.php", "hires": ["graduate"], "notes": "Newly qualified nurses only (graduates of nursing training)", "evidence": "Für Absolvent:innen der Pflegeausbildung."}
+{"name": "Sozialstiftung Bamberg", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Bayreuth", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Klinikum Passau", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "RoMed Kliniken", "status": "confirmed", "programme": "https://www.romed-arbeitgeber.de/de/praktikum/praktikum-im-ueberblick.htm", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Klinikverbund Allgäu", "status": "confirmed", "programme": "https://karriere.klinikverbund-allgaeu.de/fuer-berufseinsteiger/studium", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Oberschwabenklinik", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kreiskliniken Reutlingen", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "LVR-Klinikverbund", "status": "confirmed", "programme": "https://karriere.lvr.de/ihr-einstieg/trainee-und-stipendienprogramm", "hires": ["graduate", "internship"], "notes": "Graduates with a completed university degree", "evidence": "Absolvent*innen mit einem abgeschlossenen wissenschaftlichen Hochschulstudium"}
+{"name": "LWL-PsychiatrieVerbund", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Vitos", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "kbo Kliniken des Bezirks Oberbayern", "status": "confirmed", "programme": "https://kbo.de/ausbildung/praktikum", "hires": ["internship"], "notes": "Enrolled university students only (study internships)", "evidence": "gültige Immatrikulationsbescheinigung"}
+{"name": "ZfP Südwürttemberg", "status": "confirmed", "programme": "https://www.zfp-karriere.de/ausbildung-studium-fsj/praktika/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "medbo", "status": "confirmed", "programme": "https://www.medbo.de/karriere/student", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Korian Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}

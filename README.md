@@ -21,13 +21,16 @@ unless someone already works there. This list is meant to be that someone.
   `dist/<country>.json` (all sectors, duplicates merged). `scripts/build_site.py` then writes the browsing page's
   data (`docs/data/`); the page itself is `docs/index.html`, served by GitHub Pages.
 
-## Where it stands (2026-11)
+## Where it stands (2026-12)
 
 | Where | Employers | Careers site confirmed | Recruiting system known |
 |---|---|---|---|
 | Mainland China (`cn`) | 7,750 | 1,973 | 1,074 |
 | Australia (`au`) | 3,811 | 2,233 | 444 |
 | United States (`us`) | 5,189 | 4,367 | 1,319 |
+| United Kingdom (`gb`) | 4,126 | 3,154 | 553 |
+| Japan (`jp`) | 3,649 | 3,142 | 58 |
+| Germany (`de`) | 4,017 | 3,149 | 250 |
 | Singapore (`sg`) | 588 | 367 | 101 |
 | Hong Kong (`hk`) | 391 | 180 | 45 |
 
@@ -43,7 +46,21 @@ browser). For the United States the same checks found the programme on the emplo
 sentence was found again on 271 of 479 pages, 101 could not be reopened, and on 107 it was not found (pages built in
 the browser, and sentences an agent took from a search result's summary rather than the page). Each is listed in
 `dist/checks/<cc>-notes-verify.tsv`.
-The United Kingdom, Japan and Germany come next.
+
+The United Kingdom, Japan and Germany went through the same steps. For the United Kingdom 1,749 of 4,126 employers
+have a graduate scheme, summer internship, spring week or placement confirmed on their own site (1,696 after the
+first check), 394 of them with a rule the page states (right to work in the UK, visa sponsorship, Civil Service
+nationality rules); the quoted sentence was found again on 326 of 394 pages, 27 could not be reopened and on 41 it
+was not found. For Japan 2,829 of 3,649 employers have a current 新卒採用 or インターンシップ page (2027年卒 or later)
+on their own site or their own recruiting vendor's site (2,575 after the first check; job boards such as マイナビ and
+リクナビ are not taken), 298 with a rule the page states (Japanese nationality, JLPT level, international students on
+the same schedule); found again on 280 of 298 pages, 5 could not be reopened and on 13 it was not found. For Germany
+2,500 of 4,017 employers have a Traineeprogramm, Direkteinstieg, Praktikum, Werkstudent or Abschlussarbeit page, or a
+public-sector graduate entry (Referendariat, Vorbereitungsdienst), on their own site (2,367 after the first check;
+Ausbildung, duales Studium, Schülerpraktika, Famulatur and student-assistant jobs at universities are not taken),
+437 with a rule the page states (German level, enrolment, work permit); found again on 368 of 437 pages, 30 could
+not be reopened and on 39 it was not found. Many Japanese and German employers' sites refuse automated readers
+(HTTP 403), so a browser pass over them is still to come.
 
 How the check runs: `scripts/checks.py split <cc>` cuts a country into batches; `scripts/grad_pages.py` opens each
 employer's careers and graduate pages with no AI and keeps the sentences about an intake and about eligibility; an

@@ -1,0 +1,40 @@
+{"name": "Hochschule Mannheim", "status": "careers_only", "programme": "https://www.hs-mannheim.de/stellenangebote.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Reutlingen University", "status": "careers_only", "programme": "https://www.reutlingen-university.de/en/university/the-university-as-employer/job-openings", "hires": [], "notes": "", "evidence": ""}
+{"name": "Technische Hochschule Ulm", "status": "careers_only", "programme": "https://www.thu.de/hochschule/karriere/stellenangebote", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Technische Hochschule Rosenheim", "status": "careers_only", "programme": "https://www.th-rosenheim.de/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "OTH Regensburg", "status": "careers_only", "programme": "https://www.oth-regensburg.de/die-oth/jobs-und-karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Technical University of Applied Sciences Würzburg-Schweinfurt", "status": "careers_only", "programme": "https://www.thws.de/kooperationen-und-karriere/karriere-mitarbeitende/stellenausschreibungen/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Furtwangen University", "status": "careers_only", "programme": "https://www.hs-furtwangen.de/karriere-join-the-hfu-family", "hires": [], "notes": "", "evidence": ""}
+{"name": "Aalen University", "status": "careers_only", "programme": "https://www.hs-aalen.de/stellenangebote", "hires": [], "notes": "", "evidence": ""}
+{"name": "htw saar", "status": "careers_only", "programme": "https://www.htwsaar.de/hochschule/arbeiten-an-der-htw-saar/stellenausschreibungen", "hires": [], "notes": "", "evidence": ""}
+{"name": "Ostfalia University of Applied Sciences", "status": "careers_only", "programme": "https://www.ostfalia.de/karriere/aktuelle-stellenausschreibungen", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Hochschule Osnabrück", "status": "careers_only", "programme": "https://www.hs-osnabrueck.de/stellenangebote/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Fachhochschule Dortmund", "status": "careers_only", "programme": "https://www.fh-dortmund.de/karriere/index.php", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hochschule Düsseldorf", "status": "careers_only", "programme": "https://jobs.hs-duesseldorf.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Technische Hochschule Mittelhessen", "status": "careers_only", "programme": "https://www.thm.de/site/hochschule/zentrale-bereiche/personalabteilung/ausbildung-praktika-bbp.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "RheinMain University of Applied Sciences", "status": "careers_only", "programme": "https://www.hs-rm.de/ueber-uns/karriere/stellenangebote", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hochschule Niederrhein", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": "the only Referendariat posting is dated 2024"}
+{"name": "Hochschule Bochum", "status": "confirmed", "programme": "https://www.hochschule-bochum.de/fbw/aktuelles/rechtsreferendare/", "hires": ["graduate"], "notes": "Rechtsreferendare (law graduates in the legal Vorbereitungsdienst) only", "evidence": "Rechtsreferendare mit Interesse am Wirtschafts- und/oder Steuerrecht"}
+{"name": "Hochschule Hamm-Lippstadt", "status": "careers_only", "programme": "https://www.hshl.de/stellenangebote/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Westfälische Hochschule", "status": "careers_only", "programme": "https://www.w-hs.de/hochschule/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Pforzheim University", "status": "careers_only", "programme": "https://www.hs-pforzheim.de/en/university/career", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Intelligent Systems", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Mathematics", "status": "careers_only", "programme": "https://www.mpim-bonn.mpg.de/node/78/index.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Mathematics in the Sciences", "status": "careers_only", "programme": "https://www.mis.mpg.de/career", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Solar System Research", "status": "careers_only", "programme": "https://www.mps.mpg.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Solid State Research", "status": "careers_only", "programme": "https://www.fkf.mpg.de/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Chemical Physics of Solids", "status": "careers_only", "programme": "https://www.cpfs.mpg.de/de/career", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for the Physics of Complex Systems", "status": "careers_only", "programme": "https://www.pks.mpg.de/work-with-us", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute of Microstructure Physics", "status": "careers_only", "programme": "https://www.mpi-halle.mpg.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for the Structure and Dynamics of Matter", "status": "careers_only", "programme": "https://www.mpsd.mpg.de/career/jobs", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute of Colloids and Interfaces", "status": "careers_only", "programme": "https://www.mpikg.mpg.de/career", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Polymer Research", "status": "careers_only", "programme": "https://www.mpip-mainz.mpg.de/de/stellen/forschung", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Chemistry", "status": "careers_only", "programme": "https://www.mpic.de/3559221/Job_opportunities", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Max-Planck-Institut für Kohlenforschung", "status": "confirmed", "programme": "https://www.kofo.mpg.de/897931/Master-thesis", "hires": ["internship"], "notes": "Students working towards a master's degree (Masterarbeit in a research group)", "evidence": "Studierende, die einen Master-Abschluss anstreben, können sich für die Mitarbeit in Forschungsgruppen bewerben."}
+{"name": "Max Planck Institute for Sustainable Materials", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute of Psychiatry", "status": "careers_only", "programme": "https://www.psych.mpg.de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Metabolism Research", "status": "careers_only", "programme": "https://www.sf.mpg.de/open-positions", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Plant Breeding Research", "status": "careers_only", "programme": "https://www.mpipz.mpg.de/vacancies", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute of Immunobiology and Epigenetics", "status": "careers_only", "programme": "https://www.ie-freiburg.mpg.de/stellenangebote", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Chemical Ecology", "status": "careers_only", "programme": "https://www.ice.mpg.de/95314/job-offers", "hires": [], "notes": "", "evidence": ""}
+{"name": "Max Planck Institute for Biogeochemistry", "status": "careers_only", "programme": "https://www.bgc-jena.mpg.de/en/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
