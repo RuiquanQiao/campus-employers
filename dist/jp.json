@@ -29,9 +29,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.mufg.jp/csr/social/hr/index.html?link_id=gnavi_csr_internal_social_hr"
+"https://www.mufg.jp/csr/social/hr/index.html?link_id=gnavi_csr_internal_social_hr",
+"https://www.saiyo.bk.mufg.jp/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mufg.jp"
 },
@@ -94,16 +95,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mutbsaiyo.com/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mutbsaiyo.com/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tr.mufg.jp"
 },
@@ -128,16 +130,18 @@
 "listed": "TSE 8316",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.smbc-freshers.com/",
 "system": "",
 "hires": [
 "graduate",
 "internship"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Students at overseas universities apply through a separate My Page",
+"sources": [
+"https://www.smbc-freshers.com/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.smfg.co.jp"
 },
@@ -237,16 +241,17 @@
 "listed": "TSE 8411",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.internship.mizuho-fg.co.jp/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.internship.mizuho-fg.co.jp/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mizuho-fg.co.jp"
 },
@@ -275,7 +280,7 @@
 "listed": "TSE 8308",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.resona-saiyo.com/recruit/info/graduate/",
 "system": "",
 "hires": [
 "graduate",
@@ -283,8 +288,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.resona-saiyo.com/recruit/info/graduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.resona-gr.co.jp"
 },
@@ -623,16 +630,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.scb-saiyo.com/freshers/job/internship/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.scb-saiyo.com/freshers/job/internship/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.shinkin-central-bank.jp"
 },
@@ -656,16 +664,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sbigroup.co.jp/company/recruit/fresh/guideline.html",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Graduates of Japanese or overseas universities may apply",
+"sources": [
+"https://www.sbigroup.co.jp/company/recruit/fresh/guideline.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sbishinseibank.co.jp"
 },
@@ -3020,15 +3029,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://shizuokachuo-bank-recruit.jp/recruit.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://shizuokachuo-bank-recruit.jp/recruit.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.shizuokachuogin.co.jp"
 },
@@ -4124,15 +4135,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kagawabank.co.jp/recruit/recruitment/recruitment_newgraduate.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kagawabank.co.jp/recruit/recruitment/recruitment_newgraduate.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kagawabank.co.jp"
 },
@@ -4189,15 +4202,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.tokugin.co.jp/recruit/data/application.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.tokugin.co.jp/recruit/data/application.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tokushimataishobank.co.jp"
 },
@@ -4446,15 +4461,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.chikugin.co.jp/page/recruit/index.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.chikugin.co.jp/page/recruit/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -4574,16 +4591,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.higobank.co.jp/requirements/newgraduate/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.higobank.co.jp/requirements/newgraduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.higobank.co.jp"
 },
@@ -4605,16 +4623,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.oitabank.co.jp/careers/shinsotsu/internship/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.oitabank.co.jp/careers/shinsotsu/internship/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.oitabank.co.jp"
 },
@@ -4635,15 +4654,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.howabank.co.jp/recruitment/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.howabank.co.jp/recruitment/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hoyobank.co.jp"
 },
@@ -4763,15 +4784,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://nangin.jp/recruit/summary.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://nangin.jp/recruit/summary.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -4793,16 +4817,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.ryugin.co.jp/corporate/recruit/oubo/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.ryugin.co.jp/corporate/recruit/oubo/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ryugin.co.jp"
 },
@@ -4865,9 +4890,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.kaiho-bank.co.jp/about/recruit/"
+"https://www.kaiho-bank.co.jp/about/recruit/",
+"https://kaiho-bank.com/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kaiho-bank.co.jp"
 },
@@ -4923,7 +4949,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kyoto-shinkin.co.jp/recruit/freshers/",
 "system": "",
 "hires": [
 "graduate",
@@ -4931,8 +4957,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kyoto-shinkin.co.jp/recruit/freshers/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kyoto-shinkin.co.jp"
 },
@@ -5089,15 +5117,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.setoshin.co.jp/recruit/careers/recruit.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.setoshin.co.jp/recruit/careers/recruit.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.setoshin.co.jp"
 },
@@ -5156,7 +5186,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.amashin.co.jp/recruit/requirements_newgraduate.html",
 "system": "",
 "hires": [
 "graduate",
@@ -5164,8 +5194,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.amashin.co.jp/recruit/requirements_newgraduate.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.amashin.co.jp"
 },
@@ -5349,15 +5381,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.johokubank.jp/recruit/internship/index.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "International students welcome on the same 新卒 schedule",
+"sources": [
+"https://www.johokubank.jp/recruit/internship/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.shinkin.co.jp/johoku/"
 },
@@ -5569,15 +5604,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.yokoshin-saiyo.com/fresh/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.yokoshin-saiyo.com/fresh/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.yokoshin.co.jp"
 },
@@ -5602,14 +5640,16 @@
 "campus_site": "https://www.shinkin.co.jp/shonan/lifeevent/job.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.shinkin.co.jp/shonan/lifeevent/job.html"
+"https://www.shinkin.co.jp/shonan/lifeevent/job.html",
+"https://www.shonan-shinkin-saiyo.com/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.shinkin.co.jp/shonan/"
 },
@@ -5635,15 +5675,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.shizuokayaizu-shinkin.co.jp/freshers/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.shizuokayaizu-shinkin.co.jp/freshers/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -5665,15 +5708,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.shinkin.co.jp/himeshin/recruit/job/?id=zone2",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.shinkin.co.jp/himeshin/recruit/job/?id=zone2"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -5694,15 +5739,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.shinkin.co.jp/hyoshin/recruit/recruitsite/index.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.shinkin.co.jp/hyoshin/recruit/recruitsite/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -5917,15 +5965,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.shinkin.co.jp/ask/recruit/new/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.shinkin.co.jp/ask/recruit/new/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -6427,15 +6477,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.bayshin.co.jp/recruit/apply/index.php",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.bayshin.co.jp/recruit/apply/index.php"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -6457,15 +6509,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.shinkin.co.jp/kashin/recruit/internship.php",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.shinkin.co.jp/kashin/recruit/internship.php"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -8128,15 +8183,18 @@
 "listed": "TSE 1762",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.takamatsu-const.co.jp/recruit/intern/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.takamatsu-const.co.jp/recruit/intern/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.takamatsu-cg.co.jp"
 },
@@ -8376,18 +8434,21 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.iwatachizaki.jp/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [
 "Civil engineering",
 "Construction management (building)"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.iwatachizaki.jp/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.iwatachizaki.co.jp"
 },
@@ -8917,7 +8978,7 @@
 "listed": "TSE 1959",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kraftia.co.jp/recruit/freshers/",
 "system": "",
 "hires": [
 "graduate"
@@ -8927,8 +8988,10 @@
 "HVAC engineering"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kraftia.co.jp/recruit/freshers/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kyudenko.co.jp"
 },
@@ -9230,15 +9293,17 @@
 "listed": "TSE 1945",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.qtes.co.jp/recruit/new_graduate/recruit/recruit.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.qtes.co.jp/recruit/new_graduate/recruit/recruit.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -9522,15 +9587,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.tonets.co.jp/recruit/tabid/222/Default.aspx",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "International students welcome on the same 新卒 schedule",
+"sources": [
+"https://www.tonets.co.jp/recruit/tabid/222/Default.aspx"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -9601,9 +9668,10 @@
 ],
 "notes": "",
 "sources": [
-"https://www.comsys-hd.co.jp/recruit.html"
+"https://www.comsys-hd.co.jp/recruit.html",
+"https://www.comsys.co.jp/recruit/recruit/newgraduate/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.comsys-hd.co.jp"
 },
@@ -10183,7 +10251,7 @@
 "listed": "TSE 6370",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kurita-water.com/recruit/graduate/index.html",
 "system": "",
 "hires": [
 "graduate"
@@ -10194,8 +10262,10 @@
 "Sales engineering"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kurita-water.com/recruit/graduate/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kurita.co.jp"
 },
@@ -10385,15 +10455,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://job.axol.jp/bx/s/hitachi-hps_27/entry/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://job.axol.jp/bx/s/hitachi-hps_27/entry/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -11014,15 +11086,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://yamatojkhr.com/recruit_graduate/entry/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://yamatojkhr.com/recruit_graduate/entry/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -11091,9 +11165,10 @@
 ],
 "notes": "",
 "sources": [
-"https://www.polus.co.jp/recruit/graduate/"
+"https://www.polus.co.jp/recruit/graduate/",
+"https://www.polus.co.jp/recruit/graduate/recruit/requirement.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.polus.co.jp"
 },
@@ -11634,14 +11709,16 @@
 "campus_site": "https://recruit.tokyu-fudosan-hd.co.jp/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://recruit.tokyu-fudosan-hd.co.jp/"
+"https://recruit.tokyu-fudosan-hd.co.jp/",
+"https://www.tokyu-land.co.jp/recruit/graduate/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tokyu-fudosan-hd.co.jp"
 },
@@ -11778,14 +11855,16 @@
 "campus_site": "https://www.nomura-re-hd.co.jp/company/recruit.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.nomura-re-hd.co.jp/company/recruit.html"
+"https://www.nomura-re-hd.co.jp/company/recruit.html",
+"https://www.nomura-re.co.jp/jobs/internship/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nomura-re-hd.co.jp"
 },
@@ -12642,9 +12721,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.leopalace21.co.jp/recruitment.html"
+"https://www.leopalace21.co.jp/recruitment.html",
+"https://www.leopalace21.co.jp/recruitment/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.leopalace21.co.jp"
 },
@@ -12762,15 +12842,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sumai1.com/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sumai1.com/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -12791,15 +12873,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mizuho-re.co.jp/recruit/requirements.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mizuho-re.co.jp/recruit/requirements.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -12925,9 +13009,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://jll.wd1.myworkdayjobs.com/jllcareers"
+"https://jll.wd1.myworkdayjobs.com/jllcareers",
+"https://www.jll.com/ja-jp/careers/early-careers"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.joneslanglasalle.co.jp"
 },
@@ -14101,15 +14186,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.ejec.ej-hds.co.jp/graduate",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.ejec.ej-hds.co.jp/graduate"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -14131,15 +14219,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.chuoh-c.co.jp/fresh/recruit/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.chuoh-c.co.jp/fresh/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -14551,15 +14642,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.katahira.com/recruit/fresh-requirements/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.katahira.com/recruit/fresh-requirements/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -15185,15 +15278,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.obayashi-f.co.jp/recruit/info/newgrads/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.obayashi-f.co.jp/recruit/info/newgrads/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -15214,15 +15309,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mjpm-saiyo.com/info/fresh.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mjpm-saiyo.com/info/fresh.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -15243,15 +15340,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.recruit.mitsui-fc.co.jp/recruit/info-new-graduates",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.recruit.mitsui-fc.co.jp/recruit/info-new-graduates"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -15273,15 +15372,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.haseko.co.jp/hc/saiyo/group/hcm/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.haseko.co.jp/hc/saiyo/group/hcm/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -15542,15 +15643,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sumirin-ht.co.jp/company/recruit/career-info/requirements-new/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sumirin-ht.co.jp/company/recruit/career-info/requirements-new/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -15572,7 +15675,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sekisuihouse-k.jp/recruit/highschool/",
 "system": "",
 "hires": [
 "graduate"
@@ -15581,8 +15684,10 @@
 "Construction management (housing)"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sekisuihouse-k.jp/recruit/highschool/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -15774,15 +15879,15 @@
 "campus_site": "https://www.asahiinternational.com/careers",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.asahiinternational.com/careers"
+"https://www.asahiinternational.com/careers",
+"https://www.asahigroup-japan.co.jp/recruit/new-graduate/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.asahigroup-holdings.com"
 },
@@ -15972,16 +16077,17 @@
 "listed": "TSE 2501",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sapporobreweries.com/employment/recruit/recruit/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sapporobreweries.com/employment/recruit/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sapporoholdings.jp"
 },
@@ -16741,15 +16847,17 @@
 "listed": "TSE 2267",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://hrmos.co/pages/yakult/jobs/016-1",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Open only to applicants with disabilities (障がい者採用, 2028年卒)",
+"sources": [
+"https://hrmos.co/pages/yakult/jobs/016-1"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.yakult.co.jp"
 },
@@ -17207,11 +17315,12 @@
 "graduate"
 ],
 "roles": [],
-"notes": "",
+"notes": "International students welcome on the same 新卒 schedule",
 "sources": [
-"https://www.umios.com/jp/recruitment/"
+"https://www.umios.com/jp/recruitment/",
+"https://www.umios.com/jp/saiyo/information/requirements/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.maruha-nichiro.co.jp"
 },
@@ -17929,15 +18038,17 @@
 "listed": "TSE 2222",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://kcc-recruit.jp/newgraduate/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://kcc-recruit.jp/newgraduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kotobukispirits.co.jp"
 },
@@ -18579,15 +18690,17 @@
 "listed": "TSE 2109",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.msdm-hd.com/company/recruit/guideline.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.msdm-hd.com/company/recruit/guideline.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -18685,9 +18798,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://careers.shiseido.com/"
+"https://careers.shiseido.com/",
+"https://recruit.shiseido.com/recruit/requirement_01_sales.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://corp.shiseido.com/jp/"
 },
@@ -20323,9 +20437,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.onward-hd.co.jp/recruit/"
+"https://www.onward-hd.co.jp/recruit/",
+"https://www.onward.co.jp/recruit/recruit-info/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.onward-hd.co.jp"
 },
@@ -20712,14 +20827,16 @@
 "campus_site": "https://abc-mart-saiyou.net/recruit/atmosphere/high-school-graduates-talk.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"experienced"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://abc-mart-saiyou.net/recruit/atmosphere/high-school-graduates-talk.html"
+"https://abc-mart-saiyou.net/recruit/atmosphere/high-school-graduates-talk.html",
+"https://abc-mart-saiyou.net/recruit/information/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.abc-mart.co.jp"
 },
@@ -21886,9 +22003,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://navi.handy.school/job/01KWE438Y848CW6Z40YYT77CRJ"
+"https://navi.handy.school/job/01KWE438Y848CW6Z40YYT77CRJ",
+"https://www.itoyokado.co.jp/company/job/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.itoyokado.co.jp"
 },
@@ -22074,15 +22192,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://secoma.co.jp/recruit/newgraduate/index.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://secoma.co.jp/recruit/newgraduate/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.seicomart.co.jp"
 },
@@ -22265,15 +22385,18 @@
 "listed": "TSE 9974",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.belc.jp/employment/recruit/newgradu.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.belc.jp/employment/recruit/newgradu.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.belc.co.jp"
 },
@@ -22334,9 +22457,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://valorholdings.co.jp/recruit/"
+"https://valorholdings.co.jp/recruit/",
+"https://valor-recruit.jp/guideline/newgrads.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://valorholdings.co.jp"
 },
@@ -22361,14 +22485,16 @@
 "campus_site": "https://www.heiwado.jp/recruit",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.heiwado.jp/recruit"
+"https://www.heiwado.jp/recruit",
+"https://heiwado-recruit.jp/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.heiwado.jp"
 },
@@ -22527,15 +22653,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.tokyu-store-saiyo.com/recruit/application/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.tokyu-store-saiyo.com/recruit/application/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tokyu-store.co.jp"
 },
@@ -22704,9 +22832,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://seria-job.net/jobfind-pc/"
+"https://seria-job.net/jobfind-pc/",
+"https://seria-recruit.net/information/description/entry-224.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.seria-group.com"
 },
@@ -22921,15 +23050,18 @@
 "listed": "TSE 3549",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kusuri-aoki-recruit.jp/sougou/graduate/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kusuri-aoki-recruit.jp/sougou/graduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kusurinoaoki-hd.co.jp"
 },
@@ -23141,15 +23273,17 @@
 "listed": "TSE 3191",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.joyfulhonda.co.jp/ja/recruit/fresh/requirements.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.joyfulhonda.co.jp/ja/recruit/fresh/requirements.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.joyfulhonda.com"
 },
@@ -23388,15 +23522,17 @@
 "listed": "TSE 3028",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://store.alpen-group.jp/corporate/recruit/new_graduates/careers.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://store.alpen-group.jp/corporate/recruit/new_graduates/careers.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://store.alpen-group.jp"
 },
@@ -23526,9 +23662,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.ccc.co.jp/recruit/career/"
+"https://www.ccc.co.jp/recruit/career/",
+"https://hrmos.co/pages/cccg/jobs"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ccc.co.jp"
 },
@@ -23617,15 +23754,17 @@
 "listed": "TSE 7550",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.zensho.co.jp/entry/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Open to applicants of any nationality who meet the 募集要項 (海外留学生も応募できます)",
+"sources": [
+"https://recruit.zensho.co.jp/entry/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.zensho.co.jp"
 },
@@ -24295,15 +24434,17 @@
 "listed": "TSE 7611",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://hidakaya.hiday.co.jp/hits/recruitment/new-grad/index.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://hidakaya.hiday.co.jp/hits/recruitment/new-grad/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hiday.co.jp"
 },
@@ -24488,15 +24629,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.jr-cross.co.jp/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.jr-cross.co.jp/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -24525,9 +24668,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://gourmet-kineya-job.net/jobfind-pc/"
+"https://gourmet-kineya-job.net/jobfind-pc/",
+"https://www.gourmet-kineya-hd.co.jp/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.gourmet-kineya.co.jp"
 },
@@ -24589,9 +24733,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.kappa-create.co.jp/recruit/"
+"https://www.kappa-create.co.jp/recruit/",
+"https://www.colowide-recruit.jp/graduate/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kappasushi.jp"
 },
@@ -24617,7 +24762,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.jtbcorp.jp/jp/job_offer/recruit/newgraduate/recruit/jtb/",
 "system": "",
 "hires": [
 "graduate",
@@ -24625,8 +24770,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.jtbcorp.jp/jp/job_offer/recruit/newgraduate/recruit/jtb/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.jtbcorp.jp"
 },
@@ -24884,15 +25031,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.seibuprince.com/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.seibuprince.com/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.seibuprince.com/ja/company/careers"
 ],
@@ -25014,15 +25163,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kobe.hotelokura.co.jp/recruit/information.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kobe.hotelokura.co.jp/recruit/information.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hotelokura.co.jp"
 },
@@ -25242,15 +25393,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://employ.mitsuifudosan-hotelmanagement.com/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://employ.mitsuifudosan-hotelmanagement.com/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.gardenhotels.co.jp"
 },
@@ -25341,14 +25494,16 @@
 "campus_site": "https://route-inn-job.net/jobfind-pc/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://route-inn-job.net/jobfind-pc/"
+"https://route-inn-job.net/jobfind-pc/",
+"https://www.route-inn.co.jp/company/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.route-inn.co.jp"
 },
@@ -25435,15 +25590,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.nihonhotel.com/recruit/newgraduate/recruit/index.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.nihonhotel.com/recruit/newgraduate/recruit/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -25466,15 +25623,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.miyakohotels.ne.jp/osaka-m-miyako/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.miyakohotels.ne.jp/osaka-m-miyako/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.miyakohotels.ne.jp"
 },
@@ -25565,15 +25724,18 @@
 "listed": "TSE 4661",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.recruit.olc.co.jp/event/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.recruit.olc.co.jp/event/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.olc.co.jp"
 },
@@ -25596,15 +25758,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.usj.co.jp/career/recruit/newgrads.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Foreign nationals may apply; Japanese at the level of a Japanese university student required",
+"sources": [
+"https://recruit.usj.co.jp/career/recruit/newgrads.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.usj.co.jp"
 },
@@ -25790,15 +25955,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kagaya.co.jp/company/recruit/graduate/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kagaya.co.jp/company/recruit/graduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kagaya.co.jp"
 },
@@ -26530,15 +26697,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.shiseido.com/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.shiseido.com/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -26597,16 +26767,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.i-note.jp/tepco/event/internship.html",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.i-note.jp/tepco/event/internship.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tepco.co.jp/pg/"
 },
@@ -26628,16 +26799,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.i-note.jp/tepco/event/internship.html",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.i-note.jp/tepco/event/internship.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tepco.co.jp/ep/"
 },
@@ -27374,16 +27546,17 @@
 "listed": "TSE 9532",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.daigasgroup.com/recruit/osakagas/internship/training.html",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.daigasgroup.com/recruit/osakagas/internship/training.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.osakagas.co.jp"
 },
@@ -27534,15 +27707,18 @@
 "listed": "TSE 9539",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://keiyogas-saiyo.jp/internship.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://keiyogas-saiyo.jp/internship.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.keiyogas.co.jp"
 },
@@ -27696,7 +27872,7 @@
 "listed": "TSE 8133",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.itcenex.com/ja/recruit/opencompany/",
 "system": "",
 "hires": [
 "graduate",
@@ -27704,8 +27880,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.itcenex.com/ja/recruit/opencompany/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.itochu-enex.co.jp"
 },
@@ -27949,15 +28127,15 @@
 "campus_site": "https://recruit.cosmo-energy.co.jp/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
-"notes": "",
+"notes": "Foreign nationals may apply through the same selection as Japanese students; a certain level of Japanese required",
 "sources": [
-"https://recruit.cosmo-energy.co.jp/"
+"https://recruit.cosmo-energy.co.jp/",
+"https://recruit.cosmo-energy.co.jp/recruit/requirements/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cosmo-energy.co.jp"
 },
@@ -28695,16 +28873,17 @@
 "listed": "TSE 3402",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.toray.co.jp/saiyou/fresh/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.toray.co.jp/saiyou/fresh/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.toray.co.jp"
 },
@@ -28769,7 +28948,7 @@
 "listed": "TSE 4004",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.resonac.com/recruit/jp/info/new/",
 "system": "",
 "hires": [
 "graduate",
@@ -28777,8 +28956,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.resonac.com/recruit/jp/info/new/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.resonac.com/surprise-yourself/en/"
 ],
@@ -29440,15 +29621,15 @@
 "campus_site": "https://recruit.nipponpaint-holdings.com/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://recruit.nipponpaint-holdings.com/"
+"https://recruit.nipponpaint-holdings.com/",
+"https://www.nipponpaint.co.jp/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nipponpaint-holdings.com"
 },
@@ -29472,16 +29653,17 @@
 "listed": "TSE 4088",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://site.awi.co.jp/recruit/recruit/recruiting.html",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://site.awi.co.jp/recruit/recruit/recruiting.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.awi.co.jp"
 },
@@ -29610,15 +29792,15 @@
 "campus_site": "https://hrmos.co/pages/nof-recruit",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://hrmos.co/pages/nof-recruit"
+"https://hrmos.co/pages/nof-recruit",
+"https://www.nof.co.jp/contents/career/recruit/index/information/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nof.co.jp"
 },
@@ -29851,15 +30033,15 @@
 "campus_site": "https://www.osaka-soda.co.jp/ja/recruit.html",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.osaka-soda.co.jp/ja/recruit.html"
+"https://www.osaka-soda.co.jp/ja/recruit.html",
+"https://sub.osaka-soda.co.jp/ja/recruit/information/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.osaka-soda.co.jp"
 },
@@ -29957,9 +30139,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://recruit.fujimiinc.co.jp/recruit/"
+"https://recruit.fujimiinc.co.jp/recruit/",
+"https://mypage.3010.i-webs.jp/fujimiinc2028/applicant/login/baitai-entry/entrycd/SHP"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.fujimiinc.co.jp"
 },
@@ -30111,15 +30294,17 @@
 "listed": "TSE 4078",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.sakai-chem.co.jp/requirements/new_grade",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.sakai-chem.co.jp/requirements/new_grade"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sakai-chem.co.jp"
 },
@@ -30970,15 +31155,17 @@
 "listed": "TSE 4968",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.arakawachem.co.jp/jp/saiyo/requirement/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.arakawachem.co.jp/jp/saiyo/requirement/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.arakawachem.co.jp"
 },
@@ -31602,14 +31789,16 @@
 "campus_site": "https://www.jfe-shoji.co.jp/recruit/internship/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.jfe-shoji.co.jp/recruit/internship/"
+"https://www.jfe-shoji.co.jp/recruit/internship/",
+"https://www.jfe-steel.co.jp/saiyou/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.jfe-holdings.co.jp"
 },
@@ -32203,7 +32392,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.proterial.com/rcrt/recruiting/",
 "system": "",
 "hires": [
 "graduate",
@@ -32211,8 +32400,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.proterial.com/rcrt/recruiting/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.proterial.com"
 },
@@ -32848,15 +33039,17 @@
 "listed": "TSE 5702",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.dik-recruit.com/recruit/index.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.dik-recruit.com/recruit/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.daikialuminium.co.jp"
 },
@@ -34272,15 +34465,17 @@
 "listed": "TSE 5602",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.kurimoto.co.jp/recruit",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.kurimoto.co.jp/recruit"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kurimoto.co.jp"
 },
@@ -34766,7 +34961,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sonylife.co.jp/company/new_recruit/",
 "system": "",
 "hires": [
 "graduate",
@@ -34774,8 +34969,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sonylife.co.jp/company/new_recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sonylife.co.jp"
 },
@@ -36659,16 +36856,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://career.mizuho-sc.com/new_graduate/index.html",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://career.mizuho-sc.com/new_graduate/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mizuho-sc.com"
 },
@@ -36693,16 +36891,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sc.mufg.jp/company/recruit/basic/recruit/requirements.html",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sc.mufg.jp/company/recruit/basic/recruit/requirements.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sc.mufg.jp"
 },
@@ -38242,15 +38441,17 @@
 "listed": "TSE 8511",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.jsf.co.jp/ja/recruit/saiyou.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.jsf.co.jp/ja/recruit/saiyou.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.jsf.co.jp"
 },
@@ -38431,16 +38632,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.nomura-am.co.jp/recruit/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Applicants with a Nomura Group officer or employee within the second degree of kinship may not apply",
+"sources": [
+"https://recruit.nomura-am.co.jp/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nomura-am.co.jp"
 },
@@ -40227,15 +40429,15 @@
 "campus_site": "https://www.smfl.co.jp/saiyo/careers/business-and-people/international/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.smfl.co.jp/saiyo/careers/business-and-people/international/"
+"https://www.smfl.co.jp/saiyo/careers/business-and-people/international/",
+"https://www.smfl.co.jp/saiyo/internship2027/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.smfl.co.jp"
 },
@@ -40479,15 +40681,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.smauto.co.jp/recruit/graduate/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.smauto.co.jp/recruit/graduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.smauto.co.jp"
 },
@@ -41019,9 +41223,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.tokaitokyo.co.jp/company/recruit/index.html"
+"https://www.tokaitokyo.co.jp/company/recruit/index.html",
+"https://www.tokaitokyo-fh.jp/recruit/saiyo/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tokaitokyo.co.jp"
 },
@@ -45775,9 +45980,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.city.hachioji.tokyo.jp/recruit.html"
+"https://www.city.hachioji.tokyo.jp/recruit.html",
+"https://www.city.hachioji.tokyo.jp/contents/saiyou/001/p038314.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.city.hachioji.tokyo.jp"
 },
@@ -45994,15 +46200,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/kako_bosyu/r09_jimua_kako.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.nishi.or.jp/shisei/saiyo/saiyo_s/shichoubukyoku/kako_bosyu/r09_jimua_kako.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nishi.or.jp"
 },
@@ -46230,15 +46438,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.cgr.mlit.go.jp/profile/recruit/shinsotsu/index.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "Japanese nationality required (national civil service)",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.cgr.mlit.go.jp/profile/recruit/shinsotsu/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cgr.mlit.go.jp"
 },
@@ -47028,15 +47239,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.hpdx.or.jp/about/saiyou/shokuin/saiyou01/index.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.hpdx.or.jp/about/saiyou/shokuin/saiyou01/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ssk.or.jp"
 },
@@ -49237,16 +49450,17 @@
 "listed": "TSE 6963",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://micro.rohm.com/jp/employment/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://micro.rohm.com/jp/employment/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.rohm.co.jp"
 },
@@ -49519,16 +49733,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.hitachi.co.jp/recruit/newgraduate/jm-navi/hightech/index.html",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.hitachi.co.jp/recruit/newgraduate/jm-navi/hightech/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hitachi-hightech.com/jp/ja/"
 },
@@ -51936,15 +52151,18 @@
 "listed": "TSE 6905",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://cosel.snar.jp/jobboard/detail.aspx?id=1rgq2noBI1g",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://cosel.snar.jp/jobboard/detail.aspx?id=1rgq2noBI1g"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cosel.co.jp"
 },
@@ -52242,14 +52460,15 @@
 "campus_site": "https://www.jvckenwood.com/jp/recruit/internship/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
-"notes": "",
+"notes": "Technical-field first-year master's, third-year undergraduate and fourth-year kosen students only",
 "sources": [
 "https://www.jvckenwood.com/jp/recruit/internship/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.jvckenwood.com/jp/"
 },
@@ -52834,15 +53053,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.rolanddg.com/ja/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.rolanddg.com/ja/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://corporate.rolanddg.com/ja/recruit.html"
 ],
@@ -53689,15 +53911,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/ja/sites/CX/job/25018459",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Japanese at business level (JLPT N1) required",
+"sources": [
+"https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/ja/sites/CX/job/25018459"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tij.co.jp"
 },
@@ -53720,15 +53944,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://jobs.appliedmaterials.com/job/yokkaichi/%e6%b5%b7%e5%a4%96%e5%a4%a7%e5%ad%a6%e6%97%a5%e6%9c%ac%e4%ba%ba%e5%ad%a6%e7%94%9f%e5%af%be%e8%b1%a1-26%e5%b9%b4-27%e5%b9%b4%e6%96%b0%e5%8d%92-%e6%97%a2%e5%8d%92%e5%90%91%e3%81%91-%e3%82%ab%e3%82%b9%e3%82%bf%e3%83%9e%e3%83%bc%e3%82%a8%e3%83%b3%e3%82%b7%e3%83%8b%e3%82%a2/95/100703965280",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Japanese students at overseas universities graduating in 2026–2027 only",
+"sources": [
+"https://jobs.appliedmaterials.com/job/yokkaichi/%e6%b5%b7%e5%a4%96%e5%a4%a7%e5%ad%a6%e6%97%a5%e6%9c%ac%e4%ba%ba%e5%ad%a6%e7%94%9f%e5%af%be%e8%b1%a1-26%e5%b9%b4-27%e5%b9%b4%e6%96%b0%e5%8d%92-%e6%97%a2%e5%8d%92%e5%90%91%e3%81%91-%e3%82%ab%e3%82%b9%e3%82%bf%e3%83%9e%e3%83%bc%e3%82%a8%e3%83%b3%e3%82%b7%e3%83%8b%e3%82%a2/95/100703965280"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.appliedmaterials.com/jp/ja.html"
 },
@@ -54212,15 +54438,15 @@
 "campus_site": "https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/ja/sites/careers",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/ja/sites/careers"
+"https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/ja/sites/careers",
+"https://enterpriseplatform.dell.com/hcmUI/CandidateExperience/ja/sites/careers/pages/recent-graduates"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.dell.com/ja-jp"
 },
@@ -54243,15 +54469,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://apply.hp.com/careers/job/42057957",
 "system": "",
 "hires": [
-"graduate"
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://apply.hp.com/careers/job/42057957"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://jp.ext.hp.com"
 },
@@ -54274,16 +54502,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://careers.hpe.com/us/en/students-graduates-japan",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Students graduating by March 2028, and those who graduated from April 2025 to 2027",
+"sources": [
+"https://careers.hpe.com/us/en/students-graduates-japan"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hpe.com/jp/ja/"
 },
@@ -55107,7 +55336,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://chuo.kcho.jp/recruit/resident/guidelines/285777.html",
 "system": "",
 "hires": [
 "graduate"
@@ -55116,8 +55345,10 @@
 "Registered nurse"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://chuo.kcho.jp/recruit/resident/guidelines/285777.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://kcho.jp"
 },
@@ -55569,7 +55800,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://byoinjigyokyoku.pref.okinawa.jp/recruit/job/nurse/",
 "system": "",
 "hires": [
 "graduate"
@@ -55578,8 +55809,10 @@
 "Registered nurse"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://byoinjigyokyoku.pref.okinawa.jp/recruit/job/nurse/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -55829,7 +56062,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.med.jrc.or.jp/recruit/tabid/426/Default.aspx?itemid=1410&dispmid=3480",
 "system": "",
 "hires": [
 "graduate"
@@ -55839,8 +56072,10 @@
 "Midwife"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.med.jrc.or.jp/recruit/tabid/426/Default.aspx?itemid=1410&dispmid=3480"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.med.jrc.or.jp"
 },
@@ -55862,7 +56097,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.musashino.jrc.or.jp/resident/junior/index.html",
 "system": "",
 "hires": [
 "graduate"
@@ -55871,8 +56106,10 @@
 "Registered nurse"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.musashino.jrc.or.jp/resident/junior/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.musashino.jrc.or.jp"
 },
@@ -56485,7 +56722,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.iba-kouseiren.or.jp/recruitment.php",
 "system": "",
 "hires": [
 "graduate"
@@ -56494,8 +56731,10 @@
 "Registered nurse"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.iba-kouseiren.or.jp/recruitment.php"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -56520,7 +56759,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://hirokouren-kango.net/recruit/test01.html",
 "system": "",
 "hires": [
 "graduate"
@@ -56529,8 +56768,10 @@
 "Registered nurse"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://hirokouren-kango.net/recruit/test01.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -57167,9 +57408,10 @@
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
 "sources": [
-"https://www.jfcr.or.jp/hospital/medical_personnel/recruit/"
+"https://www.jfcr.or.jp/hospital/medical_personnel/recruit/",
+"https://gankenariake-nurse.jp/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.jfcr.or.jp/hospital/"
 },
@@ -57234,7 +57476,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://imsgroup.jp/recruit-detail/pharmacist_2028/",
 "system": "",
 "hires": [
 "graduate"
@@ -57244,8 +57486,10 @@
 "Care worker"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://imsgroup.jp/recruit-detail/pharmacist_2028/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ims.gr.jp"
 },
@@ -57322,9 +57566,10 @@
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
 "sources": [
-"https://www.tmg.or.jp/recruit-jimu/"
+"https://www.tmg.or.jp/recruit-jimu/",
+"https://www.tmg.or.jp/recruit/entry/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tmg.or.jp"
 },
@@ -57528,7 +57773,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.keijinkai.com/teine/kangobu/recruit/",
 "system": "",
 "hires": [
 "graduate"
@@ -57538,8 +57783,10 @@
 "Care worker"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.keijinkai.com/teine/kangobu/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.keijinkai.or.jp"
 },
@@ -57646,9 +57893,10 @@
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
 "sources": [
-"https://hmw.gr.jp/career"
+"https://hmw.gr.jp/career",
+"https://en-gage.net/hmw_saiyo27/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://hmw.gr.jp/"
 },
@@ -57669,17 +57917,19 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.hp.heart.or.jp/recruit/nurse/internship.html",
 "system": "",
 "hires": [
-"graduate"
+"internship"
 ],
 "roles": [
 "Registered nurse"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.hp.heart.or.jp/recruit/nurse/internship.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -58890,9 +59140,10 @@
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
 "sources": [
-"https://www.hosp.kurume-u.ac.jp/recruit/"
+"https://www.hosp.kurume-u.ac.jp/recruit/",
+"https://kurume-kensyu.jp/junior/application/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hosp.kurume-u.ac.jp"
 },
@@ -58954,16 +59205,18 @@
 "campus_site": "https://www.yokohama-cu.ac.jp/fukuhp/recruit/index.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [
 "Registered nurse"
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
 "sources": [
-"https://www.yokohama-cu.ac.jp/fukuhp/recruit/index.html"
+"https://www.yokohama-cu.ac.jp/fukuhp/recruit/index.html",
+"https://www-user.yokohama-cu.ac.jp/~nurse_f/nurse/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.yokohama-cu.ac.jp/fukuhp/"
 },
@@ -59034,7 +59287,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://students.sompocare.com/recruit/recruit_info/requirements/",
 "system": "",
 "hires": [
 "graduate",
@@ -59046,8 +59299,10 @@
 "Head office staff"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://students.sompocare.com/recruit/recruit_info/requirements/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://recruit.sompocare.com/",
 "https://recruit.sompocare.com/recruit/"
@@ -59533,9 +59788,10 @@
 ],
 "notes": "",
 "sources": [
-"https://www.unimat.co.jp/recruit/"
+"https://www.unimat.co.jp/recruit/",
+"https://corp.sykz.co.jp/newgraduate/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.unimat.co.jp"
 },
@@ -61009,9 +61265,10 @@
 ],
 "notes": "Nursing and other clinical roles require the corresponding Japanese national licence",
 "sources": [
-"https://w3hosp.med.nagoya-cu.ac.jp/recruit/trainee/"
+"https://w3hosp.med.nagoya-cu.ac.jp/recruit/trainee/",
+"https://w3hosp.med.nagoya-cu.ac.jp/section/central/kensyu/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://w3hosp.med.nagoya-cu.ac.jp"
 },
@@ -61377,7 +61634,7 @@
 "listed": "TSE 6954",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.fanuc.co.jp/ja/employ/recruit/internship/",
 "system": "",
 "hires": [
 "graduate",
@@ -61385,8 +61642,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.fanuc.co.jp/ja/employ/recruit/internship/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.fanuc.co.jp"
 },
@@ -61965,15 +62224,15 @@
 "campus_site": "https://www.daifuku.com/jp/career/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.daifuku.com/jp/career/"
+"https://www.daifuku.com/jp/career/",
+"https://www.daifuku.com/jp/employment/internship/requirement.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.daifuku.com/jp/"
 },
@@ -62067,16 +62326,17 @@
 "listed": "TSE 6481",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.thk.com/jp/ja/contents/pages/recruit/recruit/faq/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.thk.com/jp/ja/contents/pages/recruit/recruit/faq/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.thk.com/jp/ja"
 },
@@ -63055,15 +63315,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.hitachi-ies.co.jp/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.hitachi-ies.co.jp/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hitachi-ies.co.jp"
 },
@@ -64429,9 +64691,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.tsudakoma.co.jp/recruit/index.html"
+"https://www.tsudakoma.co.jp/recruit/index.html",
+"https://www.tsudakoma.co.jp/recruit/data/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tsudakoma.co.jp"
 },
@@ -65218,9 +65481,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://sumitomokenki-career.jp/highschool/"
+"https://sumitomokenki-career.jp/highschool/",
+"https://www.sumitomokenki.co.jp/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sumitomokenki.co.jp"
 },
@@ -66099,15 +66363,18 @@
 "listed": "TSE 6023",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.d-infi.com/recruit/adoption/requirements.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.d-infi.com/recruit/adoption/requirements.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.dhtd.co.jp"
 },
@@ -66129,15 +66396,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.ihi.co.jp/ips/recruit/information/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Technical roles open to science and engineering students only",
+"sources": [
+"https://www.ihi.co.jp/ips/recruit/information/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.niigata-power.com"
 },
@@ -66597,15 +66866,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.global.toshiba/jp/recruit/corporate/newgraduates/information/base.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.global.toshiba/jp/recruit/corporate/newgraduates/information/base.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -66631,14 +66903,16 @@
 "campus_site": "https://www.mhi.com/jp/group/mhimsb/recruit",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.mhi.com/jp/group/mhimsb/recruit"
+"https://www.mhi.com/jp/group/mhimsb/recruit",
+"https://www.mhi.com/jp/recruit/shinsotsu/info/requirements"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mhi.com/jp/group/mhimsb/"
 },
@@ -66664,14 +66938,16 @@
 "campus_site": "https://www.mhi.com/jp/group/mhiet/recruit",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.mhi.com/jp/group/mhiet/recruit"
+"https://www.mhi.com/jp/group/mhiet/recruit",
+"https://www.mhi.com/jp/recruit/shinsotsu/info/requirements"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mhi.com/jp/group/mhiet/"
 },
@@ -66726,15 +67002,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://ntc.komatsu/jp/recruit/fresh",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://ntc.komatsu/jp/recruit/fresh"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -70534,8 +70813,7 @@
 "campus_site": "https://www.konami.com/jobs/en/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "Game programmer",
@@ -70545,9 +70823,10 @@
 ],
 "notes": "",
 "sources": [
-"https://www.konami.com/jobs/en/"
+"https://www.konami.com/jobs/en/",
+"https://www.konami.com/jobs/ja/rec/information/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.konami.com"
 },
@@ -71272,9 +71551,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.intsys.co.jp/recruit/"
+"https://www.intsys.co.jp/recruit/",
+"https://www.intsys.co.jp/recruit/requirement/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.intsys.co.jp"
 },
@@ -71436,9 +71716,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://taito-job.net/jobfind-pc/"
+"https://taito-job.net/jobfind-pc/",
+"https://www.taito.co.jp/corporate/recruitment/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.taito.co.jp"
 },
@@ -71937,15 +72218,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.konami.com/jobs/ja/rec/information/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.konami.com/jobs/ja/rec/information/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.konami.com/jobs/ja/",
 "https://www.konami.com/jobs/ja/jk/",
@@ -73131,9 +73414,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.fuso-pharm.co.jp/recruit-highschool/"
+"https://www.fuso-pharm.co.jp/recruit-highschool/",
+"https://www.fuso-pharm.co.jp/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.fuso-pharm.co.jp/"
 },
@@ -73259,17 +73543,17 @@
 "campus_site": "https://www.peptidream.com/careers/job/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [
 "Research scientist"
 ],
 "notes": "",
 "sources": [
-"https://www.peptidream.com/careers/job/"
+"https://www.peptidream.com/careers/job/",
+"https://recruit.jobcan.jp/peptidream/list?category_id=35121"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.peptidream.com/"
 },
@@ -73360,15 +73644,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.asahi-kasei.co.jp/pharma/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.asahi-kasei.co.jp/pharma/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.asahi-kasei-jobs.com/highschool/",
 "https://www.asahi-kasei-jobs.com",
@@ -74513,14 +74799,15 @@
 "campus_site": "https://mani.co.jp/recruit/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"experienced"
 ],
 "roles": [],
 "notes": "",
 "sources": [
 "https://mani.co.jp/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mani.co.jp/"
 },
@@ -75831,14 +76118,16 @@
 "campus_site": "https://jobs.thermofisher.com/global/en",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://jobs.thermofisher.com/global/en"
+"https://jobs.thermofisher.com/global/en",
+"https://jobs.thermofisher.com/jp/ja/students-new-grads"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.thermofisher.com/jp/ja/home.html"
 },
@@ -76076,9 +76365,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://bostonscientific.eightfold.ai/careers?location=japan"
+"https://bostonscientific.eightfold.ai/careers?location=japan",
+"https://www.bostonscientific.com/jp-JP/careers.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.bostonscientific.com/jp-JP/home.html"
 },
@@ -76101,15 +76391,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.pfizer.co.jp/pfizer/recruit",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.pfizer.co.jp/pfizer/recruit"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.pfizer.co.jp/"
 },
@@ -76438,14 +76731,16 @@
 "campus_site": "https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/login",
 "system": "Workday",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/login"
+"https://bristolmyerssquibb.wd5.myworkdayjobs.com/en-US/BMS/login",
+"https://careers.bms.com/jp/otemachi-new-graduates/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.bms.com/jp"
 },
@@ -77080,15 +77375,17 @@
 "listed": "TSE 4887",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sawai.co.jp/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sawai.co.jp/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sawaigroup.holdings/"
 },
@@ -77563,9 +77860,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.careers.philips.com/aun/en"
+"https://www.careers.philips.com/aun/en",
+"https://www.careers.philips.com/jp/ja"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.philips.co.jp/"
 },
@@ -78059,7 +78357,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://optage.co.jp/recruit/careers/recruit/diversity/",
 "system": "",
 "hires": [
 "graduate",
@@ -78067,8 +78365,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://optage.co.jp/recruit/careers/recruit/diversity/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://optage.co.jp"
 },
@@ -79282,15 +79582,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.tokai-tv.com/saiyo/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.tokai-tv.com/saiyo/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tokai-tv.com"
 },
@@ -80199,14 +80502,15 @@
 "campus_site": "https://www.tv-sdt.co.jp/company/recruit/",
 "system": "",
 "hires": [
-"graduate"
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.tv-sdt.co.jp/company/recruit/"
+"https://www.tv-sdt.co.jp/company/recruit/",
+"https://www.tv-sdt.co.jp/company/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.tv-sdt.co.jp"
 },
@@ -80361,15 +80665,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.teny.co.jp/company_info/recruit/new-graduate.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.teny.co.jp/company_info/recruit/new-graduate.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.teny.co.jp"
 },
@@ -80654,15 +80960,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mbc.co.jp/info/saiyou/shinsotsu/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mbc.co.jp/info/saiyou/shinsotsu/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mbc.co.jp"
 },
@@ -81352,15 +81660,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.ax-on.co.jp/recruit/newgraduate/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.ax-on.co.jp/recruit/newgraduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ax-on.co.jp"
 },
@@ -83170,15 +83480,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://agrinews.recruitment-info.jp/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://agrinews.recruitment-info.jp/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.agrinews.co.jp"
 },
@@ -83200,18 +83512,21 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.nikkeibp.co.jp/saiyo/guideline01/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [
 "Editor",
 "Business"
 ],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "No nationality requirement (※国籍は問いません。)",
+"sources": [
+"https://www.nikkeibp.co.jp/saiyo/guideline01/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nikkeibp.co.jp"
 },
@@ -84548,15 +84863,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.nippan.co.jp/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.nippan.co.jp/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nippan.co.jp"
 },
@@ -85670,15 +85987,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "http://www.bnfw.co.jp/recruit/newgraduate/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"http://www.bnfw.co.jp/recruit/newgraduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.bandainamcofilmworks.co.jp"
 },
@@ -85701,15 +86020,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "http://www.bandainamcomusiclive.co.jp/recruit/graduate/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"http://www.bandainamcomusiclive.co.jp/recruit/graduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.bandainamco-musiclive.co.jp"
 },
@@ -86280,7 +86602,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.yoshimoto.co.jp/requirements/",
 "system": "",
 "hires": [
 "graduate"
@@ -86289,8 +86611,10 @@
 "Talent manager"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.yoshimoto.co.jp/requirements/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.yoshimoto.co.jp"
 },
@@ -86759,15 +87083,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "http://www.sannichi-ybs.co.jp/SAIYOU/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"http://www.sannichi-ybs.co.jp/SAIYOU/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -86788,15 +87115,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://info.sanin-chuo.co.jp/recruit/97",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://info.sanin-chuo.co.jp/recruit/97"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -86817,15 +87146,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www2.nnn.co.jp/nihonkai/recruit/recruit.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"experienced"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www2.nnn.co.jp/nihonkai/recruit/recruit.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -88896,15 +89228,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.zenchu-ja.or.jp/zenchu_recruit/essential.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.zenchu-ja.or.jp/zenchu_recruit/essential.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ja-group.jp"
 },
@@ -92209,7 +92543,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-consulting-students.html",
 "system": "",
 "hires": [
 "graduate",
@@ -92221,8 +92555,10 @@
 "Technology consultant"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-consulting-students.html"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.deloitte.com/jp/ja/careers/students.html?icid=bn_students",
 "https://www.deloitte.com/jp/ja/careers/students.html?icid=top_students",
@@ -92251,11 +92587,10 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-financial-advisory-students.html",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "M&A advisory analyst",
@@ -92263,8 +92598,10 @@
 "Valuation analyst"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-financial-advisory-students.html"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.deloitte.com/jp/ja/careers/students.html?icid=bn_students",
 "https://www.deloitte.com/jp/ja/careers/students.html?icid=top_students",
@@ -93388,7 +93725,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.oliverwyman.com/jp/careers/recruiting-events/recruitment-overseas-graduates.html",
 "system": "",
 "hires": [
 "graduate",
@@ -93397,9 +93734,11 @@
 "roles": [
 "Consultant"
 ],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Japanese at business level (JLPT N1) required",
+"sources": [
+"https://www.oliverwyman.com/jp/careers/recruiting-events/recruitment-overseas-graduates.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.oliverwyman.com/ja"
 },
@@ -93563,17 +93902,17 @@
 "campus_site": "https://www.igpi.co.jp/recruit/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "Associate"
 ],
-"notes": "",
+"notes": "Open only to students of overseas business schools or graduate schools",
 "sources": [
-"https://www.igpi.co.jp/recruit/"
+"https://www.igpi.co.jp/recruit/",
+"https://www.igpi.co.jp/recruit/igpi/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.igpi.co.jp"
 },
@@ -93893,18 +94232,19 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://capgemini.snar.jp/index.aspx",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "Consultant"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://capgemini.snar.jp/index.aspx"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.capgemini.com/jp-ja/"
 },
@@ -97693,15 +98033,15 @@
 "campus_site": "https://www.ncvc.go.jp/recruit/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.ncvc.go.jp/recruit/"
+"https://www.ncvc.go.jp/recruit/",
+"https://www.ncvc.go.jp/recruit/observation/_2020.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ncvc.go.jp"
 },
@@ -97725,15 +98065,15 @@
 "campus_site": "https://www.ncnp.go.jp/recruitment/index.php",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.ncnp.go.jp/recruitment/index.php"
+"https://www.ncnp.go.jp/recruitment/index.php",
+"https://hsp.ncnp.go.jp/clinical/nurse_schedule.php"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ncnp.go.jp"
 },
@@ -97758,15 +98098,15 @@
 "campus_site": "https://www.ncchd.go.jp/recruitment/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.ncchd.go.jp/recruitment/"
+"https://www.ncchd.go.jp/recruitment/",
+"https://www.ncchd.go.jp/recruitment/adoption/nurse/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ncchd.go.jp"
 },
@@ -98265,14 +98605,15 @@
 "campus_site": "https://www.ims.ac.jp/about/campus/access.html",
 "system": "",
 "hires": [
-"experienced"
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.ims.ac.jp/about/campus/access.html"
+"https://www.ims.ac.jp/about/campus/access.html",
+"https://www.ims.ac.jp/education/event.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ims.ac.jp"
 },
@@ -100109,15 +100450,15 @@
 "campus_site": "https://www.niigata-u.ac.jp/campus/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.niigata-u.ac.jp/campus/"
+"https://www.niigata-u.ac.jp/campus/",
+"https://www.niigata-u.ac.jp/university/recruit/office-work-2/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.niigata-u.ac.jp"
 },
@@ -100176,14 +100517,15 @@
 "system": "",
 "hires": [
 "graduate",
-"experienced"
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.nagasaki-u.ac.jp/ja/campuslife/"
+"https://www.nagasaki-u.ac.jp/ja/campuslife/",
+"https://nurse.mh.nagasaki-u.ac.jp/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nagasaki-u.ac.jp"
 },
@@ -101351,16 +101693,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www2.saga-u.ac.jp/koho/boshu1.html",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www2.saga-u.ac.jp/koho/boshu1.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.saga-u.ac.jp"
 },
@@ -101696,14 +102039,15 @@
 "system": "",
 "hires": [
 "graduate",
-"experienced"
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.yokohama-cu.ac.jp/access/hakkei_campusmap.html"
+"https://www.yokohama-cu.ac.jp/access/hakkei_campusmap.html",
+"https://www.yokohama-cu.ac.jp/nur_rec/recruit/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.yokohama-cu.ac.jp"
 },
@@ -101729,15 +102073,15 @@
 "campus_site": "https://www.nagoya-cu.ac.jp/campus-lp/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.nagoya-cu.ac.jp/campus-lp/"
+"https://www.nagoya-cu.ac.jp/campus-lp/",
+"https://w3hosp.med.nagoya-cu.ac.jp/section/central/kensyu/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nagoya-cu.ac.jp"
 },
@@ -102188,17 +102532,17 @@
 "campus_site": "https://career-center.doshisha.ac.jp/career/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [
 "Administrative staff"
 ],
 "notes": "",
 "sources": [
-"https://career-center.doshisha.ac.jp/career/"
+"https://career-center.doshisha.ac.jp/career/",
+"https://recruitadm.doshisha.ac.jp"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.doshisha.ac.jp"
 },
@@ -102976,15 +103320,15 @@
 "campus_site": "https://office.nanzan-u.ac.jp/ncia/on-campus/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://office.nanzan-u.ac.jp/ncia/on-campus/"
+"https://office.nanzan-u.ac.jp/ncia/on-campus/",
+"https://www.nanzan.ac.jp/recruit/news/001047.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nanzan-u.ac.jp"
 },
@@ -103281,15 +103625,15 @@
 "campus_site": "https://www.oit.ac.jp/career/internship.html",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.oit.ac.jp/career/internship.html"
+"https://www.oit.ac.jp/career/internship.html",
+"https://www.josho.ac.jp/recruit/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.oit.ac.jp"
 },
@@ -103558,15 +103902,15 @@
 "campus_site": "https://www.konan-u.ac.jp/life/campus/",
 "system": "",
 "hires": [
-"graduate",
-"experienced"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.konan-u.ac.jp/life/campus/"
+"https://www.konan-u.ac.jp/life/campus/",
+"https://www.konan-u.ac.jp/saiyou/information/youkou-2027ver2.pdf"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.konan-u.ac.jp"
 },
@@ -103842,11 +104186,10 @@
 "listed": "TSE 6702",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://fujitsu.recruiting.jp.fujitsu.com/recruit/entry/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "Systems engineer",
@@ -103855,8 +104198,10 @@
 "Software engineer"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://fujitsu.recruiting.jp.fujitsu.com/recruit/entry/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.fujitsu.com/jp/"
 },
@@ -103882,19 +104227,20 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://fujitsu.recruiting.jp.fujitsu.com/recruit/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [
 "Systems engineer",
 "Sales"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://fujitsu.recruiting.jp.fujitsu.com/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.fujitsu.com/jp/group/fjj/"
 },
@@ -104437,15 +104783,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.nttd-mse.com/recruit/recruit/fresh.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.nttd-mse.com/recruit/recruit/fresh.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nttdata-mse.co.jp"
 },
@@ -104565,15 +104913,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.nttdata-luweave.com/index.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.nttdata-luweave.com/index.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nttdata-getronics.co.jp"
 },
@@ -104594,15 +104944,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://nttdatanjk.snar.jp/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://nttdatanjk.snar.jp/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nttdata-njk.co.jp"
 },
@@ -104909,15 +105261,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://mypage.3010.i-webs.jp/qualica2028/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://mypage.3010.i-webs.jp/qualica2028/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.qualica.co.jp"
 },
@@ -105543,15 +105897,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mitsubishielectric.co.jp/medigital/recruit/graduates/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mitsubishielectric.co.jp/medigital/recruit/graduates/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -106008,15 +106364,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.i-note.jp/mytecno/newgrad/recruit/newgrad.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "International students welcome on the same 新卒 schedule",
+"sources": [
+"https://www.i-note.jp/mytecno/newgrad/recruit/newgrad.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -106099,15 +106457,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.jp-it.jp/saiyo/entry-shinsotsu.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.jp-it.jp/saiyo/entry-shinsotsu.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.jpit.co.jp"
 },
@@ -106292,15 +106652,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.nx-infosys.com/recruit/entry/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.nx-infosys.com/recruit/entry/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -106355,15 +106717,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.jrits.co.jp/recruit/graduate/requirement/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.jrits.co.jp/recruit/graduate/requirement/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -107250,15 +107614,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www3.sra.co.jp/public/sra/personnel/information/graduates.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www3.sra.co.jp/public/sra/personnel/information/graduates.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sra.co.jp"
 },
@@ -107535,15 +107901,17 @@
 "listed": "TSE 4686",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.justsystems.com/jp/employ/new-graduates/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.justsystems.com/jp/employ/new-graduates/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.justsystems.com/jp/"
 },
@@ -107841,9 +108209,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.cresco.co.jp/ja/recruit.html"
+"https://www.cresco.co.jp/ja/recruit.html",
+"https://recruit.cresco.co.jp/ja/index.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cresco.co.jp"
 },
@@ -111480,9 +111849,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.sec.co.jp/ja/recruit.html"
+"https://www.sec.co.jp/ja/recruit.html",
+"https://www.sec.co.jp/recruit/recruit.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sec.co.jp"
 },
@@ -112090,15 +112460,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.mcf.co.jp/entry",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"experienced"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.mcf.co.jp/entry"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -112119,15 +112492,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://mypage.3010.i-webs.jp/mcpackaging2028/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://mypage.3010.i-webs.jp/mcpackaging2028/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -112280,15 +112655,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.mn-interfashion.com/recruit/newgraduate/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.mn-interfashion.com/recruit/newgraduate/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -112343,15 +112720,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mb-chemicals.co.jp/recruit",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mb-chemicals.co.jp/recruit"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -112372,15 +112751,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mmknet.com/careers/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mmknet.com/careers/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -112472,15 +112853,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://itc-ps.com/recruit/recruit/description/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://itc-ps.com/recruit/recruit/description/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -112919,15 +113302,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.m-ivx.com/job/newgrad/ng_info/ng_guide/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.m-ivx.com/job/newgrad/ng_info/ng_guide/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -113166,15 +113551,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://smb-kenzai.recruitment-info.jp/recruit/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://smb-kenzai.recruitment-info.jp/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -114082,15 +114469,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.i-note.jp/kuraraytrading/kuraray-trading/recruit/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.i-note.jp/kuraraytrading/kuraray-trading/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -114142,15 +114532,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.tafrontier-grp.com/recruitment/guideline/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.tafrontier-grp.com/recruitment/guideline/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -114172,15 +114564,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://recruit.tafrontier-grp.com/recruitment/guideline/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://recruit.tafrontier-grp.com/recruitment/guideline/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -115766,15 +116160,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://group.nagase.com/nagasechemtex/recruit-info/recruit/recruitment/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://group.nagase.com/nagasechemtex/recruit-info/recruit/recruitment/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -117096,16 +117493,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.careers.astemo.com/jp/our-locations/japan/recruit/new-graduates-recruiting/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.careers.astemo.com/jp/our-locations/japan/recruit/new-graduates-recruiting/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.hitachiastemo.com/en/careers/"
 ],
@@ -118586,15 +118984,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.hatobus.tokyo/saiyo/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.hatobus.tokyo/saiyo/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hatobus.co.jp"
 },
@@ -118985,16 +119385,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.osakametro.co.jp/employment/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.osakametro.co.jp/employment/"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.recruit-osakametro.jp/",
 "https://citybus-osaka.co.jp/recruit/",
@@ -119480,16 +119881,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://dentetsu.hankyu.co.jp/jinji/office/recruit/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://dentetsu.hankyu.co.jp/jinji/office/recruit/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hankyu.co.jp"
 },
@@ -119586,7 +119988,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kintetsu.jp/employment/internship/",
 "system": "",
 "hires": [
 "graduate",
@@ -119594,8 +119996,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kintetsu.jp/employment/internship/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kintetsu.co.jp"
 },
@@ -120110,7 +120514,6 @@
 "campus_site": "https://ana-recruit.snar.jp/jobboard/detail.aspx?id=VAdnSQRFFcggifQgBb8UnA",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
@@ -120123,7 +120526,7 @@
 "sources": [
 "https://ana-recruit.snar.jp/jobboard/detail.aspx?id=VAdnSQRFFcggifQgBb8UnA"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ana.co.jp"
 },
@@ -120149,7 +120552,7 @@
 "listed": "TSE 9201",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.job-jal.com/recruit/requirement/new-graduate01.html",
 "system": "",
 "hires": [
 "graduate",
@@ -120162,8 +120565,10 @@
 "Business management"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.job-jal.com/recruit/requirement/new-graduate01.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.jal.com"
 },
@@ -120286,15 +120691,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.jair.co.jp/about/recruit/jimu/apply_02.html",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.jair.co.jp/about/recruit/jimu/apply_02.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.j-air.co.jp"
 },
@@ -121039,15 +121446,15 @@
 "campus_site": "https://www.mol.co.jp/recruit/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
-"notes": "",
+"notes": "Japanese nationality or a residence status permitting work at the company required; a separate summer recruitment is held for international students",
 "sources": [
-"https://www.mol.co.jp/recruit/"
+"https://www.mol.co.jp/recruit/",
+"https://www.mol.co.jp/saiyou/recruit/requirements.html"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mol.co.jp"
 },
@@ -121071,7 +121478,7 @@
 "listed": "TSE 9107",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.kline-recruit.jp/",
 "system": "",
 "hires": [
 "graduate",
@@ -121079,8 +121486,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.kline-recruit.jp/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.kline.co.jp"
 },
@@ -121518,15 +121927,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.asahi-tanker.com/recruit/ashor/new-graduate",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.asahi-tanker.com/recruit/ashor/new-graduate"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": ""
 },
@@ -121552,14 +121963,16 @@
 "campus_site": "https://www.nipponexpress-holdings.com/ja/business/logistics-support/hr-solutions/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
-"notes": "",
+"notes": "Global course: foreign nationals need Japanese at JLPT N1 level",
 "sources": [
-"https://www.nipponexpress-holdings.com/ja/business/logistics-support/hr-solutions/"
+"https://www.nipponexpress-holdings.com/ja/business/logistics-support/hr-solutions/",
+"https://www.nipponexpress.com/jp/ja/site/jinji/recruit/require/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nipponexpress-holdings.com"
 },
@@ -121628,14 +122041,16 @@
 "campus_site": "https://www.yamato-hd.co.jp/recruit/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.yamato-hd.co.jp/recruit/"
+"https://www.yamato-hd.co.jp/recruit/",
+"https://yamato-transport-recruit.com/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.yamato-hd.co.jp"
 },
@@ -121822,11 +122237,12 @@
 "graduate"
 ],
 "roles": [],
-"notes": "",
+"notes": "Foreign nationals may apply with Japanese at JLPT N2 or above",
 "sources": [
-"https://www.seino.co.jp/seino/recruit/"
+"https://www.seino.co.jp/seino/recruit/",
+"https://www.seino.co.jp/seino/recruit/entry/univ/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.seino.co.jp"
 },

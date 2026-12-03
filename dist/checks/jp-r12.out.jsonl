@@ -1,0 +1,40 @@
+{"name": "STNet", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "Top page has no recruit link; /recruit/, /saiyo/, /company/recruit/ return 404; search showed only job boards (マイナビ, リクナビ, キャリタス)."}
+{"name": "NHK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.nhk.or.jp cannot be fetched by the tool."}
+{"name": "NHK Enterprises", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "recruit.nhk-ep.co.jp cannot be fetched by the tool."}
+{"name": "Nippon TV", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.ntv.co.jp cannot be fetched by the tool."}
+{"name": "TV Asahi", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.tv-asahi.co.jp cannot be fetched by the tool."}
+{"name": "Kansai TV", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.ktv.jp top page and /recruit/ return 403."}
+{"name": "Yomiuri TV", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.ytv.co.jp cannot be fetched by the tool."}
+{"name": "Tokai TV", "status": "confirmed", "programme": "https://www.tokai-tv.com/saiyo/", "hires": ["graduate", "internship"], "notes": "", "evidence": "【28卒】マイページオープンしました！"}
+{"name": "tvk", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "Every tvk-yokohama.com page returns 307 redirect; search showed only job boards (マイナビ)."}
+{"name": "TVQ Kyushu Broadcasting", "status": "careers_only", "programme": "https://www.tvq.co.jp/recruit2028/", "hires": [], "notes": "", "evidence": "The 採用情報 site /recruit2028/ shows company, staff and training pages only; no 募集要項, エントリー or graduation year stated on it."}
+{"name": "RCC Broadcasting", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.rcc.jp fails with an expired TLS certificate."}
+{"name": "Shizuoka Broadcasting System", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.at-s.com top page and /recruit/ return 405."}
+{"name": "Shizuoka Daiichi Television", "status": "confirmed", "programme": "https://www.tv-sdt.co.jp/company/", "hires": ["internship"], "notes": "", "evidence": "2026.07.01【2028年卒】Daiichi-TV 静岡本社 オープン・カンパニー（対面実施）参加者募集"}
+{"name": "TeNY Television Niigata", "status": "confirmed", "programme": "https://www.teny.co.jp/company_info/recruit/new-graduate.html", "hires": ["graduate"], "notes": "", "evidence": "2028年4月入社の新卒採用に向けて、"}
+{"name": "KKT Kumamoto Kenmin Television", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.kkt.jp top page, /recruit/ and /saiyo/ return 403."}
+{"name": "MBC Minaminihon Broadcasting", "status": "confirmed", "programme": "https://www.mbc.co.jp/info/saiyou/shinsotsu/", "hires": ["graduate"], "notes": "", "evidence": "2025年3月から2028年3月の間に大学院、大学、高専、短大、専門学校、海外の大学を卒業・終了見込み、または卒業・修了した方。"}
+{"name": "MRO Hokuriku Broadcasting", "status": "careers_only", "programme": "https://www.mro.co.jp/corporate/recruit/", "hires": ["experienced"], "notes": "", "evidence": "募集要項 lists only 総合職社員キャリア採用（中途採用）, 長期アルバイト and a group company; no 新卒 page or graduation year."}
+{"name": "Ishikawa TV", "status": "careers_only", "programme": "https://www.ishikawa-tv.com/recruit/", "hires": [], "notes": "", "evidence": "採用情報 links 新卒採用 to arwrk.net (returns 403); the page states no graduation year, so currency could not be checked."}
+{"name": "KTK TV Kanazawa", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "ktk.co.jp does not resolve, www.tvkanazawa.co.jp returns 403; search showed only job boards."}
+{"name": "RBC Ryukyu Broadcasting", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "Top page has no recruit link; /recruit/ and /saiyo/ return 404; search showed only マイナビ listings."}
+{"name": "QAB Ryukyu Asahi Broadcasting", "status": "careers_only", "programme": "https://www.qab.co.jp/recruit/", "hires": ["experienced"], "notes": "", "evidence": "採用情報 lists only 社員（中途）採用募集 and 契約社員 roles; no 新卒 or インターンシップ."}
+{"name": "TBS Radio", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.tbsradio.jp cannot be fetched by the tool."}
+{"name": "Nippon Television Holdings", "status": "careers_only", "programme": "https://www.ntvhd.co.jp/recruit/", "hires": [], "notes": "", "evidence": "日本テレビグループ 各社採用情報 page names no 新卒 or インターン programme; group company list did not load."}
+{"name": "AX-ON", "status": "confirmed", "programme": "https://www.ax-on.co.jp/recruit/newgraduate/", "hires": ["graduate"], "notes": "", "evidence": "日テレ アックスオンの本エントリーが、2027年1月12日（火）よりスタートします！"}
+{"name": "Asahi Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.asahi.com cannot be fetched by the tool; x.com/A_Thinkcampus returns 402."}
+{"name": "Mainichi Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.mainichi.co.jp cannot be fetched by the tool."}
+{"name": "Sankei Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.sankei.co.jp fails a TLS certificate check, sankei.co.jp does not resolve; search showed only job boards (マイナビ, リクナビ)."}
+{"name": "Shizuoka Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.at-s.com top page and /recruit/ return 405."}
+{"name": "Hochi Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "hochi.news cannot be fetched by the tool."}
+{"name": "Kochi Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.kochinews.co.jp top page and /recruit/ return 403."}
+{"name": "Ibaraki Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "ibarakinews.jp top page and /recruit/ return 503."}
+{"name": "Kanagawa Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "www.kanaloco.jp /company/recruit/ pages return 307 redirect."}
+{"name": "Hokkoku Shimbun", "status": "careers_only", "programme": "https://hokkoku-saiyo.jp/job/-/info/list", "hires": [], "notes": "", "evidence": "Own job list has only 販売所 アルバイト・パート delivery jobs; the top page's 採用情報 link goes to マイナビ2027."}
+{"name": "Akita Sakigake Shimpo", "status": "careers_only", "programme": "https://www.sakigake.jp/jobs/", "hires": [], "notes": "", "evidence": "募集している求人情報はありません"}
+{"name": "Yamagata Shimbun", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "Top page and 会社案内 have no own recruit link (/recruit/ 404); search showed only マイナビ listings."}
+{"name": "Oita Godo Shimbun", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "The 採用情報 site recruit-oita-press.com returns 403; search showed only job boards (マイナビ, リクナビ)."}
+{"name": "Nikkan Kogyo Shimbun", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "www.nikkan.co.jp top and /recruit/ return 404, corp.nikkan.co.jp returns 405; search showed only マイナビ listings."}
+{"name": "Nihon Nogyo Shimbun", "status": "confirmed", "programme": "https://agrinews.recruitment-info.jp/recruit/", "hires": ["graduate"], "notes": "", "evidence": "1999年４月２日以降に生まれ、四年制大学もしくは大学院を2027年３月までに卒業見込み、または既卒の方。"}
+{"name": "Nikkei BP", "status": "confirmed", "programme": "https://www.nikkeibp.co.jp/saiyo/guideline01/", "hires": ["graduate", "internship"], "notes": "No nationality requirement (※国籍は問いません。)", "evidence": "4年制大学・大学院（博士課程、修士課程）を2028年3月に卒業・修了見込みの方"}
+{"name": "Shogakukan", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "Top page renders no links; /recruit/ returns 404, recruit.shogakukan.co.jp does not resolve; search showed only job boards (キャリタス, マイナビ)."}
