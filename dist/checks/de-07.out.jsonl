@@ -7,7 +7,7 @@
 {"name": "ISS Deutschland", "status": "confirmed", "programme": "https://www.de.issworld.com/karriere/trainee-programme", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Dr. Sasse", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Kötter Services", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
-{"name": "HECTAS", "status": "confirmed", "programme": "https://jobs.vebego.de/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "HECTAS", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "only Vebego's jobs page was found, and it does not name HECTAS"}
 {"name": "RGM Facility Management", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Heimstaden Germany", "status": "confirmed", "programme": "https://jobs.smartrecruiters.com/Heimstaden/744000162301419-werkstudent-w-m-d-im-bereich-people-culture", "hires": ["internship"], "notes": "Very good German required", "evidence": "Du gehst offen auf Menschen zu, arbeitest gern im Team und verfügst über sehr gute Deutschkenntnisse"}
 {"name": "Hines Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}

@@ -6,7 +6,7 @@
 {"name": "City of Osnabrück", "status": "confirmed", "programme": "https://informiert.osnabrueck.de/de/stellenangebote-und-karriere-1/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "City of Leverkusen", "status": "confirmed", "programme": "https://www.leverkusen.de/themen/karriere/faq/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "City of Darmstadt", "status": "confirmed", "programme": "https://www.darmstadt.de/rathaus/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "City of Heidelberg", "status": "confirmed", "programme": "https://www.heidelberg.de/HD/Rathaus/Personal_+und+Organisationsamt.html", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "City of Heidelberg", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "only a general sentence names Praktikum; the city's student-internship page lists other organisations"}
 {"name": "City of Regensburg", "status": "confirmed", "programme": "https://www.regensburg.de/rathaus/karriere-und-ausbildung", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "City of Würzburg", "status": "confirmed", "programme": "https://www.wuerzburg.de/praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "City of Ingolstadt", "status": "confirmed", "programme": "https://www.ingolstadt.de/Rathaus/Verwaltung-Beteiligung/Karriere/Praktikum/", "hires": ["internship"], "notes": "Internships only as part of a degree programme, a vocational support measure or further training", "evidence": "im Rahmen eines Studiums, einer Berufsförderungsmaßnahme oder einer Weiterbildung"}

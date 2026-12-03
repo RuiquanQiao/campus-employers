@@ -57,4 +57,4 @@
 {"name": "evm", "status": "confirmed", "programme": "https://karriere.evm.de/jobs.feed.json", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Emschergenossenschaft und Lippeverband", "status": "confirmed", "programme": "https://www.eglv.de/karriere/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Ruhrverband", "status": "confirmed", "programme": "https://ruhrverband.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
-{"name": "Remondis", "status": "confirmed", "programme": "https://www.remondis-karriere.de/en/career-options/students-work-placements/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Remondis", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the students page found by search returns 404; no programme page could be read"}

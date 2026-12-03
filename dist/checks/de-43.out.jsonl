@@ -28,7 +28,7 @@
 {"name": "Jahreszeiten Verlag", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Ravensburger Verlag", "status": "confirmed", "programme": "https://karriere.ravensburger.de/en/pupils-students-and-graduates/graduates/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Universal Music Germany", "status": "confirmed", "programme": "https://career.universal-music.de/karriere/werkstudent-in-all-genders-medientechnik-3050", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
-{"name": "Sony Music Germany", "status": "confirmed", "programme": "https://www.sonymusic.de/job/werkstudent-recruiting-early-careers-m-w-d/", "hires": ["internship"], "notes": "Fluent German required (C2) for this working-student post", "evidence": "Du verfügst über Deutschkenntnisse auf C2-Niveau"}
+{"name": "Sony Music Germany", "status": "confirmed", "programme": "https://www.sonymusic.de/job/werkstudent-recruiting-early-careers-m-w-d/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Warner Music Central Europe", "status": "careers_only", "programme": "https://www.warnermusic.de/karriere", "hires": [], "notes": "", "evidence": ""}
 {"name": "CTS Eventim", "status": "confirmed", "programme": "https://careers.eventim.de/youngstars", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Stage Entertainment Germany", "status": "confirmed", "programme": "https://stage-entertainment.de/ueber-uns/stellenangebote", "hires": ["internship"], "notes": "", "evidence": ""}

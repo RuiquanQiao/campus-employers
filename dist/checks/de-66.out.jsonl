@@ -1,0 +1,60 @@
+{"name": "National Express Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Captrain Deutschland", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "TX Logistik", "status": "careers_only", "programme": "https://www.txlogistik.eu/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "BVG", "status": "confirmed", "programme": "https://www.bvg.de/de/karriere/jobsuche", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hamburger Hochbahn", "status": "confirmed", "programme": "https://www.hochbahn.de/de/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "MVG", "status": "careers_only", "programme": "https://www.mvg.de/ueber-die-mvg/karriere.html", "hires": [], "notes": "", "evidence": ""}
+{"name": "KVB", "status": "confirmed", "programme": "https://www.kvb.koeln/unternehmen/karriere/stellenangebote/studierende/index.html?kat=28", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "VGF", "status": "confirmed", "programme": "https://www.vgf-ffm.de/de/karriere/stellenanzeigen", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "SSB", "status": "confirmed", "programme": "https://www.ssb-ag.de/karriere/young-talents/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Rheinbahn", "status": "confirmed", "programme": "https://www.rheinbahn.de/karriere/stellenmarkt", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "DVB", "status": "confirmed", "programme": "https://karriere.dvb.de/studium/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "LVB", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "ÜSTRA", "status": "careers_only", "programme": "https://www.uestra.de/karriere/", "hires": [], "notes": "", "evidence": ""}
+{"name": "VAG Nürnberg", "status": "confirmed", "programme": "https://karriere.vag.de/studierende", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "BOGESTRA", "status": "confirmed", "programme": "https://karriere.bogestra.de/praktikum", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Ruhrbahn", "status": "careers_only", "programme": "https://jobs.ruhrbahn.de/", "hires": [], "notes": "", "evidence": ""}
+{"name": "HVV", "status": "careers_only", "programme": "https://www.hvv.de/de/stellenangebote", "hires": [], "notes": "", "evidence": ""}
+{"name": "rnv", "status": "confirmed", "programme": "https://www.rnv-online.de/karriere/studium/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "HEAG mobilo", "status": "confirmed", "programme": "https://www.heagmobilo.de/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Lufthansa Group", "status": "confirmed", "programme": "https://lufthansagroupcareers-traineehub.com/en/pro-team-en", "hires": ["graduate"], "notes": "Completed Master's degree required", "evidence": "Anyone who has completed a Master's degree is eligible to apply."}
+{"name": "Lufthansa Technik", "status": "confirmed", "programme": "https://www.lufthansa-technik.com/en/starttechnik-2bf1e0c6da025a01", "hires": ["graduate", "internship"], "notes": "Advanced German and English required", "evidence": "You speak German and English at an advanced level."}
+{"name": "Lufthansa Cargo", "status": "confirmed", "programme": "https://lufthansagroupcareers-traineehub.com/en/pro-team-en", "hires": ["graduate"], "notes": "Completed Master's degree required", "evidence": "Anyone who has completed a Master's degree is eligible to apply."}
+{"name": "Eurowings", "status": "confirmed", "programme": "https://lufthansagroupcareers-traineehub.com/en/pro-team-en", "hires": ["graduate"], "notes": "Completed Master's degree required", "evidence": "Anyone who has completed a Master's degree is eligible to apply."}
+{"name": "Discover Airlines", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Lufthansa CityLine", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Lufthansa Aviation Training", "status": "careers_only", "programme": "https://www.lufthansa-aviation-training.com/de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Lufthansa Innovation Hub", "status": "confirmed", "programme": "https://lh-innovationhub.de/careers", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Miles & More", "status": "careers_only", "programme": "https://www.miles-and-more.company/de/karriere", "hires": ["experienced"], "notes": "", "evidence": ""}
+{"name": "Condor", "status": "confirmed", "programme": "https://www.condor.com/de-de/unternehmen/jobs-karriere/young-talents-ausbildung/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "TUIfly", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "AeroLogic", "status": "confirmed", "programme": "https://aerologic.aero/career/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Fraport", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Munich Airport", "status": "confirmed", "programme": "https://www.munich-airport.de/einstiegsmoeglichkeiten-7605536", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hamburg Airport", "status": "confirmed", "programme": "https://www.hamburg-airport.de/de/unternehmen/karriere/ausbildung", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Berlin Brandenburg Airport", "status": "confirmed", "programme": "https://corporate.berlin-airport.de/de/jobs-karriere/arbeiten-am-ber/praxiseinblicke.html", "hires": ["internship"], "notes": "Internships only as a compulsory part of a degree (Pflichtpraktikum)", "evidence": "Praktika bieten wir nur im Rahmen eines Studiums als Pflichtpraktikum an"}
+{"name": "Düsseldorf Airport", "status": "confirmed", "programme": "https://www.dus.com/de-de/konzern/jobs/praktikum-ausbildung-studium/praxiseinblicke", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Cologne Bonn Airport", "status": "confirmed", "programme": "https://karriere.koeln-bonn-airport.de/traineeship", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Stuttgart Airport", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hannover Airport", "status": "no_intake", "programme": "https://www.hannover-airport.de/unternehmen-airport/karriere-am-hannover-airport/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Mitteldeutsche Flughafen", "status": "careers_only", "programme": "https://www.mdf-ag.com/karriere-am-flughafen/", "hires": [], "notes": "", "evidence": ""}
+{"name": "Nuremberg Airport", "status": "careers_only", "programme": "https://www.airport-nuernberg.de/de/karriere", "hires": [], "notes": "", "evidence": ""}
+{"name": "Hapag-Lloyd", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "HHLA", "status": "confirmed", "programme": "https://hhla.de/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Eurogate", "status": "confirmed", "programme": "https://www1.eurogate.de/karriere/berufseinsteiger/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "BLG Logistics", "status": "confirmed", "programme": "https://www.blg-logistics.com/trainee-logistik", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hamburg Port Authority", "status": "confirmed", "programme": "https://www.hamburg-port-authority.de/de/karriere/studierende", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "duisport", "status": "confirmed", "programme": "https://duisport.de/karriere/jobs/praktikant-werkstudent-bachelorand-masterand", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Peter Döhle Schiffahrts-KG", "status": "careers_only", "programme": "https://www.doehle.de/career/", "hires": [], "notes": "", "evidence": ""}
+{"name": "MSC Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "TT-Line", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
+{"name": "FRS", "status": "careers_only", "programme": "https://www.frs.world/career", "hires": [], "notes": "", "evidence": ""}
+{"name": "DHL Group", "status": "confirmed", "programme": "https://careers.dhl.com/global/en/trainee-programs", "hires": ["graduate"], "notes": "German proficiency required for the LEAD trainee programme", "evidence": "If you answered yes to any of those questions and are proficient in German, then our LEAD program is made for you."}
+{"name": "DHL Express Germany", "status": "confirmed", "programme": "https://careers.dhl.com/eu/de/arbeiten-bei-dhl-express-deutschland", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "DHL Supply Chain Germany", "status": "careers_only", "programme": "https://careers.dhl.com/eu/de/supplychain", "hires": [], "notes": "", "evidence": ""}
+{"name": "DHL Global Forwarding Germany", "status": "careers_only", "programme": "https://careers.dhl.com/eu/de/globalforwardingfreight", "hires": [], "notes": "", "evidence": ""}
+{"name": "Kuehne+Nagel Germany", "status": "confirmed", "programme": "https://jobs.kuehne-nagel.com/de/de/trainee", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Dachser", "status": "confirmed", "programme": "https://careers.dachser.com/go/Traineeprogramm/9194755/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Rhenus", "status": "confirmed", "programme": "https://www.rhenus.group/de/karriere/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Hellmann Worldwide Logistics", "status": "confirmed", "programme": "https://www.hellmann.com/en/students", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Fiege", "status": "confirmed", "programme": "https://karriere.fiege.com/studierende", "hires": ["internship"], "notes": "", "evidence": ""}

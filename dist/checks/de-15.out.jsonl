@@ -24,10 +24,10 @@
 {"name": "AlzChem", "status": "confirmed", "programme": "https://www.alzchem.com/de/karriere/studenten/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "SKW Piesteritz", "status": "confirmed", "programme": "https://www.skwp.de/karriere/laufbahnen/studierende/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Biesterfeld", "status": "confirmed", "programme": "https://www.biesterfeld.com/en/company/careers", "hires": ["graduate"], "notes": "", "evidence": ""}
-{"name": "Clariant Germany", "status": "confirmed", "programme": "https://careers.clariant.com/job/Frankfurt-am-Main-Intern-Operations-Strategy-&-Solutions-%28mfd%29-Hess/1427859933/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Clariant Germany", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": "the only Frankfurt internship posting is filled and undated"}
 {"name": "Vinnolit", "status": "confirmed", "programme": "https://westlakevinnolit.com/en/career/university-students/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Kronos Titan", "status": "careers_only", "programme": "https://jobs.kronosww.com/go/Deutschland/8991755/", "hires": ["experienced"], "notes": "", "evidence": ""}
-{"name": "Grillo-Werke", "status": "confirmed", "programme": "https://grillo.de/unternehmen/karriere/ausbildung/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Grillo-Werke", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the only Praktikum line sits on the Ausbildung page and may be for pupils"}
 {"name": "Zschimmer & Schwarz", "status": "confirmed", "programme": "https://www.zschimmer-schwarz.com/karriere/stellenmarkt", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Budenheim", "status": "careers_only", "programme": "https://budenheim.dvinci-hr.com/de/jobs", "hires": [], "notes": "", "evidence": ""}
 {"name": "CHT Group", "status": "confirmed", "programme": "https://career-germany.cht.com/en/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
@@ -42,7 +42,7 @@
 {"name": "CeramTec", "status": "confirmed", "programme": "https://www.ceramtec-group.com/de/karriere/studenten", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Heraeus", "status": "confirmed", "programme": "https://jobs.heraeus.com/de/Berufseinstieg", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "thyssenkrupp Steel Europe", "status": "confirmed", "programme": "https://www.thyssenkrupp-steel.com/de/karriere/studierende-und-absolventen/werkstudententaetigkeit/", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "thyssenkrupp Materials Services", "status": "confirmed", "programme": "https://jobs.thyssenkrupp.com/job/id/954133", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "thyssenkrupp Materials Services", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": "the only Praktikum posting returns 404 and its unit could not be confirmed"}
 {"name": "Salzgitter", "status": "confirmed", "programme": "https://www.salzgitter-ag.com/de/jobs-karriere/stellenangebote.html", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "ArcelorMittal Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Saarstahl", "status": "confirmed", "programme": "https://boost-your-talent.com/praktikum/", "hires": ["internship"], "notes": "", "evidence": ""}
@@ -52,7 +52,7 @@
 {"name": "Badische Stahlwerke", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Deutsche Edelstahlwerke", "status": "careers_only", "programme": "https://swisssteel-group.com/de/karriere", "hires": [], "notes": "", "evidence": ""}
 {"name": "Klöckner & Co", "status": "confirmed", "programme": "https://www.kloeckner.com/karriere/einstiegsmoeglichkeiten/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
-{"name": "Aurubis", "status": "confirmed", "programme": "https://aurubis.com/aurubis-com/en/career/trainee-program", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Aurubis", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the trainee page (start April 2025) was seen only in search and returns 404"}
 {"name": "TRIMET", "status": "confirmed", "programme": "https://www.trimet.eu/en/careers/students", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Hydro Aluminium Germany", "status": "careers_only", "programme": "https://www.hydro.com/de/global/karriere/studierende-und-absolventen/", "hires": [], "notes": "", "evidence": ""}
 {"name": "Speira", "status": "confirmed", "programme": "https://www.speira.com/de/karriere/berufseinstieg-studierende/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}

@@ -20,14 +20,14 @@
 {"name": "Lebenshilfe", "status": "careers_only", "programme": "https://www.lebenshilfe.de/jobs", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "SOS-Kinderdorf Deutschland", "status": "careers_only", "programme": "https://stellenangebote.sos-kinderdorf.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "SOS-Kinderdörfer weltweit", "status": "confirmed", "programme": "https://www.sos-kinderdoerfer.de/informieren/ueber-uns/karriere/fragen-zur-mitarbeit-bei-sos-kinderdorfer-weltweit", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "Internationaler Bund", "status": "confirmed", "programme": "https://www.internationaler-bund.de/jobs-karriere", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Internationaler Bund", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "only a general line says to ask local branches whether a Praktikum is possible"}
 {"name": "CJD", "status": "confirmed", "programme": "https://www.cjd.de/de/ausbildung-studium-fsj", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Deutscher Kinderschutzbund", "status": "careers_only", "programme": "https://kinderschutzbund.de/mitmachen/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "Deutsches Kinderhilfswerk", "status": "confirmed", "programme": "https://www.dkhw.de/jobs/initiativbewerbung-praktikum/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Tafel Deutschland", "status": "careers_only", "programme": "https://www.tafel.de/ueber-uns/der-dachverband/jobs", "hires": [], "notes": "", "evidence": ""}
 {"name": "Die Arche", "status": "careers_only", "programme": "https://die-arche.onlyfy.jobs/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "Aktion Mensch", "status": "confirmed", "programme": "https://www.aktion-mensch.de/ueber-uns/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "Joblinge", "status": "confirmed", "programme": "https://joblinge.de/en/about-us/job-offers/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Joblinge", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "only a general statement that it offers internships; no programme page"}
 {"name": "Deutsches Studierendenwerk", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Pro Asyl", "status": "confirmed", "programme": "https://www.proasyl.de/jobs-bei-pro-asyl/", "hires": ["graduate"], "notes": "No internships; only the three-month Wahlstation of the legal Referendariat", "evidence": "Leider gibt es keinerlei Möglichkeiten, in der Geschäftsstelle von PRO ASYL ein Praktikum zu absolvieren."}
 {"name": "UNO-Flüchtlingshilfe", "status": "confirmed", "programme": "https://www.uno-fluechtlingshilfe.de/ueber-uns/karriere", "hires": ["internship"], "notes": "", "evidence": ""}
@@ -39,7 +39,7 @@
 {"name": "missio Aachen", "status": "confirmed", "programme": "https://www.missio-hilft.de/ueber-missio/stellenangebote/", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Kindermissionswerk", "status": "careers_only", "programme": "https://kindermissionswerk-die-sternsinger-e-v.jobs.personio.com/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "Ärzte ohne Grenzen", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
-{"name": "Save the Children Deutschland", "status": "confirmed", "programme": "https://jobs.savethechildren.de/", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Save the Children Deutschland", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "its FAQ says internships are rare; no programme page"}
 {"name": "Plan International Deutschland", "status": "careers_only", "programme": "https://jobs.plan.de", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "World Vision Deutschland", "status": "confirmed", "programme": "https://www.worldvision.de/sites/worldvision.de/files/pdf/World-Vision-Flyer-Trainee-2026.pdf", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Kindernothilfe", "status": "confirmed", "programme": "https://www.kindernothilfe.de/jobs-und-karriere/praktikumsprogramm", "hires": ["internship"], "notes": "Students enrolled at a university, or interns doing the internship as part of their training", "evidence": "Du bist aktuell an einer Hochschule eingeschrieben oder absolvierst dein Praktikum als Teil deiner Aus- oder Weiterbildung."}

@@ -10,7 +10,7 @@
 {"name": "Bilfinger", "status": "confirmed", "programme": "https://www.bilfinger.com/de/karriere/berufseinstieg/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Freudenberg", "status": "confirmed", "programme": "https://www.freudenberg.com/de/karriere/ihr-weg-zu-uns", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Grenzebach", "status": "confirmed", "programme": "https://www.grenzebach.com/en/career/career-level-students/", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "Kapp Niles", "status": "confirmed", "programme": "https://www.kapp-niles.com/de/karriere/praktikum-studium", "hires": ["internship"], "notes": "Work permit for Germany required for non-EU and new-EU citizens (stated for holiday employment)", "evidence": "Nicht EU- sowie Neu-EU-Bürgerinnen und Bürger benötigen eine für die gesamte Dauer der Ferienbeschäftigung gültige Aufenthalts- und Arbeitserlaubnis"}
+{"name": "Kapp Niles", "status": "confirmed", "programme": "https://www.kapp-niles.com/de/karriere/praktikum-studium", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Rösler", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "WAGNER Group", "status": "confirmed", "programme": "https://careers.wagner-group.com/?locale=de_DE", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Harro Höfliger", "status": "confirmed", "programme": "https://hoefliger.com/karriere/einstieg/studium-und-abschlussarbeiten", "hires": ["internship"], "notes": "", "evidence": ""}

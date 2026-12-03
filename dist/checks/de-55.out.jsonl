@@ -1,7 +1,7 @@
 {"name": "Brandenburg University of Technology Cottbus-Senftenberg", "status": "careers_only", "programme": "https://www.b-tu.de/universitaet/karriere-engagement/karriere/stellenausschreibungen", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "European University Viadrina", "status": "careers_only", "programme": "https://www.europa-uni.de/de/universitaet/arbeitgeberin/karriere-und-entwicklung/ausbildung-praktika/index.html", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "University of Rostock", "status": "careers_only", "programme": "https://www.uni-rostock.de/universitaet/stellenausschreibungen/", "hires": ["experienced"], "notes": "", "evidence": ""}
-{"name": "University of Greifswald", "status": "confirmed", "programme": "https://www.uni-greifswald.de/forschung/wirtschaft-transfer/career-campus/ausstelleruebersicht/detail/n/universitaet-greifswald-234027", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "University of Greifswald", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "only a career-fair exhibitor line mentions Praktikum; no programme page"}
 {"name": "Chemnitz University of Technology", "status": "careers_only", "programme": "https://www.tu-chemnitz.de/verwaltung/personal/stellen.php", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "TU Bergakademie Freiberg", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "Technische Universität Ilmenau", "status": "confirmed", "programme": "https://www.tu-ilmenau.de/en/university/quicklinks/university-library/volontariat", "hires": ["graduate"], "notes": "", "evidence": ""}

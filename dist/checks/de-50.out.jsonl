@@ -20,7 +20,7 @@
 {"name": "Cofinpro", "status": "confirmed", "programme": "https://www.cofinpro.de/karriere", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
 {"name": "d-fine", "status": "confirmed", "programme": "https://www.d-fine.com/karriere/deutschland/uebersicht/", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
 {"name": "Capco", "status": "careers_only", "programme": "https://www.capco.com/Careers/entry-level-atp", "hires": [], "notes": "", "evidence": ""}
-{"name": "PPI", "status": "confirmed", "programme": "https://www.ppi-group.eu/de/karriere/jobfinder/ausschreibung/1237449757-initiativbewerbung-werkstudent-m-w-d.html", "hires": ["internship"], "notes": "Fluent German required (C1)", "evidence": "Du sprichst verhandlungssicher Deutsch (C1) und arbeitest eigenständig und strukturiert."}
+{"name": "PPI", "status": "confirmed", "programme": "https://www.ppi-group.eu/de/karriere/jobfinder/ausschreibung/1237449757-initiativbewerbung-werkstudent-m-w-d.html", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "ifb group", "status": "confirmed", "programme": "https://www.ey.com/de_de/careers/ifb/karrieremoeglichkeiten", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
 {"name": "FINCON", "status": "careers_only", "programme": "https://www.reply.com/fincon-reply/de/career", "hires": [], "notes": "", "evidence": ""}
 {"name": "Camelot Management Consultants", "status": "careers_only", "programme": "https://www.accenture.com/de-de", "hires": [], "notes": "", "evidence": ""}
@@ -41,7 +41,7 @@
 {"name": "Horn & Company", "status": "confirmed", "programme": "https://www.horn-company.com/de/karriere", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
 {"name": "Strategy Engineers", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
 {"name": "Implement Consulting Group", "status": "confirmed", "programme": "https://implementconsultinggroup.com/job/9bed429c-f6a7-46cd-8650-6e35bd0ef909/744000162293989", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "Schickler", "status": "confirmed", "programme": "https://schickler.jobs.personio.de/job/2860117", "hires": ["internship"], "notes": "Fluent German required (C1)", "evidence": "Fließende Deutschkenntnisse (mindestens C1-Level)"}
+{"name": "Schickler", "status": "confirmed", "programme": "https://schickler.jobs.personio.de/job/2860117", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Vocatus", "status": "careers_only", "programme": "https://www.accenture.com/", "hires": [], "notes": "", "evidence": ""}
 {"name": "Miebach Consulting", "status": "confirmed", "programme": "https://www.miebach.com/de/de/karriere/karrierechancen", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "4flow", "status": "careers_only", "programme": "https://careers.4flow.com/", "hires": [], "notes": "", "evidence": ""}

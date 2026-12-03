@@ -29,7 +29,7 @@
 {"name": "Enercon", "status": "confirmed", "programme": "https://www.enercon.de/de/karriere/deine-bewerbung", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Vestas Germany", "status": "confirmed", "programme": "https://careers.vestas.com/job/Travem%C3%BCnde-Werkstudent-PEX-%28mwd%29-SH/1426108533/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "SMA Solar Technology", "status": "confirmed", "programme": "https://sma.jobs/go/Student_Arbeit/3798501/", "hires": ["internship"], "notes": "", "evidence": ""}
-{"name": "Encavis", "status": "confirmed", "programme": "https://encavis.dvinci-easy.com/en/jobs/70364/student-assistant-mwd-people-culture-befristet-bis-ende-dezember-20-stdwoche", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Encavis", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": "the only Werkstudent posting is gone (404) and dated only by a job-board copy"}
 {"name": "PNE", "status": "confirmed", "programme": "https://karriere.pne-ag.com/de", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Energiekontor", "status": "confirmed", "programme": "https://www.energiekontor.de/karriere/stundentinnen-praktikantinnen.html", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "ABO Energy", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": ""}

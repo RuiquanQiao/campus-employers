@@ -25,7 +25,7 @@
 {"name": "Siemens", "status": "confirmed", "programme": "https://jobs.siemens.com/de_DE/externaljobs/SearchJobs/%23siemensgraduateprogram/?listFilterMode=1&folderRecordsPerPage=6&folderOffset=0&folderId=", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Siemens Energy", "status": "confirmed", "programme": "https://jobs.siemens-energy.com/en_US/jobs/Jobs/?29457=102154&29457_format=11384&listFilterMode=1&folderRecordsPerPage=20&", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Siemens Gamesa", "status": "careers_only", "programme": "https://jobs.siemens-energy.com/en_US/jobs", "hires": [], "notes": "", "evidence": ""}
-{"name": "ABB Germany", "status": "confirmed", "programme": "https://careers.abb/dach/de/nachhaltigkeits-challenge", "hires": ["internship"], "notes": "Sustainability Challenge (leading to internships, working-student roles or theses): students at a German university with German at C1 level", "evidence": "Du sprichst Deutsch auf C1-Niveau."}
+{"name": "ABB Germany", "status": "confirmed", "programme": "https://careers.abb/dach/de/nachhaltigkeits-challenge", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Schneider Electric Germany", "status": "confirmed", "programme": "https://www.se.com/de/de/about-us/careers/overview/", "hires": ["internship", "graduate"], "notes": "", "evidence": ""}
 {"name": "Eaton Germany", "status": "careers_only", "programme": "https://eaton.eightfold.ai/careers?lang=de-de", "hires": [], "notes": "", "evidence": ""}
 {"name": "Hitachi Energy Germany", "status": "confirmed", "programme": "https://www.hitachienergy.com/de/de/careers/about-us/early-career/landing-page-early-talents", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}

@@ -55,6 +55,6 @@
 {"name": "envia TEL", "status": "confirmed", "programme": "https://www.enviatel.de/karriere/studium", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Plusnet", "status": "careers_only", "programme": "https://karriere.plusnet.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
 {"name": "OXG Glasfaser", "status": "careers_only", "programme": "https://oxg.jobs.personio.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
-{"name": "Unsere Grüne Glasfaser", "status": "confirmed", "programme": "https://karriere.unseregrueneglasfaser.de/job/werkstudent-m-w-d-risk-management-interne-revision/", "hires": ["internship"], "notes": "Very good written and spoken German required", "evidence": "Sehr gute Deutschkenntnisse in Wort und Schrift sowie gute Englischkenntnisse"}
+{"name": "Unsere Grüne Glasfaser", "status": "confirmed", "programme": "https://karriere.unseregrueneglasfaser.de/job/werkstudent-m-w-d-risk-management-interne-revision/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Media Broadcast", "status": "confirmed", "programme": "https://www.media-broadcast.com/karriere", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Sky Deutschland", "status": "careers_only", "programme": "https://jobsearch.createyourowncareer.com/RTL", "hires": [], "notes": "", "evidence": ""}

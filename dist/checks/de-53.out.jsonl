@@ -36,7 +36,7 @@
 {"name": "IFH Köln", "status": "careers_only", "programme": "https://www.ifhkoeln.de/ueber-uns/karriere/", "hires": [], "notes": "", "evidence": ""}
 {"name": "Lünendonk & Hossenfelder", "status": "confirmed", "programme": "https://www.luenendonk.de/karriere/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Happy Thinking People", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
-{"name": "Max Planck Society", "status": "confirmed", "programme": "https://www.mpg.de/en/bachelors", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Max Planck Society", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "the page only tells students to contact an institute directly; no programme"}
 {"name": "Fraunhofer-Gesellschaft", "status": "confirmed", "programme": "https://www.fraunhofer.de/de/jobs-und-karriere/studierende.html", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Helmholtz Association", "status": "confirmed", "programme": "https://www.helmholtz.de/karriere/karriere-bei-helmholtz/", "hires": ["internship"], "notes": "", "evidence": ""}
 {"name": "Leibniz Association", "status": "confirmed", "programme": "https://www.leibniz-gemeinschaft.de/karriere/stellenportal/detail/job/show/Job/praktikantin-im-forschungsteam-greix-mwdiv", "hires": ["internship"], "notes": "EU citizenship or a work permit valid for the whole internship required", "evidence": "Für diese Stelle benötigen Sie entweder die EU-Staatsbürgerschaft oder eine Arbeitserlaubnis, die für die gesamte Dauer des Praktikums gültig ist"}
