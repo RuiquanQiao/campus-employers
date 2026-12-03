@@ -61,7 +61,10 @@ they are allowed to apply at all is the fact they most need and least often find
     Schülerpraktikum (for school pupils), an Ausbildung or a duales Studium does not, and StepStone, Indeed,
     Absolventa, karriere.de, XING and similar are job boards. At hospitals, Famulatur, Praktisches Jahr,
     Pflegepraktikum and Blockpraktikum for medical students don't count (like a UK elective), nor does a Praktikum
-    page only for pupils; a trainee programme for newly qualified nurses counts (`hires: ["graduate"]`). Quote the
+    page only for pupils; a trainee programme for newly qualified nurses counts (`hires: ["graduate"]`). At
+    universities, a studentische/wissenschaftliche Hilfskraft (SHK, WHK, HiWi) job is a campus job for the
+    university's own students and doesn't count, nor does a doctoral post; a Praktikum page or a trainee programme
+    (e.g. in administration) does. Quote the
     German sentence as is.
   - Add a degree or timing condition only when it decides who can apply ("Final-year students or graduated within
     the last two years").
