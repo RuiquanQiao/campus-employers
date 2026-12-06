@@ -56,5 +56,5 @@
 {"name": "K&L Gates", "status": "careers_only", "programme": "https://www.klgates.com/law-students-and-graduates", "hires": [], "notes": "", "evidence": ""}
 {"name": "Bird & Bird", "status": "confirmed", "programme": "https://www.twobirds.com/de/careers/germany/early-careers", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
 {"name": "Fieldfisher", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": ""}
-{"name": "Dentons", "status": "confirmed", "programme": "https://careers.dentons.com/go/Opportunities-in-Germany/8677402/", "hires": ["graduate", "internship"], "notes": "", "evidence": ""}
+{"name": "Dentons", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "browser pass: Germany job list has two experienced roles and no programme"}
 {"name": "Greenberg Traurig", "status": "confirmed", "programme": "https://www.gtlaw.com/en/general/careers/law-students/europe-law-students/law-student-recruiting-berlin", "hires": ["graduate"], "notes": "", "evidence": ""}

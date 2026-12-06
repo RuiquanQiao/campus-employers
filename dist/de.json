@@ -1107,16 +1107,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.bayernlb.de/internet/de/blb/resp/karriere_1/studenten_und_berufseinsteiger/traineeprogramm/trainees_2024.jsp",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.bayernlb.de/internet/de/blb/resp/karriere_1/studenten_und_berufseinsteiger/traineeprogramm/trainees_2024.jsp"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.bayernlb.de"
 },
@@ -1526,7 +1527,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://lfa.de/website/de/karriere/index.php"
+"https://lfa.de/website/de/karriere/index.php",
+"https://www.lfa.de/website/de/karriere/01_Studieren-mit-der-LfA/index.php"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -4569,12 +4571,14 @@
 "campus_site": "https://www.vr-bayernmitte.de/meine-bank/karriere.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.vr-bayernmitte.de/meine-bank/karriere.html"
+"https://www.vr-bayernmitte.de/meine-bank/karriere.html",
+"https://vr-bayernmitte.helixjobs.com/study/career"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -6393,9 +6397,7 @@
 "funding": "",
 "campus_site": "https://www.sparkasse-niederbayern-mitte.de/de/home/ihre-sparkasse/karriere.html?n=true",
 "system": "",
-"hires": [
-"graduate"
-],
+"hires": [],
 "roles": [],
 "notes": "",
 "sources": [
@@ -8323,15 +8325,15 @@
 "campus_site": "https://www.bickhardt-bau-jobs.de",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.bickhardt-bau-jobs.de"
+"https://www.bickhardt-bau-jobs.de",
+"https://www.bickhardt-bau-jobs.de/ausbildung/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.bickhardt-bau.de"
 },
@@ -18251,7 +18253,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://career.hm.com/de-de/blog/job-family/student-early-career/",
 "system": "",
 "hires": [
 "graduate",
@@ -18259,8 +18261,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://career.hm.com/de-de/blog/job-family/student-early-career/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hm.com"
 },
@@ -18975,8 +18979,7 @@
 "campus_site": "https://verbund.edeka/nordbayern-sachsen-thueringen/karriere/fuer-schueler-innen/trainee/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
@@ -22570,9 +22573,10 @@
 "internship"
 ],
 "roles": [],
-"notes": "",
+"notes": "Non-EU students may work within the limits of their residence permit; internships only as a mandatory Pflichtpraktikum, voluntary internships are not possible.",
 "sources": [
-"https://jobs.bayernwerk.de/de"
+"https://jobs.bayernwerk.de/de",
+"https://www.bayernwerk.de/de/karriere/deine-karrieremoeglichkeiten/studierende.html"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -24218,13 +24222,13 @@
 "campus_site": "https://www.esb.de/ueber-uns/karriere",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.esb.de/ueber-uns/karriere"
+"https://www.esb.de/ueber-uns/karriere",
+"https://www.esb.de/ueber-uns/karriere/berufseinsteiger/trainee"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -27026,14 +27030,14 @@
 "campus_site": "https://covestro.wd3.myworkdayjobs.com/cov_external",
 "system": "Workday",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
 "https://covestro.wd3.myworkdayjobs.com/cov_external",
-"https://www.covestro.com/en/career/students"
+"https://www.covestro.com/en/career/students",
+"https://www.covestro.com/de/career/students"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -31088,7 +31092,8 @@
 ],
 "notes": "",
 "sources": [
-"https://www.vkb.de/content/ueber-uns/karriere/"
+"https://www.vkb.de/content/ueber-uns/karriere/",
+"https://www.vkb.de/ueber-uns/karriere.html"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -34496,18 +34501,19 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
 "Global advisory analyst"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.rothschildandco.com/en/careers/students-and-graduates/opportunities/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.rothschildandco.com"
 },
@@ -37150,7 +37156,7 @@
 "internship"
 ],
 "roles": [],
-"notes": "Trainee programme: completed master's degree in economics and fluent German and English required",
+"notes": "Fluent German and English required (trainee programme)",
 "sources": [
 "https://www.versorgungskammer.de/jobs/Interne-Anmeldung?returnurl=%2fjobs",
 "https://www.versorgungskammer.de/jobs/Ihr-Einstieg/Studierende-Einsteiger"
@@ -40555,7 +40561,7 @@
 "Teacher trainee (Referendariat)",
 "Administration officer"
 ],
-"notes": "Students in at least their third or fourth semester only (Berlin and Brussels offices)",
+"notes": "Internships only in the Berlin and Brussels offices, for students in at least their third or fourth semester",
 "sources": [
 "https://karriere.stk.bayern.de/faq"
 ],
@@ -41123,16 +41129,17 @@
 "campus_site": "https://www.lfst.bayern.de/ausbildung-karriere/karriere-und-jobs",
 "system": "",
 "hires": [
-"internship"
+"graduate"
 ],
 "roles": [
 "Tax inspector",
 "IT specialist"
 ],
-"notes": "",
+"notes": "Master's degree and at least two years of professional experience required (direct entry for economists)",
 "sources": [
 "https://www.lfst.bayern.de/ausbildung-karriere/karriere-und-jobs",
-"https://www.lfst.bayern.de/ausbildung-karriere"
+"https://www.lfst.bayern.de/ausbildung-karriere",
+"https://www.lfst.bayern.de/ausbildung-karriere/karriere-und-jobs/wirtschaftswissenschaftler-in/masterabschluss"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -41275,9 +41282,10 @@
 "Legal trainee (Rechtsreferendariat)",
 "Judge and public prosecutor (Proberichter)"
 ],
-"notes": "",
+"notes": "German citizenship required; an above-average result (currently at least 8.00 points) in the Second State Law Examination",
 "sources": [
-"https://www.mach-gerechtigkeit.de/"
+"https://www.mach-gerechtigkeit.de/",
+"https://www.mach-gerechtigkeit.de/justizberufe/richter.php"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -41307,7 +41315,7 @@
 "internship"
 ],
 "roles": [],
-"notes": "Only for students whose degree programme requires the internship (unpaid)",
+"notes": "Mandatory (curricular) internships only, confirmed by the university; unpaid",
 "sources": [
 "https://www.statistik.bayern.de/ueber_uns/stellenangebote/index.html"
 ],
@@ -41407,7 +41415,6 @@
 "campus_site": "https://www.ldbv.bayern.de/job/schule/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
@@ -41517,7 +41524,7 @@
 "roles": [
 "IT security specialist"
 ],
-"notes": "For students of IT degree programmes",
+"notes": "Students of IT degree programmes only",
 "sources": [
 "https://www.lsi.bayern.de/stellen/praktika_abschlussarbeiten/index.html"
 ],
@@ -44227,15 +44234,15 @@
 "campus_site": "https://jobs.nvidia.com/careers",
 "system": "Workday",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://jobs.nvidia.com/careers"
+"https://jobs.nvidia.com/careers",
+"https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite?q=intern+Germany"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nvidia.com/de-de/"
 },
@@ -44424,16 +44431,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.micronas.tdk.com/en/jobportal/Proactive-application-for-working-students-internships-the-eng-j618.html",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.micronas.tdk.com/en/jobportal/Proactive-application-for-working-students-internships-the-eng-j618.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.micronas.tdk.com"
 },
@@ -45005,16 +45013,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://careers.appliedmaterials.com/careers?query=intern&location=Germany&pid=790318503518",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Work permit for Germany required",
+"sources": [
+"https://careers.appliedmaterials.com/careers?query=intern&location=Germany&pid=790318503518"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.appliedmaterials.com"
 },
@@ -45680,16 +45689,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.laserline.com/en-int/students-and-graduates/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.laserline.com/en-int/students-and-graduates/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.laserline.com"
 },
@@ -46889,7 +46899,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.we-online.com/de/karriere/studentinnen",
 "system": "",
 "hires": [
 "graduate",
@@ -46897,8 +46907,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.we-online.com/de/karriere/studentinnen"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.we-online.com"
 },
@@ -48078,9 +48090,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.nokia.com/campus/"
+"https://www.nokia.com/campus/",
+"https://www.nokia.com/careers/our-locations/germany/students-and-graduates/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.nokia.com"
 },
@@ -48105,16 +48118,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://jobs.ericsson.com/careers?query=student&location=Germany",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://jobs.ericsson.com/careers?query=student&location=Germany"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ericsson.com"
 },
@@ -48175,16 +48189,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://careers.cisco.com/global/en/job/2018451/Associate-Solutions-Engineer-CSAP-Germany",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Work permit for Germany required; does not sponsor work visas",
+"sources": [
+"https://careers.cisco.com/global/en/job/2018451/Associate-Solutions-Engineer-CSAP-Germany"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cisco.com"
 },
@@ -49484,7 +49499,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.uke.de/studium-lehre/campusleben/index.html"
+"https://www.uke.de/studium-lehre/campusleben/index.html",
+"https://www.uke.de/karriere/praktikum-fsj-und-bfd/kaufmaennische-praktika/index.html"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -56429,9 +56445,7 @@
 "funding": "",
 "campus_site": "https://jobs.kvb.de/",
 "system": "",
-"hires": [
-"internship"
-],
+"hires": [],
 "roles": [],
 "notes": "",
 "sources": [
@@ -57436,16 +57450,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.phoenixcontact.com/de-de/karriere/studierende",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.phoenixcontact.com/de-de/karriere/studierende"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.phoenixcontact.com"
 },
@@ -57501,16 +57516,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.weidmueller.de/de/karriere/fuer_studierende/praktika/index.jsp",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.weidmueller.de/de/karriere/fuer_studierende/praktika/index.jsp"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.weidmueller.com"
 },
@@ -57699,7 +57715,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.pilz.com/de-DE/company/careers/students",
 "system": "",
 "hires": [
 "graduate",
@@ -57707,8 +57723,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.pilz.com/de-DE/company/careers/students"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.pilz.com"
 },
@@ -57934,16 +57952,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.sew-eurodrive.de/karriere/studierende/studierende.html",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.sew-eurodrive.de/karriere/studierende/studierende.html"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.sew-eurodrive.de"
 },
@@ -58040,16 +58059,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://career.krohne.com/de/ausbildung-or-studium-or-praktika",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://career.krohne.com/de/ausbildung-or-studium-or-praktika"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://krohne.com"
 },
@@ -58103,7 +58123,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.turck.com/de/de/unternehmen/karriere",
 "system": "",
 "hires": [
 "graduate",
@@ -58111,8 +58131,10 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.turck.com/de/de/unternehmen/karriere"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.turck.de"
 },
@@ -58258,16 +58280,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.leuze.com/de-de/karriere/im-studium",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.leuze.com/de-de/karriere/im-studium"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.leuze.com"
 },
@@ -58289,16 +58312,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.heidenhain.de/karriere/studenten/studentische-praktika",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.heidenhain.de/karriere/studenten/studentische-praktika"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.heidenhain.com"
 },
@@ -58667,16 +58691,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://jobs.wika.com/de/deutschland.WIKA",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://jobs.wika.com/de/deutschland.WIKA"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.wika.com"
 },
@@ -58764,16 +58789,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.mahr.com/de/karriere/schueler-und-studenten",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.mahr.com/de/karriere/schueler-und-studenten"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.mahr.com"
 },
@@ -59778,16 +59804,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.zimmer-group.com/de/karriere/studenten/studienbegleitende-praxisangebote",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.zimmer-group.com/de/karriere/studenten/studienbegleitende-praxisangebote"
+],
+"checked": "2026-12",
 "site_candidates": [
 "https://www.zimmer-group.com/zh/%E5%8A%A0%E5%85%A5zimmer-group/%E6%8B%9B%E8%81%98%E8%81%8C%E4%BD%8D/%E6%8B%9B%E8%81%98%E8%81%8C%E4%BD%8D"
 ],
@@ -59941,16 +59968,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://sandvik.wd3.myworkdayjobs.com/de-DE/walter-jobs",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://sandvik.wd3.myworkdayjobs.com/de-DE/walter-jobs"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.walter-tools.com"
 },
@@ -61785,16 +61813,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://talents.witron.com/studenten",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://talents.witron.com/studenten"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.witron.de"
 },
@@ -69013,16 +69042,15 @@
 "campus_site": "https://careers.doctolib.com",
 "system": "",
 "hires": [
-"graduate",
-"internship",
-"experienced"
+"internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://careers.doctolib.com"
+"https://careers.doctolib.com",
+"https://careers.doctolib.com/jobs/?search=intern"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.doctolib.de"
 },
@@ -70476,7 +70504,8 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.bayer.com/de/karriere/traineeprogramm-kommunikation"
+"https://www.bayer.com/de/karriere/traineeprogramm-kommunikation",
+"https://www.bayer.com/de-de/deutschland/karriere/dein-einstieg/bayer-ausbildung/traineeprogramm-kommunikation"
 ],
 "checked": "2026-12",
 "site_candidates": [
@@ -70707,16 +70736,17 @@
 "listed": "XETRA DRW3",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.draeger.com/de_de/Career/Students",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Work permit for Germany required (non-EU students); enrolled students only",
+"sources": [
+"https://www.draeger.com/de_de/Career/Students"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.draeger.com"
 },
@@ -70951,7 +70981,8 @@
 "notes": "",
 "sources": [
 "https://www.eppendorf.com/au-en/company-careers/",
-"https://corporate.eppendorf.com/en/career/careers-at-eppendorf/internships-final-papers"
+"https://corporate.eppendorf.com/en/career/careers-at-eppendorf/internships-final-papers",
+"https://www.eppendorf.com/de-de/company-careers/career/careers-at-eppendorf/working-students-final-papers/"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -72282,16 +72313,18 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.cslbehring.de/karriere/early-careers-at-csl/praktikum",
 "system": "",
 "hires": [
 "graduate",
 "internship"
 ],
 "roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
+"notes": "Work permit for Germany required (non-European students)",
+"sources": [
+"https://www.cslbehring.de/karriere/early-careers-at-csl/praktikum"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cslbehring.de"
 },
@@ -77840,16 +77873,12 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://www.lonza.com/jobs/R73192",
+"campus_site": "",
 "system": "",
-"hires": [
-"internship"
-],
+"hires": [],
 "roles": [],
 "notes": "",
-"sources": [
-"https://www.lonza.com/jobs/R73192"
-],
+"sources": [],
 "checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.lonza.com"
@@ -78609,7 +78638,6 @@
 "campus_site": "https://telekom-growthhub.eightfold.ai/careers/join",
 "system": "Eightfold",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
@@ -78621,9 +78649,10 @@
 ],
 "notes": "",
 "sources": [
-"https://telekom-growthhub.eightfold.ai/careers/join"
+"https://telekom-growthhub.eightfold.ai/careers/join",
+"https://careers.telekom.com/de/jobs?experience_level=Werkstudentent%C3%A4tigkeit%3Bstudentisches+Praktikum%3BEinstiegsprogram"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.telekom.com"
 },
@@ -80412,15 +80441,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.disneycareers.com/en/search-jobs?acm=ALL&alrpm=2921044",
 "system": "",
 "hires": [
 "internship"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.disneycareers.com/en/search-jobs?acm=ALL&alrpm=2921044"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.disney.de"
 },
@@ -80918,18 +80949,19 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.karriere-spiegelgruppe.de/",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [
 "Journalism trainee"
 ],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.karriere-spiegelgruppe.de/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.spiegelgruppe.de"
 },
@@ -84686,7 +84718,8 @@
 "notes": "",
 "sources": [
 "https://mediengruppe-bayern-gmbh.jobs.personio.de/job/1586386",
-"https://mediengruppe-bayern-gmbh.jobs.personio.de/"
+"https://mediengruppe-bayern-gmbh.jobs.personio.de/",
+"https://mediengruppe-bayern-gmbh.jobs.personio.de/job/2821074"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -94947,10 +94980,11 @@
 "internship"
 ],
 "roles": [],
-"notes": "",
+"notes": "Interviews are held in German and English (two of three in German)",
 "sources": [
 "https://www.kearney.com/careers/opportunities/internal-roles-and-pathways",
-"https://www.de.kearney.com/summer-trainee-/-summer-associate"
+"https://www.de.kearney.com/summer-trainee-/-summer-associate",
+"https://kearney-jobs.de/studenten/"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -95177,12 +95211,13 @@
 "campus_site": "https://www.horvath-partners.com/de/karriere/jobs/jobsuche/job-detailseite/detail/414",
 "system": "",
 "hires": [
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.horvath-partners.com/de/karriere/jobs/jobsuche/job-detailseite/detail/414"
+"https://www.horvath-partners.com/de/karriere/jobs/jobsuche/job-detailseite/detail/414",
+"https://www.horvath-partners.com/de/karriere/deine-einstiegsmoeglichkeiten/absolventinnen"
 ],
 "checked": "2026-12",
 "site_candidates": [],
@@ -100038,11 +100073,10 @@
 "campus_site": "https://www.taylorwessing.com/en/careers/working-internationally",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
-"notes": "Associate roles require the German Second State Examination (Zweites Staatsexamen)",
+"notes": "Law internships for students in at least their fifth semester of law",
 "sources": [
 "https://www.taylorwessing.com/en/careers/working-internationally",
 "https://www.taylorwessing.com/de/careers/germany/career-germany-praktikanten"
@@ -100667,8 +100701,7 @@
 "campus_site": "https://www.sullcrom.com/careers/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
@@ -100739,7 +100772,7 @@
 "internship"
 ],
 "roles": [],
-"notes": "Associate roles require the German Second State Examination (Zweites Staatsexamen)",
+"notes": "The grade 'vollbefriedigend' is required in both state law examinations",
 "sources": [
 "https://www.kirkland.com/careers/united-states/law-students",
 "https://karriere.kirkland.com/einstiegsmoeglichkeiten/"
@@ -100808,7 +100841,7 @@
 "internship"
 ],
 "roles": [],
-"notes": "Associate roles require the German Second State Examination (Zweites Staatsexamen)",
+"notes": "Mid-level to senior law students and law graduates with a strong academic record; fluent English required",
 "sources": [
 "https://www.jonesday.com/en/careers/positions/trainees",
 "https://www.jonesday.com/en/careers/locations/germany"
@@ -100871,11 +100904,10 @@
 "campus_site": "https://www.nortonrosefulbright.com/en-au/careers",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
-"notes": "Associate roles require the German Second State Examination (Zweites Staatsexamen)",
+"notes": "Law internships for students from their fifth semester of law",
 "sources": [
 "https://www.nortonrosefulbright.com/en-au/careers",
 "https://www.nortonrosefulbright.com/de-de/careers/praktikum"
@@ -101041,11 +101073,10 @@
 "campus_site": "https://perkinscoie.wd115.myworkdayjobs.com/en-US/perkinscoieexternal",
 "system": "Workday",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
-"notes": "Associate roles require the German Second State Examination (Zweites Staatsexamen)",
+"notes": "Law students in their fourth semester or past the intermediate examination",
 "sources": [
 "https://perkinscoie.wd115.myworkdayjobs.com/en-US/perkinscoieexternal",
 "https://www.ashurstperkinscoie.com/en/careers/students-and-graduates/germany-internship/"
@@ -101177,8 +101208,7 @@
 "campus_site": "https://www.twobirds.com/en/careers",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "Associate roles require the German Second State Examination (Zweites Staatsexamen)",
@@ -101243,11 +101273,10 @@
 "campus_site": "https://careers.dentons.com/go/Opportunities-in-Germany/8677402/",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"experienced"
 ],
 "roles": [],
-"notes": "Associate roles require the German Second State Examination (Zweites Staatsexamen)",
+"notes": "",
 "sources": [
 "https://careers.dentons.com/go/Opportunities-in-Germany/8677402/"
 ],
@@ -130158,14 +130187,16 @@
 "campus_site": "https://www.bs-shipmanagement.com/careers-on-shore/",
 "system": "",
 "hires": [
+"graduate",
 "internship"
 ],
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.bs-shipmanagement.com/careers-on-shore/"
+"https://www.bs-shipmanagement.com/careers-on-shore/",
+"https://www.bs-shipmanagement.com/careers-on-shore/early-career-programmes/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.bs-shipmanagement.com"
 },

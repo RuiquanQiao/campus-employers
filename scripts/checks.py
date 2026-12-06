@@ -65,10 +65,17 @@ def recheck(cc: str, size: int, listed: bool) -> int:
     return 0
 
 
+def passes(cc: str) -> list[Path]:
+    """The result files in the order they apply: the first pass (<cc>-NN), the second (<cc>-ats, <cc>-rNN), and
+    last the browser pass (<cc>-browser-NN), which read the pages the others could not open."""
+    return sorted(OUT.glob(f"{cc}-*.out.jsonl"), key=lambda f: ("-browser" in f.name, f.name))
+
+
 def latest(cc: str, skip: str = "") -> dict[str, dict]:
-    """Each employer's latest line: the first pass (<cc>-NN), then the second (<cc>-ats, <cc>-rNN) over it."""
+    """Each employer's latest line: the first pass (<cc>-NN), then the second (<cc>-ats, <cc>-rNN) and the browser
+    pass over it."""
     results: dict[str, dict] = {}
-    for f in sorted(OUT.glob(f"{cc}-*.out.jsonl")):
+    for f in passes(cc):
         if f.name == skip:
             continue
         for line in f.read_text(encoding="utf-8-sig").splitlines():
@@ -89,8 +96,8 @@ def keep(old: dict | None, new: dict) -> bool:
 def apply(cc: str, dry: bool) -> int:
     results: dict[str, dict] = {}
     bad = 0
-    # sorted: <cc>-NN (first pass) before <cc>-rNN (second pass), so a second-pass line replaces the first
-    for f in sorted(OUT.glob(f"{cc}-*.out.jsonl")):
+    # <cc>-NN (first pass), then <cc>-rNN (second pass), then <cc>-browser-NN: a later line replaces an earlier one
+    for f in passes(cc):
         for line in f.read_text(encoding="utf-8-sig").splitlines():
             if not line.strip():
                 continue
@@ -137,12 +144,14 @@ def apply(cc: str, dry: bool) -> int:
             hires = [h for h in (r.get("hires") or []) if h in HIRES]
             if hires:
                 rec["hires"] = hires
+            # stamped when this page is new to the record: a confirmation applied before keeps the month it was read
+            if page not in (rec.get("sources") or []) or not rec.get("checked"):
+                rec["checked"] = month
             if page.startswith("http"):
                 if not rec.get("campus_site"):
                     rec["campus_site"] = page
                     stats["site"] += 1
                 rec["sources"] = list(dict.fromkeys([*(rec.get("sources") or []), page]))
-            rec["checked"] = month
             changed = True
         if changed and not dry:
             f.write_text("".join(json.dumps(x, ensure_ascii=False) + "\n" for x in recs), encoding="utf-8")

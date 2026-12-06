@@ -10,7 +10,7 @@
 {"name": "Memmert", "status": "confirmed", "programme": "https://www.memmert.com/de/warum-memmert/unternehmen/karriere/absolventen-und-berufserfahrene", "hires": ["graduate", "experienced"], "notes": "", "evidence": ""}
 {"name": "SERVA Electrophoresis", "status": "confirmed", "programme": "https://www.serva.de/deDE/803_Veranstaltungen_Workshops_and_Praktika.html", "hires": ["internship"], "notes": "Internships for students of a technical or natural-science subject", "evidence": "Für Studenten einer technisch-naturwissenschaftlichen Fachrichtung"}
 {"name": "Shimadzu Europa", "status": "careers_only", "programme": "https://shimadzu-eu.career.softgarden.de/", "hires": ["experienced"], "notes": "", "evidence": ""}
-{"name": "Lonza Cologne", "status": "confirmed", "programme": "https://www.lonza.com/jobs/R73192", "hires": ["internship"], "notes": "", "evidence": ""}
+{"name": "Lonza Cologne", "status": "careers_only", "programme": "", "hires": ["experienced"], "notes": "", "evidence": "browser pass: posting R73192 returns 404; no student-level job in Cologne"}
 {"name": "c-LEcta", "status": "careers_only", "programme": "https://www.c-lecta.com/de/karriere/jobs", "hires": [], "notes": "", "evidence": ""}
 {"name": "Indivumed", "status": "careers_only", "programme": "https://www.indivumed.com/about-us/career/", "hires": [], "notes": "", "evidence": ""}
 {"name": "Virbac Germany", "status": "careers_only", "programme": "https://corporate.virbac.com/home/careers.html", "hires": [], "notes": "", "evidence": ""}

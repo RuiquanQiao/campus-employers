@@ -20,7 +20,7 @@
 {"name": "Kreissparkasse Reutlingen", "status": "careers_only", "programme": "https://www.ksk-reutlingen.de/de/home/ihre-sparkasse/karriere.html", "hires": [], "notes": "", "evidence": ""}
 {"name": "Sparkasse Hildesheim Goslar Peine", "status": "careers_only", "programme": "https://www.sparkasse-hgp.de/de/home/karriere.html", "hires": [], "notes": "", "evidence": ""}
 {"name": "Sparkasse Allgäu", "status": "careers_only", "programme": "https://www.sparkasse.de/jobboerse/sparkasse-allgaeu/karriere.html", "hires": [], "notes": "", "evidence": ""}
-{"name": "Sparkasse Niederbayern-Mitte", "status": "confirmed", "programme": "https://www.sparkasse-niederbayern-mitte.de/de/home/ihre-sparkasse/karriere.html?n=true", "hires": ["graduate"], "notes": "", "evidence": ""}
+{"name": "Sparkasse Niederbayern-Mitte", "status": "careers_only", "programme": "", "hires": [], "notes": "", "evidence": "browser pass: Praktika only for FOS and school pupils; Studierende/Absolventen link goes to general job listings"}
 {"name": "Sparkasse Trier", "status": "careers_only", "programme": "https://sparkasse-trier.helixjobs.com/_/career", "hires": [], "notes": "", "evidence": ""}
 {"name": "Sparkasse Halle", "status": "confirmed", "programme": "https://saalesparkasse.helixjobs.com/Studium/career", "hires": ["graduate"], "notes": "", "evidence": ""}
 {"name": "Sparkasse Paderborn-Detmold-Höxter", "status": "confirmed", "programme": "https://www.sparkasse-pdh.de/de/home/ihre-sparkasse/karriere-spk.html?n=true", "hires": ["internship"], "notes": "", "evidence": ""}

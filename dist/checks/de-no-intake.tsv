@@ -3,7 +3,6 @@ Oldenburgische Landesbank	https://www.olb.de/ueber-uns/karriere/einsteiger-und-e
 IKB Deutsche Industriebank		banking-01.jsonl
 Merck Finck	https://www.merckfinck.de/de-de/karriere	banking-01.jsonl
 Mercedes-Benz Bank	https://group.mercedes-benz.com/karriere/studenten/praktikum/	banking-01.jsonl
-BayernLB	https://www.bayernlb.de/internet/de/blb/resp/karriere_1/berufserfahrene/uebersicht_5/uebersicht_berufs.jsp	banking-02.jsonl
 Investitionsbank Berlin		banking-02.jsonl
 WIBank	https://www.wibank.de/wibank/diewibank/karriere	banking-02.jsonl
 Sächsische Aufbaubank		banking-02.jsonl
@@ -26,11 +25,11 @@ Hamburger Volksbank	https://www.hamburger-volksbank.de/karriere/uebersicht.html	
 Volksbank Köln Bonn	https://www.volksbank-koeln-bonn.de/karriere.html	banking-05.jsonl
 Dortmunder Volksbank	https://www.dovoba.de/karriere.html	banking-05.jsonl
 Sparda-Bank West	https://sparda-west.helixjobs.com/_/career	banking-05.jsonl
-Sparda-Bank Hessen	https://www.sparda-hessen.de/jobs/job-portal.html	banking-05.jsonl
+Sparda-Bank Hessen	https://www.sparda-hessen.de/jobs/job-portal/spardajobs.html	banking-05.jsonl
 PSD Bank Nord	https://www.psd-nord.de/karriere.html	banking-05.jsonl
 J.P. Morgan Germany	https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates	banking-06.jsonl
 UBS Europe	https://www.ubs.com/global/en/careers/early-careers.html	banking-06.jsonl
-Standard Chartered Germany	https://www.sc.com/en/global-careers/early-careers/our-programmes/graduates/	banking-06.jsonl
+Standard Chartered Germany	https://www.sc.com/en/global-careers/spotlight-career-opportunities/career-locations/	banking-06.jsonl
 Barclays Deutschland	https://www.easybank.de/easybank-de/ueber-uns/job-karriere	banking-06.jsonl
 BNY Germany	https://www.bny.com/corporate/global/en/about-us/careers/students.html	banking-06.jsonl
 State Street Bank International	https://careers.statestreet.com/global/en/state-street-early-careers	banking-06.jsonl
@@ -45,7 +44,7 @@ N26	https://n26.com/en-eu/careers	banking-06.jsonl
 C24 Bank	https://www.c24.de/karriere	banking-06.jsonl
 norisbank	https://www.norisbank.de/ueber-uns/karriere/arbeiten-mit-uns.html	banking-06.jsonl
 BHW Bausparkasse	https://www.bhw.de/startseite/unternehmen/karriere.html	banking-06.jsonl
-Mastercard Germany		banking-07.jsonl
+Mastercard Germany	https://careers.mastercard.com/us/en/search-results?keywords=Germany	banking-07.jsonl
 Visa Germany		banking-07.jsonl
 PayPal Deutschland		banking-07.jsonl
 Unzer	https://www.unzer.com/de/karriere/	banking-07.jsonl
@@ -56,12 +55,13 @@ Worldline Germany	https://jobs.worldline.com/content/Early-Careers/?locale=en_US
 Fiserv Germany	https://careers.fiserv.com/us/en	banking-07.jsonl
 PPRO	https://www.ppro.com/careers/	banking-07.jsonl
 Billie	https://www.billie.io/jobs	banking-07.jsonl
-Euro Kartensysteme	https://www.eurokartensysteme.de/de/karriere/	banking-07.jsonl
+Euro Kartensysteme	https://www.eurokartensysteme.de/de/karriere/vakanzen/	banking-07.jsonl
 Bank für Kirche und Diakonie	https://kd-bank.helixjobs.com/kd-bank-karriere/joblist	banking-07.jsonl
 Kreissparkasse Steinfurt	https://www.ksk-steinfurt.de/de/home/ihre-sparkasse/karriere.html	banking-07.jsonl
 Kreissparkasse Reutlingen	https://www.ksk-reutlingen.de/de/home/ihre-sparkasse/karriere.html	banking-07.jsonl
 Sparkasse Hildesheim Goslar Peine	https://www.sparkasse-hgp.de/de/home/karriere.html	banking-07.jsonl
 Sparkasse Allgäu	https://www.sparkasse.de/jobboerse/sparkasse-allgaeu/karriere.html	banking-07.jsonl
+Sparkasse Niederbayern-Mitte	https://www.sparkasse-niederbayern-mitte.de/de/home/ihre-sparkasse/karriere.html?n=true	banking-07.jsonl
 Sparkasse Trier	https://sparkasse-trier.helixjobs.com/_/career	banking-07.jsonl
 Kreissparkasse Ahrweiler	https://www.kreissparkasse-ahrweiler.de/de/home/ihre-sparkasse/karriere.html?n=true&stref=hnav	banking-07.jsonl
 Sparkasse Göttingen	https://www.sparkasse.de/jobboerse/sparkasse-goettingen/karriere.html	banking-07.jsonl
@@ -76,7 +76,6 @@ Kaefer	https://kaefer-deutschland.com/karriere/	built-02.jsonl
 Wiebe	https://wiebe.de/karriere/	built-02.jsonl
 GP Papenburg	https://gp-papenburg.de/careers/internships	built-02.jsonl
 Epple	https://gustav-epple.de/karriere/	built-02.jsonl
-Bickhardt Bau	https://www.bickhardt-bau-jobs.de	built-02.jsonl
 SchwörerHaus	https://www.schwoererhaus.de/arbeiten-bei-schwoererhaus/jobs/	built-02.jsonl
 Town & Country Haus	https://www.tc.de/unternehmen/job-karriere-bei-town-country-haus	built-02.jsonl
 Deutsche Wohnen	https://www.deutsche-wohnen.com/ueber-uns/unternehmen/karrieremoeglichkeiten	built-03.jsonl
@@ -176,7 +175,7 @@ Engelhorn	https://info.engelhorn.com/karriere/	consumer-04.jsonl
 Hirmer		consumer-04.jsonl
 C&A Deutschland	https://www.c-and-a.com/eu/en/corporate/company/careers/start	consumer-04.jsonl
 Playmobil		consumer-04.jsonl
-Edeka Südbayern		consumer-05.jsonl
+Edeka Südbayern	https://verbund.edeka/karriere/stellenboerse/?regions=SB	consumer-05.jsonl
 Edeka Hessenring		consumer-05.jsonl
 Douglas	https://careers.douglas.group/de/en/jobs/	consumer-05.jsonl
 dennree	https://karriere.dennree.de/	consumer-06.jsonl
@@ -277,7 +276,7 @@ Fidelity International Germany	https://careers.fidelityinternational.com/early-c
 Franklin Templeton Germany	https://careers.franklintempleton.com/us/en/early-careers	finance-04.jsonl
 BofA Securities Germany		finance-05.jsonl
 Jefferies Germany	https://www.jefferies.com/careers/students-and-graduates/	finance-05.jsonl
-Lazard Germany		finance-05.jsonl
+Lazard Germany	https://icbpjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/LazardStudentCareers/jobs	finance-05.jsonl
 Mizuho Germany	https://www.mizuhogroup.com/emea/careers/internship-programme	finance-05.jsonl
 SMBC Germany	https://www.smbcgroup.com/emea/careers	finance-05.jsonl
 Kepler Cheuvreux Germany	https://keplercheuvreux.teamtailor.com/jobs	finance-05.jsonl
@@ -304,6 +303,7 @@ Lang & Schwarz	https://www.ls-d.de/unternehmen/karriere	finance-07.jsonl
 Baader Bank	https://www.baaderbank.de/karriere	finance-07.jsonl
 flatexDEGIRO	https://flatexdegiro.com/English/career/jobs/default.aspx	finance-07.jsonl
 Scope Group	https://careers.scopegroup.com/	finance-07.jsonl
+S&P Global Germany	https://careers.spglobal.com/jobs?location=Frankfurt	finance-07.jsonl
 Fitch Ratings Germany	https://careers.fitch.group/go/Early-Talent/8885001/	finance-07.jsonl
 State Street Germany	https://careers.statestreet.com/global/en/state-street-early-careers	finance-07.jsonl
 FNZ Germany	https://www.fnz.com/careers/graduates	finance-07.jsonl
@@ -351,7 +351,7 @@ City of Offenbach	https://www.offenbach.de/buerger_innen/rathaus-politik/arbeit-
 City of Trier	https://www.trier.de/karriere/ausbildungsberufe/2600.Probier-dich-aus---Praktikum.html	government-07.jsonl
 X-FAB	https://www.xfabulous.com	hardware-01.jsonl
 Elmos Semiconductor		hardware-01.jsonl
-NVIDIA Germany		hardware-01.jsonl
+AMD Germany	https://www.amd.com/en/corporate/careers/student-programs/regional-programs.html	hardware-01.jsonl
 Vishay Germany		hardware-01.jsonl
 Freiberger Compound Materials		hardware-01.jsonl
 SiCrystal		hardware-01.jsonl
@@ -386,7 +386,6 @@ Mettler-Toledo Germany		hardware-04.jsonl
 imc Test & Measurement	https://www.imc-tm.com/about-imc/jobs	hardware-04.jsonl
 Gossen Metrawatt		hardware-04.jsonl
 Vitronic		hardware-04.jsonl
-Würth Elektronik (circuit boards)		hardware-05.jsonl
 ERNI Electronics		hardware-05.jsonl
 Vossloh-Schwabe	https://www.vossloh-schwabe.com/vossloh-schwabe/karriere	hardware-05.jsonl
 KSG		hardware-05.jsonl
@@ -397,6 +396,7 @@ Lauterbach		hardware-06.jsonl
 Sennheiser		hardware-06.jsonl
 devolo	https://www.devolo.de/de/ueber-devolo/karriere/stellenangebote	hardware-06.jsonl
 Funkwerk		hardware-06.jsonl
+Sony Europe (Stuttgart Technology Center)	https://sonyglobal.wd1.myworkdayjobs.com/en-US/SonyGlobalCareers?q=Stuttgart	hardware-06.jsonl
 Stemmer Imaging		hardware-06.jsonl
 Telit Cinterion Germany	https://www.telit.com/about/careers	hardware-06.jsonl
 Hyperstone	https://www.swissbit.com/career	hardware-06.jsonl
@@ -414,7 +414,7 @@ Stiftung der Cellitinnen		healthcare-02.jsonl
 Bethel		healthcare-03.jsonl
 Evangelische Stiftung Alsterdorf		healthcare-03.jsonl
 Elisabeth Vinzenz Verbund		healthcare-03.jsonl
-Barmherzige Brüder Bayern		healthcare-03.jsonl
+Barmherzige Brüder Bayern	https://www.barmherzige-regensburg.de/karriere	healthcare-03.jsonl
 Deutsches Rotes Kreuz		healthcare-03.jsonl
 Arbeiter-Samariter-Bund		healthcare-03.jsonl
 AWO		healthcare-03.jsonl
@@ -475,6 +475,7 @@ Medizinischer Dienst Baden-Württemberg	https://www.md-bw.de/karriere	healthcare
 Medizinischer Dienst Westfalen-Lippe	https://www.md-wl.de/karriere	healthcare-08.jsonl
 Medizinischer Dienst Niedersachsen	https://www.md-niedersachsen.de/karrierebereich	healthcare-08.jsonl
 Kassenärztliche Bundesvereinigung	https://www.karriere.kbv.de/	healthcare-08.jsonl
+Kassenärztliche Vereinigung Bayerns	https://jobs.kvb.de/alle-jobs	healthcare-08.jsonl
 Kassenärztliche Vereinigung Nordrhein	https://karriere.kvno.de/karriere	healthcare-08.jsonl
 Kassenärztliche Vereinigung Niedersachsen	https://www.kvn.de/Karriere.html	healthcare-08.jsonl
 IQWiG	https://www.iqwig.de/ueber-uns/karriere/	healthcare-08.jsonl
@@ -485,6 +486,7 @@ Alte Oldenburger	https://alte-oldenburger.de/karriere	healthcare-09.jsonl
 Medicproof	https://www.medicproof.de	healthcare-09.jsonl
 PKV-Verband	https://www.pkv.de/verband/karriere/	healthcare-09.jsonl
 Balluff	https://jobs.balluff.com/Jobs/All	industrial-01.jsonl
+HBK	https://www.hbkworld.com/en/about/careers	industrial-02.jsonl
 RobCo	https://www.rob.co/careers	industrial-03.jsonl
 Nikon SLM Solutions	https://hr.slm-solutions.com/job-offers.html	industrial-03.jsonl
 Hoffmann Group		industrial-03.jsonl
@@ -547,9 +549,12 @@ Marley Spoon	https://apply.marleyspoon.com/jobs	internet-03.jsonl
 AutoScout24		internet-03.jsonl
 Indeed Germany	https://www.indeed.com/careers	internet-04.jsonl
 JOIN	https://join.com/companies/join	internet-04.jsonl
+Babbel	https://jobs.babbel.com/en/	internet-04.jsonl
 Freeletics	https://freeletics.jobs.personio.com/	internet-04.jsonl
 sofatutor	https://jobs.sofatutor.com/job-uebersicht	internet-04.jsonl
 simpleclub	https://simpleclub.com/careers	internet-04.jsonl
+ResearchGate	https://www.researchgate.net/careers	internet-04.jsonl
+Ecosia	https://www.ecosia.org/about/careers/	internet-04.jsonl
 eyeo	https://eyeo.com/careers/	internet-04.jsonl
 ParshipMeet Group	https://www.parshipmeet.com/en/careers/jobs/	internet-04.jsonl
 SoundCloud	https://soundcloud.com/company/careers/	internet-04.jsonl
@@ -572,6 +577,7 @@ DENIC	https://www.denic.de/karriere/	internet-05.jsonl
 DE-CIX	https://de-cix.onlyfy.jobs/	internet-05.jsonl
 Carl Zeiss Meditec		lifesci-01.jsonl
 CureVac		lifesci-01.jsonl
+Hexal	https://www.sandoz.com/careers/job-search/?field_job_country=LOC_DE	lifesci-01.jsonl
 Lilly Germany		lifesci-02.jsonl
 Novo Nordisk Germany		lifesci-02.jsonl
 Gilead Sciences Germany		lifesci-02.jsonl
@@ -636,7 +642,7 @@ ICON Germany	https://careers.iconplc.com/early-careers	lifesci-07.jsonl
 Parexel Germany	https://jobs.parexel.com/germany-spotlight-location	lifesci-07.jsonl
 Syneos Health Germany	https://germany.commercialcareers.syneoshealth.com/	lifesci-07.jsonl
 Medpace Germany	https://www.medpace.com/careers/profiles/new-graduates-interns/	lifesci-07.jsonl
-Charles River Germany	https://careers.criver.com/go/Science-Jobs-in-Erkrath/4030000/	lifesci-07.jsonl
+Charles River Germany	https://careers.criver.com/search/?q=&locationsearch=Germany	lifesci-07.jsonl
 CRS Clinical Research Services	https://hvivo.com/karriere	lifesci-07.jsonl
 FGK Clinical Research	https://fgk-group.com/career/	lifesci-07.jsonl
 Alcedis	https://www.alcedis.de/de/career	lifesci-07.jsonl
@@ -654,6 +660,7 @@ Coloplast Germany	https://careers.coloplast.com/?locale=de_DE	lifesci-08.jsonl
 KaVo Dental	https://www.kavo.com/en/career/job-opportunities	lifesci-08.jsonl
 Stiegelmeyer	https://www.stiegelmeyer-group.com/en/careers/	lifesci-08.jsonl
 Shimadzu Europa	https://shimadzu-eu.career.softgarden.de/	lifesci-09.jsonl
+Lonza Cologne	https://www.lonza.com/careers/job-search	lifesci-09.jsonl
 c-LEcta	https://www.c-lecta.com/de/karriere/jobs	lifesci-09.jsonl
 Indivumed	https://www.indivumed.com/about-us/career/	lifesci-09.jsonl
 Virbac Germany	https://corporate.virbac.com/home/careers.html	lifesci-09.jsonl
@@ -668,6 +675,7 @@ altona Diagnostics	https://altona-diagnostics.com/career/jobs/	lifesci-09.jsonl
 TIB Molbiol	https://tib-molbiol.com/career-tib-molbiol	lifesci-09.jsonl
 PharmaLex	https://www.cencora.com/initiatives/pharmalex	lifesci-09.jsonl
 Scope International	https://scope-international.com/career	lifesci-09.jsonl
+Deutsche Telekom Technik	https://careers.telekom.com/de	media-01.jsonl
 NetCologne	https://netcologne-unternehmen.de/karriere/stellenangebote/	media-01.jsonl
 PŸUR	https://jobs.pyur.com	media-01.jsonl
 htp	https://karriere.htp.net/stellenangebote.html	media-01.jsonl
@@ -678,16 +686,16 @@ Sky Deutschland	https://jobsearch.createyourowncareer.com/RTL	media-01.jsonl
 Colt Technology Services Germany	https://www.colt.net/careers/	media-01.jsonl
 GlasfaserPlus	https://glasfaserplus.de/karriere/	media-01.jsonl
 Thüringer Netkom	https://www.netkom.de/unternehmen/karriere	media-01.jsonl
+Telekom Security	https://careers.telekom.com/de	media-01.jsonl
 ARD Degeto	https://www.degeto.de/offene-stellen	media-02.jsonl
 ZDF Studios	https://www.zdf-studios.com/de/unternehmen/karriere	media-02.jsonl
 ITV Studios Germany	https://itv-studios-germany.jobs.personio.de/	media-02.jsonl
 Warner Bros. Discovery Germany	https://careers.wbd.com/global/en/search-results?keywords=intern&location=Germany	media-02.jsonl
-The Walt Disney Company Germany	https://join.disneycareers.com/global/en/search-results?keywords=intern&location=Germany	media-02.jsonl
-Sony Pictures Germany	https://www.sonypicturesjobs.com/	media-02.jsonl
+Sony Pictures Germany	https://www.sonypicturesjobs.com/internships	media-02.jsonl
 Netflix Germany	https://jobs.netflix.com/	media-02.jsonl
 Studio 100 Media	https://www.studio100international.com/en/careers/	media-02.jsonl
 Joyn	https://karriere.prosiebensat1.com/studierende	media-03.jsonl
-Ippen Media	https://ippen-digital.onlyfy.jobs/	media-03.jsonl
+Ippen Media	https://ippen-digital.onlyfy.jobs/en	media-03.jsonl
 BMG	https://jobsearch.createyourowncareer.com/BMG/search/?q=Praktikum	media-04.jsonl
 Wiley-VCH	https://www.wiley.com/en-de/about-us/careers/	media-04.jsonl
 Wolters Kluwer Deutschland	https://careers.wolterskluwer.com/de-de/early-careers	media-04.jsonl
@@ -723,7 +731,7 @@ Medien Union	https://www.medien-union.de/karriere/	media-07.jsonl
 Kicker	https://jobs.olympia-verlag.de/	media-07.jsonl
 Ad Alliance	https://www.ad-alliance.de	media-07.jsonl
 Telekom Innovation Laboratories	https://laboratories.telekom.com/	media-07.jsonl
-Deutsche Telekom Service	https://telekom-growthhub.eightfold.ai/careers/join	media-07.jsonl
+Deutsche Telekom Service	https://careers.telekom.com/de	media-07.jsonl
 DAZN Germany	https://www.dazn.com/de-DE/news/fussball/jobs-dazn-news-offene-stellenausschreibungen/yufntkmeoazy1139v11fm3qof	media-07.jsonl
 Alexander von Humboldt Foundation	https://www.humboldt-foundation.de/entdecken/karriere-die-stiftung-als-arbeitgeberin	nonprofit-01.jsonl
 Studienstiftung	https://www.studienstiftung.de/service/stellenausschreibungen	nonprofit-01.jsonl
@@ -739,6 +747,7 @@ ICLEI World Secretariat	https://iclei.org/jobs/	nonprofit-01.jsonl
 Fulbright Germany		nonprofit-01.jsonl
 SWP	https://www.swp-berlin.org/karriere	nonprofit-02.jsonl
 BICC	https://bicc.de/Cosmos/Vacancies	nonprofit-02.jsonl
+Munich Security Conference	https://securityconference.org/ueber-uns/stellenangebote-ausschreibungen/	nonprofit-02.jsonl
 interface	https://www.interface-eu.org/jobs	nonprofit-02.jsonl
 Das Progressive Zentrum	https://das-progressive-zentrum.factorialhr.de/	nonprofit-02.jsonl
 Institut für Europäische Politik	https://iep-berlin.de/de/ueber/jobs/	nonprofit-02.jsonl
@@ -874,6 +883,7 @@ Grub Brugger	https://grub-brugger.jobs.personio.de/	pro-07.jsonl
 Dissmann Orth	https://www.dissmannorth.de/karriere	pro-07.jsonl
 Grünecker	https://grunecker.de/jobs/	pro-07.jsonl
 K&L Gates	https://klgateseurope.bigredsky.com/page.php?	pro-08.jsonl
+Dentons	https://careers.dentons.com/go/Opportunities-in-Germany/8677402/	pro-08.jsonl
 Goodwin	https://www.goodwinlaw.com/en/careers-pages/legal-careers	pro-08.jsonl
 Dechert	https://www.dechert.com/careers/emea-early-careers.html	pro-08.jsonl
 King & Spalding	https://www.kslaw.com/careers/early-careers	pro-09.jsonl
@@ -1071,7 +1081,7 @@ DB Systel	https://db.jobs/de-de/dein-einstieg/studierende/werkstudierendentaetig
 Lufthansa Systems	https://www.lhsystems.com/career	software-03.jsonl
 Amadeus Germany	https://amadeus.com/en/careers/locations/erding	software-03.jsonl
 Cognigy	https://www.cognigy.com/careers	software-03.jsonl
-Deutsche Telekom IT	https://www.telekom.com/de/karriere	software-04.jsonl
+Deutsche Telekom IT	https://careers.telekom.com/de	software-04.jsonl
 NTT DATA Germany	https://careers.nttdata.com/global/en	software-04.jsonl
 DXC Technology Germany	https://careers.dxc.com/	software-04.jsonl
 Nagarro	https://www.nagarro.com/en/careers/germany?hsLang=en	software-04.jsonl
@@ -1117,6 +1127,7 @@ Magna Germany	https://www.magna.com/de/karriere/studierende	transport-03.jsonl
 Forvia Germany	https://www.forvia.com/en/careers/start-your-career-forvia	transport-03.jsonl
 Adient Germany	https://www.adient.com/careers/	transport-03.jsonl
 Aptiv Germany	https://www.aptiv.com/en/jobs/students/aptiv-early-talent	transport-03.jsonl
+SMP Deutschland	https://careers.motherson.com/en/country/germany	transport-03.jsonl
 Akkodis Germany	https://www.akkodis.com/de-de/karriere	transport-03.jsonl
 hofer powertrain	https://hofer-powertrain.softgarden.io/de/vacancies	transport-03.jsonl
 Krone Commercial Vehicle Group	https://krone-group.com/karriere/	transport-03.jsonl
@@ -1162,5 +1173,4 @@ Yanfeng Germany		transport-08.jsonl
 Stellantis Deutschland	https://careers.stellantis.com/global-students/	transport-09.jsonl
 Jaguar Land Rover Deutschland	https://jaguarlandrovercareers.com/go/Germany/8817701	transport-09.jsonl
 Stahlgruber	https://www.lkqkarriere.de/ausbildung-karriere/young-professionals	transport-09.jsonl
-Bernhard Schulte Shipmanagement	https://www.bs-shipmanagement.com/careers-on-shore/early-career-programmes/	transport-09.jsonl
 SAL Heavy Lift	https://www.harren-group.com/careers/on-land/traineeships	transport-09.jsonl

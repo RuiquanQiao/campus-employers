@@ -1,0 +1,8 @@
+{"name": "University Hospitals of Morecambe Bay", "status": "confirmed", "programme": "https://www.uhmb.nhs.uk/news-and-events/our-campaigns/international-day-midwife-2026", "hires": ["graduate"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Calderdale and Huddersfield", "status": "confirmed", "programme": "https://www.cht.nhs.uk/working-for-us/joining-chft/clinical-roles/clinical-education", "hires": ["graduate"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Harrogate and District", "status": "confirmed", "programme": "https://www.hdft.nhs.uk/careers/yorkshire-and-humber-foundation-doctor-posts/", "hires": ["graduate"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Salisbury NHS Foundation Trust", "status": "confirmed", "programme": "https://www.salisbury.nhs.uk/working-for-team-salisbury/joining-our-maternity-team-at-salisbury-nhs-foundation-trust/", "hires": ["graduate"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Avon and Wiltshire Mental Health Partnership", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "bot check on www.awp.nhs.uk", "source": "browser"}
+{"name": "Rheinmetall BAE Systems Land", "status": "careers_only", "programme": "https://rbsl.com/careers/vacancies", "hires": ["experienced"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Cummins UK", "status": "confirmed", "programme": "https://www.cummins.com/en-apac/careers", "hires": ["graduate"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "3M UK", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "bot check on www.3m.co.uk and 3m.wd1.myworkdayjobs.com", "source": "browser"}

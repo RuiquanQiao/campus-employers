@@ -1,0 +1,18 @@
+{"name": "ARD Degeto", "status": "careers_only", "programme": "https://www.degeto.de/offene-stellen", "hires": ["experienced"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "ARD", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "browser would not open ard.de without a site approval; not opened", "source": "browser"}
+{"name": "SMP Deutschland", "status": "careers_only", "programme": "https://careers.motherson.com/en/country/germany", "hires": ["experienced"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "DHL Global Forwarding Germany", "status": "careers_only", "programme": "https://careers.dhl.com/eu/de/globalforwardingfreight", "hires": ["experienced"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Bernhard Schulte Shipmanagement", "status": "confirmed", "programme": "https://www.bs-shipmanagement.com/careers-on-shore/early-career-programmes/", "hires": ["graduate", "internship"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Saarländischer Rundfunk", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "browser would not open sr.de without a site approval; not opened", "source": "browser"}
+{"name": "Süddeutscher Verlag", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "browser would not open swmh.de or sueddeutscher-verlag.de without a site approval; not opened", "source": "browser"}
+{"name": "DuMont", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "browser would not open dumont.de without a site approval; not opened", "source": "browser"}
+{"name": "Ippen Media", "status": "careers_only", "programme": "https://ippen-digital.onlyfy.jobs/en", "hires": [], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Telekom Security", "status": "careers_only", "programme": "https://careers.telekom.com/de", "hires": [], "notes": "", "evidence": "", "source": "browser"}
+{"name": "The Walt Disney Company Germany", "status": "confirmed", "programme": "https://www.disneycareers.com/en/search-jobs?acm=ALL&alrpm=2921044", "hires": ["internship"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Deutsche Telekom", "status": "confirmed", "programme": "https://careers.telekom.com/de/jobs?experience_level=Werkstudentent%C3%A4tigkeit%3Bstudentisches+Praktikum%3BEinstiegsprogram", "hires": ["internship"], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Deutsche Telekom Technik", "status": "careers_only", "programme": "https://careers.telekom.com/de", "hires": [], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Deutsche Telekom Service", "status": "careers_only", "programme": "https://careers.telekom.com/de", "hires": [], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Deutsche Telekom Stiftung", "status": "careers_only", "programme": "https://www.telekom-stiftung.de/stiftung/stellenangebote", "hires": [], "notes": "", "evidence": "", "source": "browser"}
+{"name": "Deutsche Telekom IT", "status": "careers_only", "programme": "https://careers.telekom.com/de", "hires": [], "notes": "", "evidence": "", "source": "browser"}
+{"name": "UNHCR Germany", "status": "unreachable", "programme": "", "hires": [], "notes": "", "evidence": "bot check on www.unhcr.org", "source": "browser"}
+{"name": "Munich Security Conference", "status": "careers_only", "programme": "https://securityconference.org/ueber-uns/stellenangebote-ausschreibungen/", "hires": [], "notes": "", "evidence": "", "source": "browser"}

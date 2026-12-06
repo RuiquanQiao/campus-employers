@@ -61043,9 +61043,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.uhmb.nhs.uk/get-involved/jobs-uhmbt"
+"https://www.uhmb.nhs.uk/get-involved/jobs-uhmbt",
+"https://www.uhmb.nhs.uk/news-and-events/our-campaigns/international-day-midwife-2026"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.uhmb.nhs.uk"
 },
@@ -61919,9 +61920,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.cht.nhs.uk/news/10-year-old-harini-is-our-talented-chft-charity-christmas-card-competition-winner-cards-go-on-sale-at-crh-and-hri"
+"https://www.cht.nhs.uk/news/10-year-old-harini-is-our-talented-chft-charity-christmas-card-competition-winner-cards-go-on-sale-at-crh-and-hri",
+"https://www.cht.nhs.uk/working-for-us/joining-chft/clinical-roles/clinical-education"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cht.nhs.uk"
 },
@@ -62022,9 +62024,10 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://www.hdft.nhs.uk/careers/"
+"https://www.hdft.nhs.uk/careers/",
+"https://www.hdft.nhs.uk/careers/yorkshire-and-humber-foundation-doctor-posts/"
 ],
-"checked": "2026-11",
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hdft.nhs.uk"
 },
@@ -62535,15 +62538,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.salisbury.nhs.uk/working-for-team-salisbury/joining-our-maternity-team-at-salisbury-nhs-foundation-trust/",
 "system": "",
 "hires": [
 "graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.salisbury.nhs.uk/working-for-team-salisbury/joining-our-maternity-team-at-salisbury-nhs-foundation-trust/"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.salisbury.nhs.uk"
 },
@@ -68547,16 +68552,17 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.cummins.com/en-apac/careers",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
 "roles": [],
 "notes": "",
-"sources": [],
-"checked": "",
+"sources": [
+"https://www.cummins.com/en-apac/careers"
+],
+"checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.cummins.com"
 },
