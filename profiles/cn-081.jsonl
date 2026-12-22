@@ -18,13 +18,13 @@
 {"name": "杭叉集团", "industries": ["machinery", "robotics"], "business": "叉车、高空作业平台与智能物流装备", "intro": "国内主要叉车制造商之一，产品包括内燃叉车、电动叉车和自动导引车，控股方为杭州巨星科技实际控制人旗下企业，另有杭州国有资本参股。", "founded": 1956, "ownership": "private"}
 {"name": "杭州市公共交通集团", "industries": ["transport"], "business": "城市公共汽车客运、公共自行车与场站运营", "intro": "杭州市地面公共交通的主要运营企业，经营市内公共汽车线路，并较早在国内推行公共自行车服务。"}
 {"name": "杭州钱塘新区产业发展集团", "industries": ["real_estate", "private_equity"], "business": "产业园区开发、载体运营与产业投资", "intro": "杭州钱塘区的国有企业，承担区内产业平台的开发运营和产业项目投资。"}
-{"name": "杭州滨江投资控股集团", "industries": ["real_estate", "private_equity"], "business": "园区开发、国有资产经营与产业投资", "intro": "杭州市滨江区的国有投资控股企业，从事区内产业载体建设、资产经营和产业投资。"}
+{"name": "杭州滨江投资控股集团", "industries": ["real_estate"], "business": "房地产领域的投资控股", "intro": "杭州房地产开发企业滨江集团的控股股东，为民营投资控股公司；滨江集团从事住宅开发，总部位于杭州。"}
 {"name": "杭州临平产业发展集团", "industries": ["real_estate", "private_equity"], "business": "产业平台建设、园区运营与产业投资", "intro": "杭州市临平区的国有产业发展企业，从事区内产业平台建设和项目投资。"}
 {"name": "宁波市文化旅游投资集团", "industries": ["travel", "culture"], "business": "文化旅游项目投资、景区与文化设施运营", "intro": "宁波市属国有文化旅游企业，从事文旅项目的投资开发和文化设施的经营管理。"}
 {"name": "宁波建工股份", "industries": ["construction", "building_materials"], "business": "房屋建筑、市政工程施工与预制构件生产", "intro": "前身为宁波市第一建筑工程公司，以房屋建筑和市政道路桥梁施工为主业，并生产预拌混凝土、装配式建筑构件和钢结构。", "founded": 1951}
 {"name": "宁波工业投资集团", "industries": ["private_equity", "conglomerate"], "business": "工业领域国有资本投资与资产经营", "intro": "宁波市属国有工业投资企业，持有并管理当地工业企业股权，开展产业项目投资。"}
 {"name": "宁波市轨道交通集团有限公司", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与沿线开发", "intro": "宁波市属国有企业，负责全市地铁及市域轨道线路的建设与运营，同时从事场站上盖和沿线资源的开发经营。"}
-{"name": "宁波空港投资控股", "industries": ["aviation", "real_estate"], "business": "机场配套设施投资与临空区域开发", "intro": "宁波市的国有空港投资企业，围绕当地机场及临空区域开展投资与资产经营。"}
+{"name": "宁波机场集团", "industries": ["aviation"], "business": "机场运营管理与航空地面服务", "intro": "宁波栎社国际机场的运营管理企业，从事机场航班保障、旅客和货邮地面服务以及航站区经营。"}
 {"name": "福建省大数据集团", "industries": ["software", "cloud", "internet"], "business": "公共数据运营、数字政务平台与信息化服务", "intro": "福建省属国有数字经济企业，承担省内公共数据汇聚、开发与政务信息化项目，为上市公司实达集团的控股方。"}
 {"name": "福建省水利投资开发集团", "industries": ["construction", "utilities"], "business": "水利工程、供水与水电项目的投资建设运营", "intro": "福建省属国有水利企业，承担省内重点水利工程的投融资、建设，并经营供水和水电资产。"}
 {"name": "福建省广播影视集团", "industries": ["media", "entertainment"], "business": "广播电视节目制作播出与新媒体业务", "intro": "福建省属广播电视机构，旗下有东南卫视、海峡卫视等频道，节目面向福建并兼顾对台传播。"}
@@ -48,8 +48,8 @@
 {"name": "泉州文旅集团", "industries": ["travel", "culture"], "business": "文旅项目投资、景区与酒店经营", "intro": "泉州市属国有文化旅游企业，依托当地海上丝绸之路历史文化资源，从事文旅项目投资与经营。"}
 {"name": "莆田市国有资产投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "莆田市的国有资产投资平台，从事国有资本投资和市属资产的经营管理。"}
 {"name": "龙岩市国有资产投资经营集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "龙岩市的国有资产投资经营平台，持有并管理当地国有企业股权。"}
-{"name": "三明市国有资产投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "三明市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
-{"name": "南平市国有资产投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "南平市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
+{"name": "三明市投资发展集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "三明市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
+{"name": "南平武夷集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "南平市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
 {"name": "宁德市国有资产投资经营集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "宁德市的国有资产投资经营平台，从事市属国有资本投资，并持有当地国有企业股权。"}
 {"name": "山东重工集团", "industries": ["machinery", "auto", "auto_parts"], "business": "发动机、重型卡车、工程机械与农业装备", "intro": "山东省属装备制造集团，旗下有潍柴动力、中国重汽、山推股份、中通客车、潍柴雷沃等企业，并控股德国凯傲集团和意大利法拉帝。", "founded": 2009}
 {"name": "山东省人才发展集团", "industries": ["hr"], "business": "人才引进、人力资源服务与人才产业投资", "intro": "山东省属国有人力资源企业，为政府部门和企业提供人才招聘、培训、测评和人才项目服务。"}

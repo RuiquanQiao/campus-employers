@@ -10,7 +10,7 @@
 {"name": "上海勘测设计研究院", "industries": ["engineering", "power"], "business": "水利水电、海上风电和水环境工程勘察设计", "intro": "由上海的水利水电勘测设计院发展而来，现隶属中国长江三峡集团，参与东海大桥海上风电场等项目设计，并从事长江水环境治理和新能源工程。", "founded": 1954}
 {"name": "艾奕康", "industries": ["engineering", "environment"], "business": "交通、水务、建筑和环境工程设计与项目管理", "intro": "美国工程咨询公司AECOM的中国业务，AECOM于1990年由多家工程设计公司组成，在中国承担城市规划、景观、轨道交通和环境工程咨询。", "founded": 1990}
 {"name": "日建设计", "industries": ["engineering"], "business": "超高层、轨交枢纽综合体设计与城市规划", "intro": "日本的综合性建筑设计事务所，历史可追溯到1900年的住友本店临时建筑部，设计过东京晴空塔，在中国有上海、广州等地的办公和综合体项目。", "founded": 1900}
-{"name": "万邦工程顾问", "industries": ["engineering"], "business": "工程设计与咨询"}
+{"name": "万邦工程管理咨询", "industries": ["engineering", "consulting"], "business": "造价咨询、招标代理、项目管理与BIM咨询", "intro": "总部位于杭州，1988年成立，2000年由浙江省审计厅下属单位脱钩改制，以工程造价和投资管控为主业，并提供招标代理、项目代建管理和BIM咨询。", "founded": 1988}
 {"name": "戴德梁行", "industries": ["property_services", "consulting"], "business": "商业地产租赁代理、估价、投资顾问和物业管理", "intro": "国际房地产服务公司Cushman & Wakefield在中国使用的名称，由原戴德梁行与高纬环球合并而成，为业主、租户和投资者提供租赁、估价与资产管理服务。", "founded": 1917}
 {"name": "仲量联行", "industries": ["property_services", "asset_management", "consulting"], "business": "写字楼租赁代理、物业管理和房地产投资顾问", "intro": "英文简称JLL，由伦敦的仲量行与美国LaSalle Partners合并而成，提供租赁、设施管理、估价服务，并通过LaSalle从事房地产投资管理。", "founded": 1783}
 {"name": "世邦魏理仕", "industries": ["property_services", "asset_management", "consulting"], "business": "商业地产租赁、估价、设施管理和投资顾问", "intro": "英文名CBRE，1906年起源于美国旧金山，为企业租户、业主和投资者提供租赁代理、物业与设施管理、资产估值服务，在中国多个城市设有机构。", "founded": 1906, "standing": ["sp500"]}

@@ -150,7 +150,7 @@ def fetch(cc: str) -> None:
                 land = set(it.get("P17") or [])
                 why = "site" if home & sites else "name" if n == r.get("full_name") and land & COUNTRY[cc] and len(n) > 4 else ""
                 if why:
-                    found[r["name"]] = {"wiki": wiki, "title": title, "item": q, "by": why, "founded": it.get("founded") or [], "figures": it.get("figures") or []}
+                    found[r["name"]] = {"wiki": wiki, "title": title, "item": q, "by": why, "land": it.get("P17") or [], "founded": it.get("founded") or [], "figures": it.get("figures") or []}
                     break
         ls = leads(wiki, [f["title"] for f in found.values() if f["wiki"] == wiki])
         for f in found.values():
@@ -161,7 +161,75 @@ def fetch(cc: str) -> None:
     print(f"{cc}: {len(recs)} employers, {len(found)} with their article, {sum(f['by'] == 'site' for f in found.values())} by website", flush=True)
 
 
+def year_of(w: dict) -> dict:
+    """The latest year's figures of one item, all of the same year and currency, or {} when they make no sense together
+    (a foundation of the same name with three staff, a revenue typed in billions)."""
+    by: dict[tuple[str, str], dict] = {}
+    staff: dict[str, float] = {}
+    for x in w["figures"]:
+        y = x["at"][:4]
+        if y < "2022" or y > time.strftime("%Y"):
+            continue
+        if x["of"] == "employees":
+            staff[y] = x["value"]
+        elif x["unit"] in MONEY:
+            by.setdefault((y, MONEY[x["unit"]]), {})[x["of"]] = x["value"]
+    if any(n < 10 for n in staff.values()):
+        return {}
+    good = [(k, v) for k, v in by.items() if v.get("revenue", 0) >= 1e6]
+    out: dict = {}
+    if good:
+        (y, cur), v = max(good, key=lambda x: (x[0][0], len(x[1])))
+        if abs(v.get("profit", 0)) > v["revenue"] * 3 or v.get("assets", 1e6) < 1e5:
+            return {}
+        out = {"period": y, "currency": cur, **{k: int(n) for k, n in v.items()}}
+        n = staff.get(y)
+        if n and not 3e3 * (150 if cur == "JPY" else 1) <= v["revenue"] / n <= 2e7 * (150 if cur == "JPY" else 1):
+            return {}
+        if n:
+            out["employees"] = int(n)
+    elif staff:
+        y = max(staff)
+        out = {"period": y, "employees": int(staff[y])}
+    return out
+
+
+def facts() -> None:
+    fin = json.loads((ROOT / "data" / "finance.json").read_text(encoding="utf-8"))
+    out: dict[str, dict] = {}
+    for f in sorted(CACHE.glob("??.json")):
+        cc, found = f.stem, json.loads(f.read_text(encoding="utf-8"))
+        old = [w for w in found.values() if "land" not in w and (w["figures"] or w["founded"])]
+        if old:   # read before the country was kept
+            its = items([w["item"] for w in old])
+            for w in old:
+                if w["item"] in its:
+                    w["land"] = its[w["item"]]["P17"]
+            f.write_text(json.dumps(found, ensure_ascii=False), encoding="utf-8")
+        uses: dict[str, int] = {}
+        for w in found.values():
+            uses[w["item"]] = uses.get(w["item"], 0) + 1
+        near = far = n = 0
+        for name, w in found.items():
+            if uses[w["item"]] > 1 or not set(w.get("land") or []) & COUNTRY[cc]:   # a group's item, on its branches too
+                continue
+            v = year_of(w)
+            k = fin.get(f"{cc}:{name}") or {}
+            if v.get("revenue") and k.get("revenue") and v["currency"] == k.get("currency") and v["period"] == str(k.get("period"))[:4]:
+                ok = abs(v["revenue"] / k["revenue"] - 1) < .1
+                near, far = near + ok, far + (not ok)
+            if len(set(w["founded"])) == 1 and 1000 < w["founded"][0] <= int(time.strftime("%Y")):
+                v["founded"] = w["founded"][0]
+            if v:
+                out[f"{cc}:{name}"] = {"item": w["item"], **v}
+                n += "revenue" in v or "employees" in v
+        print(f"{cc}: figures for {n}; against the listed companies' own: {near} agree, {far} do not", flush=True)
+    (ROOT / "data" / "wikidata.json").write_text("{\n" + ",\n".join(f"{json.dumps(k, ensure_ascii=False)}: {json.dumps(v)}" for k, v in out.items()) + "\n}\n", encoding="utf-8", newline="\n")
+
+
 if __name__ == "__main__":
+    if sys.argv[1:2] == ["facts"]:
+        facts()
     if sys.argv[1:2] == ["fetch"]:
         for cc in sys.argv[2:] or list(COUNTRY):
             fetch(cc)

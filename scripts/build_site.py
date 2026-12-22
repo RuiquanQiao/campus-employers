@@ -37,8 +37,9 @@ def profiles(cc: str) -> dict[str, dict]:
     return out
 
 
-def enrich(recs: list[dict], cc: str, fin: dict[str, dict], names: dict[str, tuple[str, str]]) -> None:
-    """What each employer does and how strong it is: its profile, and the figures of data/finance.json (scripts/finance.py).
+def enrich(recs: list[dict], cc: str, fin: dict[str, dict], wd: dict[str, dict], names: dict[str, tuple[str, str]]) -> None:
+    """What each employer does and how strong it is: its profile, and the figures of data/finance.json (scripts/finance.py)
+    or, for an employer not listed, of data/wikidata.json (scripts/wiki.py facts), whose `item` is their source.
     `industry` keeps a readable name, for readers that know only it: the main industry, never an ownership."""
     ps = profiles(cc)
     for r in recs:
@@ -48,8 +49,11 @@ def enrich(recs: list[dict], cc: str, fin: dict[str, dict], names: dict[str, tup
             r["industry"] = names[r["industries"][0]][0 if cc == "cn" else 1]
         elif r["industry"] in OWNERS:
             r["industry"] = ""
+        w = wd.get(f"{cc}:{r['name']}") or {}
+        if not any(f.get(k) for k in ("revenue", "employees", "assets")) and len(w.keys() - {"item", "founded"}) > 0:
+            f = {**f, **{k: v for k, v in w.items() if k != "founded"}}
         facts = {k: v for k, v in f.items() if k not in ("business", "controller", "founded") and v not in ("", None)}
-        year = p.get("founded") or (f.get("founded") if not f.get("group") else None)   # the business's, before the legal entity's
+        year = p.get("founded") or (f.get("founded") if not f.get("group") else None) or w.get("founded")   # the business's, before the legal entity's
         if year:
             facts["founded"] = year
         if p.get("standing"):
@@ -87,6 +91,8 @@ def main() -> int:
     f = ROOT / "dist" / "logos.json"   # scripts/logos_pick.py: homepage -> its picture in docs/logos/
     logos = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     fin = json.loads((ROOT / "data" / "finance.json").read_text(encoding="utf-8"))
+    wf = ROOT / "data" / "wikidata.json"
+    wd = json.loads(wf.read_text(encoding="utf-8")) if wf.exists() else {}
     names = {x[0]: (x[1], x[2]) for x in (y.split("\t") for y in (ROOT / "data" / "industries.tsv").read_text(encoding="utf-8").splitlines())
              if len(x) == 4 and not x[0].startswith("#")}
     marks = {g: logos[page] for g, page in groups() if page in logos}
@@ -97,7 +103,7 @@ def main() -> int:
         for r in recs:
             r["logo"] = logos.get(r.get("website") or "") or logos.get(r.get("campus_site") or "", "")
         group_logos(recs, marks)
-        enrich(recs, f.stem, fin, names)
+        enrich(recs, f.stem, fin, wd, names)
         rows = [[r.get(k) or ([] if k in LISTS else {} if k == "facts" else "") for k in FIELDS]
                 for r in recs]
         body = json.dumps({"fields": FIELDS, "rows": rows}, ensure_ascii=False, separators=(",", ":"))

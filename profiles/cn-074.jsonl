@@ -22,7 +22,7 @@
 {"name": "天津创业环保集团", "industries": ["environment", "utilities"], "business": "污水处理、再生水、自来水与供热供冷服务", "intro": "创业环保是天津城投集团控股的水务环保企业，运营天津津沽、咸阳路等污水处理厂，并在贵阳、西安、杭州等地投资运营水务项目。"}
 {"name": "天津滨海新区建设投资集团", "industries": ["construction", "real_estate"], "business": "滨海新区基础设施投资、建设与土地开发", "intro": "天津滨海新区建设投资集团是滨海新区区属国有企业，承担区内道路、交通枢纽等基础设施的投融资和建设，并开展土地整理与区域开发。"}
 {"name": "天津保税区投资控股集团", "industries": ["real_estate", "property_services", "other_finance"], "business": "天津港保税区及空港区域开发、公用事业与投资", "intro": "天津保税区投资控股集团是天津港保税区的国有投资平台，从事园区开发建设、公用设施服务和产业投资。"}
-{"name": "天津机电工业控股", "industries": ["machinery", "power_equipment", "auto_parts"], "business": "动力机械、电工电气、重型装备与汽车零部件制造", "intro": "天津机电工业控股是天津市属装备制造集团，由市机械、电工系统企业组建，旗下有从事输配电设备的百利电气、天锻压力机等企业。"}
+{"name": "天津百利机械装备集团", "industries": ["machinery", "power_equipment", "auto_parts"], "business": "动力机械、电工电气、重型装备与汽车零部件制造", "intro": "天津市属装备制造集团，由市机械、电工系统企业整合组建，旗下有从事输配电设备的百利电气和生产液压机的天锻压力机等企业。"}
 {"name": "河钢集团", "industries": ["steel", "metals", "trading"], "business": "钢铁冶炼与加工、钒钛产品、矿山及海外钢贸", "intro": "河钢集团由唐钢集团与邯钢集团联合组建，主要子公司有唐钢、邯钢、宣钢、承钢等，并在塞尔维亚经营斯梅代雷沃钢厂，控股瑞士德高公司。", "founded": 2008, "standing": ["global500"]}
 {"name": "冀中能源集团", "industries": ["coal", "pharma", "chemicals"], "business": "煤炭开采洗选、制药、煤化工与装备制造", "intro": "冀中能源集团由金能集团与峰峰集团重组而成，生产炼焦煤和动力煤，并控股华北制药集团，旗下有冀中能源股份、华北制药等上市公司。", "founded": 2008}
 {"name": "河北建设投资集团", "industries": ["power", "utilities", "transport"], "business": "火电、风电、光伏、天然气与基础设施投资", "intro": "河北建投集团是河北省属投资企业，以能源为主业，旗下有建投能源和新天绿色能源两家上市公司，并参与省内铁路、港口、水务等项目投资。"}

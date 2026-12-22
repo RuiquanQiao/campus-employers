@@ -23,7 +23,7 @@
 {"name": "航天科技集团九院十三所（北京航天控制仪器研究所）", "industries": ["aerospace", "instruments", "research"], "business": "陀螺仪、加速度计与惯性导航系统研制", "intro": "北京航天控制仪器研究所隶属航天九院，为运载火箭、飞船等研制惯性仪表和惯性测量装置，并从事光电与微机电产品开发。"}
 {"name": "航天科技集团九院七七一所（西安微电子技术研究所）", "industries": ["semiconductor", "aerospace", "research"], "business": "航天计算机、集成电路与混合集成电路研制", "intro": "西安微电子技术研究所隶属航天九院，兼有计算机、半导体集成电路和混合集成电路三类专业，产品用于火箭、卫星和飞船。", "founded": 1965}
 {"name": "航天科技集团九院七七二所（北京微电子技术研究所）", "industries": ["semiconductor", "aerospace", "research"], "business": "宇航级抗辐射集成电路设计与封装测试", "intro": "北京微电子技术研究所隶属航天九院，研制抗辐射处理器、存储器、现场可编程门阵列等宇航用集成电路。"}
-{"name": "航天科技集团七一〇所（北京神舟航天软件技术）", "industries": ["software", "aerospace"], "business": "航天信息化软件与产品研制管理系统", "intro": "北京神舟航天软件技术股份有限公司隶属中国航天科技集团，提供产品数据管理系统、数据治理和信息化集成服务。"}
+{"name": "航天软件", "industries": ["software", "aerospace"], "business": "航天信息化软件与产品研制管理系统", "intro": "北京神舟航天软件技术股份有限公司隶属中国航天科技集团，提供产品数据管理系统、数据治理和信息化集成服务。"}
 {"name": "四川航天技术研究院", "industries": ["aerospace", "defense", "research"], "business": "航天产品与运载火箭部件的研制生产", "intro": "四川航天技术研究院又称航天七院，隶属中国航天科技集团，源于三线建设时期的航天基地，从事航天与防务产品研制生产。"}
 {"name": "贵州航天技术研究院", "industries": ["aerospace", "defense", "components", "research"], "business": "防空武器、航天产品与电子元件研制生产", "intro": "贵州航天技术研究院隶属中国航天科工集团，由贵州三线航天基地发展而来，下属企业包括航天电器。"}
 {"name": "中国航天科工二院", "industries": ["defense", "aerospace", "research"], "business": "防空反导武器系统及雷达、制导设备研制", "intro": "航天科工二院隶属中国航天科工集团，前身为国防部第五研究院二分院，是“红旗”系列防空导弹的主要研制单位。", "founded": 1957}

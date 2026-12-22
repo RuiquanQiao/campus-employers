@@ -34,7 +34,7 @@
 {"name": "上海国有资产经营", "industries": ["other_finance", "private_equity"], "business": "国有股权管理、金融股权投资与不良资产经营", "intro": "上海国有资产经营有限公司隶属上海国际集团，承担市属国有资本运作职能，持有多家金融机构股权，并具有地方不良资产经营资质。", "founded": 1999}
 {"name": "河南资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业重组与基金管理", "intro": "河南资产是经批准设立的河南省地方资产管理公司，由河南投资集团等股东发起，参与省内金融机构不良资产处置和国企改革。", "founded": 2017}
 {"name": "国厚资产", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业重组与投资管理", "intro": "国厚资产总部位于合肥，是安徽省首家具有批量收购金融不良资产资质的地方资产管理公司，由民营资本主导设立。", "founded": 2014, "ownership": "private"}
-{"name": "福建省金融资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产收购、管理与处置", "intro": "福建省金融资产管理公司在福州从事地方金融不良资产的收购、管理与处置业务。"}
+{"name": "福建省闽投资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产的收购、管理与处置", "intro": "福建省首家省级地方资产管理公司，2014年由福建省投资开发集团出资设立，从事金融不良资产的批量收购、管理与处置。", "founded": 2014}
 {"name": "四川发展资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产收购处置与企业重组", "intro": "四川发展资产管理公司是四川发展（控股）有限责任公司旗下的省级地方资产管理公司，参与四川省内银行不良资产批量受让与处置。"}
 {"name": "山东省金融资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业重组与投资管理", "intro": "山东金资是山东省的省级地方资产管理公司，由山东省鲁信投资控股集团等国有股东出资设立，从事金融与非金融不良资产经营。", "founded": 2014}
 {"name": "湖北资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业纾困与重组", "intro": "湖北资产是湖北省的省级地方资产管理公司，由省属国有的湖北宏泰集团控股，从事省内金融机构不良资产收购与困境企业重组。"}

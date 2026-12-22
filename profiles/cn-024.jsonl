@@ -47,7 +47,7 @@
 {"name": "北新建材", "industries": ["building_materials", "chemicals"], "business": "石膏板、轻钢龙骨、防水材料与建筑涂料", "intro": "北新建材是中国建材集团旗下企业，拥有“龙牌”“泰山”“梦牌”等石膏板品牌，后进入防水和涂料领域，并控股嘉宝莉。", "founded": 1979}
 {"name": "中国建材总院", "industries": ["research", "building_materials", "testing"], "business": "水泥、玻璃、陶瓷等建材研究与检验认证", "intro": "中国建材总院是中国建材集团的科研机构，从事水泥混凝土、特种玻璃、石英和陶瓷材料研究，旗下国检集团从事建材检验认证。"}
 {"name": "中国国际工程咨询", "industries": ["consulting", "engineering"], "business": "重大项目评估、规划咨询与政策研究", "intro": "中咨公司是由国务院国资委管理的中央企业，承担国家重大建设项目的前期评估论证，参与过三峡工程、西气东输、京沪高铁等项目咨询。", "founded": 1982}
-{"name": "中煤地质总局", "industries": ["metals", "coal", "engineering"], "business": "煤炭等矿产地质勘查、地理信息与生态修复", "intro": "中国煤炭地质总局是从事煤炭地质勘查的中央单位，下设多家省级煤田地质机构和航测遥感、水文地质单位，业务扩展至化工矿产与环境治理。", "founded": 1953}
+{"name": "中国煤炭地质总局", "industries": ["metals", "coal", "engineering"], "business": "煤炭等矿产地质勘查、地理信息与生态修复", "intro": "中国煤炭地质总局是从事煤炭地质勘查的中央单位，下设多家省级煤田地质机构和航测遥感、水文地质单位，业务扩展至化工矿产与环境治理。", "founded": 1953}
 {"name": "中煤科工集团", "industries": ["coal", "machinery", "engineering", "research"], "business": "煤矿采掘装备制造、安全技术、设计与工程", "intro": "中国煤炭科工集团由煤炭科学研究总院和中煤国际工程设计研究总院合并组建，旗下有天地科技，产品包括采煤机、掘进机、液压支架和瓦斯防治装备。", "founded": 2008}
 {"name": "中煤科工集团重庆设计研究院", "industries": ["engineering", "coal", "environment"], "business": "煤矿、市政、建筑与环保工程的设计和总承包", "intro": "重庆设计院隶属于中国煤炭科工集团，由煤炭工业部所属设计机构发展而来，从事煤矿设计、瓦斯利用、市政公用和建筑设计。"}
 {"name": "中煤科工集团西安设计工程", "industries": ["engineering", "coal"], "business": "煤矿、选煤厂与民用建筑的设计和工程总承包", "intro": "西安设计公司隶属于中国煤炭科工集团，前身为煤炭工业部西安设计研究院，承担陕西、内蒙古等地大型煤矿和选煤厂设计。"}

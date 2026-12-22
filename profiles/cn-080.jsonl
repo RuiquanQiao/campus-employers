@@ -2,20 +2,20 @@
 {"name": "天津渤海轻工投资集团", "industries": ["conglomerate"], "business": "轻工业企业的国有资本投资与资产管理", "intro": "天津市的国有轻工业投资集团，由当地原轻工业系统的企业整合而成，管理所属轻工制造企业的国有资产。"}
 {"name": "天津纺织集团", "industries": ["textiles", "fashion", "trading"], "business": "纺织品与服装的生产、销售及进出口贸易", "intro": "天津市的国有纺织企业集团，前身可追溯至主管当地纺织工业的行政部门，业务从纺织制造延伸至服装和贸易。"}
 {"name": "天津商业集团", "industries": ["retail"], "business": "商业零售、批发与商业资产经营"}
-{"name": "天津文化旅游投资集团", "industries": ["travel", "culture"], "business": "文化旅游项目的投资、开发与运营", "intro": "天津市的国有文化旅游投资企业，从事当地文化旅游资源的投资、开发与经营。"}
+{"name": "天津旅游集团", "industries": ["travel", "property_services"], "business": "酒店经营、游船与旅行社业务及物业服务", "intro": "天津市国资委管理的国有旅游集团，2002年成立，旗下有利顺德大饭店等酒店，以及经营海河游船的津旅海河游船公司，并从事物业管理和旅游客运。", "founded": 2002}
 {"name": "天津市公共交通集团", "industries": ["transport"], "business": "城市公共汽车客运与场站运营", "intro": "天津市地面公共交通的主要运营企业，经营市区及周边的公共汽车线路和配套场站。"}
 {"name": "天津海河产业基金", "industries": ["private_equity"], "business": "政府引导基金的管理与先进制造业股权投资", "intro": "天津市政府主导设立的产业引导基金，以母基金形式与社会资本共同设立子基金，投向当地重点发展的制造业和新兴产业。", "founded": 2017}
 {"name": "天津开发区金融服务集团", "industries": ["other_finance"], "business": "面向开发区企业的金融服务与股权投资", "intro": "天津经济技术开发区的国有金融服务企业，围绕区内企业的融资和投资需求开展业务。"}
 {"name": "河北省高速公路集团", "industries": ["transport"], "business": "高速公路的投资、建设、收费与养护运营", "intro": "河北省属国有高速公路企业，负责省内多条高速公路的投资建设、运营管理和服务区经营。"}
-{"name": "河北省农业产业化投资集团", "industries": ["agriculture", "private_equity"], "business": "农业产业化项目投资与涉农企业经营", "intro": "河北省的国有农业投资企业，以资本投入支持省内农业产业化项目和涉农企业。"}
+{"name": "河北省国富农业投资集团", "industries": ["agriculture", "private_equity", "other_finance"], "business": "农业产业投资、基金管理与融资担保", "intro": "河北省国资委管理的农业投资企业，由省级农业投资公司改组而来，对农业产业化企业进行股权投资，并管理政府投资基金，开展涉农融资担保和期货业务。"}
 {"name": "河北省港口集团", "industries": ["shipping"], "business": "煤炭、矿石、集装箱等货物的港口装卸与物流", "intro": "整合秦皇岛港、唐山港、黄骅港等河北沿海港口资源的省属港口集团，旗下有上市公司秦港股份和唐山港，是北方煤炭下水的重要通道。"}
 {"name": "河北新华传媒", "industries": ["media", "retail"], "business": "图书、教材发行与文化用品销售", "intro": "河北省的国有出版物发行企业，从事图书、教材等出版物的发行与销售。"}
 {"name": "河北省广电网络集团", "industries": ["media", "telecom"], "business": "有线电视网络建设、节目传输与宽带服务", "intro": "河北省有线电视网络的建设和运营企业，向省内用户提供数字电视传输、宽带接入等服务。"}
-{"name": "石家庄城市建设集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设与城市综合开发", "intro": "石家庄市的国有城市建设企业，承担当地市政基础设施和城市开发项目的建设。"}
+{"name": "石家庄国控城市发展投资集团", "industries": ["construction", "real_estate"], "business": "片区开发、基础设施建设、房地产与城市服务", "intro": "简称“石家庄城发投集团”，石家庄市属国有独资企业，2021年由市属住房、城建和国控等集团整合组建，从事片区开发、旧城改造、建筑施工和房地产开发。", "founded": 2021}
 {"name": "唐山国控集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "唐山市的国有资本运营平台，受托管理当地国有资产，并开展产业投资。"}
-{"name": "曹妃甸控股集团", "industries": ["shipping", "real_estate", "construction"], "business": "港口、园区开发与基础设施投资建设", "intro": "唐山市曹妃甸区的国有开发建设企业，参与曹妃甸港区和临港工业区的基础设施投资、建设与运营。"}
+{"name": "曹妃甸国控投资集团", "industries": ["shipping", "real_estate", "construction"], "business": "港口、园区开发与基础设施投资建设", "intro": "唐山国控集团的全资子公司，参与唐山市曹妃甸港区和临港工业区的基础设施投资、建设与运营。"}
 {"name": "保定市国控集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "保定市的国有资本运营平台，从事当地国有资产的管理和产业投资。"}
-{"name": "邯郸市城发投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与资产运营", "intro": "邯郸市的城市建设投融资企业，承担当地基础设施和公共服务项目的投资与建设。"}
+{"name": "邯郸城市发展投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与资产运营", "intro": "邯郸市的城市建设投融资企业，承担当地基础设施和公共服务项目的投资与建设。"}
 {"name": "廊坊发展股份有限公司", "industries": ["utilities", "real_estate"], "business": "城市集中供热与房产租赁", "intro": "廊坊市国资控股的上市公司，主要通过子公司在当地从事居民和工商业用户的集中供热，另有自有房产租赁业务。"}
 {"name": "张家口建设发展集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设与开发投资", "intro": "张家口市的国有建设投资企业，承担当地城市基础设施的投资、建设与开发。"}
 {"name": "沧州国控集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "沧州市的国有资本运营平台，从事当地国有资产经营和产业投资。"}
@@ -47,9 +47,9 @@
 {"name": "南京公共交通(集团)", "industries": ["transport"], "business": "城市公共汽车客运与场站运营", "intro": "南京市地面公共交通的主要运营企业，经营市内公共汽车线路和相关场站设施。"}
 {"name": "南京市河西新城区国有资产", "industries": ["real_estate", "construction", "property_services"], "business": "河西新城区的开发建设与国有资产经营", "intro": "南京市河西新城的国有开发企业，承担片区基础设施和公共建筑的建设，并经营区内会展、商务等国有资产。"}
 {"name": "南京市水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与供排水设施建设", "intro": "南京市属国有水务企业，负责主城区的供水、排水和污水处理。"}
-{"name": "扬州市产业投资集团", "industries": ["private_equity", "conglomerate"], "business": "产业投资、股权管理与国有资产经营", "intro": "扬州市属国有产业投资企业，对当地重点产业和国有企业进行投资与管理。"}
+{"name": "扬州产业投资发展集团", "industries": ["private_equity", "conglomerate"], "business": "产业投资、股权管理与国有资产经营", "intro": "扬州市属国有产业投资企业，对当地重点产业和国有企业进行投资与管理。"}
 {"name": "南通沿海开发集团", "industries": ["construction", "real_estate"], "business": "沿海区域开发、基础设施建设与产业投资", "intro": "南通市的国有开发企业，负责当地沿海区域的基础设施建设、土地开发和临港产业投资。"}
-{"name": "连云港市产业投资集团", "industries": ["private_equity", "conglomerate"], "business": "产业投资与国有股权经营管理", "intro": "连云港市属国有产业投资企业，围绕当地产业项目开展投资与股权管理。"}
+{"name": "连云港市产业投资有限公司", "industries": ["private_equity", "conglomerate"], "business": "产业投资与国有股权经营管理", "intro": "连云港市属国有产业投资企业，围绕当地产业项目开展投资与股权管理。"}
 {"name": "常州市城市投资集团", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资建设与公用事业经营", "intro": "常州市属国有城市建设投资企业，承担城市基础设施的投融资建设，并经营相关公用事业资产。"}
 {"name": "温州市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施、安置房建设与片区开发", "intro": "温州市属国有城市建设企业，承担市区基础设施、旧城改造和住房项目的投资与建设。"}
 {"name": "温州市交通发展集团", "industries": ["transport", "construction"], "business": "公路、客运场站等交通设施的投资与运营", "intro": "温州市属国有交通企业，负责当地公路等交通基础设施的投融资、建设和运营。"}

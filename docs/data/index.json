@@ -1,15 +1,15 @@
 {
  "updated": "2026-12-22",
- "version": "2026-12-22T11:53:10Z",
+ "version": "2026-12-22T12:11:25Z",
  "countries": [
   {
    "code": "cn",
-   "employers": 7670,
+   "employers": 7573,
    "careers": 1971,
    "system": 1073,
-   "logos": 4202,
-   "intros": 7663,
-   "sha": "bb244350b515"
+   "logos": 4177,
+   "intros": 7571,
+   "sha": "cab145244ece"
   },
   {
    "code": "au",

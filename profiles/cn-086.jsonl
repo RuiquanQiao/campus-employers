@@ -7,7 +7,7 @@
 {"name": "成都环境投资集团", "industries": ["environment", "utilities"], "business": "供水、污水处理、垃圾焚烧发电与环境治理", "intro": "成都市属国有环保集团，前身为成都市兴蓉集团，是上市公司兴蓉环境的控股股东，业务覆盖城市供排水与固体废弃物处理。"}
 {"name": "成都城投集团", "industries": ["construction", "utilities", "real_estate"], "business": "城市基础设施投资建设、燃气供应与城市更新", "intro": "成都市属国有城市建设投资平台，前身为成都城建投资管理集团，承担市政道路等基础设施的投资建设，并控股上市公司成都燃气。", "founded": 2004}
 {"name": "成都高新投资集团", "industries": ["real_estate", "private_equity", "construction"], "business": "产业园区开发、产业投资与基础设施建设", "intro": "成都高新区的国有投资建设平台，负责区内产业园区载体、配套设施的建设运营和产业股权投资，旗下有上市公司高新发展。"}
-{"name": "成都先进制造产业投资集团", "industries": ["private_equity"], "business": "先进制造业项目的股权投资与产业基金管理", "intro": "成都市国有产业投资企业，围绕先进制造业开展项目股权投资、基金投资与投后管理。"}
+{"name": "成都先进制造产业投资集团", "industries": ["private_equity"], "business": "先进制造业项目的股权投资与产业基金管理", "intro": "成都产业投资集团旗下的产业投资企业，围绕先进制造业开展项目股权投资、基金投资与投后管理。"}
 {"name": "成都兴蓉环境", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理、垃圾焚烧发电与中水利用", "intro": "成都环境投资集团控股的水务环保上市公司，经营成都市中心城区的自来水供应和污水处理，并在其他省市投资供排水与固废处理项目。"}
 {"name": "成都公交集团", "industries": ["transport"], "business": "城市公共汽车客运与公交场站运营", "intro": "成都市属国有公共交通企业，经营市区常规公交、快速公交及社区公交线路，并负责公交场站和配套服务的管理。", "founded": 1952}
 {"name": "成都传媒集团", "industries": ["media", "advertising"], "business": "报刊出版、广播电视、新媒体与广告经营", "intro": "成都市属国有传媒集团，由成都日报报业集团与成都广播电视机构整合组建，旗下媒体包括《成都日报》《成都商报》和红星新闻。", "founded": 2006}
@@ -30,7 +30,7 @@
 {"name": "重庆三峡融资担保集团", "industries": ["other_finance"], "business": "借款担保、债券担保与非融资性担保", "intro": "重庆市国有融资担保机构，由中央与地方国有股东共同出资组建，为企业融资、债券发行等提供增信，并在四川、湖北等地设有分支机构。", "founded": 2006}
 {"name": "重庆两江新区开发投资集团", "industries": ["real_estate", "construction", "private_equity"], "business": "两江新区城市开发、基础设施建设与城市运营", "intro": "重庆两江新区的国有开发建设平台，负责新区内土地整治、基础设施、产业园区与公共配套项目的投资、建设和运营。", "founded": 2010}
 {"name": "重庆高速公路集团", "industries": ["transport", "construction"], "business": "高速公路的投资、建设、收费与养护管理", "intro": "重庆市属国有高速公路企业，负责市内高速公路网的投融资、建设与营运管理，并开展服务区经营和道路工程业务。"}
-{"name": "重庆港务物流集团", "industries": ["shipping", "logistics"], "business": "港口装卸、多式联运与综合物流服务", "intro": "重庆市国有港口物流企业，经营果园港等长江上游港口，提供集装箱、大宗散货装卸和铁水联运，旗下有上市公司重庆港。"}
+{"name": "重庆物流集团", "industries": ["logistics", "shipping", "transport"], "business": "港口装卸、道路运输、多式联运与综合物流服务", "intro": "重庆市属国有物流企业，2023年由重庆交运集团、重庆港务物流集团和重庆国际物流集团整合组建，经营果园港等长江上游港口，旗下有上市公司重庆港。", "founded": 2023}
 {"name": "云天化", "industries": ["chemicals", "metals"], "business": "磷肥、氮肥、聚甲醛与磷矿采选", "intro": "云天化集团控股的化工上市公司，拥有磷矿资源和配套的磷肥、尿素、复合肥产能，另生产聚甲醛、饲料级磷酸钙盐等产品。"}
 {"name": "云南省建设投资控股集团", "industries": ["construction", "engineering"], "business": "房屋建筑、公路、市政与水利工程总承包", "intro": "云南省属国有建筑集团，由云南建工集团、十四冶建设集团和西南交通建设集团整合重组而成，业务覆盖省内外及东南亚、南亚市场。"}
 {"name": "云南省投资控股集团", "industries": ["private_equity", "power", "travel"], "business": "电力、铁路、文旅、金融等领域的投资与管理", "intro": "云南省属国有投资控股集团，前身为云南省开发投资公司，代表省级出资参与电力、铁路等基础产业，并投资旅游、金融等领域。", "founded": 1997}

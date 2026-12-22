@@ -20,8 +20,8 @@
 {"name": "临沂文旅集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文旅项目投资", "intro": "临沂市属国有文化旅游企业，从事沂蒙地区文旅资源的投资、开发和经营。"}
 {"name": "泰安市国有资本运营集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "泰安市的国有资本运营平台，从事市属国有股权管理和产业投资。"}
 {"name": "威海市文化旅游集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文旅项目投资", "intro": "威海市属国有文化旅游企业，从事当地滨海旅游资源的开发、景区和酒店经营。"}
-{"name": "威海城市发展集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设、房地产开发与城市服务", "intro": "威海市属国有城市建设企业，承担当地基础设施建设和城市综合开发。"}
-{"name": "东营市国有资本投资控股集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "东营市的国有资本投资平台，从事市属国有资本投资和股权管理。"}
+{"name": "威海城市投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设、房地产开发与城市服务", "intro": "威海市属国有城市建设企业，承担当地基础设施建设和城市综合开发。"}
+{"name": "东营市国有资本投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "东营市的国有资本投资平台，从事市属国有资本投资和股权管理。"}
 {"name": "日照市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "日照国控投资集团旗下的城市建设企业，承担日照市基础设施和城市开发项目。"}
 {"name": "德州市国有资本投资运营集团", "industries": ["conglomerate"], "business": "国有资本投资运营、产业投资与资产管理", "intro": "德州市的国有资本投资运营平台，从事市属国有股权管理和产业投资。"}
 {"name": "聊城市国有资本投资控股集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "聊城市的国有资本投资平台，从事市属国有资本投资和企业股权管理。"}

@@ -8,7 +8,7 @@
 {"name": "福建省农垦集团", "industries": ["agriculture", "food"], "business": "农场经营、茶叶、粮食与农产品流通", "intro": "福建省属农业企业，由省农垦系统改制而来，从事农业种植、茶叶和食品加工以及农产品贸易。"}
 {"name": "福州城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施、保障房建设与房地产开发", "intro": "福州市属城市建设投融资主体，承担市区道路桥梁、安置房、内河整治和历史街区保护等项目的投资建设。"}
 {"name": "福州地铁集团", "industries": ["transport"], "business": "福州城市轨道交通的投资、建设与运营", "intro": "负责福州地铁建设运营的市属企业，首条线路1号线于2016年开通首段，并建设通往长乐机场方向的滨海快线。"}
-{"name": "福州市港务集团", "industries": ["shipping", "logistics"], "business": "港口装卸、仓储与物流", "intro": "福州市的国有港口企业，经营闽江口和江阴等港区的集装箱、散杂货码头，相关港口资产已纳入福建省港口整合。"}
+{"name": "福州港务集团", "industries": ["shipping", "logistics"], "business": "港口装卸、仓储与物流", "intro": "福州市的国有港口企业，经营闽江口和江阴等港区的集装箱、散杂货码头，相关港口资产已纳入福建省港口整合。"}
 {"name": "福州市金融控股", "industries": ["other_finance", "private_equity"], "business": "金融股权投资、基金管理与融资服务", "intro": "福州市属金融投资平台，从事地方金融机构股权投资和产业基金管理，并为中小企业提供融资服务。"}
 {"name": "厦门国贸控股集团", "industries": ["trading", "machinery", "medical_devices", "other_finance"], "business": "大宗商品供应链、先进制造、健康产业与金融服务", "intro": "厦门市属企业集团，旗下上市公司有厦门国贸、厦门信达、中红医疗等，大宗商品供应链为规模最大的业务。", "founded": 1995, "standing": ["global500"]}
 {"name": "厦门建发集团", "industries": ["trading", "real_estate", "travel"], "business": "供应链运营、房地产开发、旅游酒店与会展", "intro": "伴随厦门经济特区设立而创办的市属企业，控股建发股份，经营建发房产、联发集团以及建发旅游、会展业务。", "founded": 1980, "standing": ["global500"]}

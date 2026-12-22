@@ -23,7 +23,7 @@
 {"name": "国网国际发展", "industries": ["power", "private_equity"], "business": "境外输配电等能源资产的投资与运营", "intro": "国家电网的境外投资平台，投资运营巴西CPFL公司、巴西美丽山特高压输电项目，并参股菲律宾、葡萄牙、意大利、澳大利亚等地的能源网络企业。"}
 {"name": "国网新源控股", "industries": ["power", "battery"], "business": "抽水蓄能电站的开发、建设与运营", "intro": "国家电网旗下的抽水蓄能专业公司，2005年成立，运营河北丰宁、北京十三陵、浙江天荒坪、安徽响水涧等电站，为电网提供调峰、调频和备用服务。", "founded": 2005}
 {"name": "国网英大集团", "industries": ["other_finance", "insurance", "securities", "asset_management"], "business": "信托、证券、保险、资产管理与产业金融", "intro": "国家电网的金融业务平台，旗下及关联机构包括英大信托、英大证券、英大财险、英大人寿和上市公司国网英大，主要服务电力产业链上下游。"}
-{"name": "国网电商公司", "industries": ["ecommerce", "fintech", "power"], "business": "电力物资电商、线上缴费、光伏与数字金融", "intro": "国家电网的互联网业务单位，2016年成立，后更名为国网数字科技控股公司，运营国网商城、“电e宝”和国网新能源云等平台。", "founded": 2016}
+{"name": "国网数科", "industries": ["ecommerce", "fintech", "power"], "business": "电力物资电商、线上缴费、光伏与数字金融", "intro": "国家电网从事数字经济业务的子公司，前身为2016年成立的国网电商公司，运营国网商城、“电e宝”和国网新能源云等平台。", "founded": 2016}
 {"name": "中国电力财务有限公司", "industries": ["other_finance"], "business": "集团成员单位的资金归集、结算与信贷", "intro": "国家电网控股的企业集团财务公司，属非银行金融机构，为国家电网系统成员单位办理存款、贷款、结算、票据和债券承销等业务。"}
 {"name": "山东电工电气集团", "industries": ["power_equipment"], "business": "变压器、GIS、铁塔、线缆等输变电设备制造", "intro": "中国电气装备集团旗下的输变电设备制造企业，总部位于济南，原属国家电网，2021年随集团组建划转，旗下有变压器制造企业山东电力设备等子公司。"}
 {"name": "国网智能电网研究院", "industries": ["research", "power_equipment", "semiconductor"], "business": "电力电子、功率半导体与先进输电技术研发", "intro": "国家电网直属的科研机构，位于北京未来科学城，从事柔性直流输电、IGBT等功率器件、电工新材料和电力传感技术的基础与前沿研究。"}
