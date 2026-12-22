@@ -55,6 +55,6 @@
 {"name": "无锡市国联发展(集团)", "industries": ["other_finance", "securities", "power"], "business": "证券、信托等金融业务与能源环保实业投资", "intro": "无锡市属投资控股集团，金融板块有国联民生证券、国联信托和国联期货，实业板块有华光环能、一棉纺织等企业。", "founded": 1999}
 {"name": "无锡市政公用", "industries": ["utilities", "environment"], "business": "供水、排水、燃气与环境卫生等市政公用服务", "intro": "无锡市属公用事业企业，承担市区自来水供应、污水处理和垃圾处置等服务，并参与燃气业务投资。"}
 {"name": "无锡城建发展", "industries": ["construction", "real_estate"], "business": "城市基础设施、保障性住房与片区开发", "intro": "无锡市属城市建设投融资主体，承担市区道路、桥梁、公共建筑和城市更新项目的投资与建设管理。"}
-{"name": "南通产业控股集团", "industries": ["private_equity"], "business": "产业投资、国有股权管理与园区建设"}
+{"name": "南通产业控股集团", "industries": ["private_equity", "chemicals", "pharma"], "business": "产业投资、基金管理与市属国有股权管理", "intro": "南通市属国有产业投资平台，持有江山股份、精华制药、江天化学等上市公司的股份，并通过下属投资管理公司和产业基金投资制造业与科技企业。"}
 {"name": "南通城建集团", "industries": ["construction", "real_estate", "property_services"], "business": "城市基础设施建设、房地产开发与城市服务", "intro": "南通市属城市建设企业，承担市区基础设施、公共建筑和安置房项目，并从事房地产开发与资产经营。"}
 {"name": "常州产业投资集团", "industries": ["private_equity", "other_finance"], "business": "产业投资、基金管理与金融服务", "intro": "常州市属产业投资平台，通过股权投资和政府产业基金支持本地制造业与新兴产业，并经营担保等金融服务。"}

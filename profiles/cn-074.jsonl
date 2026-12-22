@@ -17,7 +17,7 @@
 {"name": "天津农垦集团", "industries": ["agriculture", "food"], "business": "农牧业生产、乳品与食品加工", "intro": "天津农垦集团由天津市国有农场系统发展而来，经营奶牛养殖、种植和食品加工，2015年并入新组建的天津食品集团。"}
 {"name": "天津市建设投资集团", "industries": ["other_finance", "construction"], "business": "建设项目投资与管理"}
 {"name": "天津国有资本投资运营有限公司", "industries": ["other_finance", "private_equity"], "business": "国有股权持有、资本运作与投资管理", "intro": "天津国有资本投资运营有限公司是天津市属国有资本投资运营平台，承担市属企业股权管理、资本运作和产业投资职能。", "founded": 2017}
-{"name": "天津津投", "industries": ["other_finance"], "business": "国有资本投资与管理"}
+{"name": "津投资本", "industries": ["private_equity", "real_estate"], "business": "国有资本投资运营与国有股权管理", "intro": "天津国有资本投资运营有限公司，简称“津投资本”，是天津市属的国有资本投资运营平台，为房地产上市公司津投城开（原天房发展）的控股股东。"}
 {"name": "天津港股份", "industries": ["shipping", "logistics"], "business": "散杂货与集装箱装卸、港口物流及配套服务", "intro": "天津港股份是天津港集团体系内在上海上市的港口经营企业，在天津港区经营煤炭、矿石、钢材、汽车和集装箱等货类码头。"}
 {"name": "天津创业环保集团", "industries": ["environment", "utilities"], "business": "污水处理、再生水、自来水与供热供冷服务", "intro": "创业环保是天津城投集团控股的水务环保企业，运营天津津沽、咸阳路等污水处理厂，并在贵阳、西安、杭州等地投资运营水务项目。"}
 {"name": "天津滨海新区建设投资集团", "industries": ["construction", "real_estate"], "business": "滨海新区基础设施投资、建设与土地开发", "intro": "天津滨海新区建设投资集团是滨海新区区属国有企业，承担区内道路、交通枢纽等基础设施的投融资和建设，并开展土地整理与区域开发。"}

@@ -34602,7 +34602,7 @@
 "site_candidates": [
 "https://join.fortlane.com/"
 ],
-"website": "https://www.goetzpartners.com"
+"website": "https://www.fortlane.com"
 },
 {
 "name": "Alantra Germany",
@@ -95068,38 +95068,6 @@
 "checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.wieselhuber.de"
-},
-{
-"name": "goetzpartners",
-"full_name": "goetzpartners Management Consultants GmbH",
-"aliases": [],
-"nature": "de.company",
-"industry": "Professional Services",
-"sub": "Strategy consulting and corporate finance advisory",
-"parent": "",
-"hq": "Munich",
-"cities": [
-"Munich",
-"Düsseldorf",
-"Frankfurt"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://join.fortlane.com/"
-],
-"website": "https://www.goetzpartners.com"
 },
 {
 "name": "Stern Stewart & Co.",

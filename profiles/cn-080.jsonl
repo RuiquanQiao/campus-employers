@@ -55,6 +55,6 @@
 {"name": "温州市交通发展集团", "industries": ["transport", "construction"], "business": "公路、客运场站等交通设施的投资与运营", "intro": "温州市属国有交通企业，负责当地公路等交通基础设施的投融资、建设和运营。"}
 {"name": "温州市金融投资集团", "industries": ["other_finance", "private_equity"], "business": "地方金融投资、融资担保与基金管理", "intro": "温州市属国有金融投资企业，从事地方金融机构股权投资和面向当地企业的金融服务。"}
 {"name": "嘉兴市国有资本投资运营集团", "industries": ["conglomerate"], "business": "国有资本投资运营与产业投资", "intro": "嘉兴市的国有资本投资运营平台，从事国有股权管理和产业投资。"}
-{"name": "嘉兴市现代服务业发展集团", "industries": ["business_services", "travel"], "business": "现代服务业项目的投资、开发与经营"}
+{"name": "嘉兴市产业发展集团", "industries": ["private_equity", "business_services"], "business": "产业投资与现代服务业项目的投资、开发与经营", "intro": "嘉兴市国有资产管理委员会全额出资设立的市属国有企业，原名嘉兴市现代服务业发展投资集团，2023年7月更名为嘉兴市产业发展集团。", "founded": 2002}
 {"name": "绍兴市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资建设与城市更新", "intro": "绍兴市属国有城市建设企业，承担当地城市基础设施与城市更新项目的投资建设。"}
 {"name": "绍兴市交通投资集团", "industries": ["transport", "construction"], "business": "公路、轨道等交通设施的投资、建设与运营", "intro": "绍兴市属国有交通企业，负责当地交通基础设施的投融资、建设和运输服务。"}

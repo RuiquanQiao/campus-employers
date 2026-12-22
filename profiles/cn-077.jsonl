@@ -28,10 +28,10 @@
 {"name": "山东省土地发展集团", "industries": ["real_estate", "agriculture", "engineering"], "business": "土地综合整治、矿山修复与土地开发", "intro": "山东省属土地整治企业，从事农村土地综合整治、盐碱地治理和生态修复，并参与城乡建设用地开发。"}
 {"name": "山东省国际信托", "industries": ["other_finance", "asset_management"], "business": "信托、资产管理与自有资金投资", "intro": "鲁信集团控股的信托公司，在香港联合交易所上市，业务包括融资类与投资类信托、家族信托和慈善信托。", "founded": 1987}
 {"name": "山东省财金投资集团", "industries": ["private_equity", "other_finance"], "business": "政府引导基金、股权投资与财政金融业务", "intro": "山东省属财政金融投资企业，承接省级政府投资基金与专项资金的投资管理，参与基础设施和新兴产业项目。"}
-{"name": "山东省水务", "industries": ["utilities", "environment"], "business": "供水、水利工程与水环境治理"}
+{"name": "水发集团", "industries": ["utilities", "environment", "agriculture"], "business": "供水、水利工程、水环境治理及清洁能源的投资与运营", "intro": "山东省属国有企业，2009年经省政府批准以山东水务发展有限公司之名组建，后更名为水发集团，总部位于济南，从事水务、环保和清洁能源等业务，为上市公司水发燃气的控股股东。", "founded": 2009}
 {"name": "山东省文化产业投资", "industries": ["private_equity", "culture"], "business": "文化产业项目投资与基金管理"}
 {"name": "山东省国惠投资", "industries": ["asset_management", "private_equity"], "business": "国有资本运营、产业投资与特殊资产处置", "intro": "山东省属国有资本运营平台，承担省属国有股权管理、产业基金投资和国有企业低效资产处置等职能。", "founded": 2016}
-{"name": "山东省地矿集团", "industries": ["metals", "engineering"], "business": "矿产资源勘查开发与地质技术服务"}
+{"name": "山东地矿集团", "industries": ["metals", "engineering"], "business": "矿产资源勘查开发与地质技术服务", "intro": "山东地矿集团有限公司位于济南，从事矿产资源开发与地质相关业务，曾为上市公司山东地矿的控股股东，后将所持股份无偿划转给兖矿集团。"}
 {"name": "山东省机场管理集团", "industries": ["aviation"], "business": "济南遥墙等省内民用机场的运营管理", "intro": "山东省属机场管理企业，以济南遥墙国际机场为核心，整合省内多座支线机场，提供航空保障与机场商业服务。"}
 {"name": "青岛港国际", "industries": ["shipping", "logistics"], "business": "集装箱、矿石、煤炭、原油装卸与港口物流", "intro": "运营青岛港前湾、黄岛、董家口等港区的上市公司，在香港和上海两地上市，建有全自动化集装箱码头，隶属山东省港口集团。", "founded": 2013}
 {"name": "日照港", "industries": ["shipping"], "business": "铁矿石、煤炭、粮食等干散货装卸与堆存", "intro": "山东省港口集团旗下的上市港口企业，经营日照石臼、岚山港区的干散货码头，是瓦日铁路等货运通道的出海口。", "founded": 2002}

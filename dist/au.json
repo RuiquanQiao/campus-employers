@@ -32779,35 +32779,6 @@
 "website": "https://www.qudosbank.com.au"
 },
 {
-"name": "Nexus Mutual",
-"full_name": "",
-"aliases": [
-"Sydney Credit Union"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Mutual bank",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.nexusmutual.com.au"
-},
-{
 "name": "IMB Bank",
 "full_name": "",
 "aliases": [
@@ -32953,16 +32924,17 @@
 "website": "https://www.selectcu.com.au"
 },
 {
-"name": "Wollemi Bank",
-"full_name": "",
+"name": "Woolworths Team Bank",
+"full_name": "Woolworths Team Bank Limited",
 "aliases": [
-"Woolworths Employees Credit Union"
+"Woolworths Employees Credit Union",
+"Wollemi Bank"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Mutual bank",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney"
 ],
@@ -32979,7 +32951,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.wollemi.bank"
+"website": "https://woolworthsteambank.com.au"
 },
 {
 "name": "Coastline Credit Union",
@@ -74068,37 +74040,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.lonerganedwards.com.au"
-},
-{
-"name": "Greenwoods & Partners",
-"full_name": "",
-"aliases": [
-"Greenwoods"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Restructuring and corporate advisory",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "Heffron",

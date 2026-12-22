@@ -30,12 +30,12 @@
 {"name": "中国航天科工三院（航天科工飞航技术研究院）", "industries": ["defense", "aerospace", "research"], "business": "飞航导弹及动力、惯性与制导系统研制", "intro": "中国航天科工飞航技术研究院隶属中国航天科工集团，从事飞航导弹的研究、设计、试制和生产，“鹰击”系列为其代表产品。", "founded": 1961}
 {"name": "中国航天科工四院", "industries": ["aerospace", "defense", "research"], "business": "固体运载火箭与导弹武器系统研制", "intro": "航天科工四院隶属中国航天科工集团，总部位于武汉，研制“快舟”系列固体运载火箭及防务装备。"}
 {"name": "中国航天科工六院", "industries": ["aerospace", "defense", "research"], "business": "固体火箭发动机研制与生产", "intro": "航天科工六院隶属中国航天科工集团，位于呼和浩特，从事固体火箭发动机的研究、设计、生产和试验。"}
-{"name": "航天科工九院", "industries": ["defense", "aerospace", "research"], "business": "航天与防务产品研制"}
+{"name": "航天科工九院", "industries": ["defense", "aerospace", "research"], "business": "航天防务装备、激光装备、运载火箭和特种越野车底盘的研制", "intro": "中国航天科工集团第九研究院，即中国航天三江集团有限公司，总部位于武汉，承担航天防务装备、激光装备和运载火箭的研制，也是特种越野车及底盘的研发单位，在孝感、宜昌等地设有单位。", "founded": 1969}
 {"name": "航天科工集团第三研究院三十一所", "industries": ["aerospace", "defense", "research"], "business": "涡轮发动机与冲压发动机研制", "intro": "航天科工三院下属的动力专业研究所，从事飞航导弹和无人飞行器用小型涡轮发动机、冲压发动机的研究与设计。"}
 {"name": "航天科工集团第二研究院二十三所", "industries": ["defense", "telecom_equipment", "research"], "business": "雷达系统及微波器件研制", "intro": "航天科工二院二十三所即北京无线电测量研究所，从事防空与预警雷达、相控阵天线研制，民用产品包括气象雷达。"}
 {"name": "航天科工集团第二研究院二十五所", "industries": ["defense", "aerospace", "research"], "business": "精确制导与雷达、光电探测设备研制", "intro": "航天科工二院二十五所即北京遥感设备研究所，从事雷达与红外寻的制导技术研究，曾研制飞船交会对接用微波雷达。"}
 {"name": "航天科工集团第二研究院七〇六所", "industries": ["software", "electronics", "defense", "research"], "business": "专用计算机、信息安全产品与软件研制", "intro": "航天科工二院七〇六所即北京计算机技术及应用研究所，从事航天与防务用计算机、国产化计算机和信息安全产品研制。"}
-{"name": "航天材料及工艺研究所（航天一院703所）", "industries": ["aerospace", "defense", "research"], "business": "航天与防务技术研究"}
+{"name": "航天材料及工艺研究所（航天一院703所）", "industries": ["aerospace", "materials", "research"], "business": "航天材料与制造工艺的研究及配套产品研制", "intro": "隶属中国运载火箭技术研究院，是航天领域的材料及工艺专业研究所，为导弹、火箭、卫星和飞船研制材料与配套产品，研究方向包括热防护材料和先进复合材料。", "founded": 1957}
 {"name": "航天科工空间工程发展有限公司", "industries": ["aerospace", "telecom_equipment"], "business": "低轨卫星、卫星通信系统与空间工程", "intro": "航天科工空间工程发展有限公司隶属中国航天科工集团，从事卫星与空间系统研制，承担“虹云工程”低轨宽带通信项目。"}
 {"name": "航天科工惯性技术有限公司", "industries": ["instruments", "aerospace", "defense"], "business": "惯性导航、加速度计与测斜仪器", "intro": "航天科工惯性技术有限公司隶属中国航天科工集团，生产惯性器件与导航系统，并将惯性技术用于石油钻井随钻测量等领域。"}
 {"name": "航天科工微电子系统研究院", "industries": ["semiconductor", "defense", "research"], "business": "微电子系统与射频集成产品研制", "intro": "中国航天科工集团在成都设立的研究单位，从事微电子系统的设计、集成与制造。"}
