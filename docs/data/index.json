@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "version": "2026-12-22T12:14:40Z",
+ "version": "2026-12-22T12:19:21Z",
  "countries": [
   {
    "code": "cn",
@@ -18,7 +18,7 @@
    "system": 443,
    "logos": 3257,
    "intros": 3795,
-   "sha": "4f8a4404e4fe"
+   "sha": "7802c3a6c210"
   },
   {
    "code": "sg",
@@ -27,7 +27,7 @@
    "system": 101,
    "logos": 513,
    "intros": 587,
-   "sha": "ccd63196d456"
+   "sha": "cce3976eb8c1"
   },
   {
    "code": "hk",
@@ -36,7 +36,7 @@
    "system": 45,
    "logos": 315,
    "intros": 390,
-   "sha": "31bd200c82dd"
+   "sha": "18793f60de1f"
   },
   {
    "code": "gb",

@@ -209,8 +209,16 @@ def facts() -> None:
         uses: dict[str, int] = {}
         for w in found.values():
             uses[w["item"]] = uses.get(w["item"], 0) + 1
+        now: dict[str, str] = {}   # renamed or merged since it was read: known by its other names
+        recs = json.loads((ROOT / "dist" / f"{cc}.json").read_text(encoding="utf-8"))
+        for r in recs:
+            now.update({x: r["name"] for x in r.get("aliases") or []})
+        now.update({r["name"]: r["name"] for r in recs})
         near = far = n = 0
         for name, w in found.items():
+            if name not in now or f"{cc}:{now[name]}" in out:
+                continue
+            name = now[name]
             if uses[w["item"]] > 1 or not set(w.get("land") or []) & COUNTRY[cc]:   # a group's item, on its branches too
                 continue
             v = year_of(w)
