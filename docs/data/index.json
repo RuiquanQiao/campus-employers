@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "version": "2026-12-22T09:23:11Z",
+ "version": "2026-12-22T09:31:57Z",
  "countries": [
   {
    "code": "cn",
@@ -35,8 +35,8 @@
    "careers": 180,
    "system": 45,
    "logos": 316,
-   "intros": 240,
-   "sha": "a0878b602022"
+   "intros": 390,
+   "sha": "069b6cbd3eb7"
   },
   {
    "code": "gb",
@@ -44,8 +44,8 @@
    "careers": 3156,
    "system": 553,
    "logos": 3828,
-   "intros": 1740,
-   "sha": "c73d929bfed5"
+   "intros": 4126,
+   "sha": "5f5d024e6e25"
   },
   {
    "code": "us",
@@ -53,8 +53,8 @@
    "careers": 4367,
    "system": 1319,
    "logos": 4728,
-   "intros": 5068,
-   "sha": "db097b8a2157"
+   "intros": 5189,
+   "sha": "dbbf417a3cf1"
   },
   {
    "code": "jp",
@@ -62,8 +62,8 @@
    "careers": 3199,
    "system": 58,
    "logos": 3352,
-   "intros": 1259,
-   "sha": "ff126ffb2403"
+   "intros": 3646,
+   "sha": "90d679b0b9b6"
   },
   {
    "code": "de",
@@ -71,8 +71,8 @@
    "careers": 3174,
    "system": 250,
    "logos": 3717,
-   "intros": 1680,
-   "sha": "93d7d6c07759"
+   "intros": 4016,
+   "sha": "e7d1f9cd6d24"
   }
  ]
 }
