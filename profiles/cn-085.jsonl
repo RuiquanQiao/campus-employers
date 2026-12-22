@@ -1,0 +1,60 @@
+{"name": "河南机场集团", "industries": ["aviation"], "business": "机场运营、航空货运保障与机场商业服务", "intro": "河南省属国有机场企业，负责郑州新郑国际机场的建设与运营，该机场是国内重要的航空货运枢纽。"}
+{"name": "河南农投集团", "industries": ["agriculture", "private_equity"], "business": "农业产业投资、农田建设与涉农服务", "intro": "河南省属国有农业投资企业，从事高标准农田建设、农业产业化项目和涉农金融等投资业务。"}
+{"name": "晋能控股集团", "industries": ["coal", "power"], "business": "煤炭、电力生产与煤机装备制造", "intro": "由同煤集团、晋煤集团和晋能集团联合重组的山西省属能源企业，在大同、晋城等地拥有大型煤矿，旗下上市公司有晋控煤业和晋控电力。", "founded": 2020, "standing": ["global500"]}
+{"name": "山西焦煤", "industries": ["coal", "power"], "business": "炼焦煤、动力煤开采洗选与焦化、发电", "intro": "山西焦煤集团的核心上市公司，原名西山煤电，矿区分布在太原、古交、兴县和临汾等地，产品以焦煤、肥煤等炼焦用煤为主。", "founded": 1999}
+{"name": "潞安化工集团", "industries": ["chemicals", "coal"], "business": "煤炭开采、煤制油与化肥等煤化工产品", "intro": "以潞安矿业集团为基础、整合山西省内化工企业组建的省属集团，生产喷吹煤、煤基合成油和化肥，旗下上市公司为潞安环能。", "founded": 2020}
+{"name": "潞安环能", "industries": ["coal"], "business": "喷吹煤、动力煤的开采、洗选与焦炭生产", "intro": "潞安化工集团旗下的煤炭上市公司，矿区位于山西长治一带，主要产品喷吹煤用于钢铁企业高炉炼铁。", "founded": 2001}
+{"name": "晋能控股煤业集团", "industries": ["coal", "power"], "business": "动力煤开采、洗选、销售与发电", "intro": "前身为大同煤矿集团，矿区位于大同煤田，以低硫动力煤为主要产品，重组后成为晋能控股集团的煤炭业务平台，旗下上市公司为晋控煤业。", "founded": 1949}
+{"name": "山西交通控股集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设、运营与养护", "intro": "由山西省内高速公路资产和交通企业整合而成的省属集团，负责省内大部分高速公路的运营，并从事路桥施工与设计，旗下上市公司为山西高速。", "founded": 2017}
+{"name": "山西建设投资集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政、交通工程施工与房地产", "intro": "前身为山西建筑工程（集团）总公司，是山西省属建筑企业集团，业务包括房建、基础设施、工业安装和境外工程，旗下上市公司为山西安装。"}
+{"name": "山西国际能源集团", "industries": ["power", "utilities"], "business": "火力发电、新能源发电与燃气业务", "intro": "山西省的国有能源投资企业，与韩国、日本企业合资设立格盟国际能源，在省内投资经营多家发电企业。"}
+{"name": "山西文旅集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文旅项目投资", "intro": "山西省属国有文化旅游企业，由省内多家国有旅游、酒店等企业整合组建，从事文旅资源的投资开发和景区运营。", "founded": 2017}
+{"name": "山西华阳新材料", "industries": ["coal", "materials", "battery"], "business": "无烟煤开采与钠离子电池等新材料", "intro": "由阳泉煤业集团更名转型而来，以阳泉矿区的无烟煤为主要产品，旗下上市公司华阳股份参与钠离子电池及材料业务。"}
+{"name": "山西杏花村汾酒集团", "industries": ["food"], "business": "清香型白酒与竹叶青酒的生产、销售", "intro": "位于汾阳杏花村的白酒企业，清香型白酒的代表性厂商，拥有“汾酒”“竹叶青”“杏花村”等品牌，核心上市公司为山西汾酒。"}
+{"name": "山西煤炭运销集团", "industries": ["coal", "logistics"], "business": "煤炭运销、煤炭生产与物流", "intro": "长期负责山西省内地方煤炭公路运输和销售管理的国有企业，后与山西国际电力集团合并组建晋能集团，再随其并入晋能控股集团。"}
+{"name": "山西省国有资本投资运营", "industries": ["private_equity", "asset_management"], "business": "省属国有资本投资、股权管理与资本运营", "intro": "山西省级国有资本投资运营公司，持有多家省属企业的国有股权，从事资本运作、产业投资和基金管理。", "founded": 2017}
+{"name": "山西航空产业集团", "industries": ["aviation"], "business": "机场运营、通用航空与航空产业投资", "intro": "山西省属国有航空企业，负责太原武宿国际机场和省内支线机场的运营，并投资通用航空业务。"}
+{"name": "陕西延长石油", "industries": ["oil_gas", "chemicals", "coal"], "business": "石油、天然气勘探开发、炼油与煤化工", "intro": "源于1905年创办的延长石油厂，是拥有石油和天然气勘探开发资质的地方企业，油气田位于陕北，业务涵盖炼油、煤油气综合化工和成品油销售。", "founded": 1905, "standing": ["global500"]}
+{"name": "陕西煤业化工集团", "industries": ["coal", "chemicals", "steel", "power"], "business": "煤炭开采、煤化工、钢铁与电力", "intro": "整合陕西省属重点煤矿与化工企业而成的能源化工集团，矿区以陕北、彬长、黄陵为主，旗下有陕西煤业、北元集团等上市公司，并控股陕钢集团。", "founded": 2004, "standing": ["global500"]}
+{"name": "陕西煤业", "industries": ["coal", "power"], "business": "动力煤的开采、洗选、销售与煤电", "intro": "陕西煤业化工集团的核心上市公司，煤矿集中在陕北、彬黄等矿区，煤种以低硫低灰的优质动力煤和化工用煤为主。", "founded": 2008}
+{"name": "陕西有色金属控股集团", "industries": ["metals", "materials"], "business": "钼、钛、铅锌等有色金属的采选、冶炼与加工", "intro": "陕西省属有色金属企业集团，旗下上市公司有金钼股份和宝钛股份，分别从事钼矿采选冶炼和钛及钛合金加工。", "founded": 2000}
+{"name": "陕西建工控股集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政、路桥施工与设备安装", "intro": "源于1950年成立的西北地区国营建筑企业，是陕西省属建筑集团，核心上市公司为陕建股份，承接国内外房建和基础设施工程。", "founded": 1950}
+{"name": "陕西交通控股集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设、运营与养护", "intro": "由陕西省高速公路建设集团、交通建设集团等省属交通企业合并组建，负责省内大部分高速公路的建设运营和服务区经营。"}
+{"name": "陕西投资集团", "industries": ["power", "coal", "securities"], "business": "煤电、新能源、金融与地质勘探", "intro": "陕西省属国有资本投资公司，控股陕西能源和西部证券两家上市公司，业务包括煤炭与电力生产、金融和煤田地质勘查。"}
+{"name": "陕西金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、产业基金与资产管理", "intro": "陕西省属国有金融控股企业，从事省级产业投资基金管理、金融机构股权投资和面向企业的融资服务。", "founded": 2011}
+{"name": "陕西旅游集团", "industries": ["travel", "entertainment", "culture"], "business": "景区运营、旅游演艺与酒店经营", "intro": "陕西省属国有旅游企业，经营华清宫等景区和实景历史舞剧《长恨歌》，业务涵盖旅游演艺、索道、酒店和旅行社。"}
+{"name": "陕西水务集团", "industries": ["utilities", "environment"], "business": "城乡供水、污水处理与水利项目投资", "intro": "陕西省属国有水务企业，在省内多个市县投资经营供水和污水处理项目，并参与水环境治理。"}
+{"name": "陕西粮农集团", "industries": ["food", "agriculture"], "business": "粮油收储、加工、贸易与农业开发", "intro": "陕西省属国有粮食企业，承担省级粮油储备任务，并从事粮油加工、贸易和土地整治开发。"}
+{"name": "西安地铁", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与资源开发", "intro": "西安市地铁线路的建设和运营主体，施工中需处理古都文物保护和地裂缝等地质条件，并开展沿线物业与商业经营。"}
+{"name": "西安城市基础设施建设投资集团", "industries": ["construction", "utilities"], "business": "城市基础设施投融资、燃气供热等公用事业", "intro": "西安市属国有城市建设投资企业，承担城市道路等基础设施的投融资，并持有燃气、供热等公用事业企业股权。"}
+{"name": "西安曲江文化产业投资集团", "industries": ["culture", "travel", "entertainment"], "business": "文化景区运营、会展演艺与文化产业投资", "intro": "西安曲江新区的国有文化企业，参与大唐芙蓉园、大唐不夜城等项目的建设运营，旗下上市公司为曲江文旅。"}
+{"name": "西安高新控股", "industries": ["real_estate", "construction", "private_equity"], "business": "高新区基础设施建设、园区开发与产业投资", "intro": "西安高新技术产业开发区的国有开发投资主体，负责区内基础设施、产业园区的建设运营和科技产业投资。"}
+{"name": "西安经发集团", "industries": ["real_estate", "construction"], "business": "经开区基础设施建设、园区开发与运营", "intro": "西安经济技术开发区的国有开发建设企业，从事区内基础设施、产业园区和配套地产的开发运营。"}
+{"name": "西安水务集团", "industries": ["utilities", "environment"], "business": "水源调配、自来水供应与污水处理", "intro": "西安市属国有水务企业，负责黑河引水等水源工程、城区自来水供应和污水处理。"}
+{"name": "西安旅游集团", "industries": ["travel", "catering"], "business": "酒店、餐饮、旅行社与景区经营", "intro": "西安市的国有旅游企业，旗下有西安旅游、西安饮食两家上市公司，后者拥有西安饭庄、老孙家、同盛祥等餐饮老字号。"}
+{"name": "西安工业投资集团", "industries": ["conglomerate", "machinery"], "business": "工业领域国有资本投资与股权管理", "intro": "西安市属国有工业投资平台，前身为西安工业资产经营公司，持有陕鼓集团等工业企业股权，并开展产业投资。", "founded": 2004}
+{"name": "陕西省国际信托", "industries": ["other_finance", "asset_management"], "business": "信托业务、资产管理与固有资金投资", "intro": "国内少数直接上市的信托公司之一，简称“陕国投”，第一大股东为陕西煤业化工集团，从事资金信托、资产服务信托和投资业务。"}
+{"name": "陕西化工集团", "industries": ["chemicals"], "business": "化工产品的研发、生产与销售"}
+{"name": "陕西能源投资集团", "industries": ["power", "coal"], "business": "火力发电、煤炭生产与热力供应", "intro": "陕西投资集团控股的煤电一体化上市公司，在陕北、关中等地建有煤矿和坑口电厂，部分电力通过外送通道供应省外。"}
+{"name": "陕鼓动力", "industries": ["machinery", "power_equipment", "chemicals"], "business": "轴流压缩机、离心压缩机、能量回收透平与工业气体", "intro": "前身为陕西鼓风机厂，以轴流压缩机和高炉煤气余压能量回收透平装置（TRT）为代表产品，服务冶金、石化和空分等行业，并经营工业气体。", "founded": 1968}
+{"name": "四川蜀道投资集团", "industries": ["transport", "construction", "other_finance"], "business": "公路、铁路投资建设运营与交通服务", "intro": "由四川省铁路产业投资集团与四川省交通投资集团合并组建的省属企业，投资运营省内高速公路和地方铁路，旗下有四川路桥、四川成渝等上市公司。", "founded": 2021, "standing": ["global500"]}
+{"name": "四川发展控股", "industries": ["conglomerate", "private_equity"], "business": "国有资本投资运营、产业基金与环保等产业", "intro": "四川省级国有资本投资运营公司，持有多家省属企业股权，并控股清新环境、川发龙蟒等上市公司，涉及环保、矿业化工和金融。"}
+{"name": "四川省能源投资集团", "industries": ["power", "oil_gas", "chemicals"], "business": "水电、新能源发电、天然气与化工材料", "intro": "四川省属能源企业，经营地方电网、清洁能源发电和锂矿等业务，旗下上市公司为川能动力，后与四川省投资集团合并组建四川能源发展集团。", "founded": 2011}
+{"name": "四川省港航投资集团", "industries": ["shipping", "construction"], "business": "内河航电枢纽、港口与航道的投资建设运营", "intro": "四川省的国有港航企业，从事嘉陵江、岷江等流域航电工程以及长江上游港口的投资、建设与运营。"}
+{"name": "四川省水电投资经营集团", "industries": ["power"], "business": "地方水电站与县级电网的投资、经营", "intro": "四川省能源投资集团旗下的电力企业，主要整合经营省内多个县市的地方电网和中小水电，向当地用户供电。"}
+{"name": "四川省机场集团", "industries": ["aviation"], "business": "机场运营、航空地面服务与机场商业", "intro": "四川省属国有机场企业，管理成都双流、成都天府两座国际机场和省内多个支线机场。"}
+{"name": "四川省文化产业投资集团", "industries": ["culture", "private_equity", "entertainment"], "business": "文化产业投资、文化项目开发与运营", "intro": "四川省属国有文化投资企业，从事文化产业投资、文化园区与文化项目的开发经营。"}
+{"name": "四川省交通建设集团", "industries": ["construction"], "business": "公路、桥梁、隧道与市政工程施工", "intro": "蜀道投资集团体系内的交通工程施工企业，主要承担四川省内高速公路、桥梁和隧道等项目的建设。"}
+{"name": "四川省盐业总公司", "industries": ["food", "retail"], "business": "食盐生产、配送与调味品销售", "intro": "前身为1950年设立的中国盐业公司西南区公司，现为四川省盐业集团，承担省内食盐供应和应急储备。", "founded": 1950}
+{"name": "四川省商业投资集团", "industries": ["retail", "food", "logistics"], "business": "粮油、食品、医药等商品的流通与供应链", "intro": "四川省属国有商贸流通企业，由省内商业系统的国有企业整合组建，从事粮油食品、冷链物流和大宗商品供应链业务。"}
+{"name": "四川省旅游投资集团", "industries": ["travel", "culture"], "business": "酒店、景区经营与文旅项目投资", "intro": "四川省属国有旅游投资企业，从事省内旅游资源的整合开发，经营成都锦江宾馆等酒店和旅游项目。"}
+{"name": "四川省金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、融资担保与产业基金", "intro": "四川省属国有金融控股企业，从事金融机构股权投资与管理，并为省内企业提供融资担保、基金等服务。"}
+{"name": "四川省投资集团", "industries": ["power", "components", "healthcare"], "business": "水电、电子信息材料与医疗健康产业投资", "intro": "四川省属投资企业，核心上市公司为川投能源，参股开发雅砻江水电，并投资显示玻璃和医疗产业，后与四川省能源投资集团合并组建四川能源发展集团。"}
+{"name": "四川省川投能源", "industries": ["power"], "business": "水电等清洁能源的投资开发与经营管理", "intro": "以水电投资为主业的上市公司，持有雅砻江流域水电开发有限公司48%的股权，另控股大渡河支流上的水电企业，兼营轨道交通电气自动化产品。"}
+{"name": "四川长虹电器", "industries": ["appliances", "electronics", "software", "components"], "business": "电视、冰箱、空调、压缩机与信息技术服务", "intro": "位于绵阳的家电与电子企业，由军用雷达厂转型而来，以彩色电视机闻名，旗下有长虹美菱、长虹华意、长虹佳华等上市公司，品牌包括“长虹”“美菱”。", "founded": 1958}
+{"name": "四川九洲电器", "industries": ["electronics", "telecom_equipment", "defense"], "business": "空管系统、微波射频组件与数字电视终端", "intro": "九洲投资控股集团旗下的电子上市公司，简称“四川九洲”，生产空中交通管理设备、射频产品以及机顶盒、宽带接入等智能终端。"}
+{"name": "四川剑南春集团", "industries": ["food"], "business": "浓香型白酒的酿造与销售", "intro": "位于绵竹的白酒企业，主要品牌有“剑南春”“东方红”“绵竹大曲”，其天益老号酒坊遗址为全国重点文物保护单位；已由国有企业改制为民营企业。", "ownership": "private"}
+{"name": "四川路桥", "industries": ["construction", "metals"], "business": "公路、桥梁工程施工与基础设施投资", "intro": "蜀道投资集团旗下的工程建设上市公司，以大跨径桥梁和高速公路施工见长，参与川藏地区多项公路桥梁建设，并投资矿业和清洁能源。", "founded": 1999}
+{"name": "成渝高速", "industries": ["transport"], "business": "高速公路的投资、建设、收费与运营", "intro": "在香港和上海两地上市的高速公路企业，全称四川成渝高速公路股份有限公司，经营成渝高速四川段、成雅高速、成仁高速等路段。", "founded": 1997}
+{"name": "宜宾发展控股集团", "industries": ["conglomerate", "food", "battery"], "business": "白酒、动力电池、化工等产业的国有资本投资", "intro": "宜宾市属国有资本投资运营企业，持有五粮液和天原股份等上市公司的国有股权，并参与当地动力电池产业项目投资。"}
+{"name": "泸州产业发展投资集团", "industries": ["private_equity", "conglomerate"], "business": "产业投资、园区开发与国有资产经营", "intro": "泸州市属国有产业投资企业，围绕当地重点产业从事股权投资、园区建设和国有资产经营。"}

@@ -1,0 +1,60 @@
+{"name": "亚信安全", "industries": ["cybersecurity", "software"], "business": "终端安全、身份安全与威胁检测产品", "intro": "亚信安全由亚信集团收购趋势科技中国业务后组建，以终端防病毒、云主机安全和威胁治理产品见长，客户以电信运营商为主。", "founded": 2015}
+{"name": "微步在线", "industries": ["cybersecurity", "ai"], "business": "威胁情报、流量检测与终端检测响应产品", "intro": "微步在线由薛锋创办，以威胁情报社区X情报社区和威胁感知平台TDP为代表产品，向金融、能源等企业提供检测与响应服务。", "founded": 2015}
+{"name": "知道创宇", "industries": ["cybersecurity", "cloud"], "business": "云防护、网站安全监测与网络空间测绘", "intro": "知道创宇由赵伟创办，运营网络空间搜索引擎ZoomEye和漏洞社区Seebug，并提供“创宇盾”等网站云防护服务。", "founded": 2007}
+{"name": "长亭科技", "industries": ["cybersecurity", "software"], "business": "Web应用防火墙、漏洞管理与攻防服务", "intro": "长亭科技由清华大学蓝莲花战队成员等创办，代表产品为基于语义分析的“雷池”Web应用防火墙，后成为阿里云投资控股的企业。", "founded": 2014}
+{"name": "瑞数信息", "industries": ["cybersecurity", "software"], "business": "动态应用防护、机器人流量防护产品", "intro": "瑞数信息以动态安全技术为核心，提供网站、移动应用和接口的自动化攻击防护产品，客户以金融、运营商和政府为主。"}
+{"name": "安天科技", "industries": ["cybersecurity", "software"], "business": "反病毒引擎、终端防护与威胁分析产品", "intro": "安天由肖新光等人在哈尔滨创办，以反病毒引擎见长，向移动终端和安全设备厂商提供检测引擎，并发布高级威胁分析报告。", "founded": 2000}
+{"name": "梆梆安全", "industries": ["cybersecurity", "software"], "business": "移动应用加固、检测与物联网安全产品", "intro": "梆梆安全由阚志刚创办，以安卓应用加固服务起家，为金融、政府和运营商的移动应用提供检测、加固和安全监测。", "founded": 2010}
+{"name": "安博通", "industries": ["cybersecurity", "software"], "business": "嵌入式安全网关系统与安全策略可视化软件", "intro": "安博通由钟竹创办，自主开发ABT SPOS网络安全系统平台，主要向其他网络安全厂商和集成商供应软件与引擎。", "founded": 2007}
+{"name": "中孚信息", "industries": ["cybersecurity", "software", "defense"], "business": "保密防护、数据安全与主机审计产品", "intro": "中孚信息以保密检查和防护产品为主，客户集中于党政机关、军工单位和大型国有企业，总部位于济南。", "founded": 2002}
+{"name": "麒麟软件", "industries": ["software", "cybersecurity"], "business": "桌面、服务器与嵌入式操作系统", "intro": "麒麟软件由中标软件与天津麒麟整合而成，隶属中国电子，由上市公司中国软件控股，主要产品为银河麒麟操作系统。"}
+{"name": "统信软件", "industries": ["software"], "business": "桌面与服务器操作系统", "intro": "统信软件由国内多家操作系统团队组建，核心团队来自武汉深之度，主要产品为统信UOS，并主导深度（deepin）开源社区。", "founded": 2019}
+{"name": "麒麟信安", "industries": ["software", "cloud", "cybersecurity"], "business": "服务器操作系统、云桌面与信息安全产品", "intro": "麒麟信安由杨涛创办，操作系统主要用于电力调度和国防领域，另提供云桌面产品，并参与openEuler开源社区。"}
+{"name": "中科方德", "industries": ["software"], "business": "服务器与桌面操作系统、集群软件", "intro": "中科方德由中国科学院软件研究所发起设立，开发“方德”系列桌面、服务器操作系统，用于政府和企业信息系统。"}
+{"name": "普华基础软件", "industries": ["software", "auto_parts"], "business": "汽车电子基础软件与国产操作系统", "intro": "普华基础软件由中国电科投资设立，以符合AUTOSAR标准的车用操作系统见长，并开源了安全车控操作系统“小满”。", "founded": 2008, "ownership": "state"}
+{"name": "翼辉信息", "industries": ["software", "iot"], "business": "大型嵌入式实时操作系统与开发工具", "intro": "翼辉信息自主开发SylixOS实时操作系统，用于航空航天、轨道交通、电力和工业控制等对可靠性要求较高的设备。"}
+{"name": "东方通", "industries": ["software", "cybersecurity"], "business": "应用服务器、消息中间件与网络安全产品", "intro": "东方通是国内较早从事中间件开发的企业，主要产品为应用服务器TongWeb和消息中间件TongLINK/Q，用于电信、金融和政府领域。", "founded": 1997}
+{"name": "宝兰德", "industries": ["software"], "business": "应用服务器中间件与智能运维软件", "intro": "宝兰德由易存道创办，主要产品为应用服务器BES Application Server和交易中间件，较早应用于中国移动的业务系统。", "founded": 2008}
+{"name": "普元信息", "industries": ["software"], "business": "中间件、低代码平台与数据治理软件", "intro": "普元信息由刘亚东创办，以EOS低代码开发平台和数据中台产品为主，客户集中于银行、保险、制造和政务机构。", "founded": 2003}
+{"name": "博睿数据", "industries": ["software", "cloud"], "business": "应用性能监测与可观测性平台软件", "intro": "博睿数据由李凯、冯云彪等人创办，以网站和移动应用的用户体验监测起家，现提供一体化可观测平台Bonree ONE。", "founded": 2008}
+{"name": "开源中国", "industries": ["internet", "software"], "business": "开源技术社区与代码托管平台", "intro": "开源中国运营技术社区OSCHINA和代码托管平台Gitee（码云），后者供国内开发者与企业进行代码管理和协作。", "founded": 2008}
+{"name": "北森", "industries": ["software", "hr", "cloud"], "business": "人才测评、招聘与人力资源管理云软件", "intro": "北森由纪伟国、王朝晖创办，以人才测评业务起家，后发展为覆盖招聘、绩效、组织人事的人力资源云软件，校园招聘测评中较常见。"}
+{"name": "Moka", "industries": ["software", "hr", "cloud"], "business": "招聘管理与人事管理云软件", "intro": "Moka由李国兴、赵欧伦创办，以招聘管理系统起步，后扩展至人事、薪酬与绩效管理，不少企业的校园招聘网申系统由其提供。", "founded": 2015}
+{"name": "销售易", "industries": ["software", "cloud"], "business": "销售、营销与服务一体化CRM云软件", "intro": "销售易由史彦泽创办，提供面向中大型企业的客户关系管理云服务，腾讯为其主要股东，产品与企业微信集成。", "founded": 2011}
+{"name": "纷享销客", "industries": ["software", "cloud"], "business": "连接型CRM与销售管理云软件", "intro": "纷享销客由罗旭创办，以移动销售管理软件起家，提供客户、渠道和订单管理功能，金蝶国际曾参与投资。", "founded": 2011}
+{"name": "明源云", "industries": ["software", "real_estate", "cloud"], "business": "房地产开发、营销与运营管理软件", "intro": "明源云由高宇、陈晓晖、姜海洋等人创办，为房地产开发商提供ERP系统，并以“云客”等云产品支持楼盘案场销售。", "founded": 1997}
+{"name": "简道云", "industries": ["software", "cloud"], "business": "零代码业务应用搭建平台", "intro": "简道云源自帆软的零代码产品，用户可通过表单、流程和仪表盘搭建进销存、设备巡检等业务应用。"}
+{"name": "轻流", "industries": ["software", "cloud"], "business": "无代码流程与业务系统搭建平台", "intro": "轻流由薄智元等人创办，以在线流程和表单引擎为核心，提供无代码搭建工具，用于生产、设备和项目管理。", "founded": 2015}
+{"name": "智慧芽", "industries": ["software", "ai", "business_services"], "business": "专利检索、研发情报与知识产权管理软件", "intro": "智慧芽英文名PatSnap，由张济徽、关典创办，发源于新加坡，提供全球专利数据库、生物医药情报库及相关AI工具。", "founded": 2007}
+{"name": "极光", "industries": ["software", "internet", "advertising"], "business": "移动消息推送、短信与开发者服务", "intro": "极光由罗伟东创办，以“极光推送”SDK为主要产品，为移动应用提供消息推送、一键认证和用户运营工具。", "founded": 2011}
+{"name": "声网", "industries": ["cloud", "internet", "ai"], "business": "实时音视频与互动直播云服务", "intro": "声网由赵斌创办，向开发者提供实时音视频SDK，用于社交、教育和直播等场景，与美国Agora同属Agora, Inc.。"}
+{"name": "融云", "industries": ["cloud", "internet"], "business": "即时通讯与实时音视频云服务", "intro": "融云向应用开发者提供即时通讯SDK和音视频通话服务，并为政府和企业提供可私有部署的通信平台。"}
+{"name": "环信", "industries": ["cloud", "internet"], "business": "即时通讯SDK与聊天室云服务", "intro": "环信由刘俊彦、马晓宇创办，较早在国内提供即时通讯云服务，后被声网收购，客服软件业务则独立发展。", "founded": 2013}
+{"name": "容联云", "industries": ["cloud", "software"], "business": "云通信、云联络中心与智能客服软件", "intro": "容联云由孙昌勋创办，向金融、互联网等企业提供通信接口、呼叫中心和智能客服产品，旗下有七陌客服。"}
+{"name": "合合信息", "industries": ["ai", "software", "internet"], "business": "文字识别应用与商业大数据服务", "intro": "合合信息由镇立新创办，面向个人用户的产品包括扫描全能王、名片全能王和启信宝，并向企业提供文字识别接口。", "founded": 2006}
+{"name": "超图软件", "industries": ["software"], "business": "地理信息系统平台与行业应用软件", "intro": "超图软件由钟耳顺创办，源自中国科学院地理科学研究力量，主要产品为SuperMap GIS，用于自然资源、城市规划等领域。", "founded": 1997}
+{"name": "中地数码", "industries": ["software"], "business": "地理信息系统平台与国土、地质应用软件", "intro": "中地数码源自中国地质大学（武汉）吴信才团队，主要产品为MapGIS，用于地质调查、自然资源和城市管理。"}
+{"name": "中海达", "industries": ["instruments", "electronics", "software"], "business": "卫星导航接收机、测绘仪器与海洋测量设备", "intro": "中海达由廖定海等人创办，主要产品包括RTK测量接收机、三维激光扫描仪、海洋声呐设备和北斗高精度应用系统。", "founded": 1999}
+{"name": "华测导航", "industries": ["instruments", "electronics", "agriculture"], "business": "高精度导航接收机、农机自动驾驶与监测设备", "intro": "华测导航由赵延平创办，产品包括RTK测量接收机、无人测量设备、农机自动驾驶系统及地质灾害位移监测设备。", "founded": 2003}
+{"name": "航天宏图", "industries": ["software", "aerospace"], "business": "遥感图像处理软件与卫星数据服务", "intro": "航天宏图由王宇翔创办，开发PIE系列遥感软件，建设“女娲星座”雷达卫星，为气象、应急、自然资源等部门提供服务。", "founded": 2008}
+{"name": "中科星图", "industries": ["software", "aerospace"], "business": "数字地球软件与空天信息应用服务", "intro": "中科星图由中国科学院空天信息创新研究院控股，主要产品为GEOVIS数字地球平台，应用于特种领域、气象、能源和低空经济。", "founded": 2006, "ownership": "state"}
+{"name": "易智瑞", "industries": ["software"], "business": "地理信息系统软件的研发、销售与服务", "intro": "易智瑞是Esri公司ArcGIS产品在中国的服务商，并开发面向国内用户的GeoScene地理信息平台。"}
+{"name": "中电金信", "industries": ["software", "fintech", "consulting"], "business": "银行业务软件、数字底座与IT服务", "intro": "中电金信隶属中国电子，由文思海辉的金融科技业务发展而来，为银行提供核心、信贷等系统，并推出“源启”数字底座。"}
+{"name": "广联达", "industries": ["software", "construction"], "business": "工程造价、施工管理与建筑设计软件", "intro": "广联达由刁志中创办，以工程计价、算量软件起家，产品在造价从业人员中使用普遍，后拓展至智慧工地和设计软件。", "founded": 1998}
+{"name": "品茗科技", "industries": ["software", "construction"], "business": "施工安全计算、BIM与智慧工地软件", "intro": "品茗科技总部位于杭州，以施工安全计算、工程造价和BIM施工策划软件为主，并提供塔机监控等智慧工地产品。"}
+{"name": "鲁班软件", "industries": ["software", "construction"], "business": "建筑BIM、算量与工程管理软件", "intro": "鲁班软件由杨宝明创办，早期以工程算量软件为主，后转向BIM建模与协同管理系统，服务建筑施工企业。"}
+{"name": "思特奇", "industries": ["software", "telecom"], "business": "电信运营商客户管理、计费与大数据系统", "intro": "思特奇由吴飞舟创办，为中国移动、中国电信、中国联通开发客户关系管理、计费和业务支撑系统。", "founded": 1995}
+{"name": "天源迪科", "industries": ["software", "telecom"], "business": "电信业务支撑、金融与公安行业软件", "intro": "天源迪科由陈友、吴志东等人创办，以电信计费与大数据系统起家，业务扩展至金融、政企软件和IT产品分销。", "founded": 1993}
+{"name": "麦迪科技", "industries": ["software", "healthcare"], "business": "手术麻醉、重症监护等临床信息系统", "intro": "麦迪科技以麻醉临床信息系统和重症监护信息系统见长，产品用于各地医院手术室、监护室和急诊科。"}
+{"name": "联软科技", "industries": ["cybersecurity", "software"], "business": "网络准入控制、终端管理与数据防泄露产品", "intro": "联软科技由祝青柳创办，以网络准入控制产品起家，提供终端一体化安全管理软件，客户以金融和制造企业居多。"}
+{"name": "吉大正元", "industries": ["cybersecurity", "software"], "business": "数字证书、身份认证与密码应用产品", "intro": "吉大正元源自吉林大学，是国内较早开发公钥基础设施（PKI）产品的企业，为政府和金融机构提供电子认证与安全服务。", "founded": 1999}
+{"name": "北信源", "industries": ["cybersecurity", "software"], "business": "终端安全管理软件与安全即时通信产品", "intro": "北信源由林皓创办，以内网终端安全管理软件见长，主要客户为政府、军工和能源机构，另有即时通信平台“信源密信”。", "founded": 1996}
+{"name": "中新赛克", "industries": ["cybersecurity", "telecom_equipment"], "business": "网络可视化设备与网络内容安全产品", "intro": "中新赛克源自中兴通讯体系，生产宽带网、移动网流量采集与分析设备，客户主要为运营商和政府机构。", "founded": 2003}
+{"name": "盛邦安全", "industries": ["cybersecurity", "software"], "business": "漏洞扫描、Web防护与网络空间资产测绘", "intro": "盛邦安全由权小文创办，主要产品为漏洞检测系统、Web应用防护系统及网络空间地图，并涉足卫星互联网安全。"}
+{"name": "飞天诚信", "industries": ["cybersecurity", "electronics"], "business": "动态令牌、USB Key与智能卡读写设备", "intro": "飞天诚信由黄煜、李伟等人创办，主要产品为银行用USB Key、动态口令牌、智能卡及FIDO身份认证设备，出口多个国家。", "founded": 1998}
+{"name": "国双科技", "industries": ["software", "ai", "advertising"], "business": "数字营销分析与行业大数据软件", "intro": "国双科技由祁国晟创办，以网站分析和数字营销软件起家，后将数据分析技术用于司法、油气和制造行业。", "founded": 2005}
+{"name": "数美科技", "industries": ["cybersecurity", "ai", "software"], "business": "内容审核、账号与交易风险识别服务", "intro": "数美科技由唐会军等人创办，为社交、直播、游戏和电商平台提供文本、图像、音视频审核及反欺诈服务。", "founded": 2015}
+{"name": "个推", "industries": ["software", "internet", "advertising"], "business": "移动消息推送、用户画像与数据服务", "intro": "个推是每日互动股份有限公司的品牌，由方毅创办，以消息推送SDK起家，业务扩展至品牌营销和公共数据服务。", "founded": 2010}
+{"name": "通联支付", "industries": ["payments", "fintech"], "business": "银行卡收单、网络支付与行业支付方案", "intro": "通联支付持有非银行支付业务许可，为零售、航旅、金融和教育等行业的商户提供线下收单、互联网支付与资金管理服务。", "founded": 2008}
+{"name": "连连数字", "industries": ["payments", "fintech", "ecommerce"], "business": "跨境收款、全球收单与境内支付服务", "intro": "连连数字由章征宇创办，以“连连国际”品牌为跨境电商卖家提供收款服务，曾与美国运通合资设立银行卡清算机构连通公司。", "founded": 2009}
+{"name": "易宝支付", "industries": ["payments", "fintech"], "business": "行业在线支付与聚合收款服务", "intro": "易宝支付由唐彬、余晨等人创办，以航旅、教育和政务等行业的在线支付方案见长，持有非银行支付业务许可。", "founded": 2003}

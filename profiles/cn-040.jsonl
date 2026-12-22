@@ -1,0 +1,60 @@
+{"name": "XREAL", "industries": ["electronics", "iot"], "business": "消费级AR眼镜及空间显示产品的研发与销售", "intro": "XREAL原名Nreal，由徐驰等人创立，以外形接近普通眼镜的分体式AR眼镜为人所知，产品连接手机、电脑或游戏机使用，主要型号包括Air系列和One系列，在中国及海外多个市场销售。", "founded": 2017}
+{"name": "雷鸟创新", "industries": ["electronics", "iot"], "business": "消费级AR眼镜、智能眼镜的研发与销售", "intro": "雷鸟创新由TCL电子孵化，专注消费级AR眼镜，产品分为用于观影的Air系列和具备独立显示与计算能力的X系列，在微型显示与光波导方案上有自主研发。", "founded": 2021}
+{"name": "万魔声学", "industries": ["electronics"], "business": "耳机、音箱等音频产品的设计、研发与销售", "intro": "万魔声学旗下品牌为1MORE，早期作为小米生态链企业为其设计活塞耳机，后以自有品牌销售圈铁耳机、真无线耳机和开放式耳机，产品销往多个国家和地区。", "founded": 2013}
+{"name": "韶音科技", "industries": ["electronics", "sports"], "business": "骨传导耳机、开放式耳机的研发、生产与销售", "intro": "韶音以骨传导运动耳机为人所知，海外品牌原为AfterShokz，现统一为Shokz，产品面向跑步、骑行、游泳等运动场景，并延伸至耳挂式和耳夹式开放耳机。", "founded": 2004}
+{"name": "雷柏科技", "industries": ["electronics"], "business": "无线键盘、鼠标、耳机等电脑外设的研发与销售", "intro": "雷柏科技以“雷柏（RAPOO）”品牌销售无线键鼠，另有面向游戏玩家的V系列键盘、鼠标和耳机，产品覆盖办公与电竞两类用户，总部位于深圳。", "founded": 2002}
+{"name": "品胜", "industries": ["electronics"], "business": "移动电源、充电器、数据线等数码配件的生产与销售", "intro": "品胜以数码相机电池和手机电池起家，后扩展到移动电源、充电器、数据线和贴膜等手机及电脑周边配件，产品以“品胜（PISEN）”品牌通过线上和线下渠道销售。"}
+{"name": "小天才", "industries": ["electronics", "iot"], "business": "儿童电话手表及儿童教育电子产品的研发与销售", "intro": "小天才出自步步高教育电子体系，以具备通话、定位和好友社交功能的儿童电话手表为人所知，是中国儿童智能手表市场的主要品牌之一，总部位于东莞。"}
+{"name": "步步高", "industries": ["electronics", "education"], "business": "学习机、学生平板、词典笔等教育电子产品的研发与销售", "intro": "步步高品牌由段永平等人创立，早年以学习机、无绳电话和影碟机闻名，vivo与OPPO均与其渊源深厚；现以该品牌经营家教机、词典笔等教育电子产品。", "founded": 1995}
+{"name": "读书郎", "industries": ["electronics", "education"], "business": "学生平板、学习手表、扫读笔及智慧课堂产品的研发与销售", "intro": "读书郎经营面向中小学生的教育硬件，早期产品为电子词典和点读机，现以预装课程内容的学生平板为主，并向学校提供智慧课堂方案，通过各地经销商销售。", "founded": 1999}
+{"name": "罗技中国", "industries": ["electronics"], "business": "鼠标、键盘、摄像头、耳机等电脑外设的生产与销售", "intro": "瑞士罗技公司在中国的业务主体，在苏州设有自有工厂。罗技以鼠标和键盘闻名，旗下有面向办公的MX系列和面向游戏玩家的Logitech G等产品系列。"}
+{"name": "海康威视", "industries": ["iot", "ai", "electronics"], "business": "摄像机、录像机等视频监控设备及智能物联系统的研发与销售", "intro": "海康威视由中国电科旗下研究所人员创办，是全球规模居前的视频监控设备厂商，业务从安防扩展到智能家居、机器人、热成像和汽车电子，旗下有萤石网络、海康机器人等。", "founded": 2001}
+{"name": "大华股份", "industries": ["iot", "ai"], "business": "视频监控、智能交通等智慧物联设备与解决方案", "intro": "大华股份与海康威视同处杭州，是全球主要的视频监控设备厂商之一，产品包括摄像机、录像机、门禁和显示控制设备，用于城市治理、交通和企业园区。", "founded": 2001}
+{"name": "苏州科达", "industries": ["telecom_equipment", "iot", "software"], "business": "视频会议系统、视频监控系统的软硬件开发与销售", "intro": "苏州科达同时经营视频会议和视频监控两类产品，客户以政府、公安、司法等机构为主，提供会议终端、多点控制设备、网络摄像机及视频应用平台。", "founded": 2004}
+{"name": "天地伟业", "industries": ["iot"], "business": "网络摄像机、录像机等视频监控设备的研发与销售", "intro": "天地伟业总部位于天津，是国内较早从事视频监控的厂商之一，品牌为Tiandy，产品包括网络摄像机、录像机和视频管理平台，用于公安、交通等领域。", "founded": 1994}
+{"name": "海康机器人", "industries": ["robotics", "machinery"], "business": "机器视觉产品、移动机器人与关节机器人的研发与销售", "intro": "海康机器人是海康威视的控股子公司，产品包括工业相机、智能读码器、VM算法平台，以及用于仓储和工厂搬运的潜伏式、叉取式移动机器人。", "founded": 2016}
+{"name": "海康微影", "industries": ["semiconductor", "instruments"], "business": "非制冷红外探测器、热成像模组与热像仪", "intro": "海康微影是海康威视旗下的红外热成像业务子公司，围绕红外传感技术开发探测器、机芯模组和热像仪整机，用于工业测温、户外观测和安防监控。", "founded": 2016}
+{"name": "熵基科技", "industries": ["iot", "software"], "business": "指纹、人脸等生物识别考勤门禁设备与软件", "intro": "熵基科技原名中控智慧科技，海外品牌为ZKTeco，以指纹考勤机和门禁设备起家，产品现覆盖人脸、掌静脉识别终端、通道闸机和办公管理平台，出口至多个国家。", "founded": 2007}
+{"name": "高新兴", "industries": ["iot", "telecom_equipment", "software"], "business": "车载通信终端、电子车牌、执法视频及动环监控系统", "intro": "高新兴总部位于广州，由通信基站动力环境监控业务起步，后扩展至车联网通信模组与终端、汽车电子标识和执法记录仪，客户包括通信运营商和公安交管部门。", "founded": 1997}
+{"name": "英飞拓", "industries": ["software", "iot", "advertising"], "business": "视频监控产品、智慧城市系统集成与数字营销服务", "intro": "英飞拓以安防视频产品起家，通过并购进入系统集成和数字营销领域，后由深圳市投资控股有限公司入主，承担智慧城市与智慧园区类项目的建设和运营。", "founded": 2000, "ownership": "state"}
+{"name": "立讯精密", "industries": ["components", "electronics", "auto_parts", "telecom_equipment"], "business": "连接器、声学件、消费电子整机组装及汽车与通信零部件", "intro": "立讯精密由王来春创立，以连接器起家，是苹果产业链的主要制造商，承担AirPods、Apple Watch和iPhone的组装，并向汽车线束和数据中心互连产品扩展。", "founded": 2004, "standing": ["global500"]}
+{"name": "歌尔股份", "industries": ["components", "electronics"], "business": "微型麦克风、扬声器等精密零组件与耳机、VR整机制造", "intro": "歌尔股份由姜滨在潍坊创立，早期以微型麦克风和扬声器为主业，后为国际品牌代工智能耳机、VR头显和游戏主机，旗下歌尔微电子从事MEMS传感器。", "founded": 2001}
+{"name": "蓝思科技", "industries": ["components", "auto_parts", "electronics"], "business": "手机及汽车用玻璃、金属等结构件、功能模组与整机组装", "intro": "蓝思科技由周群飞创立，以手机防护玻璃闻名，长期为苹果等品牌供应玻璃盖板，后扩展到金属结构件、智能汽车中控与车窗玻璃以及终端整机组装。", "founded": 2003}
+{"name": "领益智造", "industries": ["components", "electronics", "auto_parts"], "business": "消费电子精密功能件、结构件、充电器与散热模组", "intro": "领益智造以模切、冲压等工艺生产手机和电脑内部的精密功能件，借壳江粉磁材上市，后收购赛尔康进入充电器业务，客户包括苹果等国际消费电子品牌。", "founded": 2006}
+{"name": "比亚迪电子", "industries": ["electronics", "components", "auto_parts"], "business": "智能手机与平板零部件、整机组装及汽车电子产品制造", "intro": "比亚迪电子是比亚迪的控股子公司，为全球手机品牌提供金属、玻璃结构件和整机代工，收购捷普在成都、无锡的移动电子制造业务，并为比亚迪汽车配套智能座舱等产品。", "standing": ["hsi"]}
+{"name": "工业富联", "industries": ["electronics", "cloud", "telecom_equipment"], "business": "云计算服务器、通信网络设备与手机精密结构件制造", "intro": "工业富联全称富士康工业互联网，是鸿海集团旗下公司，为云服务商制造AI服务器、交换机和网络设备，也生产手机精密机构件，并向制造企业提供工业互联网服务。", "founded": 2015}
+{"name": "富士康", "industries": ["electronics", "components", "auto_parts"], "business": "手机、电脑、服务器等电子产品的代工制造", "intro": "富士康是台湾鸿海科技集团的品牌，由郭台铭创立，是全球规模最大的电子代工企业，以组装苹果iPhone闻名，在深圳、郑州、成都等地设有大型生产园区。", "founded": 1974, "standing": ["global500"]}
+{"name": "环旭电子", "industries": ["electronics", "components", "semiconductor"], "business": "系统级封装模组与通信、消费、工业、汽车电子产品制造", "intro": "环旭电子是日月光投控旗下的电子设计制造服务商，以微小化系统级封装（SiP）模组见长，产品用于智能手机、可穿戴设备和汽车，后收购法国飞旭集团。"}
+{"name": "光弘科技", "industries": ["electronics"], "business": "手机、网络通信与汽车电子产品的贴片及组装代工", "intro": "光弘科技位于惠州大亚湾，以手机主板贴片和整机组装为主业，客户包括国内主要手机品牌和ODM厂商，并向汽车电子、新能源产品代工扩展，在印度等地设有工厂。", "founded": 1995}
+{"name": "英华达", "industries": ["electronics"], "business": "手机、音频、智能穿戴等电子产品的设计与代工制造", "intro": "英华达是台湾英业达集团旗下企业，在南京等地从事电子产品研发与制造，曾代工小灵通手机和小米手机，产品还包括无线耳机及智能终端设备。"}
+{"name": "和硕联合", "industries": ["electronics"], "business": "笔记本电脑、智能手机、游戏主机等产品的设计与代工", "intro": "和硕联合由华硕分拆代工业务而来，是台湾主要的电子代工企业之一，参与苹果iPhone组装，在上海、昆山等地设有生产基地，产品还包括主板、宽带设备和汽车电子。", "founded": 2008, "standing": ["global500"]}
+{"name": "纬创资通", "industries": ["electronics", "cloud"], "business": "笔记本电脑、服务器与显示器的设计制造", "intro": "纬创资通由宏碁分拆代工业务而来，是台湾主要的电脑与服务器代工企业，旗下纬颖科技专做数据中心服务器，曾在昆山从事手机组装业务。", "founded": 2001, "standing": ["global500"]}
+{"name": "仁宝电子", "industries": ["electronics"], "business": "笔记本电脑、平板与智能穿戴产品的设计与代工", "intro": "仁宝电脑总部位于台北，是全球主要的笔记本电脑代工企业之一，为多家国际电脑品牌设计和制造产品，在昆山、重庆等地设有生产基地。", "founded": 1984, "standing": ["global500"]}
+{"name": "广达电脑", "industries": ["electronics", "cloud"], "business": "笔记本电脑与数据中心服务器的设计制造", "intro": "广达电脑由林百里创立，总部位于台湾桃园，长期为苹果代工MacBook，子公司云达科技从事数据中心服务器，在上海松江和重庆设有大型生产基地。", "founded": 1988, "standing": ["global500"]}
+{"name": "伟创力中国", "industries": ["electronics", "auto_parts", "power_equipment"], "business": "通信、汽车、医疗、工业等领域的电子制造服务", "intro": "Flex（原名伟创力）是全球主要的电子制造服务企业之一，提供从设计、制造到物流的服务，在中国的珠海、苏州、上海等地设有工厂，珠海斗门基地规模较大。"}
+{"name": "捷普中国", "industries": ["electronics", "components"], "business": "电子产品的工程设计、制造与供应链管理服务", "intro": "捷普总部位于美国佛罗里达州，是全球主要的电子制造服务企业之一，客户分布于通信、医疗、汽车和消费品行业，在无锡、苏州、上海等地设有工厂。"}
+{"name": "长盈精密", "industries": ["components", "auto_parts", "robotics"], "business": "手机、电脑金属结构件、连接器与新能源汽车零组件", "intro": "长盈精密由陈奇星创立，以手机金属外观件和精密连接器为主业，后向动力电池结构件、高压连接组件及人形机器人零部件扩展，客户包括国内外消费电子品牌。", "founded": 2001}
+{"name": "科森科技", "industries": ["components", "medical_devices"], "business": "消费电子金属结构件与医疗手术器械零部件", "intro": "科森科技位于昆山，以精密金属制造工艺为基础，为苹果等品牌生产手机、电脑的金属结构件，同时为美敦力等医疗企业配套手术器械零部件。", "founded": 2010}
+{"name": "安洁科技", "industries": ["components", "auto_parts"], "business": "消费电子功能性器件、结构件与新能源汽车零部件", "intro": "安洁科技以笔记本电脑和手机用的绝缘、缓冲、屏蔽等模切功能件起家，后通过收购威博精密、威斯东山等公司进入金属结构件和新能源汽车零部件领域。", "founded": 1999}
+{"name": "飞荣达", "industries": ["materials", "components"], "business": "电磁屏蔽、导热散热材料及器件、基站天线零部件", "intro": "飞荣达从事电磁屏蔽与热管理材料，产品包括导电布衬垫、导热界面材料、散热片和液冷部件，用于通信设备、手机、服务器和新能源汽车。", "founded": 1993}
+{"name": "精研科技", "industries": ["components"], "business": "金属粉末注射成型零件、折叠屏铰链与散热组件", "intro": "精研科技是国内主要的金属粉末注射成型（MIM）零件制造商，早期以手机摄像头支架、连接器接口等小型零件为主，后开发折叠屏手机铰链和传动组件。", "founded": 2004}
+{"name": "东山精密", "industries": ["components", "telecom_equipment", "auto_parts"], "business": "柔性与刚性电路板、精密组件、触控显示模组及光模块", "intro": "东山精密以精密钣金起家，收购美国MFLEX和Multek后成为全球主要的柔性电路板供应商，服务苹果等品牌，后又收购索尔思光电进入光模块业务。", "founded": 1980}
+{"name": "欧菲光", "industries": ["components", "auto_parts"], "business": "光学摄像头模组、指纹识别模组与智能汽车产品", "intro": "欧菲光以触摸屏起家，后转向手机摄像头模组和屏下指纹识别模组，曾为苹果供应链企业，现以国内手机品牌为主要客户，并开发车载摄像头等智能汽车产品。"}
+{"name": "舜宇光学", "industries": ["components", "auto_parts", "instruments"], "business": "手机镜头、车载镜头、摄像头模组与光学仪器", "intro": "舜宇光学由王文鉴在余姚创办，从镜片加工厂发展为全球主要的手机镜头和摄像头模组供应商，车载镜头出货量居全球前列，另生产显微镜等光学仪器。", "founded": 1984, "standing": ["hsi"]}
+{"name": "丘钛科技", "industries": ["components"], "business": "手机、车载摄像头模组与指纹识别模组", "intro": "丘钛科技由何宁宁创办，主要工厂位于昆山，为国内主要智能手机品牌供应摄像头模组和指纹识别模组，并将摄像头业务扩展到汽车、无人机等领域。", "founded": 2007}
+{"name": "联创电子", "industries": ["components", "auto_parts"], "business": "运动相机、车载等光学镜头、影像模组与触控显示件", "intro": "联创电子位于南昌，以玻塑混合镜头等光学技术为基础，曾以运动相机镜头见长，后将车载镜头和影像模组作为主要方向，另有触控显示模组业务。", "founded": 2006}
+{"name": "水晶光电", "industries": ["components", "semiconductor"], "business": "红外截止滤光片、微型棱镜等薄膜光学元件与AR组件", "intro": "水晶光电以光学低通滤波器和手机摄像头用红外截止滤光片起家，后开发潜望式镜头微型棱镜、车载抬头显示（HUD）和AR光波导等产品，总部位于台州。", "founded": 2002}
+{"name": "瑞声科技", "industries": ["components", "auto_parts"], "business": "微型扬声器、触觉马达、光学镜头与精密结构件", "intro": "瑞声科技由潘政民夫妇创立，以手机微型扬声器、受话器和线性马达为人所知，长期供货苹果及安卓手机品牌，并收购比利时PSS公司进入车载音响领域。", "founded": 1993}
+{"name": "京东方", "industries": ["components", "iot", "healthcare"], "business": "液晶、OLED显示面板及物联网、智慧医工业务", "intro": "京东方由北京电子管厂改制而来，是全球出货量居前的显示面板制造商，产品用于电视、电脑和手机，在北京、合肥、成都、重庆等地建有生产线，并经营数字医院。", "founded": 1993}
+{"name": "天马微电子", "industries": ["components", "auto_parts"], "business": "手机、车载、工业用中小尺寸液晶与OLED显示屏", "intro": "天马微电子属中国航空工业集团旗下中航国际，专注中小尺寸显示，在车载显示和低温多晶硅手机屏领域规模居全球前列，在上海、武汉、厦门等地设有产线。", "founded": 1983}
+{"name": "维信诺", "industries": ["components"], "business": "智能手机、穿戴设备用OLED显示屏与Micro-LED显示", "intro": "维信诺源自清华大学OLED项目组，是中国较早开展OLED研发和量产的企业，在昆山、固安等地设有生产线，为荣耀、小米等手机品牌供应柔性屏。", "founded": 2001}
+{"name": "惠科", "industries": ["components", "electronics"], "business": "大尺寸液晶面板、显示器与电视整机的研发与制造", "intro": "惠科由王智勇创立，以显示器整机代工起家，后进入面板制造，在重庆、滁州、绵阳和长沙建有高世代液晶面板生产线，产品以电视和显示器面板为主。", "founded": 2001}
+{"name": "信利", "industries": ["components", "auto_parts"], "business": "液晶与OLED显示模组、触控屏、摄像头模组", "intro": "信利由林伟华创办，生产基地主要位于汕尾，早期生产计算器等电子产品，后以中小尺寸显示模组为主业，产品用于汽车、工业设备和智能手机。", "founded": 1978}
+{"name": "龙腾光电", "industries": ["components"], "business": "笔记本电脑、车载及工业用薄膜晶体管液晶面板", "intro": "龙腾光电位于昆山，由昆山国资控股，拥有一条第5代液晶面板生产线，以笔记本电脑面板为主要产品，并以可切换视角的防窥显示技术为特色。", "founded": 2005, "ownership": "state"}
+{"name": "莱宝高科", "industries": ["components"], "business": "触摸屏、盖板玻璃、ITO导电玻璃等显示触控器件", "intro": "莱宝高科早期生产ITO导电玻璃和彩色滤光片，后以中大尺寸触摸屏为主业，主要用于触控笔记本电脑，并向车载触摸屏和电子纸显示领域扩展。", "founded": 1992}
+{"name": "友达光电中国", "industries": ["components", "solar"], "business": "液晶显示面板及显示系统解决方案", "intro": "友达光电是台湾主要的面板制造商之一，由达碁科技与联友光电合并而成，在昆山设有低温多晶硅面板厂，在苏州、厦门设有模组厂，产品用于电脑、车载和工控。"}
+{"name": "群创光电中国", "industries": ["components", "auto_parts"], "business": "电视、电脑、车载等液晶面板与模组", "intro": "群创光电由鸿海体系创办，后与奇美电子、统宝光电合并，是台湾主要的面板制造商之一，在佛山、宁波等地设有模组工厂，产品涵盖电视、显示器和车载显示。"}
+{"name": "彩虹股份", "industries": ["components", "building_materials"], "business": "液晶基板玻璃与大尺寸液晶面板", "intro": "彩虹股份源自咸阳的彩色显像管企业，转型后生产液晶用基板玻璃，是国内少数掌握高世代溢流法基板玻璃制造的企业，并在咸阳运营一条8.6代面板生产线。"}
+{"name": "利亚德", "industries": ["components", "culture"], "business": "LED显示屏、Micro LED显示产品与文旅夜游工程", "intro": "利亚德由李军创立，以LED小间距电视的开发和推广为人所知，收购美国平达（Planar）和动作捕捉企业NaturalPoint，业务还包括文化旅游灯光项目。", "founded": 1995}
+{"name": "洲明科技", "industries": ["components"], "business": "LED显示屏、专业照明与景观照明产品", "intro": "洲明科技由林洺锋创立，生产用于会议、广告、舞台和体育场馆的LED显示屏，旗下有从事舞台租赁屏的雷迪奥，产品以出口和国内工程市场为主。", "founded": 2004}
+{"name": "艾比森", "industries": ["components"], "business": "户外广告、舞台租赁等场景的LED显示屏", "intro": "艾比森由丁彦辉等人创办，以LED显示屏出口起家，品牌为Absen，海外业务占比较高，产品用于广告、体育赛事、会议和演出租赁。", "founded": 2001}

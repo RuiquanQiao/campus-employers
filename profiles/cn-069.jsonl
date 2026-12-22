@@ -1,0 +1,60 @@
+{"name": "世和基因", "industries": ["biotech", "healthcare", "medical_devices"], "business": "肿瘤高通量测序基因检测、早筛与药企研发服务", "intro": "世和基因由邵阳等人创办，总部位于南京，将高通量测序用于肿瘤精准诊疗，提供用药指导、复发监测和早期筛查检测，并向医院提供获批的检测试剂盒。", "founded": 2013}
+{"name": "阅微基因", "industries": ["medical_devices", "biotech"], "business": "微卫星不稳定、遗传与法医鉴定等分子诊断试剂", "intro": "阅微基因总部位于北京，以多重荧光PCR和毛细管电泳技术开发检测产品，涵盖肿瘤微卫星不稳定性检测、生殖遗传检测和法医STR身份鉴定等方向。"}
+{"name": "贝康医疗", "industries": ["medical_devices", "healthcare"], "business": "胚胎植入前遗传学检测试剂与辅助生殖设备", "intro": "贝康医疗由梁波创办，总部位于苏州，其胚胎植入前染色体非整倍体检测（PGT-A）试剂盒用于试管婴儿的胚胎筛查，业务还包括液氮存储设备和培养箱等。", "founded": 2010}
+{"name": "先瑞达医疗", "industries": ["medical_devices"], "business": "药物涂层球囊等外周血管介入器械", "intro": "先瑞达医疗以药物涂层球囊技术为核心，产品Orchid、Tulip用于下肢动脉疾病的介入治疗，并布局静脉、透析通路和神经介入等领域，由波士顿科学控股。", "ownership": "foreign"}
+{"name": "华邦健康", "industries": ["pharma", "chemicals", "travel", "healthcare"], "business": "皮肤科等药品、农药原料药、医疗服务与旅游", "intro": "华邦健康由张松山创办，以皮肤科和结核病用药起家，旗下有华邦制药、从事农药的颖泰生物、从事新材料的凯盛新材，以及经营玉龙雪山索道的丽江股份。", "founded": 1992}
+{"name": "三元基因", "industries": ["biotech", "pharma"], "business": "重组人干扰素α1b等基因工程药物", "intro": "三元基因总部位于北京，主要产品为重组人干扰素α1b“运德素”，该药由侯云德院士团队研制，是中国的基因工程一类新药，用于病毒性疾病和部分肿瘤治疗。", "founded": 1992}
+{"name": "字节跳动", "industries": ["internet", "ai", "cloud", "software"], "business": "短视频、资讯、办公软件与人工智能产品", "intro": "字节跳动由张一鸣、梁汝波等人创办，以算法推荐的资讯应用“今日头条”起步，旗下产品包括抖音、TikTok、西瓜视频、番茄小说、飞书和豆包。", "founded": 2012}
+{"name": "腾讯", "industries": ["internet", "games", "fintech", "cloud"], "business": "社交通信、网络游戏、数字内容、支付与云服务", "intro": "腾讯由马化腾、张志东等人创办，以即时通信软件QQ起步，现经营微信、QQ、《王者荣耀》等游戏、腾讯视频、微信支付和腾讯云，总部位于深圳。", "founded": 1998, "standing": ["global500", "hsi"]}
+{"name": "阿里巴巴集团", "industries": ["ecommerce", "cloud", "ai", "logistics"], "business": "电商平台、云计算、即时零售、物流与数字媒体", "intro": "阿里巴巴集团由马云等十八人在杭州创办，以企业间贸易网站起步，旗下有淘宝、天猫、阿里云、菜鸟、高德、速卖通和通义千问等业务与产品。", "founded": 1999, "standing": ["global500", "hsi"]}
+{"name": "美团", "industries": ["internet", "ecommerce", "travel"], "business": "餐饮外卖、到店消费、酒店旅游与即时零售平台", "intro": "美团由王兴创办，以团购网站起步，后与大众点评合并，现经营美团外卖、大众点评、美团闪购、小象超市和共享单车等业务，海外外卖品牌为Keeta。", "founded": 2010, "standing": ["global500", "hsi"]}
+{"name": "拼多多", "industries": ["ecommerce"], "business": "拼团购物、农产品上行与跨境电商平台", "intro": "拼多多由黄峥创办，以社交拼团和低价商品模式起步，农产品是其重要品类，母公司PDD Holdings同时运营面向海外市场的跨境电商平台Temu。", "founded": 2015, "standing": ["global500"]}
+{"name": "京东集团", "industries": ["ecommerce", "retail", "logistics"], "business": "自营电商、开放平台、物流与健康服务", "intro": "京东由刘强东创办，由中关村的光磁产品柜台转型为自营电商，以家电、数码产品零售和自建仓配物流见长，旗下有京东物流、京东健康和京东科技等。", "founded": 1998, "standing": ["global500", "hsi"]}
+{"name": "百度", "industries": ["internet", "ai", "smart_driving", "cloud"], "business": "搜索引擎、大模型、智能云与自动驾驶", "intro": "百度由李彦宏、徐勇创办，以中文搜索引擎为基础业务，产品包括百度App、百度地图、百度网盘、文心大模型，以及自动驾驶出行服务“萝卜快跑”。", "founded": 2000, "standing": ["hsi"]}
+{"name": "快手", "industries": ["internet", "ecommerce", "ai"], "business": "短视频社区、直播、电商与在线营销", "intro": "快手由程一笑、宿华带领发展，最初为GIF动图制作工具，后转型短视频社区，经营直播、电商和广告业务，并推出视频生成大模型“可灵”。", "founded": 2011}
+{"name": "网易", "industries": ["games", "internet", "education"], "business": "网络游戏、音乐、在线教育、邮箱与电商", "intro": "网易由丁磊创办，以门户网站和免费邮箱起步，现以游戏为主业，代表作有《梦幻西游》《阴阳师》《逆水寒》，旗下还有网易云音乐、有道和严选。", "founded": 1997, "standing": ["hsi"]}
+{"name": "得物", "industries": ["ecommerce", "internet"], "business": "潮流商品网购、鉴别服务与生活方式社区", "intro": "得物由杨冰创办，原名“毒”，源自虎扑体育的球鞋鉴别社区，以“先鉴别、后发货”的模式销售球鞋、服饰、美妆、数码等商品，用户以年轻人为主。", "founded": 2015}
+{"name": "携程集团", "industries": ["travel", "internet"], "business": "酒店预订、机票火车票、旅游度假与商旅管理", "intro": "携程集团由梁建章、季琦、沈南鹏、范敏创办，旗下有携程旅行网、去哪儿网、面向国际市场的Trip.com和英国的机票比价网站Skyscanner。", "founded": 1999}
+{"name": "爱奇艺", "industries": ["entertainment", "internet"], "business": "影视剧、综艺、动画等在线视频平台与内容制作", "intro": "爱奇艺由百度投资创立、龚宇执掌，采用会员订阅与广告结合的模式，自制内容包括剧集《狂飙》、“迷雾剧场”悬疑短剧和综艺《中国新说唱》。", "founded": 2010}
+{"name": "滴滴出行", "industries": ["transport", "internet", "smart_driving"], "business": "网约车、出租车、代驾、共享单车等出行服务", "intro": "滴滴出行由程维创办，以手机召车应用“嘀嘀打车”起步，先后与快的打车、优步中国业务合并，另有青桔单车，并在拉丁美洲等海外市场经营网约车业务。", "founded": 2012}
+{"name": "哔哩哔哩", "industries": ["internet", "entertainment", "games"], "business": "视频社区、直播、动画内容与移动游戏", "intro": "哔哩哔哩由徐逸创建、陈睿执掌，以动画、漫画、游戏爱好者的弹幕视频社区起步，现内容以用户创作视频为主，并从事番剧出品和游戏发行。", "founded": 2009}
+{"name": "小红书", "industries": ["internet", "ecommerce", "advertising"], "business": "生活方式分享社区、广告营销与电商", "intro": "小红书由毛文超、瞿芳创办，以境外购物攻略起步，发展为用户以图文和视频笔记分享美妆、穿搭、旅行、美食等经验的社区，海外版名为rednote。", "founded": 2013}
+{"name": "淘天集团", "industries": ["ecommerce"], "business": "淘宝、天猫等网络零售平台的运营", "intro": "淘天集团是阿里巴巴经营中国网络零售业务的板块，旗下有面向个人与中小商家的淘宝、面向品牌商家的天猫，以及闲鱼、1688等平台业务。", "founded": 2003}
+{"name": "阿里云", "industries": ["cloud", "ai", "software"], "business": "公共云、数据库、安全与人工智能模型服务", "intro": "阿里云是阿里巴巴旗下的云计算企业，由王坚主持创建，自主研发“飞天”云操作系统，提供弹性计算、存储、数据库等云产品，并以“百炼”平台提供大模型服务。", "founded": 2009}
+{"name": "菜鸟", "industries": ["logistics"], "business": "跨境物流、国内供应链仓配、驿站与物流科技", "intro": "菜鸟是阿里巴巴旗下的物流企业，经营服务于速卖通等平台的跨境包裹网络、国内仓配和“菜鸟驿站”末端网点，“菜鸟裹裹”提供寄件和包裹查询服务。", "founded": 2013}
+{"name": "高德", "industries": ["internet", "transport"], "business": "电子地图、导航、打车聚合与本地生活信息", "intro": "高德以导航电子地图数据制作起家，后被阿里巴巴收购，主要产品高德地图提供定位导航、实时路况和公共交通查询，并接入多家网约车平台。", "founded": 2002}
+{"name": "饿了么", "industries": ["internet", "logistics", "ecommerce"], "business": "餐饮外卖、商超即时零售与同城配送", "intro": "饿了么由张旭豪等人在上海交通大学就读期间创办，后被阿里巴巴收购，旗下配送体系为“蜂鸟”，其业务与“淘宝闪购”整合，提供即时零售服务。", "founded": 2008}
+{"name": "盒马", "industries": ["retail", "ecommerce", "food"], "business": "生鲜食品零售、门店餐饮与即时配送", "intro": "盒马由侯毅创办，是阿里巴巴旗下的生鲜零售企业，采用门店与线上下单配送相结合的模式，经营盒马鲜生和社区平价业态等门店。", "founded": 2015}
+{"name": "阿里国际数字商业集团", "industries": ["ecommerce"], "business": "跨境零售平台、海外本地电商与国际批发平台", "intro": "该集团是阿里巴巴经营海外电商业务的板块，旗下有速卖通（AliExpress）、东南亚的Lazada、土耳其的Trendyol、南亚的Daraz和批发平台阿里巴巴国际站。"}
+{"name": "夸克", "industries": ["internet", "ai"], "business": "人工智能搜索、浏览器、网盘与学习办公工具", "intro": "夸克是阿里巴巴旗下的智能搜索与工具应用，最初为界面简洁的手机浏览器，后加入网盘、扫描、学习搜题等功能，并以通义大模型提供人工智能问答。"}
+{"name": "钉钉", "industries": ["software", "cloud", "ai"], "business": "企业即时通信、音视频会议、审批与低代码平台", "intro": "钉钉由陈航（花名“无招”）带领团队创建，是阿里巴巴旗下的企业协同办公平台，为企业、学校和政府机构提供消息、考勤、审批、文档及应用开发工具。", "founded": 2014}
+{"name": "优酷", "industries": ["entertainment", "internet"], "business": "电视剧、电影、综艺、动漫等在线视频平台", "intro": "优酷由古永锵创办，曾与土豆网合并并在纽约证券交易所上市，后由阿里巴巴收购，自制和出品的内容包括《长安十二时辰》《这！就是街舞》等。", "founded": 2006}
+{"name": "阿里妈妈", "industries": ["advertising", "internet"], "business": "淘宝、天猫商家的广告投放与数字营销平台", "intro": "阿里妈妈是阿里巴巴旗下的数字营销平台，为淘宝、天猫的商家和品牌提供搜索广告、展示广告与淘宝客等推广工具，主要产品有“万相台”。", "founded": 2007}
+{"name": "飞猪", "industries": ["travel", "internet"], "business": "机票、酒店、度假产品与签证等在线旅行服务", "intro": "飞猪是阿里巴巴旗下的在线旅行平台，前身为“淘宝旅行”“阿里旅行”，采用平台模式，供航空公司、酒店集团和旅行社开设旗舰店。", "founded": 2010}
+{"name": "阿里健康", "industries": ["ecommerce", "healthcare", "retail"], "business": "医药电商平台、自营药房与互联网医疗", "intro": "阿里健康是阿里巴巴在医疗健康领域的企业，前身为中信21世纪，运营天猫医药平台和自营的“阿里健康大药房”，并提供在线问诊、药品追溯等服务。"}
+{"name": "阿里平头哥", "industries": ["semiconductor", "ai"], "business": "人工智能芯片、服务器处理器与处理器IP", "intro": "平头哥由阿里巴巴收购的中天微与达摩院芯片团队整合而成，产品包括含光人工智能芯片、倚天710服务器处理器和玄铁系列RISC-V处理器。", "founded": 2018}
+{"name": "大麦", "industries": ["entertainment", "ecommerce"], "business": "演唱会、话剧、体育赛事等票务与演出服务", "intro": "大麦是现场娱乐票务平台，由阿里巴巴收购，后并入原阿里影业（现名大麦娱乐），除票务销售外还参与演出内容的投资、制作和现场服务。"}
+{"name": "通义实验室", "industries": ["ai"], "business": "通义千问系列大模型及多模态模型的研发", "intro": "通义实验室是阿里巴巴的大模型研发机构，研制通义千问（Qwen）系列语言模型和万相（Wan）视觉生成模型，其中多款模型以开放权重形式发布。"}
+{"name": "蚂蚁集团", "industries": ["fintech", "payments", "ai"], "business": "移动支付、数字金融平台与数据库等技术服务", "intro": "蚂蚁集团起源于淘宝网的担保交易工具支付宝，经营支付宝、余额宝、花呗等产品，并研发OceanBase数据库，国际业务由蚂蚁国际开展，阿里巴巴持有其股份。"}
+{"name": "京东科技", "industries": ["fintech", "cloud", "ai"], "business": "面向金融机构、企业和政府的云与数字化服务", "intro": "京东科技由京东金融（后称京东数科）与京东云、人工智能业务整合而成，经营京东云、京东支付以及“白条”等消费金融科技产品。"}
+{"name": "京东物流", "industries": ["logistics"], "business": "仓配一体供应链、快递快运、大件与冷链物流", "intro": "京东物流源于京东集团的自建物流体系，以全国仓储网络支持当日达和次日达配送，对外提供一体化供应链服务，并先后收购德邦快递和跨越速运。", "founded": 2007}
+{"name": "京东健康", "industries": ["ecommerce", "healthcare", "retail"], "business": "医药健康产品零售、在线问诊与健康管理", "intro": "京东健康是京东集团旗下的医疗健康企业，经营自营药品零售“京东大药房”、医药电商平台、互联网医院和家庭医生等服务。"}
+{"name": "京东产发", "industries": ["real_estate", "logistics"], "business": "物流园、产业园等基础设施的开发与资产管理", "intro": "京东产发是京东集团旗下的基础设施资产管理企业，从事现代物流园区、产业园和数据中心等项目的投资、开发和运营，租户包括京东物流及外部企业。"}
+{"name": "达达集团", "industries": ["logistics", "ecommerce", "retail"], "business": "同城即时配送与商超即时零售平台", "intro": "达达集团由蒯佳祺等人创办，原经营“达达快送”配送平台，后与京东到家合并，业务以“京东秒送”品牌开展，现为京东集团旗下企业。", "founded": 2014}
+{"name": "微信事业群", "industries": ["internet", "software", "payments"], "business": "微信、企业微信、公众号、小程序等产品的研发", "intro": "微信事业群是腾讯负责微信及其生态的业务部门，由张小龙主持，总部设在广州，产品包括微信、企业微信、微信读书，以及公众号、小程序和视频号。", "founded": 2011}
+{"name": "腾讯云与智慧产业事业群", "industries": ["cloud", "software", "cybersecurity", "ai"], "business": "云计算、企业软件、安全与行业数字化方案", "intro": "该事业群（CSIG）是腾讯面向企业和政府客户的业务部门，经营腾讯云、腾讯会议、腾讯地图和腾讯安全等产品，服务金融、零售、医疗、交通等行业。", "founded": 2018}
+{"name": "腾讯音乐娱乐集团", "industries": ["entertainment", "internet"], "business": "在线音乐、在线K歌与音乐直播平台", "intro": "腾讯音乐由QQ音乐与中国音乐集团合并而成，由腾讯控股，经营QQ音乐、酷狗音乐、酷我音乐和全民K歌，并开展音乐版权与音乐人业务。", "founded": 2016}
+{"name": "阅文集团", "industries": ["media", "entertainment", "internet"], "business": "网络文学平台、影视制作与IP授权开发", "intro": "阅文集团由腾讯文学与盛大文学整合而成，旗下有起点中文网、QQ阅读和新丽传媒，作品《庆余年》《全职高手》《斗破苍穹》等被改编为影视、动漫。", "founded": 2015}
+{"name": "飞书", "industries": ["software", "cloud", "ai"], "business": "企业即时通信、在线文档、多维表格与会议工具", "intro": "飞书是字节跳动旗下的企业协作平台，由内部办公工具发展而来，将消息、文档、日历、会议和多维表格整合于同一应用，海外版名为Lark。"}
+{"name": "火山引擎", "industries": ["cloud", "ai", "software"], "business": "云基础设施、豆包大模型服务与数据智能产品", "intro": "火山引擎是字节跳动旗下的企业级云服务平台，将推荐算法、音视频、数据分析等技术对外提供，并以“火山方舟”平台提供豆包大模型的调用服务。"}
+{"name": "TikTok", "industries": ["internet", "ecommerce", "advertising"], "business": "面向海外市场的短视频平台、直播与电商", "intro": "TikTok是字节跳动面向中国内地以外市场推出的短视频平台，曾与收购的音乐短视频应用Musical.ly合并，另经营电商业务TikTok Shop和广告平台。"}
+{"name": "网易云音乐", "industries": ["entertainment", "internet"], "business": "在线音乐订阅、音乐社区与社交娱乐", "intro": "网易云音乐是网易控股的在线音乐平台，以歌单、个性化推荐和歌曲评论区形成社区特色，并设有扶持原创音乐人的计划，兼营直播等社交娱乐业务。", "founded": 2013}
+{"name": "网易有道", "industries": ["education", "internet", "iot"], "business": "词典翻译工具、在线课程与智能学习硬件", "intro": "网易有道是网易旗下的学习科技企业，由周枫执掌，产品包括有道词典、有道翻译、有道领世课程和有道词典笔，并研发“子曰”教育大模型。", "founded": 2006}
+{"name": "网易严选", "industries": ["ecommerce", "retail"], "business": "家居、食品、宠物用品等自有品牌电商", "intro": "网易严选是网易旗下的自有品牌零售平台，采用与制造商直接合作的ODM模式，销售床品、家居日用、宠物食品、办公座椅等商品。", "founded": 2016}
+{"name": "百度智能云", "industries": ["cloud", "ai", "software"], "business": "云计算、大模型平台、AI芯片算力与行业方案", "intro": "百度智能云是百度面向企业和政府的云服务业务，提供千帆大模型平台、百舸AI计算平台及云基础产品，应用于金融、能源、制造和交通等行业。"}
+{"name": "小度", "industries": ["iot", "ai"], "business": "智能音箱、智能屏、学习机等语音交互硬件", "intro": "小度是百度旗下的智能硬件与语音助手业务，以DuerOS对话式人工智能系统为基础，产品有小度智能屏、智能音箱、学习平板和添添闺蜜机。"}
+{"name": "度小满", "industries": ["fintech"], "business": "个人与小微信贷科技、财富管理与智能风控", "intro": "度小满由百度金融业务分拆而成，由朱光执掌，经营“有钱花”信贷服务，并向银行等金融机构提供风控、获客和智能客服技术，曾开源“轩辕”金融大模型。", "founded": 2018}
+{"name": "微博", "industries": ["internet", "advertising", "media"], "business": "社交媒体平台、热搜、广告营销与会员服务", "intro": "微博由新浪推出并分拆上市，是供用户公开发布短内容、图片和视频的社交媒体平台，以热搜榜、名人与媒体账号和超话社区为人所知，收入以广告为主。", "founded": 2009}
+{"name": "唯品会", "industries": ["ecommerce", "retail"], "business": "服饰、美妆等品牌商品的限时折扣零售", "intro": "唯品会由沈亚、洪晓波在广州创办，以“品牌特卖”模式在线销售服装、鞋包、美妆和家居商品，并通过收购杉杉奥特莱斯经营线下折扣商业。", "founded": 2008}
+{"name": "贝壳找房", "industries": ["internet", "property_services"], "business": "二手房与新房交易、租赁、家装服务平台", "intro": "贝壳找房由左晖创立的链家发展而来，以房源信息平台和经纪人合作网络（ACN）连接经纪品牌与客户，旗下有链家、德佑，并经营整装和长租业务。"}
+{"name": "知乎", "industries": ["internet", "media", "advertising"], "business": "中文问答社区、付费内容与营销服务", "intro": "知乎由周源等人创办，以邀请制问答网站起步，用户在平台上提问、回答和发表文章，另经营“盐选”会员付费阅读、职业培训和人工智能搜索“知乎直答”。", "founded": 2011}

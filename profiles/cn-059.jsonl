@@ -1,0 +1,60 @@
+{"name": "英特尔中国", "industries": ["semiconductor", "ai"], "business": "电脑与服务器处理器、芯片封装测试与晶圆代工", "intro": "美国英特尔公司的中国业务。公司1968年由罗伯特·诺伊斯和戈登·摩尔创立，酷睿和至强处理器为代表产品，在成都设有封装测试工厂。", "founded": 1968}
+{"name": "超威半导体中国", "industries": ["semiconductor", "ai"], "business": "电脑与服务器处理器、显卡与自适应芯片", "intro": "美国超威半导体（AMD）的中国业务。公司创立于1969年，产品有锐龙、霄龙处理器和Radeon显卡，2022年收购赛灵思，在上海设有研发中心。", "founded": 1969}
+{"name": "德州仪器中国", "industries": ["semiconductor"], "business": "模拟芯片、电源管理芯片与嵌入式处理器", "intro": "美国德州仪器（TI）的中国业务。公司始于1930年，总部位于达拉斯，1958年其工程师杰克·基尔比发明集成电路，在成都设有晶圆制造和封装测试基地。", "founded": 1930}
+{"name": "意法半导体中国", "industries": ["semiconductor"], "business": "微控制器、功率器件、传感器与汽车芯片", "intro": "意法半导体的中国业务。公司1987年由意大利SGS与法国汤姆逊半导体合并而成，STM32微控制器和碳化硅器件为代表产品，在深圳设有封测合资厂。", "founded": 1987}
+{"name": "瑞萨电子中国", "industries": ["semiconductor"], "business": "微控制器、汽车系统芯片、模拟与电源芯片", "intro": "日本瑞萨电子的中国业务，由日立、三菱电机和NEC的半导体业务整合而成，以汽车和工业用微控制器为主要产品，在北京、苏州设有封测工厂。"}
+{"name": "安森美中国", "industries": ["semiconductor"], "business": "功率器件、碳化硅器件与图像传感器", "intro": "美国安森美半导体的中国业务。公司1999年从摩托罗拉分拆成立，2016年收购仙童半导体，产品有功率器件、碳化硅模块和汽车图像传感器。", "founded": 1999}
+{"name": "微芯科技中国", "industries": ["semiconductor"], "business": "微控制器、模拟芯片、FPGA与存储器", "intro": "美国微芯科技的中国业务。公司1989年从通用仪器分离成立，以PIC系列微控制器闻名，先后收购爱特梅尔和美高森美，扩展至AVR、FPGA等产品。", "founded": 1989}
+{"name": "美满电子中国", "industries": ["semiconductor"], "business": "数据中心互连、网络、存储控制与定制芯片", "intro": "美国美满电子（Marvell）的中国业务。公司由周秀文、戴伟立等人于1995年创立，以硬盘控制芯片起家，现以光互连、交换和定制计算芯片为主。", "founded": 1995}
+{"name": "迈来芯中国", "industries": ["semiconductor", "auto_parts"], "business": "汽车用磁传感器、电流传感器与电机驱动芯片", "intro": "比利时半导体企业迈来芯（Melexis）的中国业务。公司创立于1988年，专注汽车芯片，产品有霍尔位置传感器、电流传感器、温度传感器和驱动芯片。", "founded": 1988}
+{"name": "罗姆半导体中国", "industries": ["semiconductor", "components"], "business": "电源管理芯片、碳化硅器件、晶体管与电阻", "intro": "日本罗姆株式会社的中国业务。公司1958年创立于京都，以生产电阻起家，产品有电源管理芯片、碳化硅功率器件、二极管和LED。", "founded": 1958}
+{"name": "三星电子中国", "industries": ["electronics", "semiconductor", "appliances", "components"], "business": "手机、电视、家电、存储芯片与显示产品", "intro": "韩国三星在中国的投资与管理公司。三星电子成立于1969年，产品有Galaxy手机、电视、家电和存储芯片，在西安设有闪存工厂，在苏州生产家电。", "founded": 1969}
+{"name": "三星（中国）半导体", "industries": ["semiconductor"], "business": "NAND闪存芯片的制造与封装测试", "intro": "三星电子在西安高新区的全资半导体企业，2012年设立，从事3D NAND闪存芯片的晶圆制造和封装测试，是三星在韩国以外的主要存储芯片生产基地。", "founded": 2012}
+{"name": "SK海力士中国", "industries": ["semiconductor"], "business": "DRAM存储芯片的晶圆制造", "intro": "韩国SK海力士在无锡的全资半导体制造企业，生产DRAM存储芯片，是其海外主要的DRAM生产基地。SK海力士前身为现代电子，2012年并入SK集团。"}
+{"name": "应用材料中国", "industries": ["semiconductor", "machinery"], "business": "芯片沉积、刻蚀、离子注入设备及技术服务", "intro": "美国半导体设备企业应用材料的中国业务。公司创立于1967年，1984年在北京设立技术服务中心，提供薄膜沉积、刻蚀、抛光和显示面板制造设备。", "founded": 1967}
+{"name": "泛林集团中国", "industries": ["semiconductor", "machinery"], "business": "芯片刻蚀、薄膜沉积与清洗设备及服务", "intro": "美国半导体设备企业泛林集团的中国业务。公司1980年由林杰屏创立，以等离子刻蚀设备起家，2012年收购诺发系统，扩展薄膜沉积业务。", "founded": 1980}
+{"name": "科磊中国", "industries": ["semiconductor", "instruments"], "business": "晶圆缺陷检测、量测设备与制程控制软件", "intro": "美国科磊公司的中国业务，由KLA仪器与Tencor仪器于1997年合并而成，专营半导体制程控制，产品用于晶圆、掩模和先进封装的缺陷检测与尺寸量测。"}
+{"name": "东京电子中国", "industries": ["semiconductor", "machinery"], "business": "涂胶显影、刻蚀、沉积与清洗设备及服务", "intro": "日本半导体设备企业东京电子（TEL）的中国业务。公司创立于1963年，涂胶显影设备为其代表产品，另有刻蚀、薄膜沉积和清洗设备。", "founded": 1963}
+{"name": "泰瑞达中国", "industries": ["semiconductor", "instruments", "robotics"], "business": "半导体自动测试设备与工业机器人", "intro": "美国自动测试设备企业泰瑞达的中国业务。公司1960年创立于波士顿，产品有系统级芯片和存储器测试机，旗下有协作机器人企业优傲。", "founded": 1960}
+{"name": "爱德万测试中国", "industries": ["semiconductor", "instruments"], "business": "芯片测试系统、测试分选机与测试服务", "intro": "日本爱德万测试的中国业务。公司创立于1954年，原名武田理研，专营半导体自动测试设备，V93000系统级芯片测试平台为其代表产品。", "founded": 1954}
+{"name": "格罗方德中国", "industries": ["semiconductor"], "business": "集成电路晶圆代工制造（已停业）", "intro": "美国晶圆代工企业格罗方德与成都市2017年合作设立的企业，原计划建设12英寸晶圆厂，2020年宣布停业。格罗方德2009年由超威半导体的制造业务分拆而成。", "founded": 2017}
+{"name": "西门子中国", "industries": ["robotics", "power_equipment", "software", "rail_equipment"], "business": "工业自动化、楼宇电气、轨道交通与工业软件", "intro": "德国西门子集团的中国子公司。集团1847年创立于柏林，1872年即向中国出口指针式电报机，业务包括数字化工业、智能基础设施和交通。", "founded": 1847}
+{"name": "西门子医疗中国", "industries": ["medical_devices"], "business": "CT、磁共振、X射线设备、体外诊断与放疗系统", "intro": "西门子医疗（Siemens Healthineers）的中国业务，由西门子集团的医疗业务分拆上市而来，2021年收购放疗设备企业瓦里安，在上海、深圳等地设有基地。"}
+{"name": "西门子能源中国", "industries": ["power_equipment", "wind"], "business": "燃气轮机、蒸汽轮机、输变电设备与电解槽", "intro": "德国西门子能源的中国业务。公司2020年从西门子集团分拆独立，产品有燃气轮机、高压输电设备和压缩机，旗下风电业务为西门子歌美飒。", "founded": 2020}
+{"name": "博世中国", "industries": ["auto_parts", "machinery", "appliances", "smart_driving"], "business": "汽车零部件、电动工具、工业技术与家用电器", "intro": "德国博世集团的中国业务。集团1886年由罗伯特·博世创立于斯图加特，由慈善基金会控股，产品有燃油喷射、制动与驾驶辅助系统、电动工具和家电。", "founded": 1886}
+{"name": "博世力士乐中国", "industries": ["machinery", "robotics"], "business": "液压元件、电子传动、线性传动与控制系统", "intro": "博世集团旗下的传动与控制技术企业，历史可追溯至1795年，2001年由力士乐与博世自动化技术合并而成，产品用于工程机械、工厂自动化和机床。", "founded": 1795}
+{"name": "联合汽车电子", "industries": ["auto_parts"], "business": "发动机管理、变速箱控制、电驱动与车身电子系统", "intro": "简称UAES，1995年成立于上海，由中联汽车电子与德国博世合资设立，为国内整车厂配套汽油发动机电喷系统、电驱动系统和车身控制产品。", "founded": 1995}
+{"name": "ABB中国", "industries": ["power_equipment", "robotics"], "business": "配电设备、电机、变频器与过程自动化系统", "intro": "瑞士ABB集团的中国子公司。集团1988年由瑞典阿西亚与瑞士布朗勃法瑞合并而成，总部位于苏黎世，业务包括电气、传动和自动化。", "founded": 1988}
+{"name": "施耐德电气中国", "industries": ["power_equipment", "robotics", "software"], "business": "中低压配电、工业自动化与数据中心基础设施", "intro": "法国施耐德电气的中国子公司。集团始于1836年，由钢铁和机械业务转型为电气企业，旗下有梅兰日兰、APC和工业软件企业剑维等。", "founded": 1836}
+{"name": "霍尼韦尔中国", "industries": ["robotics", "instruments", "chemicals"], "business": "楼宇自动化、过程控制、传感器与工业软件", "intro": "美国霍尼韦尔的中国业务。公司历史可追溯至1885年的温控器业务，以楼宇与工业自动化为主，UOP炼化工艺技术属其旗下，亦长期以航空电子产品知名。"}
+{"name": "艾默生中国", "industries": ["robotics", "instruments", "software"], "business": "控制阀、测量仪表、分散控制系统与工业软件", "intro": "美国艾默生公司的中国业务。公司1890年创立于圣路易斯，以电机起家，现专注自动化，品牌有罗斯蒙特、费希尔和DeltaV控制系统。", "founded": 1890}
+{"name": "罗克韦尔自动化中国", "industries": ["robotics", "software"], "business": "可编程控制器、变频器与制造执行软件", "intro": "美国罗克韦尔自动化的中国业务。公司始于1903年，总部位于密尔沃基，专营工业自动化，艾伦-布拉德利（Allen-Bradley）为其硬件品牌。", "founded": 1903}
+{"name": "三菱电机中国", "industries": ["power_equipment", "robotics", "appliances", "machinery"], "business": "工业自动化、空调、电梯与电力设备", "intro": "日本三菱电机的中国子公司。公司1921年从三菱造船分离成立，产品有可编程控制器、中央空调、电梯、功率半导体和汽车设备。", "founded": 1921}
+{"name": "松下中国", "industries": ["appliances", "electronics", "components", "battery"], "business": "家用电器、住宅设备、电子元器件与电池", "intro": "日本松下集团在中国的子公司。松下1918年由松下幸之助创立于大阪，1987年在北京设立合资彩管厂，业务包括家电、汽车电池和电子器件。", "founded": 1918}
+{"name": "日立中国", "industries": ["software", "power_equipment", "rail_equipment", "machinery"], "business": "数字系统、电力与轨道交通设备、电梯与工业产品", "intro": "日本日立集团在中国的子公司。日立1910年创立于茨城县，从矿山电机起家，业务涵盖信息系统、电网、铁路、电梯和工业设备，数字平台名为Lumada。", "founded": 1910}
+{"name": "东芝中国", "industries": ["power_equipment", "semiconductor", "machinery"], "business": "电力设备、半导体与硬盘、社会基础设施系统", "intro": "日本东芝集团在中国的子公司。东芝始于1875年，业务包括能源系统、基础设施、功率半导体和硬盘，家电、电视和电脑业务已先后转让给其他企业。", "founded": 1875}
+{"name": "尼康中国", "industries": ["electronics", "instruments"], "business": "数码相机、镜头、显微镜与光学仪器的销售", "intro": "日本尼康公司在中国的影像产品销售企业。尼康1917年成立，隶属三菱系企业，产品有相机、尼克尔镜头、显微镜、测量仪器和光刻机。", "founded": 1917}
+{"name": "富士胶片中国", "industries": ["electronics", "medical_devices", "materials", "cro"], "business": "数码影像、医疗设备、印刷与半导体材料", "intro": "日本富士胶片集团在中国的子公司。公司1934年以胶卷生产起家，后转向医疗影像、生物药合同生产、半导体材料，影像产品有instax拍立得和X系列相机。", "founded": 1934}
+{"name": "欧姆龙中国", "industries": ["robotics", "medical_devices", "components"], "business": "工业控制、传感器、血压计与电子元件", "intro": "日本欧姆龙集团在中国的公司。欧姆龙1933年由立石一真创立于大阪，工业自动化产品有传感器、可编程控制器和继电器，电子血压计为其代表消费产品。", "founded": 1933}
+{"name": "基恩士中国", "industries": ["robotics", "instruments"], "business": "传感器、测量仪器、机器视觉与激光打标机", "intro": "日本基恩士株式会社的中国子公司。基恩士1974年由滝崎武光创立，总部位于大阪，不自设大规模工厂，以直销方式销售传感器、视觉系统和显微镜。", "founded": 1974}
+{"name": "发那科中国", "industries": ["robotics", "machinery"], "business": "数控系统、伺服电机与工业机器人", "intro": "日本发那科的中国业务。发那科1972年从富士通分离成立，总部位于山梨县忍野村，数控系统、工业机器人和加工中心为主要产品，在上海、北京设有合资企业。", "founded": 1972}
+{"name": "安川电机中国", "industries": ["robotics", "power_equipment"], "business": "伺服电机、变频器、运动控制器与工业机器人", "intro": "日本安川电机的中国子公司。公司1915年创立于北九州市，以电机起家，Σ系列伺服系统、变频器和MOTOMAN工业机器人为代表产品。", "founded": 1915}
+{"name": "库卡中国", "industries": ["robotics"], "business": "工业机器人、协作机器人与自动化生产线", "intro": "德国机器人企业库卡的中国公司。库卡1898年创立于奥格斯堡，1973年推出六轴工业机器人FAMULUS，现由美的集团持有，在佛山顺德设有生产基地。", "founded": 1898}
+{"name": "菲尼克斯电气中国", "industries": ["power_equipment", "components", "robotics"], "business": "接线端子、工业连接器、电源与自动化产品", "intro": "德国菲尼克斯电气集团的中国公司，总部位于南京。集团1923年创立于埃森，为家族企业，组合式接线端子为其代表产品，另有防雷、电源和控制产品。", "founded": 1923}
+{"name": "魏德米勒中国", "industries": ["power_equipment", "components", "robotics"], "business": "接线端子、重载连接器、继电器与电源", "intro": "德国魏德米勒集团的中国公司。集团总部位于代特莫尔德，为家族企业，生产接线端子、工业以太网、信号转换和电源产品，用于机械、能源和轨道交通。"}
+{"name": "费斯托中国", "industries": ["robotics", "machinery", "education"], "business": "气动元件、电驱动、自动化系统与工业培训设备", "intro": "德国费斯托集团的中国子公司。集团1925年创立于埃斯林根，为家族企业，以气动技术见长，旗下费斯托教学业务提供工业培训设备与课程。", "founded": 1925}
+{"name": "西克中国", "industries": ["robotics", "instruments"], "business": "光电传感器、安全光幕、激光雷达与气体分析仪", "intro": "德国西克公司（SICK）的中国子公司。公司1946年由欧文·西克创立，总部位于瓦尔德基希，以安全光幕起家，产品用于工厂、物流和过程自动化。", "founded": 1946}
+{"name": "通用电气中国", "industries": ["aerospace", "power_equipment", "wind"], "business": "航空发动机、燃气轮机、风电与电网设备", "intro": "美国通用电气在中国的业务。通用电气1892年成立，2023年至2024年拆分为GE医疗、GE Vernova和GE航空航天三家独立公司。", "founded": 1892}
+{"name": "伊顿中国", "industries": ["power_equipment", "auto_parts", "aerospace"], "business": "配电设备、不间断电源、液压与车辆部件", "intro": "伊顿公司的中国业务。公司1911年以卡车车桥起家，总部设于爱尔兰都柏林，2012年收购库柏工业，电气业务包括断路器、UPS和熔断器。", "founded": 1911}
+{"name": "派克汉尼汾中国", "industries": ["machinery", "aerospace"], "business": "液压、气动、过滤、密封与流体连接件", "intro": "美国派克汉尼汾公司的中国业务。公司1917年创立于克利夫兰，从事运动与控制技术，产品有液压泵阀、软管接头、过滤器、密封件和航空液压系统。", "founded": 1917}
+{"name": "丹佛斯中国", "industries": ["machinery", "power_equipment"], "business": "制冷压缩机、变频器、供热控制与液压动力产品", "intro": "丹麦丹佛斯集团的中国公司，在天津武清设有生产基地。集团1933年创立于丹麦诺堡，由创始人家族基金会控股，产品有制冷阀件、变频器和温控阀。", "founded": 1933}
+{"name": "卡特彼勒中国", "industries": ["machinery", "power_equipment"], "business": "挖掘机、推土机、矿用卡车、发动机与发电机组", "intro": "美国工程机械制造商卡特彼勒的中国业务。公司1925年由两家履带式拖拉机企业合并成立，品牌有Cat、珀金斯和山工机械，在徐州等地设有工厂。", "founded": 1925}
+{"name": "约翰迪尔中国", "industries": ["machinery"], "business": "拖拉机、联合收割机、喷药机与工程机械", "intro": "美国迪尔公司的中国业务。公司1837年由铁匠约翰·迪尔创立，以钢犁起家，绿黄配色的拖拉机和联合收割机为其标志产品，在天津、佳木斯等地设厂。", "founded": 1837}
+{"name": "山特维克中国", "industries": ["machinery", "metals"], "business": "金属切削刀具、矿山凿岩与岩石加工设备", "intro": "瑞典山特维克集团的中国业务。集团创立于1862年，早期以酸性转炉炼钢起家，刀具品牌有山特维克可乐满，另生产凿岩台车和破碎筛分设备。", "founded": 1862}
+{"name": "阿特拉斯·科普柯中国", "industries": ["machinery"], "business": "空气压缩机、真空设备与工业装配工具", "intro": "瑞典阿特拉斯·科普柯集团的中国公司。集团1873年创立于斯德哥尔摩，业务分为压缩机、真空、工业技术和动力技术，真空品牌有埃地沃兹。", "founded": 1873}
+{"name": "英格索兰中国", "industries": ["machinery"], "business": "空气压缩机、鼓风机、真空泵与流体输送设备", "intro": "美国英格索兰公司的中国业务。现公司由格南登福与原英格索兰的工业业务于2020年合并而成，产品有螺杆式、离心式空压机和各类泵。"}
+{"name": "开利中国", "industries": ["machinery", "appliances"], "business": "中央空调、冷链运输制冷与楼宇控制设备", "intro": "美国开利公司的中国业务。公司1915年由威利斯·开利等人创立，开利于1902年设计了现代空调系统；2020年从联合技术公司分拆独立。", "founded": 1915}
+{"name": "江森自控中国", "industries": ["machinery", "robotics", "iot"], "business": "楼宇自控、中央空调、消防与安防系统", "intro": "江森自控的中国业务。公司1885年由电动室温控制器发明人沃伦·约翰逊创立，中央空调品牌为约克，2016年与泰科合并后增加了消防安防业务。", "founded": 1885}
+{"name": "三菱重工中国", "industries": ["machinery", "power_equipment", "aerospace", "shipbuilding"], "business": "燃气轮机、工业机械、空调与物流设备", "intro": "日本三菱重工业的中国子公司。公司始于1884年的长崎造船业务，产品有燃气轮机、压缩机、叉车、空调、船舶和航空航天装备。", "founded": 1884}
+{"name": "奥的斯中国", "industries": ["machinery"], "business": "电梯、自动扶梯的制造、安装与维保", "intro": "美国奥的斯公司的中国业务。公司1853年由安全电梯发明人伊莱沙·奥的斯创立，2020年从联合技术公司分拆独立，在中国另有西子奥的斯等企业。", "founded": 1853}
+{"name": "蒂森克虏伯电梯中国", "industries": ["machinery"], "business": "电梯、自动扶梯、登机桥的制造与维保", "intro": "原德国蒂森克虏伯集团的电梯业务，2020年售予安宏资本与Cinven牵头的财团后独立，现名蒂升电梯（TK Elevator），在上海松江、中山设有工厂。"}

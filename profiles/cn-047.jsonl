@@ -1,0 +1,60 @@
+{"name": "昆明钢铁", "industries": ["steel"], "business": "建筑钢材、板材的生产与销售", "intro": "昆钢创建于1939年，是云南省历史较长的钢铁联合企业，产品以螺纹钢、线材和板带材为主，钢铁业务已纳入中国宝武管理。", "founded": 1939}
+{"name": "宝信软件", "industries": ["software", "cloud", "robotics"], "business": "钢铁制造执行系统、工业自动化与数据中心服务", "intro": "宝信软件是宝钢股份控股的工业软件企业，为钢铁等行业提供制造管理和自动化控制系统，经营“宝之云”数据中心，并自研大型PLC产品。"}
+{"name": "欧冶云商", "industries": ["ecommerce", "steel"], "business": "钢材线上交易、加工、仓储物流与供应链服务", "intro": "欧冶云商是中国宝武旗下的第三方钢铁交易与服务平台，连接钢厂、贸易商、加工仓储企业和终端用户，经营现货交易与物流配套业务。", "founded": 2015}
+{"name": "中国中钢", "industries": ["trading", "metals", "engineering"], "business": "铁矿、铬矿等矿产开发，冶金原料贸易与工程技术", "intro": "中钢集团长期为钢铁工业提供矿产资源、原料贸易、工程技术和设备，原为国务院国资委直接监管的中央企业，后整体划入中国宝武。", "founded": 1993}
+{"name": "宝武碳业科技", "industries": ["chemicals", "materials"], "business": "煤焦油深加工、炭黑、石墨电极与碳纤维", "intro": "宝武碳业是中国宝武的碳材料平台，由宝钢的煤化工业务发展而来，将焦化副产品加工为沥青、针状焦和炭黑，并布局碳纤维及复合材料。"}
+{"name": "宝武环科", "industries": ["environment", "building_materials"], "business": "钢渣、矿渣等冶金固废利用与危险废物处置", "intro": "宝武环科是中国宝武的城市矿山与固废资源化企业，将钢铁厂产生的炉渣和尘泥加工为矿渣微粉、建材原料等产品。"}
+{"name": "宝武水务", "industries": ["utilities", "environment"], "business": "工业供水、废水处理与水处理系统运营", "intro": "宝武水务整合了中国宝武各钢铁基地的水处理业务，承担工业水系统的设计、建设与运营，并涉及废气治理和水处理药剂。", "founded": 2019}
+{"name": "宝武清洁能源", "industries": ["utilities", "power"], "business": "氢能、天然气、工业气体与光伏等清洁能源", "intro": "宝武清洁能源是中国宝武的能源业务平台，利用钢铁基地的副产资源和场地供应氢气、工业气体，并开发分布式光伏。", "founded": 2019}
+{"name": "宝武重工", "industries": ["machinery", "steel"], "business": "冶金设备、备件及钢结构制造", "intro": "宝武重工是中国宝武的装备制造平台，为钢铁企业制造冶金成套设备和轧辊等备件，并承接设备修复与钢结构业务。"}
+{"name": "宝武镁业", "industries": ["metals", "materials", "auto_parts"], "business": "镁合金、铝合金及镁铝深加工产品", "intro": "宝武镁业前身为云海金属，业务涵盖白云石开采、原镁冶炼、镁合金铸造和汽车用镁铝部件，中国宝武入主后更为现名。", "founded": 1993}
+{"name": "宝武铝业", "industries": ["metals", "materials"], "business": "汽车板等铝合金板带材", "intro": "宝武铝业是中国宝武的铝加工企业，以热轧、冷轧铝合金板带为主要产品，面向汽车、轨道交通等领域的轻量化用材需求。"}
+{"name": "宝武特种冶金", "industries": ["materials", "steel"], "business": "高温合金、耐蚀合金、钛合金与特种不锈钢", "intro": "宝武特种冶金源自宝钢的特殊钢业务，生产镍基合金、钛合金和特种不锈钢，用于航空航天、核电、油气和化工装备。"}
+{"name": "宝武资源", "industries": ["metals", "trading"], "business": "铁矿资源开发、矿石贸易与港口物流", "intro": "宝武资源是中国宝武的矿产资源平台，管理国内矿山，参与几内亚西芒杜等海外铁矿项目，为集团钢铁基地保障原料供应。"}
+{"name": "鞍钢集团", "industries": ["steel", "metals"], "business": "钢铁冶炼、铁矿开采与钒钛制品", "intro": "鞍钢集团由原鞍钢与攀钢重组而成，后又重组本钢，是由国务院国资委监管的钢铁央企；鞍山钢铁成立于1948年，被称为新中国“钢铁工业的摇篮”。", "founded": 1948, "standing": ["global500"]}
+{"name": "鞍钢股份", "industries": ["steel"], "business": "热轧板、冷轧板、中厚板、重轨等钢材", "intro": "鞍钢股份是鞍钢集团的钢铁主业上市公司，在鞍山、营口鲅鱼圈和朝阳设有生产基地，产品用于汽车、造船、铁路和桥梁等领域。", "founded": 1997}
+{"name": "攀钢集团", "industries": ["steel", "metals", "materials"], "business": "钢轨等钢材、钒制品与钛制品", "intro": "攀钢依托攀西地区的钒钛磁铁矿建设，1965年开工，是“三线建设”的代表项目，掌握高炉冶炼钒钛矿技术，以钒产品、钛产品和重轨著称。", "founded": 1965}
+{"name": "本钢集团", "industries": ["steel"], "business": "冷热轧板材、特殊钢及铁矿开采", "intro": "本钢位于辽宁本溪，始建于1905年，是中国历史较长的钢铁企业，以汽车板等板材和特钢为主要产品，后重组进入鞍钢集团。", "founded": 1905}
+{"name": "鞍钢矿业", "industries": ["metals"], "business": "铁矿勘探、采矿、选矿与铁精矿生产", "intro": "鞍钢矿业经营鞍山地区的齐大山、眼前山等铁矿，业务覆盖勘探、采矿、选矿和工程技术，为鞍钢集团提供铁矿原料。"}
+{"name": "鞍钢集团钢铁研究院", "industries": ["research", "steel"], "business": "钢铁冶炼工艺、钢材品种及应用技术研发", "intro": "鞍钢集团钢铁研究院承担集团的钢铁产品与工艺研究，方向包括海工船舶用钢、汽车用钢、桥梁用钢和冶金资源综合利用。"}
+{"name": "中国五矿", "industries": ["metals", "construction", "trading", "materials"], "business": "金属矿产开发、冶金工程建设与金属贸易", "intro": "中国五矿由贸易起家，与中国冶金科工集团重组后形成矿产开发、冶金建设和贸易物流业务，旗下有中国中冶、五矿资源、五矿发展等公司。", "founded": 1950, "standing": ["global500"]}
+{"name": "五矿发展", "industries": ["trading", "steel", "logistics"], "business": "钢材、铁矿石、煤焦等大宗商品贸易与供应链服务", "intro": "五矿发展是中国五矿旗下的金属流通企业，经营钢材和冶金原料贸易，并在多地设有加工配送和仓储物流设施。", "founded": 1997}
+{"name": "五矿资源", "industries": ["metals"], "business": "铜、锌、钴等金属矿的勘探、开发与开采", "intro": "五矿资源英文简称MMG，是中国五矿的海外金属矿业平台，在澳大利亚设有总部，经营秘鲁Las Bambas铜矿、刚果（金）Kinsevere铜矿等矿山。", "founded": 2009}
+{"name": "五矿勘查开发", "industries": ["metals"], "business": "金属矿产资源的地质勘查与项目开发", "intro": "五矿勘查开发有限公司是中国五矿从事地质勘查业务的子公司，为集团寻找和评价金属矿产资源。"}
+{"name": "矿冶科技集团", "industries": ["research", "metals", "materials"], "business": "采矿、选矿、冶金技术研发及矿山装备与材料", "intro": "矿冶科技集团前身为1956年创建的北京矿冶研究总院，以矿物加工和有色冶金研究著称，旗下有北矿科技、当升科技等企业。", "founded": 1956}
+{"name": "长沙矿冶研究院", "industries": ["research", "metals", "materials"], "business": "选矿、冶金工艺研究及电池材料、深海采矿技术", "intro": "长沙矿冶研究院创建于1955年，从事矿产资源开发利用研究，科研方向包括选矿药剂、锰系材料和深海矿产开采，现隶属中国五矿。", "founded": 1955}
+{"name": "中国中冶", "industries": ["construction", "engineering", "metals", "real_estate"], "business": "冶金工程、房屋建筑、基础设施建设与矿产开发", "intro": "中国中冶是中国五矿旗下的工程建设企业，承担过宝钢、武钢、攀钢等大型钢铁基地的设计和施工，下属有中冶赛迪、中冶京诚等设计单位。"}
+{"name": "中冶赛迪", "industries": ["engineering", "software"], "business": "钢铁厂设计、工程总承包与智能制造系统", "intro": "中冶赛迪前身为重庆钢铁设计研究总院，为国内外钢铁企业提供规划设计、装备和总承包服务，并经营工业软件和市政工程业务。", "founded": 1958}
+{"name": "中冶京诚", "industries": ["engineering", "construction"], "business": "钢铁冶炼、轧制工程设计与总承包", "intro": "中冶京诚前身为北京钢铁设计研究总院，创建于1951年，业务由冶金工程设计扩展至装备制造、环境工程和城市建设。", "founded": 1951}
+{"name": "中冶南方", "industries": ["engineering", "construction"], "business": "钢铁工程设计、热工与冷轧技术及市政环保工程", "intro": "中冶南方前身为武汉钢铁设计研究总院，承担过武钢等企业的工程设计，业务包括炼铁、炼钢、冷轧工程以及水务和市政工程。", "founded": 1955}
+{"name": "中冶华天", "industries": ["engineering", "construction"], "business": "轧钢等冶金工程设计、水务与市政工程", "intro": "中冶华天前身包括马鞍山钢铁设计研究总院，以型钢、棒线材轧制工程见长，并从事水环境治理和市政工程业务。"}
+{"name": "中冶焦耐", "industries": ["engineering"], "business": "焦化、耐火材料与石灰工程设计及总承包", "intro": "中冶焦耐前身为鞍山焦化耐火材料设计研究总院，是专门从事焦炉及焦化工程设计的单位，承接国内外钢铁和焦化企业的焦炉项目。", "founded": 1953}
+{"name": "中冶建筑研究总院", "industries": ["research", "engineering", "testing"], "business": "工业建筑诊断加固、钢结构、检测鉴定与环保技术", "intro": "中冶建筑研究总院创建于1955年，从事建筑结构、岩土和冶金渣利用研究，国家工业建筑诊断与改造工程技术研究中心设于该院。", "founded": 1955}
+{"name": "中国铝业", "industries": ["metals", "power"], "business": "铝土矿开采、氧化铝与电解铝冶炼、铝合金生产", "intro": "中国铝业是中国铝业集团的核心上市公司，业务覆盖从铝土矿、氧化铝到原铝的产业链，控股云铝股份等企业，并在几内亚开发铝土矿。", "founded": 2001}
+{"name": "云南铜业", "industries": ["metals"], "business": "铜矿采选、阴极铜冶炼及金银等副产品回收", "intro": "云南铜业源自1958年建立的云南冶炼厂，主要产品为“铁峰”牌阴极铜，并生产硫酸、黄金和白银，由中国铝业集团控股。", "founded": 1958}
+{"name": "云南铝业", "industries": ["metals"], "business": "铝土矿、氧化铝、电解铝及铝加工材", "intro": "云铝股份前身为1970年建设的云南铝厂，利用云南水电资源生产原铝，提出“绿色铝”概念，现由中国铝业控股。", "founded": 1970}
+{"name": "驰宏锌锗", "industries": ["metals"], "business": "铅锌矿采选冶炼与锗产品深加工", "intro": "驰宏锌锗由云南会泽铅锌矿发展而来，拥有会泽、彝良等矿山，除铅锌锭外还回收锗、银等金属，由中国铝业集团控股。"}
+{"name": "中铝国际", "industries": ["engineering", "construction"], "business": "有色金属工程设计、总承包、施工与装备制造", "intro": "中铝国际旗下有沈阳铝镁设计研究院、贵阳铝镁设计研究院、长沙有色冶金设计研究院等单位，承担有色冶金及民用工程建设。", "founded": 2003}
+{"name": "中铝郑州有色金属研究院", "industries": ["research", "metals"], "business": "铝土矿利用、氧化铝、铝电解与精细氧化铝研究", "intro": "该院前身为1965年成立的郑州轻金属研究院，是专门从事轻金属冶炼研究的机构，设有铝冶炼相关国家级工程技术研究平台。", "founded": 1965}
+{"name": "中铝材料应用研究院", "industries": ["research", "materials"], "business": "高性能铝合金材料及加工应用技术研发", "intro": "中铝材料应用研究院是中国铝业集团从事铝合金材料开发与应用研究的单位，服务集团铝加工业务，研究面向交通运输等领域的用材。"}
+{"name": "中铝科学技术研究院", "industries": ["research", "metals"], "business": "有色金属冶炼、材料与资源利用技术研发", "intro": "中铝科学技术研究院设于北京，是中国铝业集团直属的研发机构，承担有色金属领域的共性技术研究。"}
+{"name": "中铝洛阳铜加工", "industries": ["metals"], "business": "铜及铜合金板带、管棒材加工", "intro": "洛阳铜加工厂是“一五”时期苏联援建的重点工程之一，业界习称“洛铜”，生产电子、电力、轨道交通和军工所用的铜合金材料。", "founded": 1954}
+{"name": "西南铝", "industries": ["metals", "materials", "aerospace"], "business": "航空航天、轨道交通、包装用铝合金板带、型材与锻件", "intro": "西南铝是“三线建设”时期兴建的大型铝加工企业，拥有大型模锻压机，为大飞机、运载火箭和载人航天工程提供铝合金材料。", "founded": 1965}
+{"name": "东北轻合金", "industries": ["metals", "materials", "aerospace"], "business": "航空航天及国防用铝合金、镁合金板带、型材与锻件", "intro": "东北轻合金是“一五”时期建设的新中国第一家大型铝镁合金加工企业，旧称“一〇一厂”，长期为航空航天和国防工业提供材料。"}
+{"name": "中铝山东", "industries": ["metals", "chemicals"], "business": "冶金级氧化铝、精细氧化铝与氢氧化铝", "intro": "中铝山东前身为山东铝厂，即“五〇一厂”，1954年建成投产，生产出新中国第一批工业氧化铝，现以特种氧化铝为特色产品。", "founded": 1954}
+{"name": "中国有色矿业", "industries": ["metals", "construction", "trading"], "business": "海外铜、镍等有色金属矿开发与工程承包", "intro": "中国有色集团较早在海外开发有色金属矿山，在赞比亚经营谦比希铜矿并建有经贸合作区，另有缅甸达贡山镍矿等项目。", "founded": 1983}
+{"name": "中国黄金集团", "industries": ["metals", "retail"], "business": "黄金勘探、采选、冶炼与黄金产品销售", "intro": "中国黄金集团是国务院国资委监管的黄金行业央企，旗下有中金黄金、中金国际、中国黄金等上市公司，业务从矿山延伸到投资金条和首饰。", "founded": 1979}
+{"name": "中金黄金", "industries": ["metals"], "business": "金矿、铜钼矿采选及黄金精炼", "intro": "中金黄金是中国黄金集团控股的矿业上市公司，拥有多座金矿和内蒙古乌努格吐山铜钼矿，生产标准金锭、矿山铜和电解铜。", "founded": 2000}
+{"name": "中国稀土集团", "industries": ["metals", "materials"], "business": "稀土矿开采、冶炼分离与稀土新材料", "intro": "中国稀土集团由中铝集团、中国五矿和赣州稀土集团等的稀土资产重组而成，总部位于江西赣州，以离子型中重稀土资源为重点。", "founded": 2021}
+{"name": "有研科技集团", "industries": ["research", "materials", "semiconductor", "metals"], "business": "有色金属材料、半导体材料、稀土材料与检测技术", "intro": "中国有研前身为北京有色金属研究总院，创建于1952年，研究范围包括微电子材料、稀土材料和智能传感，旗下有有研新材、有研粉材、有研硅等公司。", "founded": 1952}
+{"name": "有研新材", "industries": ["materials", "semiconductor"], "business": "高纯金属靶材、稀土材料、红外光学与生物医用材料", "intro": "有研新材是中国有研控股的上市公司，子公司有研亿金生产集成电路制造用高纯溅射靶材，另有稀土发光、磁性材料和红外锗单晶等产品。"}
+{"name": "钢研纳克", "industries": ["testing", "instruments"], "business": "金属材料第三方检测、分析仪器与标准物质", "intro": "钢研纳克由中国钢研科技集团控股，承接钢铁研究总院的分析测试业务，为航空航天、核电和高铁材料提供检测，并生产直读光谱仪等仪器。"}
+{"name": "中材国际", "industries": ["engineering", "construction", "machinery"], "business": "水泥生产线设计、总承包、装备与运维服务", "intro": "中材国际在海外多国承建水泥生产线，旗下有天津、南京、成都等地的水泥工业设计研究院，隶属中国建材集团。", "founded": 2001}
+{"name": "中材科技", "industries": ["materials", "wind", "battery"], "business": "玻璃纤维、风电叶片与锂电池隔膜", "intro": "中材科技由南京玻璃纤维研究设计院等科研单位改制发起，旗下有泰山玻纤、中材叶片和中材锂膜，隶属中国建材集团。", "founded": 2001}
+{"name": "天山股份", "industries": ["building_materials"], "business": "水泥、熟料、商品混凝土与砂石骨料", "intro": "天山股份原为新疆水泥企业，重组中联水泥、南方水泥、西南水泥等后，成为中国建材集团的水泥业务上市平台，生产基地分布于全国多个省区。"}
+{"name": "凯盛科技集团", "industries": ["materials", "building_materials", "components"], "business": "显示玻璃、光伏玻璃、药用玻璃与新型显示材料", "intro": "凯盛科技集团是中国建材集团的玻璃新材料平台，产品包括超薄柔性玻璃、中性硼硅药用玻璃和碲化镉发电玻璃，旗下有上市公司凯盛科技。"}
+{"name": "蚌埠玻璃工业设计研究院", "industries": ["research", "engineering", "materials"], "business": "玻璃工艺与装备研发、玻璃工程设计", "intro": "该院创建于1953年，是专门从事玻璃工业研究设计的科研单位，承担浮法玻璃、超薄电子玻璃和光伏玻璃的技术开发与工程，隶属中国建材集团。", "founded": 1953}
+{"name": "瑞泰科技", "industries": ["building_materials", "materials"], "business": "玻璃、水泥、钢铁窑炉用耐火材料与耐磨材料", "intro": "瑞泰科技源自中国建筑材料科学研究总院，以玻璃窑用熔铸耐火材料起步，扩展至水泥窑和钢铁冶炼用耐火材料，隶属中国建材集团。", "founded": 2001}
+{"name": "中国建材检验认证集团", "industries": ["testing"], "business": "建材、建筑工程、环境检测与绿色产品认证", "intro": "该公司简称国检集团，英文简称CTC，由中国建筑材料科学研究总院的检测认证业务发展而来，现名中国国检测试控股集团，在多地设有实验室。"}
+{"name": "南方水泥", "industries": ["building_materials"], "business": "水泥、熟料与商品混凝土", "intro": "南方水泥由中国建材集团在联合重组浙江、江西、湖南等南方地区多家水泥企业的基础上组建，后成为天山股份的子公司。", "founded": 2007}
+{"name": "中国中化", "industries": ["chemicals", "agriculture", "oil_gas", "materials"], "business": "农化种业、材料科学、基础化工、石油化工与轮胎", "intro": "中国中化由中化集团与中国化工集团联合重组设立，旗下有先正达集团、倍耐力、安迪苏、扬农化工等企业，并持有中国金茂等非化工业务。", "founded": 2021, "standing": ["global500"]}

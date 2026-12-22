@@ -1,0 +1,60 @@
+{"name": "小马智行", "industries": ["smart_driving", "ai", "transport"], "business": "自动驾驶出租车、自动驾驶卡车与车规级域控制器", "intro": "小马智行由彭军、楼天城在硅谷创立，在北京、上海、广州、深圳等城市运营无人驾驶出租车服务，与丰田等车企合作开发车型。", "founded": 2016}
+{"name": "文远知行", "industries": ["smart_driving", "ai", "transport"], "business": "自动驾驶出租车、小巴、环卫车与辅助驾驶方案", "intro": "文远知行（WeRide）由韩旭创立，产品涵盖无人驾驶出租车、小巴、货运车和环卫车，在中国及阿联酋等海外市场开展运营。", "founded": 2017}
+{"name": "元戎启行", "industries": ["smart_driving", "ai"], "business": "面向量产乘用车的端到端智能驾驶系统", "intro": "元戎启行由周光创立，向整车企业提供不依赖高精地图的辅助驾驶方案，并研发视觉-语言-动作（VLA）模型，合作车企包括长城汽车。", "founded": 2019}
+{"name": "轻舟智航", "industries": ["smart_driving", "ai"], "business": "乘用车辅助驾驶方案与无人小巴、无人物流车", "intro": "轻舟智航（QCraft）由曾任职于 Waymo 的于骞等人创立，以辅助驾驶量产方案为主要业务，曾为理想汽车等车企供货，同时研发 L4 级自动驾驶。", "founded": 2019}
+{"name": "驭势科技", "industries": ["smart_driving", "ai", "logistics"], "business": "机场、厂区等封闭场景的无人驾驶物流车与系统", "intro": "驭势科技由原英特尔中国研究院院长吴甘沙创立，无人驾驶牵引车和物流车用于香港国际机场等机场及汽车工厂的货物运输。", "founded": 2016}
+{"name": "主线科技", "industries": ["smart_driving", "logistics"], "business": "港口与高速干线的自动驾驶卡车及运输系统", "intro": "主线科技（Trunk）由张天雷创立，自动驾驶集装箱卡车较早应用于天津港等港口，并将技术延伸至高速公路干线物流。", "founded": 2017, "standing": ["little_giant"]}
+{"name": "西井科技", "industries": ["smart_driving", "ai", "logistics"], "business": "港口、机场和工厂的无人驾驶车辆与智能调度系统", "intro": "西井科技由谭黎敏创立，从集装箱智能识别切入港口行业，自研无人驾驶牵引车 Q-Truck，产品用于国内外多个集装箱码头。", "founded": 2015}
+{"name": "佑驾创新", "industries": ["smart_driving", "auto_parts"], "business": "辅助驾驶、驾驶员监测与智能座舱方案", "intro": "佑驾创新以 MINIEYE 为品牌，由刘国清创立，从视觉感知算法起步，向乘用车和商用车企业供应 iSafety、iPilot 系列辅助驾驶产品。", "founded": 2014}
+{"name": "新石器", "industries": ["smart_driving", "logistics"], "business": "L4 级无人配送车的研发、制造与运营服务", "intro": "新石器由余恩源创立，无人车产品用于快递、商超和生鲜等行业的城市末端配送，在国内多个城市的开放道路上运行。", "founded": 2018}
+{"name": "九识智能", "industries": ["smart_driving", "logistics"], "business": "城市配送无人货车 RoboVan 及自动驾驶系统", "intro": "九识智能（Zelos）由孔旗创立，Z 系列无人配送车主要用于快递网点与驿站之间的转运以及城市货物配送。", "founded": 2021}
+{"name": "禾赛科技", "industries": ["auto_parts", "smart_driving", "robotics"], "business": "车载与机器人激光雷达及其专用芯片的研发制造", "intro": "禾赛科技由李一帆、孙恺、向少卿创立，早期产品用于自动驾驶测试车，现以 AT 系列等车规级激光雷达向理想等车企供货，并供应机器人领域。", "founded": 2014}
+{"name": "速腾聚创", "industries": ["auto_parts", "smart_driving", "robotics"], "business": "车载与机器人激光雷达、感知芯片和感知软件", "intro": "速腾聚创（RoboSense）由邱纯鑫创立，源自哈尔滨工业大学的研究团队，以 M 系列固态激光雷达为主要量产产品，并开发机器人感知与灵巧手部件。", "founded": 2014}
+{"name": "镭神智能", "industries": ["auto_parts", "robotics", "instruments"], "business": "机械式、混合固态等激光雷达与自动化应用方案", "intro": "镭神智能由胡小波创立，激光雷达覆盖飞行时间、相位和三角测距等多种原理，用于自动驾驶、无人叉车、轨道交通和测绘。", "founded": 2015, "standing": ["little_giant"]}
+{"name": "北醒光子", "industries": ["auto_parts", "iot", "instruments"], "business": "单点测距与远距离成像激光雷达", "intro": "北醒光子（Benewake）由李远创立，以 TF 系列小型测距雷达见长，远距离面阵激光雷达用于智能驾驶、轨道交通和车路协同。", "founded": 2015}
+{"name": "万集科技", "industries": ["iot", "transport", "auto_parts"], "business": "动态称重、电子收费（ETC）、激光检测与车路协同产品", "intro": "万集科技从事智能交通设备研发，公路动态称重系统、ETC 路侧与车载单元是其传统业务，后扩展至激光雷达和智能网联路侧设备。", "founded": 1994}
+{"name": "奥比中光", "industries": ["robotics", "components", "ai"], "business": "3D 结构光、飞行时间等三维视觉传感器及芯片", "intro": "奥比中光由黄源浩创立，自研深度感知芯片与 3D 相机，产品用于刷脸支付、服务机器人、三维扫描等设备。", "founded": 2013}
+{"name": "优必选", "industries": ["robotics", "ai", "education"], "business": "人形机器人、教育机器人与物流和服务机器人", "intro": "优必选由周剑创立，自研伺服驱动器，以人形机器人 Walker 系列为代表产品，教育类产品包括 Yanshee 和 uKit，并面向汽车工厂开展人形机器人应用。", "founded": 2012}
+{"name": "宇树科技", "industries": ["robotics"], "business": "四足机器人、人形机器人及关节电机等部件", "intro": "宇树科技由王兴兴创立，以四足机器人 Go2、B2 和人形机器人 H1、G1 为主要产品，用于科研教育、消费和行业巡检，曾登上央视春晚。", "founded": 2016}
+{"name": "智元机器人", "industries": ["robotics", "ai"], "business": "通用人形机器人、具身智能模型与数据平台", "intro": "智元机器人（AgiBot）由邓泰华与原华为“天才少年”彭志辉等人创立，产品包括远征、灵犀、精灵系列机器人，并开源 AgiBot World 数据集。", "founded": 2023}
+{"name": "傅利叶", "industries": ["robotics", "medical_devices"], "business": "康复机器人与 GR 系列通用人形机器人", "intro": "傅利叶由顾捷创立，以上肢、下肢康复机器人起家，产品用于医院康复科，后推出 GR 系列人形机器人和开源平台 N1。", "founded": 2015}
+{"name": "银河通用", "industries": ["robotics", "ai"], "business": "具身智能大模型与轮式双臂机器人 Galbot", "intro": "银河通用由北京大学学者王鹤创立，以仿真合成数据训练具身模型，其 Galbot G1 机器人用于零售、药店和工厂的取放作业。", "founded": 2023}
+{"name": "逐际动力", "industries": ["robotics", "ai"], "business": "双足、轮足与全尺寸人形机器人及运动控制系统", "intro": "逐际动力（LimX Dynamics）由南方科技大学学者张巍创立，长于腿足机器人运动控制，产品包括多形态双足机器人 TRON 1 和人形机器人。", "founded": 2022}
+{"name": "星动纪元", "industries": ["robotics", "ai"], "business": "人形机器人、五指灵巧手与具身智能模型", "intro": "星动纪元（RobotEra）由清华大学交叉信息研究院陈建宇创立，产品包括 STAR1 人形机器人和 XHAND 灵巧手，用于科研、物流等场景。", "founded": 2023}
+{"name": "云深处科技", "industries": ["robotics"], "business": "电力巡检、应急救援等行业用四足机器人", "intro": "云深处科技由浙江大学学者朱秋国创立，“绝影”系列四足机器人较早用于变电站和电缆隧道巡检，另有轮足机器人“山猫”和人形机器人产品。", "founded": 2017}
+{"name": "众擎机器人", "industries": ["robotics"], "business": "人形机器人及高性能关节模组的研发与制造", "intro": "众擎机器人由赵同阳创立，推出 SE01、PM01 等人形机器人，其步态行走和前空翻演示视频曾受到广泛关注。", "founded": 2023}
+{"name": "加速进化", "industries": ["robotics", "education"], "business": "面向开发者、教学与机器人竞赛的轻量人形机器人", "intro": "加速进化（Booster Robotics）由程昊创立，技术渊源与清华大学机器人足球队相关，Booster T1 等产品被 RoboCup 人形组参赛队伍采用。", "founded": 2023}
+{"name": "帕西尼感知科技", "industries": ["robotics", "components"], "business": "多维触觉传感器、灵巧手与触觉人形机器人", "intro": "帕西尼由许晋诚创立，技术源自早稻田大学的机器人触觉研究，以六维霍尔阵列式触觉传感器为核心，产品包括 DexH13 灵巧手和 TORA 系列机器人。", "founded": 2021}
+{"name": "因时机器人", "industries": ["robotics"], "business": "微型伺服电缸、仿人五指灵巧手与电动夹爪", "intro": "因时机器人的核心产品是微型伺服电缸，并由此开发仿人五指灵巧手，供人形机器人企业、高校和医疗设备厂商使用。", "founded": 2016}
+{"name": "强脑科技", "industries": ["medical_devices", "robotics"], "business": "非侵入式脑机接口设备、智能仿生手与仿生腿", "intro": "强脑科技（BrainCo）由韩璧丞在哈佛大学就读期间创立，将肌电与脑电信号用于智能义肢，并推出睡眠与专注力训练设备及机器人灵巧手。", "founded": 2015}
+{"name": "新松机器人", "industries": ["robotics", "machinery"], "business": "工业机器人、移动机器人、特种机器人与自动化产线", "intro": "新松由中国科学院沈阳自动化研究所发起创建，以“中国机器人之父”蒋新松命名，产品用于汽车、电力、半导体等行业的搬运、焊接和装配。", "founded": 2000}
+{"name": "埃夫特", "industries": ["robotics"], "business": "焊接、喷涂与搬运工业机器人及系统集成", "intro": "埃夫特源自奇瑞汽车的机器人项目，生产多关节工业机器人，收购了意大利 CMA、EVOLUT 等企业，产品用于汽车、家具和消费电子行业。", "founded": 2007}
+{"name": "越疆科技", "industries": ["robotics", "education"], "business": "四轴与六轴协作机器人，用于工业、教育和商业", "intro": "越疆（Dobot）由刘培超创立，以桌面级机械臂 Magician 进入教育市场，后推出 CR、Nova 等协作机器人系列，产品销往海外多个市场。", "founded": 2015}
+{"name": "遨博智能", "industries": ["robotics"], "business": "协作机器人整机与配套应用工作站", "intro": "遨博智能的创始人魏洪兴来自北京航空航天大学，i 系列协作机器人用于装配、焊接、码垛，并扩展至理疗等服务场景。", "founded": 2015}
+{"name": "珞石机器人", "industries": ["robotics"], "business": "轻型工业机器人与柔性协作机器人", "intro": "珞石机器人（ROKAE）由庹华创立，自研机器人控制系统，xMate 系列力控协作机器人用于汽车零部件、电子制造和医疗等领域。"}
+{"name": "艾利特机器人", "industries": ["robotics"], "business": "EC、CS 系列协作机器人及行业应用方案", "intro": "艾利特（Elite Robots）从事协作机器人的研发与制造，产品用于汽车零部件、电子和物流行业的上下料、码垛与装配。", "founded": 2016}
+{"name": "大族机器人", "industries": ["robotics"], "business": "Elfin 系列协作机器人与移动操作机器人", "intro": "大族机器人由大族激光的机器人研发团队发展而来，自研电机、驱动等核心部件，Elfin 协作机器人用于工业装配与医疗等场景。", "founded": 2017}
+{"name": "非夕科技", "industries": ["robotics", "ai"], "business": "具备力控能力的七轴自适应机器人及应用方案", "intro": "非夕科技（Flexiv）的核心团队来自斯坦福大学机器人与人工智能实验室，代表产品为自适应机器人“拂晓”（Rizon），用于打磨、精密装配等作业。", "founded": 2016}
+{"name": "梅卡曼德", "industries": ["robotics", "ai"], "business": "工业级 3D 相机、机器视觉与机器人编程软件", "intro": "梅卡曼德（Mech-Mind）由邵天兰等清华大学校友创立，其 3D 相机和视觉软件引导工业机器人完成拆码垛、上下料、涂胶和测量。", "founded": 2016}
+{"name": "优艾智合", "industries": ["robotics"], "business": "工业移动操作机器人与智能物流调度系统", "intro": "优艾智合（Youibot）由张朝辉等西安交通大学校友创立，移动机器人用于半导体晶圆搬运、工厂物流和能源设施巡检。", "founded": 2017}
+{"name": "斯坦德机器人", "industries": ["robotics"], "business": "激光导航工业移动机器人与车间物流系统", "intro": "斯坦德机器人由哈尔滨工业大学毕业生王永锟等人创立，激光导航移动机器人主要用于 3C 电子、汽车和半导体工厂的物料搬运。", "founded": 2016}
+{"name": "快仓智能", "industries": ["robotics", "logistics"], "business": "货到人仓储机器人与智能仓库调度系统", "intro": "快仓智能（Quicktron）由杨威创立，仓储机器人用于电商、第三方物流和制造企业的拣选、存储与搬运，曾为菜鸟的机器人仓供货。", "founded": 2014}
+{"name": "极智嘉", "industries": ["robotics", "logistics"], "business": "货架到人、货箱到人等仓储移动机器人与系统", "intro": "极智嘉（Geek+）由郑勇创立，仓储机器人销往北美、欧洲和亚太市场，客户涵盖零售、电商、第三方物流和制造企业。", "founded": 2015}
+{"name": "海柔创新", "industries": ["robotics", "logistics"], "business": "箱式仓储机器人与货到人存取系统", "intro": "海柔创新（Hai Robotics）由陈宇奇等人创立，以“库宝”箱式仓储机器人见长，可在高位货架上存取料箱，用于电商、鞋服和制造业仓库。", "founded": 2016}
+{"name": "灵动科技", "industries": ["robotics", "logistics"], "business": "视觉导航的仓储与工厂自主移动机器人", "intro": "灵动科技（ForwardX）由齐欧创立，以计算机视觉导航为技术特点，移动机器人用于仓库拣选和制造企业的物料搬运。", "founded": 2016}
+{"name": "未来机器人", "industries": ["robotics", "logistics"], "business": "视觉导航无人叉车与车间物流系统", "intro": "未来机器人（VisionNav）由李陆洋等人创立，团队出自香港中文大学，无人叉车产品包括堆高式、前移式和平衡重式，用于工厂和仓库搬运。", "founded": 2016}
+{"name": "仙工智能", "industries": ["robotics", "software"], "business": "移动机器人控制器、调度软件与智能叉车整机", "intro": "仙工智能（SEER）由赵越创立，创始团队曾参加 RoboCup 机器人竞赛，以 SRC 系列控制器为核心，供机器人集成商开发各类移动机器人。", "founded": 2020}
+{"name": "中科微至", "industries": ["logistics", "machinery", "robotics"], "business": "快递与电商物流的自动分拣、输送设备和工业相机", "intro": "中科微至由李功燕创立，具有中国科学院微电子研究所背景，交叉带分拣系统等产品主要用于快递转运中心，中通快递是其重要客户。", "founded": 2016}
+{"name": "绿的谐波", "industries": ["robotics", "machinery"], "business": "谐波减速器、机电一体化执行器及精密零部件", "intro": "绿的谐波由左昱昱创立，产品为机器人关节所用的谐波减速器，是国内较早实现该类产品规模化生产的企业，客户包括国内外机器人厂商。", "founded": 2011, "standing": ["little_giant"]}
+{"name": "步科股份", "industries": ["robotics", "components"], "business": "人机界面、伺服系统、无框力矩电机与可编程控制器", "intro": "步科（Kinco）由唐咚创立，早期以工业触摸屏和人机界面为主，伺服电机与无框力矩电机用于移动机器人和协作机器人。"}
+{"name": "凌云光", "industries": ["robotics", "components", "telecom_equipment"], "business": "机器视觉系统、工业相机与光纤器件及仪器", "intro": "凌云光由姚毅、杨艺创立，以光纤器件代理业务起步，自研印刷、显示屏与消费电子的视觉检测设备，并提供运动捕捉系统。"}
+{"name": "天准科技", "industries": ["robotics", "semiconductor", "instruments"], "business": "高精度视觉测量、检测与制程装备", "intro": "天准科技由徐一华创立，以精密影像测量仪起步，设备用于消费电子、印制电路板和半导体制造，并开发基于英伟达芯片的域控制器。", "founded": 2005}
+{"name": "奥普特", "industries": ["robotics", "components"], "business": "机器视觉光源、镜头、工业相机与视觉软件", "intro": "奥普特（OPT）以机器视觉光源起家，逐步扩展至镜头、相机、智能读码器和视觉软件，客户集中在 3C 电子和锂电池制造行业。", "founded": 2006}
+{"name": "云迹科技", "industries": ["robotics", "travel"], "business": "酒店送物机器人与酒店数字化服务系统", "intro": "云迹科技由支涛创立，配送机器人“润”等产品主要用于酒店客房送物，并与酒店通话和工单系统相连，业务延伸至医院、楼宇等场所。", "founded": 2014}
+{"name": "普渡科技", "industries": ["robotics", "catering"], "business": "餐厅配送、商用清洁与工业搬运机器人", "intro": "普渡科技（Pudu）由张涛创立，以“贝拉”“葫芦”等送餐机器人为人所知，并推出 CC1 商用清洁机器人，产品销往海外多个市场。", "founded": 2016}
+{"name": "擎朗智能", "industries": ["robotics", "catering"], "business": "餐饮配送、酒店服务与商用清洁机器人", "intro": "擎朗智能（Keenon）由李通创立，以餐厅送餐机器人见长，产品还用于酒店、医院配送和商业清洁，并推出 XMAN 系列人形服务机器人。", "founded": 2010}
+{"name": "高仙机器人", "industries": ["robotics", "property_services"], "business": "洗地、扫地、尘推等商用清洁机器人", "intro": "高仙（Gausium）由程昊天创立，以自主移动技术为基础，清洁机器人用于机场、商场、写字楼和仓库，产品销往海外市场。", "founded": 2013}
+{"name": "猎户星空", "industries": ["robotics", "ai"], "business": "展厅接待、餐厅配送机器人与语音交互系统", "intro": "猎户星空由猎豹移动董事长傅盛创立，机器人产品包括接待机器人“豹小秘”和送餐机器人“招财豹”，并收购机械臂品牌 UFACTORY。", "founded": 2016}
+{"name": "添可", "industries": ["appliances"], "business": "智能洗地机、无线吸尘器与智能烹饪电器", "intro": "添可（Tineco）由科沃斯创始人钱东奇创建，以“芙万”系列智能洗地机为代表产品，另有“食万”智能料理机，与科沃斯品牌同属一个集团。"}
+{"name": "九号公司", "industries": ["electronics", "auto", "robotics"], "business": "电动两轮车、电动滑板车、平衡车与割草机器人", "intro": "九号公司由高禄峰、王野创立，2015 年收购平衡车企业 Segway，以赛格威和九号两个品牌销售短途出行产品，并推出全地形车与割草机器人。", "founded": 2012}
+{"name": "极飞科技", "industries": ["robotics", "agriculture"], "business": "农业无人机、农业无人车与农田管理系统", "intro": "极飞科技由彭斌创立，由飞行控制系统研发转向农业领域，农业无人机用于植保喷洒、播撒和农田测绘，并提供自动驾驶仪等智慧农业设备。", "founded": 2007}

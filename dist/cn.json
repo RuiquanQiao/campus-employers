@@ -2247,7 +2247,7 @@
 "cities": [
 "北京"
 ],
-"listed": "上交所 688098",
+"listed": "深交所 300552",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4264,7 +4264,7 @@
 "industry": "人工智能与机器人",
 "sub": "智能驾驶",
 "parent": "",
-"hq": "嘉兴",
+"hq": "苏州",
 "cities": [
 "嘉兴"
 ],
@@ -5202,7 +5202,7 @@
 "industry": "汽车",
 "sub": "合资整车",
 "parent": "中国一汽",
-"hq": "长春",
+"hq": "天津",
 "cities": [
 "长春",
 "天津",
@@ -8787,7 +8787,7 @@
 "nature": "cn.central_soe",
 "industry": "汽车",
 "sub": "车身与管路",
-"parent": "中国兵装",
+"parent": "中国兵器工业集团",
 "hq": "保定",
 "cities": [
 "保定",
@@ -9779,7 +9779,7 @@
 "苏州",
 "深圳"
 ],
-"listed": "",
+"listed": "深交所 301656",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -12604,7 +12604,7 @@
 "nature": "cn.local_soe",
 "industry": "汽车",
 "sub": "电驱动",
-"parent": "上海电气",
+"parent": "大洋电机",
 "hq": "上海",
 "cities": [
 "上海"
@@ -12666,7 +12666,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "",
+"listed": "深交所 300695",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -15753,7 +15753,7 @@
 "黔东南",
 "黔南"
 ],
-"listed": "",
+"listed": "港交所 6199",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -16230,7 +16230,7 @@
 "烟台",
 "济南"
 ],
-"listed": "",
+"listed": "港交所 9677",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -17751,7 +17751,7 @@
 "cities": [
 "东莞"
 ],
-"listed": "",
+"listed": "港交所 9889",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -26442,7 +26442,7 @@
 "cities": [
 "北京"
 ],
-"listed": "上交所 601226",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://rencaishichang.chd.com.cn",
@@ -27175,7 +27175,7 @@
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "电力设备",
-"parent": "国家电网",
+"parent": "中国电气装备",
 "hq": "许昌",
 "cities": [
 "许昌"
@@ -27204,7 +27204,7 @@
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "高压开关",
-"parent": "国家电网",
+"parent": "中国电气装备",
 "hq": "平顶山",
 "cities": [
 "平顶山"
@@ -27673,7 +27673,7 @@
 "cities": [
 "广州"
 ],
-"listed": "",
+"listed": "深交所 003035",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -27907,7 +27907,7 @@
 "cities": [
 "昆明"
 ],
-"listed": "",
+"listed": "上交所 600025",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -27936,7 +27936,7 @@
 "cities": [
 "北京"
 ],
-"listed": "港交所 0958",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -28255,7 +28255,7 @@
 "cities": [
 "海口"
 ],
-"listed": "上交所 600969",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -33804,7 +33804,7 @@
 "cities": [
 "武汉"
 ],
-"listed": "深交所 002353",
+"listed": "深交所 000852",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -36782,7 +36782,7 @@
 "cities": [
 "上海"
 ],
-"listed": "上交所 600751",
+"listed": "深交所 002401",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -37058,7 +37058,7 @@
 "cities": [
 "上海"
 ],
-"listed": "上交所 600482",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -38501,7 +38501,7 @@
 "cities": [
 "北京"
 ],
-"listed": "深交所 600435",
+"listed": "上交所 600435",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -38862,7 +38862,7 @@
 "cities": [
 "北京"
 ],
-"listed": "深交所 002268",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -45581,7 +45581,7 @@
 "nature": "cn.central_soe",
 "industry": "建筑、工程与地产",
 "sub": "工程设计",
-"parent": "中国电子",
+"parent": "国投集团",
 "hq": "北京",
 "cities": [
 "北京"
@@ -50106,7 +50106,7 @@
 "industry": "建筑、工程与地产",
 "sub": "园林生态",
 "parent": "",
-"hq": "广州",
+"hq": "东莞",
 "cities": [
 "广州"
 ],
@@ -55536,7 +55536,7 @@
 "industry": "消费、零售与服务业",
 "sub": "餐饮",
 "parent": "",
-"hq": "芜湖",
+"hq": "合肥",
 "cities": [
 "芜湖"
 ],
@@ -56187,7 +56187,7 @@
 "industry": "消费、零售与服务业",
 "sub": "黄金珠宝",
 "parent": "",
-"hq": "上海",
+"hq": "北京",
 "cities": [
 "上海"
 ],
@@ -57466,7 +57466,7 @@
 "industry": "消费、零售与服务业",
 "sub": "彩妆",
 "parent": "",
-"hq": "上海",
+"hq": "杭州",
 "cities": [
 "上海"
 ],
@@ -57632,7 +57632,7 @@
 "industry": "消费、零售与服务业",
 "sub": "生活用纸",
 "parent": "",
-"hq": "江门",
+"hq": "中山",
 "cities": [
 "江门"
 ],
@@ -59516,7 +59516,7 @@
 "cities": [
 "重庆"
 ],
-"listed": "港交所 9666",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -61070,7 +61070,7 @@
 "industry": "消费、零售与服务业",
 "sub": "连锁餐饮",
 "parent": "",
-"hq": "郑州",
+"hq": "佛山",
 "cities": [
 "郑州"
 ],
@@ -61098,7 +61098,7 @@
 "industry": "消费、零售与服务业",
 "sub": "连锁餐饮",
 "parent": "",
-"hq": "天津",
+"hq": "上海",
 "cities": [
 "天津"
 ],
@@ -62051,7 +62051,7 @@
 "cities": [
 "青岛"
 ],
-"listed": "深交所 603755",
+"listed": "上交所 603755",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -62197,7 +62197,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "上交所 603031",
+"listed": "深交所 003030",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -64567,7 +64567,7 @@
 "cities": [
 "广州"
 ],
-"listed": "上交所 000524",
+"listed": "深交所 000524",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -65343,7 +65343,7 @@
 "cities": [
 "淄博"
 ],
-"listed": "上交所 600987",
+"listed": "深交所 000726",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -65572,7 +65572,7 @@
 "cities": [
 "上海"
 ],
-"listed": "港交所 06055",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://app.mokahr.com/m/social-recruitment/bellejt/39760",
@@ -65686,7 +65686,7 @@
 "cities": [
 "青岛"
 ],
-"listed": "上交所 000599",
+"listed": "深交所 000599",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -65770,7 +65770,7 @@
 "cities": [
 "沈阳"
 ],
-"listed": "上交所 002731",
+"listed": "深交所 002731",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -66252,7 +66252,7 @@
 "cities": [
 "广州"
 ],
-"listed": "港交所 09930",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -66826,7 +66826,7 @@
 "嵊州",
 "嘉兴"
 ],
-"listed": "深交所 300893",
+"listed": "上交所 605336",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -67461,7 +67461,7 @@
 "cities": [
 "成都"
 ],
-"listed": "上交所 002818",
+"listed": "深交所 002818",
 "scale": "",
 "funding": "",
 "campus_site": "http://www.fsmjj.com/enterprise_talent_view.html",
@@ -67949,7 +67949,7 @@
 "cities": [
 "广州"
 ],
-"listed": "深交所 002831",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -74926,7 +74926,7 @@
 "industry": "电子与通信设备",
 "sub": "MCU芯片",
 "parent": "",
-"hq": "深圳",
+"hq": "上海",
 "cities": [
 "深圳"
 ],
@@ -75414,7 +75414,7 @@
 "industry": "电子与通信设备",
 "sub": "ASIC设计服务",
 "parent": "",
-"hq": "苏州",
+"hq": "上海",
 "cities": [
 "苏州"
 ],
@@ -78969,7 +78969,7 @@
 "cities": [
 "上海"
 ],
-"listed": "上交所 002636",
+"listed": "深交所 002636",
 "scale": "",
 "funding": "",
 "campus_site": "http://www.goldenmax.cn/?a/job/job/",
@@ -79481,7 +79481,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "深交所 003019",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -83423,7 +83423,7 @@
 "nature": "cn.central_soe",
 "industry": "电子与通信设备",
 "sub": "高速连接器",
-"parent": "中国电科",
+"parent": "长虹集团",
 "hq": "绵阳",
 "cities": [
 "绵阳"
@@ -83930,7 +83930,7 @@
 "南京",
 "武汉"
 ],
-"listed": "深交所 600845",
+"listed": "上交所 600845",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -88226,7 +88226,7 @@
 "nature": "cn.local_soe",
 "industry": "能源、化工与材料",
 "sub": "化工",
-"parent": "",
+"parent": "中国中化",
 "hq": "聊城",
 "cities": [
 "聊城"
@@ -90540,7 +90540,7 @@
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
 "sub": "煤电",
-"parent": "国家能源集团",
+"parent": "中国中煤",
 "hq": "淮南",
 "cities": [
 "淮南"
@@ -91024,7 +91024,7 @@
 "nature": "cn.local_soe",
 "industry": "能源、化工与材料",
 "sub": "无缝钢管",
-"parent": "天津渤海化工集团",
+"parent": "中信特钢",
 "hq": "天津",
 "cities": [
 "天津"
@@ -92087,7 +92087,7 @@
 "cities": [
 "兰州"
 ],
-"listed": "上交所 600720",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -92169,12 +92169,12 @@
 "nature": "cn.local_soe",
 "industry": "能源、化工与材料",
 "sub": "混凝土外加剂",
-"parent": "江苏省交通工程集团",
+"parent": "",
 "hq": "南京",
 "cities": [
 "南京"
 ],
-"listed": "深交所 603916",
+"listed": "上交所 603916",
 "scale": "",
 "funding": "",
 "campus_site": "https://app.mokahr.com/campus-recruitment/subote/65912",
@@ -103339,7 +103339,7 @@
 "nature": "cn.foreign",
 "industry": "外资工业与医药",
 "sub": "跨国药企",
-"parent": "葛兰素史克中国",
+"parent": "赫力昂（Haleon）",
 "hq": "天津",
 "cities": [
 "天津"
@@ -111887,7 +111887,7 @@
 "industry": "游戏",
 "sub": "游戏研发与发行",
 "parent": "",
-"hq": "北京",
+"hq": "厦门",
 "cities": [
 "北京"
 ],
@@ -111980,7 +111980,7 @@
 "industry": "游戏",
 "sub": "游戏研发与发行",
 "parent": "网易游戏",
-"hq": "广州",
+"hq": "杭州",
 "cities": [
 "广州",
 "杭州"
@@ -112450,7 +112450,7 @@
 "cities": [
 "汕头"
 ],
-"listed": "深交所 002447",
+"listed": "深交所 300043",
 "scale": "",
 "funding": "",
 "campus_site": "https://rastargame.jobs.feishu.cn/066491",
@@ -114482,7 +114482,7 @@
 "cities": [
 "东莞"
 ],
-"listed": "港交所 01558",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://hec.zhiye.com",
@@ -115275,7 +115275,7 @@
 "cities": [
 "寿阳"
 ],
-"listed": "",
+"listed": "深交所 300254",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -115708,7 +115708,7 @@
 "cities": [
 "北京"
 ],
-"listed": "",
+"listed": "深交所 002107",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -116353,7 +116353,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "",
+"listed": "深交所 000078",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -116953,7 +116953,7 @@
 "cities": [
 "上海"
 ],
-"listed": "",
+"listed": "深交所 300149",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -117009,7 +117009,7 @@
 "cities": [
 "武汉"
 ],
-"listed": "",
+"listed": "深交所 300683",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.hiteck.com.cn/jobs/1724990758154289152.html",
@@ -118203,7 +118203,7 @@
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "医疗器械",
-"parent": "",
+"parent": "美的",
 "hq": "北京",
 "cities": [
 "北京"
@@ -118233,7 +118233,7 @@
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "医疗器械",
-"parent": "",
+"parent": "海尔",
 "hq": "青岛",
 "cities": [
 "青岛"
@@ -120090,7 +120090,7 @@
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "医疗服务",
-"parent": "",
+"parent": "美年大健康",
 "hq": "北京",
 "cities": [
 "北京"
@@ -120144,7 +120144,7 @@
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "医疗服务",
-"parent": "",
+"parent": "海尔",
 "hq": "青岛",
 "cities": [
 "青岛"
@@ -124409,7 +124409,7 @@
 "南昌",
 "台州"
 ],
-"listed": "港交所 02192",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -127827,7 +127827,7 @@
 "nature": "cn.private",
 "industry": "互联网",
 "sub": "房产经纪",
-"parent": "",
+"parent": "贝壳",
 "hq": "北京",
 "cities": [
 "北京",
@@ -127999,7 +127999,7 @@
 "industry": "互联网",
 "sub": "跨境电商",
 "parent": "",
-"hq": "深圳",
+"hq": "郑州",
 "cities": [
 "深圳",
 "合肥"
@@ -128608,7 +128608,7 @@
 "industry": "互联网",
 "sub": "家居电商",
 "parent": "",
-"hq": "北京",
+"hq": "上海",
 "cities": [
 "北京"
 ],
@@ -129334,7 +129334,7 @@
 "nature": "cn.private",
 "industry": "互联网",
 "sub": "音频平台",
-"parent": "",
+"parent": "腾讯音乐",
 "hq": "深圳",
 "cities": [
 "深圳"
@@ -129807,7 +129807,7 @@
 "cities": [
 "北京"
 ],
-"listed": "港交所 699",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -130314,7 +130314,7 @@
 "industry": "互联网",
 "sub": "灵活用工平台",
 "parent": "",
-"hq": "北京",
+"hq": "天津",
 "cities": [
 "北京"
 ],
@@ -132008,7 +132008,7 @@
 "industry": "互联网",
 "sub": "互联网保险",
 "parent": "",
-"hq": "北京",
+"hq": "深圳",
 "cities": [
 "北京",
 "深圳"
@@ -132181,7 +132181,7 @@
 "广州",
 "北京"
 ],
-"listed": "港交所 6958",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://q6y68vu0j8.jobs.feishu.cn",
@@ -132747,7 +132747,7 @@
 "industry": "互联网",
 "sub": "健康管理",
 "parent": "",
-"hq": "北京",
+"hq": "上海",
 "cities": [
 "北京"
 ],
@@ -132888,7 +132888,7 @@
 "industry": "互联网",
 "sub": "电商ERP",
 "parent": "",
-"hq": "杭州",
+"hq": "上海",
 "cities": [
 "杭州"
 ],
@@ -134604,7 +134604,7 @@
 "cities": [
 "北京"
 ],
-"listed": "上交所 603018",
+"listed": "港交所 1599",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -136514,7 +136514,7 @@
 "cities": [
 "上海"
 ],
-"listed": "深交所 300675",
+"listed": "上交所 603153",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sribs.com/career",
@@ -140541,7 +140541,7 @@
 "cities": [
 "烟台"
 ],
-"listed": "深交所 001205",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -148818,7 +148818,7 @@
 "nature": "cn.state_finance",
 "industry": "地方国企",
 "sub": "信托",
-"parent": "上海国际集团",
+"parent": "浦发银行",
 "hq": "上海",
 "cities": [
 "上海"
@@ -148845,7 +148845,7 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "集成电路",
-"parent": "上海仪电(集团)",
+"parent": "华大半导体",
 "hq": "上海",
 "cities": [
 "上海"
@@ -149047,7 +149047,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "深交所 002911",
+"listed": "上交所 601139",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -154234,7 +154234,7 @@
 "cities": [
 "绵阳"
 ],
-"listed": "上交所 000801",
+"listed": "深交所 000801",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -156033,7 +156033,7 @@
 "cities": [
 "贵阳"
 ],
-"listed": "上交所 000589",
+"listed": "深交所 000589",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.gztyre.com/job/job.jsp",
@@ -156757,7 +156757,7 @@
 "cities": [
 "拉萨"
 ],
-"listed": "上交所 002827",
+"listed": "深交所 002827",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -157958,7 +157958,7 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "煤炭",
-"parent": "山西煤炭运销集团",
+"parent": "山西焦煤集团",
 "hq": "太原",
 "cities": [
 "太原"
@@ -159747,7 +159747,7 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "有色金属",
-"parent": "湖南有色金属控股集团",
+"parent": "中国五矿",
 "hq": "株洲",
 "cities": [
 "株洲"
@@ -160871,7 +160871,7 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "冶金",
-"parent": "",
+"parent": "中铝集团",
 "hq": "昆明",
 "cities": [
 "昆明"
@@ -163945,7 +163945,7 @@
 "温岭",
 "台州"
 ],
-"listed": "深交所 002532",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.shimge.com/index.php/join/talent",
@@ -168376,7 +168376,7 @@
 "临沂",
 "济南"
 ],
-"listed": "深交所 001260",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://lgmg.zhiye.com",
@@ -168606,7 +168606,7 @@
 "cities": [
 "武汉"
 ],
-"listed": "上交所 300161",
+"listed": "深交所 300161",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -169495,7 +169495,7 @@
 "上海",
 "无锡"
 ],
-"listed": "深交所 603988",
+"listed": "上交所 603988",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sec-motor.com/career.html",
@@ -169672,7 +169672,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "深交所 200771",
+"listed": "深交所 300277",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.htp.cn/talent",
@@ -170322,7 +170322,7 @@
 "cities": [
 "如皋"
 ],
-"listed": "深交所 002132",
+"listed": "深交所 300421",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.jgbr.com.cn/job_list.html",
@@ -170672,7 +170672,7 @@
 "cities": [
 "郑州"
 ],
-"listed": "深交所 603508",
+"listed": "上交所 603508",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -171089,7 +171089,7 @@
 "东莞",
 "深圳"
 ],
-"listed": "上交所 301377",
+"listed": "深交所 301377",
 "scale": "",
 "funding": "",
 "campus_site": "http://www.dtechs.cn/Jobs/list.aspx",
@@ -176722,7 +176722,7 @@
 "cities": [
 "天津"
 ],
-"listed": "上交所 688501",
+"listed": "北交所 835985",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -179439,7 +179439,7 @@
 "industry": "新能源",
 "sub": "风电叶片",
 "parent": "",
-"hq": "威海",
+"hq": "德州",
 "cities": [
 "威海"
 ],
@@ -179710,7 +179710,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "上交所 601878；港交所 6099",
+"listed": "上交所 600999；港交所 6099",
 "scale": "",
 "funding": "",
 "campus_site": "https://cms.hotjob.cn",
@@ -180066,7 +180066,7 @@
 "cities": [
 "长沙"
 ],
-"listed": "上交所 601901；港交所 1456",
+"listed": "上交所 601901",
 "scale": "",
 "funding": "",
 "campus_site": "https://foundersc.zhiye.com/home",
@@ -185993,7 +185993,7 @@
 "industry": "证券、基金与保险",
 "sub": "保险公司",
 "parent": "中国太平",
-"hq": "北京",
+"hq": "深圳",
 "cities": [
 "北京"
 ],
@@ -186420,7 +186420,7 @@
 "nature": "cn.state_finance",
 "industry": "证券、基金与保险",
 "sub": "保险公司",
-"parent": "中国太保",
+"parent": "中国再保险",
 "hq": "上海",
 "cities": [
 "上海"
@@ -188096,7 +188096,7 @@
 "industry": "证券、基金与保险",
 "sub": "信托公司",
 "parent": "",
-"hq": "天津",
+"hq": "石家庄",
 "cities": [
 "天津"
 ],
@@ -188585,7 +188585,7 @@
 "industry": "证券、基金与保险",
 "sub": "信托公司",
 "parent": "",
-"hq": "长沙",
+"hq": "武汉",
 "cities": [
 "长沙"
 ],
@@ -188699,7 +188699,7 @@
 "industry": "证券、基金与保险",
 "sub": "信托公司",
 "parent": "",
-"hq": "西安",
+"hq": "杭州",
 "cities": [
 "西安"
 ],
@@ -209738,7 +209738,7 @@
 "industry": "软件与信息技术服务",
 "sub": "企业软件与ERP",
 "parent": "",
-"hq": "珠海",
+"hq": "成都",
 "cities": [
 "珠海",
 "广州",
@@ -214548,7 +214548,7 @@
 "北京",
 "上海"
 ],
-"listed": "深交所 603990",
+"listed": "上交所 603990",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -222703,7 +222703,7 @@
 "industry": "通信运营、传媒与教育",
 "sub": "影视",
 "parent": "",
-"hq": "北京",
+"hq": "上海",
 "cities": [
 "北京"
 ],
@@ -222787,7 +222787,7 @@
 "industry": "通信运营、传媒与教育",
 "sub": "影视",
 "parent": "",
-"hq": "杭州",
+"hq": "南京",
 "cities": [
 "杭州"
 ],
@@ -223123,7 +223123,7 @@
 "industry": "通信运营、传媒与教育",
 "sub": "体育媒体",
 "parent": "",
-"hq": "上海",
+"hq": "北京",
 "cities": [
 "上海"
 ],
@@ -223772,7 +223772,7 @@
 "industry": "通信运营、传媒与教育",
 "sub": "教育",
 "parent": "",
-"hq": "上海",
+"hq": "广州",
 "cities": [
 "上海"
 ],
@@ -228421,7 +228421,7 @@
 "industry": "交通运输与物流",
 "sub": "网约车",
 "parent": "",
-"hq": "上海",
+"hq": "北京",
 "cities": [
 "上海"
 ],

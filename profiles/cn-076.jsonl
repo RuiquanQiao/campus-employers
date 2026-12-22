@@ -1,0 +1,60 @@
+{"name": "常州市城市建设集团", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资建设、公用事业与房地产开发", "intro": "常州市属城市建设投融资主体，承担市区道路桥梁、公共建筑和保障性住房等项目的投资建设，并参与供水、燃气等公用事业的经营。"}
+{"name": "徐州市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施、保障性住房与片区开发建设", "intro": "徐州市属城市建设投融资主体，负责市区基础设施、安置房和公共设施项目的投资与建设管理。"}
+{"name": "扬州城建国有资产控股", "industries": ["construction", "real_estate", "utilities"], "business": "城市建设投资、国有资产经营与公用事业", "intro": "简称“扬州城控”，扬州市属国有企业，承担城市基础设施和古城保护项目，并经营城市公用事业及相关国有资产。"}
+{"name": "镇江国有投资控股集团", "industries": ["private_equity", "chemicals", "food"], "business": "产业投资、国有股权管理与化工、食品制造", "intro": "镇江市属国有资本投资平台，管理市级工业类国有股权，所涉企业包括生产醋酸的江苏索普和生产香醋的恒顺醋业。"}
+{"name": "浙江省能源集团", "industries": ["power", "coal", "utilities"], "business": "煤电、天然气、新能源发电及煤炭供应", "intro": "浙江省属能源企业，承担全省较大比例的电力与天然气供应，旗下有上市公司浙能电力、浙江新能和宁波海运等。", "founded": 2001}
+{"name": "浙江省交通投资集团", "industries": ["transport", "construction", "securities"], "business": "高速公路、铁路等综合交通投资、建设与运营", "intro": "浙江省属交通投融资平台，经营省内大量高速公路并承担铁路建设，旗下有沪杭甬高速、浙商证券、浙江交科和镇洋发展等上市公司。", "founded": 2001, "standing": ["global500"]}
+{"name": "物产中大集团", "industries": ["trading", "retail", "utilities"], "business": "钢材、煤炭、化工等大宗商品供应链与汽车销售服务", "intro": "由浙江物产集团与中大集团整合形成的省属上市企业，以大宗商品贸易和供应链集成服务为主，兼营汽车经销、热电联产与融资租赁。", "standing": ["global500"]}
+{"name": "杭州钢铁集团", "industries": ["steel", "trading", "environment", "cloud"], "business": "钢铁制造、钢材贸易、节能环保与数据中心", "intro": "浙江省属企业，原半山钢铁基地已关停转型，钢铁生产集中于宁波钢铁，旗下有上市公司杭钢股份和从事烟气治理的菲达环保。", "founded": 1957, "standing": ["global500"]}
+{"name": "浙江省国际贸易集团", "industries": ["trading", "pharma", "other_finance"], "business": "进出口贸易、医药健康与金融投资", "intro": "由多家省属外贸集团合并组建的浙江省属企业，业务从传统外贸拓展到医药和金融，旗下有康恩贝、英特集团和浙江东方等上市公司。", "founded": 2008}
+{"name": "浙江省海港投资运营集团", "industries": ["shipping", "logistics"], "business": "港口投资运营、航运服务与海洋资源开发", "intro": "浙江省整合沿海港口资源的省级平台，与宁波舟山港集团一体化运作，经营宁波、舟山、嘉兴、温州、台州等地港口及义乌陆港。", "founded": 2015}
+{"name": "浙江省建设投资集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政、安装工程承包及建筑工业化", "intro": "浙江省属建筑企业，旗下拥有浙江一建、二建、三建等多家施工企业，并在海外承包工程，核心业务由上市公司浙江建投承载。", "founded": 1949}
+{"name": "浙江省旅游投资集团", "industries": ["travel", "catering"], "business": "酒店经营、旅行服务、景区开发与康养", "intro": "浙江省属文旅企业，由省内旅游与酒店类国有资产整合而成，经营雷迪森等酒店品牌以及旅行社、景区等业务。", "founded": 2020}
+{"name": "浙江省国有资本运营", "industries": ["asset_management", "private_equity"], "business": "省级国有资本运营、股权管理与基金投资", "intro": "浙江省级国有资本运营平台，持有物产中大、浙江建投等省属上市企业的股权，并通过产业基金开展投资。", "founded": 2017}
+{"name": "浙江省农村发展集团", "industries": ["agriculture", "food", "real_estate"], "business": "粮油购销加工、生猪养殖与农产品流通", "intro": "浙江省属农业企业，承担粮食保供与储备等职能，业务涉及粮油加工、畜牧养殖、农产品流通和乡村开发。"}
+{"name": "浙江省机电集团", "industries": ["wind", "machinery", "education"], "business": "风力发电装备、机电产品制造与职业教育", "intro": "浙江省属装备制造企业，由省机械工业系统改制而来，控股风电整机制造商运达股份，并举办浙江机电职业技术学院等院校。"}
+{"name": "浙江省盐业集团", "industries": ["food", "chemicals"], "business": "食盐生产、批发配送及盐化工产品", "intro": "浙江省属盐业企业，负责省内食盐供应，经营“雪涛”牌食盐，并开展海盐生产及相关食品业务。"}
+{"name": "浙江省机场集团", "industries": ["aviation"], "business": "杭州、宁波、温州等省内机场的运营与管理", "intro": "浙江省属机场管理企业，以杭州萧山国际机场为核心整合省内民用机场，业务包括航空保障、临空开发和通用航空。", "founded": 2017}
+{"name": "浙江省金融控股", "industries": ["other_finance", "private_equity", "securities"], "business": "政府产业基金管理与金融股权投资", "intro": "浙江省财政厅出资的省级金融控股平台，管理省级政府产业基金，是财通证券的控股股东，并参股多家金融机构。", "founded": 2012}
+{"name": "浙江东方金融控股集团", "industries": ["other_finance", "insurance", "asset_management"], "business": "信托、期货、人身险、融资租赁与基金管理", "intro": "由外贸企业转型的金控上市公司，隶属浙江省国际贸易集团，旗下有浙商金汇信托、大地期货和中韩人寿等机构。", "founded": 1988}
+{"name": "浙商证券", "industries": ["securities"], "business": "证券经纪、投资银行、资产管理与期货业务", "intro": "浙江省属综合类证券公司，由沪杭甬高速公路公司控股，旗下设浙商期货、浙商资管等子公司，并已收购国都证券控股权。", "founded": 2002}
+{"name": "浙江浙能电力", "industries": ["power"], "business": "火力发电、热力供应与核电股权投资", "intro": "浙江能源集团的火电上市平台，管理省内多座大型燃煤电厂和天然气电厂，并参股秦山、三门等核电项目。", "founded": 1992}
+{"name": "浙江省大数据发展", "industries": ["software", "cloud"], "business": "公共数据开发运营、数据产品与数字化服务"}
+{"name": "浙江省医疗健康集团", "industries": ["healthcare", "social_care"], "business": "医疗机构投资运营与健康服务"}
+{"name": "浙江数智交院", "industries": ["engineering", "software"], "business": "公路、桥隧、水运工程勘察设计与交通数字化", "intro": "前身为浙江省交通规划设计研究院，参与杭州湾跨海大桥等重大交通工程的勘察设计，并开展智慧交通和工程数字化业务。"}
+{"name": "浙江省新能源投资集团", "industries": ["power", "wind", "solar"], "business": "水电、风电与光伏发电项目的投资运营", "intro": "浙江能源集团旗下的可再生能源上市公司，股票简称“浙江新能”，在浙江经营水电站和海上风电，并在西北等地投资光伏、风电项目。", "founded": 2002}
+{"name": "杭州市城市建设投资集团", "industries": ["construction", "utilities", "transport", "real_estate"], "business": "城市基础设施、水务、燃气、公交与房地产", "intro": "杭州市属城市建设与公用事业集团，旗下包括杭州水务、杭州燃气、杭州公交和上市公司杭州热电等企业。", "founded": 2003}
+{"name": "杭州地铁集团", "industries": ["transport", "property_services"], "business": "杭州城市轨道交通的投资、建设与运营", "intro": "负责杭州轨道交通网络建设运营的市属企业，1号线于2012年开通，部分线路由与港铁合资的公司运营，并开展地铁上盖物业开发。", "founded": 2002}
+{"name": "杭州市实业投资集团", "industries": ["trading", "private_equity", "machinery"], "business": "大宗商品供应链、产业投资与轻工制造", "intro": "简称“杭实集团”，由杭州市工业系统资产经营公司发展而来，旗下热联集团从事钢铁等大宗商品贸易，并参与投资杭叉集团、中策橡胶。", "standing": ["global500"]}
+{"name": "杭州市商贸旅游集团", "industries": ["retail", "travel", "catering"], "business": "百货零售、餐饮、酒店与旅游服务", "intro": "简称“杭州商旅”，杭州市属商贸旅游企业，旗下有上市公司杭州解百，并经营杭州大厦等商旅资产。"}
+{"name": "杭州市交通投资集团", "industries": ["transport", "logistics"], "business": "公路、铁路、客运枢纽与物流的投资运营", "intro": "杭州市属交通投融资主体，承担高速公路、铁路和水运项目投资建设，并经营长途客运等交通服务。"}
+{"name": "杭州市水务集团", "industries": ["utilities", "environment"], "business": "自来水生产供应、排水与污水处理", "intro": "承担杭州主城区供水、排水和污水处理的公用事业企业，隶属于杭州市城市建设投资集团，水源取自钱塘江和千岛湖。"}
+{"name": "杭州高科技投资", "industries": ["private_equity"], "business": "创业投资引导基金与科技企业投融资服务", "intro": "杭州市属科技投资平台，管理市级创业投资引导基金，并为科技型中小企业提供股权投资和融资担保服务。"}
+{"name": "杭州市金融投资集团", "industries": ["other_finance", "payments", "trading"], "business": "信托、融资租赁、支付与财富管理业务", "intro": "杭州市属金融投资集团，业务涉及信托、融资租赁、小额贷款和商品贸易，旗下杭州市民卡公司运营城市一卡通与支付服务。"}
+{"name": "杭州市国有资本投资运营", "industries": ["private_equity", "asset_management", "machinery"], "business": "国有资本投资运营、产业基金与科创投资", "intro": "简称“杭州资本”，杭州市级国有资本投资运营平台，管理市级科创基金和创新基金，并持有杭州汽轮动力集团等工业企业股权。", "founded": 2018}
+{"name": "杭州热电集团", "industries": ["utilities", "power"], "business": "热电联产、集中供热与煤炭销售", "intro": "杭州市城投集团控股的上市热电企业，在杭州及周边工业园区建设运营热电联产项目，为印染、化工等工业用户供应蒸汽。"}
+{"name": "宁波开发投资集团", "industries": ["power", "other_finance", "travel", "trading"], "business": "能源、金融、会展文化与商贸物流投资", "intro": "简称“宁波开投”，宁波市属综合投资企业，控股上市公司宁波能源，是宁波银行的主要股东，并经营宁波国际会议展览中心等项目。"}
+{"name": "宁波交通投资集团", "industries": ["transport", "construction"], "business": "高速公路、跨海大桥与铁路项目的投资运营", "intro": "宁波市属交通投融资主体，参与杭州湾跨海大桥和宁波绕城高速等项目，并从事公路施工、养护和服务区经营。"}
+{"name": "宁波通商控股集团", "industries": ["asset_management", "private_equity"], "business": "国有资本投资运营、股权管理与产业投资", "intro": "宁波市级国有资本投资运营平台，承担市属国有股权管理和产业投资职能，并通过产业基金参与重点项目投资。"}
+{"name": "宁波城建投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资建设、房地产与资产经营", "intro": "宁波市属城市建设投融资主体，承担市区道路桥梁、公共设施和城市更新项目，并经营相关商业资产。"}
+{"name": "宁波轨道交通集团", "industries": ["transport"], "business": "宁波城市轨道交通的投资、建设与运营", "intro": "负责宁波轨道交通网络建设运营的市属企业，1号线于2014年开通，并从事沿线资源开发。"}
+{"name": "宁波能源集团", "industries": ["utilities", "power", "trading"], "business": "热电联产、生物质发电、储能与能源贸易", "intro": "原名宁波热电，宁波开发投资集团控股的上市公司，为宁波多个工业园区集中供热，并投资生物质电厂和抽水蓄能项目。", "founded": 1995}
+{"name": "宁波舟山港", "industries": ["shipping", "logistics"], "business": "集装箱、铁矿石、原油、煤炭等货物装卸及物流", "intro": "运营宁波舟山港主要码头的上市公司，北仑、穿山、梅山等港区接卸远洋集装箱和大型矿石、原油船舶，控股股东为宁波舟山港集团。", "founded": 2008}
+{"name": "宁波富达", "industries": ["property_services", "building_materials"], "business": "商业广场出租运营与水泥制品生产", "intro": "宁波市属上市公司，早期以“富达”牌小家电闻名，后转型持有并经营宁波市中心的天一广场，同时从事水泥业务。", "founded": 1989}
+{"name": "宁波水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水源工程", "intro": "宁波市属水务企业，承担市区供水和污水处理服务，依托周边山区水库取水，并开展管网建设与水质检测。"}
+{"name": "宁波金融控股", "industries": ["other_finance", "private_equity"], "business": "金融股权投资、基金管理与金融服务", "intro": "宁波市属金融投资平台，持有和管理市级地方金融股权，并受托管理政府产业投资基金。"}
+{"name": "湖州市城市投资发展集团", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施、保障房建设与水务燃气", "intro": "湖州市属城市建设投融资主体，承担中心城区基础设施、安置房建设和片区开发，并经营城市公用事业。"}
+{"name": "海螺集团", "industries": ["building_materials", "environment", "materials"], "business": "水泥、熟料、骨料、型材的生产与固废处置", "intro": "由宁国水泥厂发展而来的安徽省属建材企业，“海螺”牌水泥为主要产品，旗下有海螺水泥、海螺新材和海螺环保等上市公司。", "founded": 1996, "standing": ["global500"]}
+{"name": "淮河能源控股集团", "industries": ["coal", "power", "logistics"], "business": "煤炭开采、坑口发电、天然气与铁路港口物流", "intro": "以淮南矿业为主体组建的安徽省属能源集团，矿区位于两淮煤炭基地，推行煤电一体化经营，旗下有上市公司淮河能源。"}
+{"name": "安徽省能源集团", "industries": ["power", "utilities", "private_equity"], "business": "火力发电、新能源、天然气供应与能源投资", "intro": "简称“皖能集团”，安徽省属能源投资企业，控股上市公司皖能电力，经营省内多座电厂，并参与天然气管网和核电等项目投资。"}
+{"name": "安徽省交通控股集团", "industries": ["transport", "engineering", "real_estate"], "business": "高速公路投资运营、工程设计与服务区经营", "intro": "由安徽省高速公路控股集团与省交通投资集团重组而成，管理省内大部分高速公路，旗下有皖通高速和设计总院两家上市公司。"}
+{"name": "安徽省投资集团", "industries": ["private_equity", "transport", "real_estate"], "business": "铁路投资、产业基金管理与股权投资", "intro": "安徽省属投资企业，代表省方参与铁路项目建设，并管理多支省级产业基金，投向新能源、半导体等新兴产业。", "founded": 1998}
+{"name": "安徽省国有资本运营控股集团", "industries": ["asset_management", "private_equity"], "business": "国有股权运营、资产处置与资本投资", "intro": "安徽省级国有资本运营平台，负责持有和管理部分省属企业股权、处置改制企业资产，并开展基金投资和类金融业务。", "founded": 1999}
+{"name": "安徽建工集团", "industries": ["construction", "real_estate"], "business": "房屋建筑、路桥水利工程承包与房地产开发", "intro": "安徽省属建筑企业，核心业务由同名上市公司承载，承接省内公路、水利和公共建筑工程，并在阿尔及利亚等国承包项目。"}
+{"name": "安徽省港口运营集团", "industries": ["shipping", "logistics"], "business": "长江、淮河等内河港口的装卸与航运物流", "intro": "安徽省为整合沿江沿淮港口资源组建的省属企业，经营芜湖、马鞍山、安庆、合肥等地的港口码头及集装箱运输。", "founded": 2018}
+{"name": "安徽省文化旅游集团", "industries": ["travel", "culture"], "business": "旅游景区、酒店、旅行社与文化产业投资", "intro": "安徽省属文化旅游企业，由省旅游集团发展而来，业务包括酒店、旅行服务、景区开发和文化项目投资。"}
+{"name": "安徽皖维集团", "industries": ["chemicals", "materials"], "business": "聚乙烯醇及其纤维、薄膜等化工新材料", "intro": "由安徽省维尼纶厂改制而来的省属化工企业，位于巢湖，以聚乙烯醇（PVA）系列产品为核心，控股上市公司皖维高新。"}
+{"name": "皖维高新材料", "industries": ["chemicals", "materials"], "business": "聚乙烯醇、高强高模纤维、光学膜与可再分散胶粉", "intro": "国内主要的聚乙烯醇（PVA）生产企业之一，隶属皖维集团，产品延伸至PVB树脂、PVA光学薄膜，后者用于制造偏光片。", "founded": 1997}
+{"name": "铜陵有色金属集团", "industries": ["metals", "chemicals", "trading"], "business": "铜矿采选、冶炼、铜箔及铜板带加工", "intro": "起步于铜陵矿山的安徽省属铜业企业，生产阴极铜、黄金、白银和硫酸，旗下铜冠铜箔从事电子铜箔制造，并在厄瓜多尔开发米拉多铜矿。", "founded": 1949, "standing": ["global500"]}
+{"name": "安徽出版集团", "industries": ["media", "trading", "travel"], "business": "图书期刊出版、印刷、文化贸易与投资", "intro": "安徽省属文化企业，拥有安徽人民、安徽教育、安徽科技等出版社，控股上市公司时代出版，并为华安证券的股东之一。", "founded": 2005}
+{"name": "安徽皖通高速公路", "industries": ["transport"], "business": "安徽省内收费公路的投资、运营与养护", "intro": "安徽交控集团控股的公路上市公司，在香港和上海两地上市，主要资产包括合宁高速、高界高速和宣广高速等路段。", "founded": 1996}

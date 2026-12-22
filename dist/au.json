@@ -4938,7 +4938,7 @@
 "cities": [
 "Sydney"
 ],
-"listed": "ASX APL",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -6142,7 +6142,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Payments and fintech",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney"
 ],
@@ -8457,7 +8457,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Financial ratings and comparison",
 "parent": "",
-"hq": "Sydney",
+"hq": "Brisbane",
 "cities": [
 "Sydney",
 "Brisbane"
@@ -9618,7 +9618,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Fashion retail",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Brisbane",
 "cities": [
 "Melbourne"
 ],
@@ -17411,7 +17411,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Tile retail",
 "parent": "",
-"hq": "Sydney",
+"hq": "Adelaide",
 "cities": [
 "Sydney"
 ],
@@ -17692,7 +17692,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Skin care",
-"parent": "Natura &Co",
+"parent": "L'Oréal",
 "hq": "Melbourne",
 "cities": [
 "Melbourne",
@@ -18854,7 +18854,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Sugar milling",
-"parent": "COFCO International",
+"parent": "Mitr Phol",
 "hq": "Gordonvale",
 "cities": [
 "Gordonvale",
@@ -30128,7 +30128,7 @@
 "cities": [
 "Sydney"
 ],
-"listed": "ASX MEA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.matrix.edu.au/campuses/",
@@ -50161,7 +50161,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Pathology",
-"parent": "Sonic Healthcare",
+"parent": "Healius",
 "hq": "Brisbane",
 "cities": [
 "Brisbane"
@@ -50992,7 +50992,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Disability services",
 "parent": "",
-"hq": "Sydney",
+"hq": "Newcastle",
 "cities": [
 "Sydney",
 "Melbourne",
@@ -52106,7 +52106,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Pharmacy group",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Brisbane",
 "cities": [
 "Melbourne",
 "Sydney",
@@ -65449,7 +65449,7 @@
 "cities": [
 "Sydney"
 ],
-"listed": "ASX MMS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://mamamia.prevueapspro.com/jobs/",
@@ -81337,7 +81337,7 @@
 "Perth",
 "Adelaide"
 ],
-"listed": "ASX SGH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.slatergordon.com.au/careers/law-students",
@@ -86439,7 +86439,7 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Renewable energy developer",
-"parent": "Seven Group Holdings",
+"parent": "Tattarang",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -87079,7 +87079,7 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Civil contractor",
-"parent": "Acciona / Seymour Whyte",
+"parent": "VINCI",
 "hq": "Brisbane",
 "cities": [
 "Brisbane"
@@ -92456,7 +92456,7 @@
 "cities": [
 "Sydney"
 ],
-"listed": "ASX MAH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://malabarresources.com.au/peoplecareers",
@@ -93455,7 +93455,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Truck maker",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Brisbane",
 "cities": [
 "Melbourne"
 ],
@@ -94981,7 +94981,7 @@
 "cities": [
 "Perth"
 ],
-"listed": "ASX JAY",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -102029,7 +102029,7 @@
 "industry": "Technology & Telecommunications",
 "sub": "Mobile games",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney"
 ],
@@ -105001,7 +105001,7 @@
 "industry": "Technology & Telecommunications",
 "sub": "Practice management software",
 "parent": "",
-"hq": "Sydney",
+"hq": "Adelaide",
 "cities": [
 "Sydney"
 ],
@@ -110165,7 +110165,7 @@
 "industry": "Technology & Telecommunications",
 "sub": "IT services",
 "parent": "",
-"hq": "Canberra",
+"hq": "Perth",
 "cities": [
 "Canberra",
 "Adelaide",
@@ -121106,7 +121106,7 @@
 "cities": [
 "Sydney"
 ],
-"listed": "ASX VSL",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",

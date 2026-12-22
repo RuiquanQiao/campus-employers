@@ -1,0 +1,60 @@
+{"name": "聚飞光电", "industries": ["components"], "business": "背光LED、车用LED、Mini LED等封装器件", "intro": "聚飞光电以手机和电视背光用LED器件为主业，是国内主要的背光LED封装厂商之一，产品延伸至车用照明与显示、Mini LED背光和光电传感器件。", "founded": 2005}
+{"name": "国星光电", "industries": ["components", "semiconductor"], "business": "显示用LED器件、白光器件与分立器件的研发与制造", "intro": "国星光电位于佛山，是国内较早从事LED封装的企业，以RGB显示屏器件见长，隶属广东省广晟控股集团体系，控股股东为佛山照明。", "founded": 1969}
+{"name": "木林森", "industries": ["components", "appliances"], "business": "LED封装器件与照明产品的制造与销售", "intro": "木林森由孙清焕在中山创立，以大规模LED封装起家，后收购欧司朗的通用照明业务朗德万斯（LEDVANCE），形成器件制造与国际照明品牌两部分业务。", "founded": 1997}
+{"name": "深南电路", "industries": ["components", "semiconductor", "telecom_equipment"], "business": "印制电路板、封装基板与电子装联", "intro": "深南电路是中航国际旗下企业，为通信设备、数据中心和汽车电子供应高多层印制电路板，也是国内较早进入芯片封装基板领域的厂商，在深圳、无锡、南通设有工厂。", "founded": 1984}
+{"name": "沪电股份", "industries": ["components", "auto_parts"], "business": "通信、服务器与汽车用高层数印制电路板", "intro": "沪电股份由台湾吴礼淦家族在昆山创办，产品以企业通信和汽车用印制电路板为主，为交换机、AI服务器等设备供应高多层板，在昆山和黄石设有工厂。", "founded": 1992}
+{"name": "鹏鼎控股", "industries": ["components"], "business": "柔性电路板、高密度互连板、类载板等印制电路板", "intro": "鹏鼎控股是台湾臻鼎科技的大陆子公司，隶属鸿海体系，是全球规模居首的印制电路板企业之一，主要为苹果等品牌的手机和可穿戴设备供应柔性板和类载板。", "founded": 1999}
+{"name": "景旺电子", "industries": ["components", "auto_parts"], "business": "刚性、柔性及金属基印制电路板的研发与制造", "intro": "景旺电子由刘绍柏等人创办，产品覆盖刚性板、柔性板和金属基板，以汽车电子和消费电子为主要应用，在深圳、龙川、吉水、珠海等地设有工厂。", "founded": 1993}
+{"name": "兴森科技", "industries": ["components", "semiconductor"], "business": "印制电路板样板、小批量板与IC封装基板", "intro": "兴森科技以PCB样板快件起家，是国内主要的样板厂商，服务通信、工控、医疗等研发客户，并在广州、珠海投资建设BT和FCBGA封装基板产线。", "founded": 1999}
+{"name": "崇达技术", "industries": ["components"], "business": "高多层板、HDI板与柔性板等印制电路板", "intro": "崇达技术以小批量印制电路板出口起家，后进入中大批量市场，子公司普诺威从事封装基板，三德冠从事柔性板，产品用于通信、服务器、工控和汽车领域。", "founded": 1995}
+{"name": "胜宏科技", "industries": ["components"], "business": "高多层板、高密度互连（HDI）板等印制电路板", "intro": "胜宏科技由陈涛创办，早期以显卡和LED用电路板为主，后以高阶HDI和高多层板进入AI服务器与显卡供应链，并收购MFS集团增加柔性板业务。", "founded": 2006}
+{"name": "生益科技", "industries": ["components", "materials"], "business": "覆铜板、粘结片与印制电路板", "intro": "生益科技位于东莞，是全球主要的刚性覆铜板制造商之一，产品是制造印制电路板的基础材料，旗下生益电子从事高多层电路板制造。", "founded": 1985}
+{"name": "世运电路", "industries": ["components", "auto_parts"], "business": "汽车、消费电子等领域的印制电路板", "intro": "世运电路位于江门鹤山，产品以出口为主，在汽车用印制电路板方面有较长积累，是特斯拉的电路板供应商，后由顺德国资旗下公司入主。", "ownership": "state"}
+{"name": "广合科技", "industries": ["components"], "business": "服务器、通信等领域的多高层印制电路板", "intro": "广合科技以服务器主板等数据中心用印制电路板为主要产品，客户多为国内外服务器品牌及代工厂，生产基地位于广州和湖北黄石，并在泰国设厂。", "founded": 2002}
+{"name": "依顿电子", "industries": ["components", "auto_parts"], "business": "高精度双层及多层印制线路板", "intro": "依顿电子位于中山，产品以汽车电子用电路板为主，客户多为国际汽车零部件供应商，原由李氏家族控制，后由四川九洲投资控股集团入主。", "founded": 2000, "ownership": "state"}
+{"name": "顺络电子", "industries": ["components"], "business": "片式电感、磁珠、射频与功率电子元件", "intro": "顺络电子是国内主要的片式电感制造商，产品包括叠层电感、绕线功率电感、共模扼流器和变压器，用于手机、通信、汽车电子和储能，与日本村田、TDK等同业竞争。", "founded": 2000}
+{"name": "风华高科", "industries": ["components", "materials"], "business": "片式多层陶瓷电容、片式电阻等被动元件与电子材料", "intro": "风华高科位于肇庆，是国内较早引进片式多层陶瓷电容器（MLCC）生产线的企业，同时生产片式电阻和电感，隶属广东省广晟控股集团。", "founded": 1984}
+{"name": "三环集团", "industries": ["components", "materials"], "business": "光纤陶瓷插芯、陶瓷封装基座与多层陶瓷电容", "intro": "潮州三环由张万镇长期主持经营，以电子陶瓷材料为基础，是光通信用陶瓷插芯和晶振用陶瓷封装基座的主要供应商，也生产陶瓷电容、陶瓷基片和燃料电池隔膜板。", "founded": 1970, "standing": ["single_champion"]}
+{"name": "宏发股份", "industries": ["components", "power_equipment"], "business": "继电器、低压电器与高低压成套设备", "intro": "宏发是全球继电器产销规模居前的企业，由郭满金长期主持经营，产品用于家电、电表、工业控制和汽车，其中新能源汽车用高压直流继电器是重要品类。", "founded": 1984, "standing": ["single_champion"]}
+{"name": "法拉电子", "industries": ["components"], "business": "薄膜电容器与金属化膜", "intro": "法拉电子前身为厦门的集体企业，1967年转产薄膜电容器，是全球主要的薄膜电容器制造商之一，产品用于新能源汽车、光伏、风电和家电。", "founded": 1955, "standing": ["single_champion"]}
+{"name": "江海股份", "industries": ["components"], "business": "铝电解电容器、薄膜电容器与超级电容器", "intro": "江海股份源自1958年建立的南通江海电容器厂，以工业用大型铝电解电容器见长，产品用于变频器、光伏逆变器、储能和数据中心电源，并自产电极箔。", "founded": 1958}
+{"name": "艾华集团", "industries": ["components"], "business": "铝电解电容器及电极箔的研发与制造", "intro": "艾华集团由艾立华在益阳创办，从电极箔到铝电解电容器成品自行配套，产品以节能照明和电源适配器用电容见长，并向工业控制和汽车领域扩展。", "founded": 1985}
+{"name": "麦捷科技", "industries": ["components"], "business": "片式电感、滤波器等射频元件与液晶显示模组", "intro": "麦捷科技生产叠层电感、绕线电感和声表面波、LTCC滤波器，子公司星源电子从事液晶显示模组，控股股东为深圳市特发集团。", "founded": 2001, "ownership": "state"}
+{"name": "信维通信", "industries": ["components", "electronics"], "business": "天线、无线充电模组、高精密连接器与电磁屏蔽件", "intro": "信维通信由彭浩创立，以手机天线起家，收购莱尔德在北京的天线业务后进入国际品牌供应链，产品扩展到无线充电、屏蔽件、高频连接器和多层陶瓷电容。", "founded": 2006}
+{"name": "村田中国", "industries": ["components"], "business": "多层陶瓷电容、滤波器、无线模块等电子元件", "intro": "村田制作所总部位于日本京都，是全球规模最大的多层陶瓷电容器制造商，在无锡、深圳、佛山等地设有工厂，产品广泛用于智能手机、汽车和通信设备。"}
+{"name": "TDK中国", "industries": ["components", "battery"], "business": "电感、电容、传感器等电子元件与锂聚合物电池", "intro": "TDK总部位于东京，以铁氧体磁性材料起家，旗下有爱普科斯、InvenSense等品牌，并拥有锂电池厂商新能源科技（ATL），在中国多地设有工厂和销售机构。"}
+{"name": "京瓷中国", "industries": ["components", "electronics", "machinery"], "business": "精密陶瓷部件、电子元件、打印机与切削工具", "intro": "京瓷由稻盛和夫在日本京都创立，以精密陶瓷起家，业务涵盖半导体陶瓷封装、电容、打印复印设备和刀具；京瓷（中国）商贸负责其在中国的产品销售。"}
+{"name": "移远通信", "industries": ["telecom_equipment", "iot", "auto_parts"], "business": "蜂窝通信、定位、短距离等无线模组与天线", "intro": "移远通信由钱鹏鹤等人创办，是全球出货量居前的物联网蜂窝模组厂商，产品涵盖2G至5G、车规级、智能和卫星定位模组，用于汽车、支付终端和表计等。", "founded": 2010}
+{"name": "广和通", "industries": ["telecom_equipment", "iot"], "business": "物联网蜂窝无线通信模组及行业通信方案", "intro": "广和通以蜂窝通信模组为主业，在笔记本电脑内置蜂窝模组和支付终端模组领域占有较高份额，曾引入英特尔投资，并开发端侧AI模组与机器人方案。", "founded": 1999}
+{"name": "有方科技", "industries": ["telecom_equipment", "iot", "cloud"], "business": "物联网无线通信模组、终端与云基础设施产品", "intro": "有方科技以智能电网、智能表计等行业的无线通信模组起家，产品包括蜂窝模组和车联网终端，后增加云平台及算力服务器相关业务，总部位于深圳。", "founded": 2009}
+{"name": "美格智能", "industries": ["telecom_equipment", "iot"], "business": "4G、5G智能模组、高算力模组与物联网终端", "intro": "美格智能原以精密模具为业，后转向无线通信，以集成操作系统与算力的智能模组见长，产品用于智能座舱、新零售、直播设备和机器人等场景。", "founded": 2007}
+{"name": "日海智能", "industries": ["telecom_equipment", "iot", "engineering"], "business": "物联网通信模组、通信机柜设备与通信工程服务", "intro": "日海智能以通信网络连接和机柜设备起家，后收购芯讯通和龙尚科技进入物联网模组领域，其中芯讯通后被出售；客户以通信运营商和设备商为主。"}
+{"name": "新大陆", "industries": ["payments", "iot", "software"], "business": "支付POS终端、条码识读设备、商户收单与行业软件", "intro": "新大陆由胡钢等人在福州创办，自主开发二维码识读芯片与引擎，生产支付终端，旗下国通星驿从事第三方支付收单，并承接数字政务和通信行业软件项目。", "founded": 1994}
+{"name": "新国都", "industries": ["payments", "iot"], "business": "电子支付终端的研发、制造与商户收单服务", "intro": "新国都以POS终端起家，后收购嘉联支付进入银行卡收单业务，形成支付设备和支付服务两部分业务，支付终端以Nexgo品牌销往海外市场。", "founded": 2001}
+{"name": "和而泰", "industries": ["components", "semiconductor", "appliances"], "business": "家电、电动工具、汽车用智能控制器与射频芯片", "intro": "和而泰由哈尔滨工业大学背景的刘建伟创办，为伊莱克斯、惠而浦等家电品牌供应电子智能控制器，旗下铖昌科技从事相控阵T/R芯片。", "founded": 2000}
+{"name": "拓邦股份", "industries": ["components", "battery"], "business": "智能控制器、高效电机与锂电池的研发与制造", "intro": "拓邦股份由武永强创办，为电动工具和家电品牌配套控制板，产品延伸至电机、锂电池和逆变器，在深圳、惠州、宁波以及越南、印度等地设有工厂。", "founded": 1996}
+{"name": "奥海科技", "industries": ["electronics", "power_equipment", "auto_parts"], "business": "手机充电器、电源适配器、车载电控与服务器电源", "intro": "奥海科技位于东莞塘厦，是国内主要的手机充电器制造商，为小米、vivo等手机品牌供货，后收购智新控制进入新能源汽车电控领域，并开发服务器电源。", "founded": 2004}
+{"name": "欧陆通", "industries": ["power_equipment", "electronics"], "business": "电源适配器、服务器电源与动力电池充电器", "intro": "欧陆通以电源适配器起家，后将数据中心服务器电源作为重点，产品包括高功率服务器电源、通信电源和电动工具充电器，总部位于深圳。", "founded": 1996}
+{"name": "麦格米特", "industries": ["power_equipment", "robotics", "auto_parts"], "business": "家电电控、工业电源、变频伺服与新能源汽车部件", "intro": "麦格米特由曾在华为和艾默生任职的童永胜创办，以电力电子和自动控制技术为基础，产品从平板电视电源、变频家电控制器扩展到焊机、车载电源和服务器电源。", "founded": 2003}
+{"name": "中国电子", "industries": ["software", "semiconductor", "electronics", "cybersecurity"], "business": "集成电路、计算产业、网络安全与信息服务", "intro": "中国电子信息产业集团（CEC）是中央管理的电子信息企业，旗下有中国长城、中国软件、深科技、华大半导体、飞腾和麒麟软件等，承担国产计算体系建设。", "founded": 1989, "standing": ["global500"]}
+{"name": "中国长城", "industries": ["electronics", "power_equipment", "defense"], "business": "国产计算机、服务器、电源与特种通信系统装备", "intro": "中国长城由长城电脑、长城信息等公司重组而成，隶属中国电子，生产基于飞腾处理器的整机和服务器，长城牌电源在电脑与服务器市场使用较广。", "founded": 1986}
+{"name": "中电熊猫", "industries": ["components", "electronics"], "business": "液晶显示面板、消费电子与电子装备", "intro": "中电熊猫由南京熊猫电子等企业重组而成，隶属中国电子，熊猫是中国早期的收音机和电视机品牌，其液晶面板生产线后转让给京东方等企业。"}
+{"name": "普联技术", "industries": ["telecom_equipment", "iot"], "business": "路由器、交换机、无线网络设备与智能家居产品", "intro": "普联技术由赵建军兄弟创办，以TP-LINK品牌的家用无线路由器闻名，国内业务还包括企业网络、安防监控和智能家居；海外TP-Link业务已与其分立。", "founded": 1996}
+{"name": "戴尔中国", "industries": ["electronics", "cloud"], "business": "个人电脑、服务器、存储设备的制造与销售", "intro": "戴尔科技集团在中国的业务主体，在厦门设有工厂和客户中心。戴尔以直销模式起家，产品包括XPS、外星人（Alienware）电脑和PowerEdge服务器。"}
+{"name": "惠普中国", "industries": ["electronics"], "business": "个人电脑、打印机及耗材的销售与服务", "intro": "美国惠普公司（HP Inc.）在中国的业务主体。惠普由原惠普拆分后保留个人电脑与打印业务，产品有战系列、暗影精灵游戏本和LaserJet激光打印机等。"}
+{"name": "三星中国", "industries": ["electronics", "semiconductor", "components", "appliances"], "business": "手机、电视、家电的销售及存储芯片、电子元件制造", "intro": "韩国三星集团在中国的业务主体，经营Galaxy手机、电视和家电的销售；集团在西安设有闪存芯片工厂，在苏州、天津等地设有半导体封测和元件制造企业。"}
+{"name": "索尼中国", "industries": ["electronics", "entertainment", "components"], "business": "相机、电视、音频产品的销售及影像传感业务", "intro": "日本索尼集团在中国的统括公司，经营Alpha相机、BRAVIA电视和耳机等产品。索尼同时拥有PlayStation游戏、音乐、影视和图像传感器业务。"}
+{"name": "佳能中国", "industries": ["electronics", "medical_devices"], "business": "相机、打印机、复印机等影像与办公设备的销售与服务", "intro": "日本佳能公司在中国的销售与区域总部机构，以EOS相机及镜头、打印机和数码复合机为主要产品；集团另有医疗影像设备和半导体光刻设备业务。"}
+{"name": "韦尔股份", "industries": ["semiconductor", "components"], "business": "CMOS图像传感器、模拟芯片与显示驱动芯片", "intro": "韦尔股份由虞仁荣创办，以分立器件和芯片分销起家，收购美国豪威科技后成为全球主要的图像传感器供应商，产品用于手机、汽车和安防，后更名为豪威集团。", "founded": 2007}
+{"name": "兆易创新", "industries": ["semiconductor"], "business": "NOR Flash、利基型DRAM、微控制器与传感器芯片", "intro": "兆易创新由朱一明创办，是全球主要的NOR Flash供应商，GD32系列是国内应用较广的通用32位微控制器，另有指纹触控、模拟芯片和DRAM产品。", "founded": 2005}
+{"name": "卓胜微", "industries": ["semiconductor"], "business": "射频开关、低噪声放大器、滤波器等射频前端芯片", "intro": "卓胜微以手机用射频开关和低噪声放大器起家，客户涵盖三星、小米等手机品牌，后在无锡自建芯卓产线生产滤波器，由芯片设计转向自有制造。", "founded": 2012}
+{"name": "澜起科技", "industries": ["semiconductor"], "business": "内存接口芯片、PCIe互连芯片与服务器处理器", "intro": "澜起科技由杨崇和等人创办，是全球少数能供应服务器内存接口芯片的企业，参与DDR4、DDR5内存接口标准制定，另有PCIe Retimer和津逮服务器平台。", "founded": 2004}
+{"name": "圣邦股份", "industries": ["semiconductor"], "business": "电源管理与信号链模拟芯片", "intro": "圣邦股份由张世龙创办，产品包括运算放大器、数据转换器、稳压器和电池管理芯片，型号覆盖较广，用于消费电子、工业、通信和汽车领域。", "founded": 2007}
+{"name": "紫光国微", "industries": ["semiconductor", "defense"], "business": "特种集成电路、智能安全芯片与石英晶体器件", "intro": "紫光国微隶属新紫光集团，子公司国微电子从事特种集成电路，紫光同芯从事SIM卡、银行卡和证件用安全芯片，并参股紫光同创的FPGA业务。", "founded": 2001}
+{"name": "海光信息", "industries": ["semiconductor", "ai"], "business": "服务器用x86通用处理器（CPU）与协处理器（DCU）", "intro": "海光信息早期获AMD技术授权，开发兼容x86指令集的海光CPU，以及用于人工智能和科学计算的深算系列DCU，产品用于国产服务器和工作站，中科曙光为其主要股东。", "founded": 2014}
+{"name": "复旦微电", "industries": ["semiconductor", "testing"], "business": "安全识别芯片、存储器、智能电表芯片与FPGA", "intro": "复旦微电源自复旦大学的集成电路设计团队，是国内较早的芯片设计企业之一，非接触智能卡芯片应用广泛，FPGA用于通信和高可靠领域，旗下华岭股份从事芯片测试。", "founded": 1998}
+{"name": "景嘉微", "industries": ["semiconductor", "defense", "electronics"], "business": "图形处理芯片、图形显控模块与小型专用化雷达", "intro": "景嘉微由国防科技大学背景的曾万辉等人创办，以军用飞机图形显控模块起家，研制JM系列国产GPU，用于军用显控系统和国产桌面电脑。", "founded": 2006}
+{"name": "汇顶科技", "industries": ["semiconductor"], "business": "指纹识别、触控、音频与安全连接芯片", "intro": "汇顶科技由张帆创办，以触控芯片和手机指纹识别芯片为人所知，屏下光学指纹方案曾为多家安卓手机品牌采用，后收购恩智浦的语音及音频业务。", "founded": 2002}
+{"name": "北京君正", "industries": ["semiconductor"], "business": "微处理器、智能视频芯片与车规级存储芯片", "intro": "北京君正由刘强创办，以基于MIPS架构的嵌入式处理器起家，用于安防摄像头和智能硬件，后收购北京矽成（ISSI），获得车规和工业用DRAM、SRAM业务。", "founded": 2005}
+{"name": "睿创微纳", "industries": ["semiconductor", "instruments", "defense"], "business": "红外热成像芯片与整机、微波射频、激光产品", "intro": "睿创微纳由马宏创办，自主研制非制冷红外焦平面探测器芯片，旗下艾睿光电生产户外夜视和工业测温热像仪，并收购无锡华测进入微波射频领域。", "founded": 2009}
+{"name": "全志科技", "industries": ["semiconductor"], "business": "智能硬件、车载用应用处理器SoC与电源、无线芯片", "intro": "全志科技以平板电脑应用处理器闻名，产品后转向智能音箱、扫地机器人、智能投影和车载终端等领域，是国内较早推出RISC-V应用处理器的厂商之一。", "founded": 2007}

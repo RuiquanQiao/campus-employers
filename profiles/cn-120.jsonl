@@ -1,0 +1,60 @@
+{"name": "明道云", "industries": ["software", "cloud"], "business": "零代码应用平台与企业协作软件", "intro": "明道云由任向晖创办，前身为企业协作工具“明道”，现以超级应用平台HAP为主要产品，支持私有部署和自定义业务系统搭建。"}
+{"name": "葡萄城", "industries": ["software"], "business": "表格控件、报表工具与低代码开发平台", "intro": "葡萄城面向软件开发者，主要产品包括类Excel表格控件SpreadJS、报表工具ActiveReports和低代码平台活字格。"}
+{"name": "薪人薪事", "industries": ["software", "hr", "cloud"], "business": "人事、考勤与薪酬管理云软件", "intro": "薪人薪事由常兴龙创办，向中小企业提供组织人事、假勤、薪酬计算、绩效和招聘管理的在线软件。"}
+{"name": "小鹅通", "industries": ["software", "education", "cloud"], "business": "知识付费、在线课堂与私域运营工具", "intro": "小鹅通由鲍春健创办，以知识付费店铺工具起家，为内容创作者、教育机构和企业提供直播、课程与会员运营系统。", "founded": 2016}
+{"name": "涂鸦智能", "industries": ["iot", "cloud", "software"], "business": "物联网开发平台与智能设备云服务", "intro": "涂鸦智能由王学集等人创办，为家电、照明等厂商提供联网模组、云平台和应用，设备可通过“Tuya Smart”应用控制。", "founded": 2014}
+{"name": "正元智慧", "industries": ["software", "education", "electronics"], "business": "校园一卡通与智慧校园系统", "intro": "正元智慧由陈坚创办，以高校一卡通系统见长，提供支付、门禁、洗浴等校园生活服务终端与平台，总部位于杭州。"}
+{"name": "金融壹账通", "industries": ["fintech", "software", "cloud"], "business": "银行、保险机构数字化软件与云服务", "intro": "金融壹账通由中国平安集团孵化，向银行、保险公司输出信贷风控、智能客服、保险理赔和核心系统等技术服务。", "founded": 2015}
+{"name": "东方国信", "industries": ["software", "iot", "cloud"], "business": "大数据分析平台与工业互联网平台", "intro": "东方国信由管连平、霍卫平创办，以电信运营商经营分析系统起家，另有工业互联网平台Cloudiip和自研数据库产品。", "founded": 1997}
+{"name": "华信软件", "industries": ["software", "business_services"], "business": "对日软件外包与行业信息化服务", "intro": "华信软件总部位于大连，由刘军等人创办，长期承接日本客户的软件开发业务，并为国内政企客户提供系统开发。", "founded": 1996}
+{"name": "优炫软件", "industries": ["software", "cybersecurity"], "business": "关系型数据库与服务器安全软件", "intro": "优炫软件以优炫数据库UXDB和服务器操作系统安全增强产品为主，客户包括政府机关、企业和军工单位。"}
+{"name": "易联众", "industries": ["software", "healthcare"], "business": "医疗保障、人力资源和社会保障信息系统", "intro": "易联众总部位于厦门，以社会保障卡和医保信息系统起家，为福建、安徽等地的医保、人社部门和医院提供软件。", "founded": 2000}
+{"name": "彩讯股份", "industries": ["software", "cloud", "telecom"], "business": "邮箱、协同办公与运营商业务平台", "intro": "彩讯股份由杨良志、曾之俊等人创办，长期承担中国移动139邮箱等产品的开发运营，自有产品包括RichMail邮件系统。", "founded": 2004}
+{"name": "梦网科技", "industries": ["cloud", "telecom"], "business": "企业短信、富媒体消息与国际通信服务", "intro": "梦网科技由余文胜创办，向银行、互联网和零售企业提供短信通道与“阅信”富媒体消息服务，经借壳荣信股份上市。", "founded": 2001}
+{"name": "中科金财", "industries": ["software", "fintech"], "business": "银行影像、票据系统与数据中心服务", "intro": "中科金财由朱烨东等人创办，以银行票据自助和影像处理系统见长，并提供数据中心建设与系统集成服务。", "founded": 2003}
+{"name": "安硕信息", "industries": ["software", "fintech", "banking"], "business": "银行信贷管理与风险管理系统", "intro": "安硕信息由高鸣、高勇创办，以商业银行信贷管理系统见长，客户覆盖股份制银行、城市商业银行和农村金融机构。", "founded": 2001}
+{"name": "恒华科技", "industries": ["software", "power", "engineering"], "business": "电网设计、配电与能源信息化软件", "intro": "恒华科技由江春华等人创办，为电网企业提供输变电、配电设计软件与咨询服务，并自主开发BIM设计平台。", "founded": 2000}
+{"name": "北明软件", "industries": ["software", "cloud"], "business": "行业系统集成与软件开发服务", "intro": "北明软件由李锋等人创办，后并入上市公司常山北明，为政府、能源、金融等客户提供系统集成，另有在线纠纷解决平台业务。", "founded": 1998}
+{"name": "金现代", "industries": ["software", "power"], "business": "电力信息化系统与低代码开发平台", "intro": "金现代由黎峰创办，主要为国家电网等电力企业开发生产、营销类信息系统，自研“轻骑兵”低代码平台和实验室管理系统。", "founded": 2001}
+{"name": "中科江南", "industries": ["software", "fintech"], "business": "国库集中支付电子化与预算管理软件", "intro": "中科江南以财政国库支付电子化系统见长，客户为各级财政部门、预算单位和代理银行，由国有控股的广电运通控股。", "founded": 2011, "ownership": "state"}
+{"name": "当虹科技", "industries": ["software", "ai"], "business": "视频编转码、超高清播出与车载影音软件", "intro": "当虹科技由孙彦龙创办，为广播电视机构、互联网视频平台和汽车厂商提供视频编码、播控与智能座舱影音产品。", "founded": 2010}
+{"name": "新开普", "industries": ["software", "education", "electronics"], "business": "校园一卡通、智慧校园与支付终端", "intro": "新开普由杨维国创办，以高校一卡通系统起家，旗下“完美校园”应用面向学生提供充值、缴费和校园服务。", "founded": 2000}
+{"name": "信雅达", "industries": ["software", "fintech", "banking"], "business": "银行流程、影像与风险管理软件", "intro": "信雅达由郭华强创办，以银行电子影像、集中作业和支付密码产品起家，为银行提供流程管理、风控及客服软件。", "founded": 1996}
+{"name": "新点软件", "industries": ["software"], "business": "电子招投标、政务服务与数字建筑软件", "intro": "新点软件位于张家港，原为江苏国泰旗下企业，为各地公共资源交易中心建设电子招投标系统，并提供工程造价软件。", "founded": 1998}
+{"name": "榕基软件", "industries": ["software"], "business": "电子政务、质检口岸与协同办公系统", "intro": "榕基软件由鲁峰创办，总部位于福州，以质检信息系统和电子政务起家，客户包括海关、司法和国家电网等单位。", "founded": 1993}
+{"name": "新中大", "industries": ["software"], "business": "集团管理与工程项目管理软件", "intro": "新中大总部位于杭州，早期以财务软件知名，现以工程建设企业的项目管理与集团管控软件为主要产品。", "founded": 1993}
+{"name": "九州云", "industries": ["cloud", "software"], "business": "开放式云平台与边缘计算软件", "intro": "九州云即99Cloud，长期参与OpenStack社区，为制造、交通和运营商客户提供私有云、容器平台与边缘计算方案。", "founded": 2012}
+{"name": "DaoCloud", "industries": ["cloud", "software", "ai"], "business": "云原生操作系统与算力管理平台", "intro": "DaoCloud由陈齐彦等人创办，是Kubernetes开源社区的活跃贡献者，提供DCE企业级容器平台，客户涉及金融与汽车企业。", "founded": 2014}
+{"name": "谐云科技", "industries": ["cloud", "software"], "business": "容器云平台、可观测与边缘计算软件", "intro": "谐云源自浙江大学SEL实验室的云计算研究团队，为金融、运营商和制造企业提供容器云平台与DevOps工具。", "founded": 2016}
+{"name": "青藤云安全", "industries": ["cybersecurity", "cloud"], "business": "主机安全、容器安全与微隔离产品", "intro": "青藤云安全由张福创办，以服务器主机入侵检测产品“青藤万相”和容器安全产品“青藤蜂巢”为主，客户涉及金融与运营商。", "founded": 2014}
+{"name": "极狐", "industries": ["software", "cloud"], "business": "DevOps平台极狐GitLab的开发与服务", "intro": "极狐是GitLab在中国的合资公司，独立运营GitLab中国发行版，提供代码托管、持续集成和安全扫描等功能。", "founded": 2021}
+{"name": "中国移动北京公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在北京市的全资子公司，经营移动电话、家庭宽带、集团专线和物联网业务，参与北京重大活动通信保障。"}
+{"name": "中国移动天津公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在天津市的全资子公司，向当地个人、家庭和企业客户提供移动通信、宽带、专线与云服务。"}
+{"name": "中国移动河北公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在河北省的全资子公司，经营范围覆盖全省各市和雄安新区，业务包括移动电话、宽带和政企信息化。"}
+{"name": "中国移动山西公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在山西省的全资子公司，经营移动电话与宽带业务，并为煤炭等行业客户提供5G专网和信息化服务。"}
+{"name": "中国移动内蒙古公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带、数据中心与政企服务", "intro": "中国移动在内蒙古自治区的全资子公司，各盟市设有分支机构，除通信业务外，还承担呼和浩特数据中心的运营工作。"}
+{"name": "中国移动辽宁公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在辽宁省的全资子公司，在沈阳、大连等市设有分公司，经营移动电话、宽带、专线和信息化业务。"}
+{"name": "中国移动吉林公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在吉林省的全资子公司，在长春及各市州设有分公司，提供移动通信、家庭宽带和企业信息化服务。"}
+{"name": "中国移动黑龙江公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在黑龙江省的全资子公司，在哈尔滨、大庆等市设有分公司，经营移动通信、宽带和行业信息化业务。"}
+{"name": "中国移动上海公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在上海市的全资子公司，经营移动电话、宽带、国际漫游及企业专线业务，并为金融、港口等行业提供5G应用。"}
+{"name": "中国移动江苏公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在江苏省的全资子公司，在南京、苏州、无锡等市设有分公司，业务包括移动通信、宽带、物联网和云服务。"}
+{"name": "中国移动浙江公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在浙江省的全资子公司，在杭州、宁波、温州等市设有分公司，经营移动通信、宽带和产业数字化业务。"}
+{"name": "中国移动安徽公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在安徽省的全资子公司，在合肥、芜湖等市设有分公司，提供移动电话、家庭宽带和政企专线服务。"}
+{"name": "中国移动福建公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在福建省的全资子公司，在福州、厦门、泉州等市设有分公司，经营移动通信、宽带和行业信息化业务。"}
+{"name": "中国移动江西公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在江西省的全资子公司，在南昌、赣州等市设有分公司，业务包括移动通信、家庭宽带、专线与物联网。"}
+{"name": "中国移动山东公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在山东省的全资子公司，在济南、青岛、烟台等市设有分公司，向个人、家庭和企业提供通信与信息服务。"}
+{"name": "中国移动河南公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在河南省的全资子公司，在郑州、洛阳等市设有分公司，经营移动电话、宽带和政企信息化业务。"}
+{"name": "中国移动湖北公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在湖北省的全资子公司，在武汉、宜昌、襄阳等市设有分公司，提供移动通信、宽带和企业专线服务。"}
+{"name": "中国移动湖南公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在湖南省的全资子公司，在长沙、株洲等市设有分公司，业务包括移动电话、家庭宽带、云和物联网。"}
+{"name": "中国移动广东公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在广东省的全资子公司，是集团规模较大的省公司，广东也是国内最早开通蜂窝移动电话业务的省份。"}
+{"name": "中国移动广西公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在广西壮族自治区的全资子公司，在南宁、柳州、桂林等市设有分公司，经营移动通信、宽带和信息化业务。"}
+{"name": "中国移动海南公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在海南省的全资子公司，服务海口、三亚等市县，经营移动通信、家庭宽带、漫游和政企信息化业务。"}
+{"name": "中国移动重庆公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在重庆市的全资子公司，各区县设有分公司，向个人、家庭和企业客户提供移动通信、宽带与云服务。"}
+{"name": "中国移动四川公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在四川省的全资子公司，在成都、绵阳及各市州设有分公司，经营移动电话、宽带和行业信息化业务。"}
+{"name": "中国移动贵州公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带、数据中心与政企服务", "intro": "中国移动在贵州省的全资子公司，经营移动通信与宽带业务，中国移动在贵安新区建有大型数据中心。"}
+{"name": "中国移动云南公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在云南省的全资子公司，在昆明及各州市设有分公司，提供移动通信、家庭宽带、专线和信息化服务。"}
+{"name": "中国移动西藏公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在西藏自治区的全资子公司，在拉萨及各地市设有分公司，经营高海拔地区的移动通信网络与宽带业务。"}
+{"name": "中国移动陕西公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在陕西省的全资子公司，在西安、宝鸡、榆林等市设有分公司，业务包括移动通信、宽带和政企信息化。"}
+{"name": "中国移动甘肃公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在甘肃省的全资子公司，在兰州及各市州设有分公司，提供移动电话、家庭宽带和企业信息化服务。"}
+{"name": "中国移动青海公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在青海省的全资子公司，在西宁及各市州设有分公司，经营移动通信、宽带、专线和信息化业务。"}
+{"name": "中国移动宁夏公司", "industries": ["telecom", "cloud"], "business": "移动通信、宽带与政企信息化服务", "intro": "中国移动在宁夏回族自治区的全资子公司，在银川、石嘴山等市设有分公司，经营移动通信、宽带与信息化业务。"}

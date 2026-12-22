@@ -1,0 +1,60 @@
+{"name": "东南大学建筑设计研究院", "industries": ["engineering"], "business": "文化、教育等公共建筑设计与历史建筑保护", "intro": "东南大学所属的建筑设计机构，1965年创建，依托建筑和土木学科，承担博物馆、高校校园、体育建筑设计和历史建筑保护更新项目。", "founded": 1965}
+{"name": "天津大学建筑设计规划研究总院", "industries": ["engineering"], "business": "公共建筑设计、城乡规划和文物建筑保护", "intro": "天津大学所属的设计机构，依托学校建筑学科，承担文化、教育、体育类公共建筑设计以及城乡规划和传统建筑保护项目。"}
+{"name": "深圳市城市规划设计研究院", "industries": ["engineering"], "business": "城市规划、城市设计和市政规划编制", "intro": "简称深规院，伴随深圳特区发展承担当地总体规划、城市更新、市政和交通等专项规划，并为国内其他城市提供规划咨询。", "founded": 1990}
+{"name": "广州市城市规划勘测设计研究院", "industries": ["engineering"], "business": "城市规划编制、测绘、岩土勘察与市政建筑设计", "intro": "广州市属的综合性规划勘测设计机构，承担当地城市规划、基础测绘、地下管线探测、岩土工程和建筑市政设计。"}
+{"name": "北京市城市规划设计研究院", "industries": ["engineering", "government"], "business": "北京城市总体规划、专项规划的编制与研究", "intro": "北京市规划主管部门所属的规划机构，主要承担首都城市总体规划、分区规划、交通市政专项规划的编制和规划政策研究。"}
+{"name": "上海市城市规划设计研究院", "industries": ["engineering", "government"], "business": "上海城市总体规划、详细规划编制与研究", "intro": "上海市规划主管部门所属的规划机构，承担全市总体规划、重点地区详细规划、交通市政专项规划的编制和技术研究。"}
+{"name": "浙江省城乡规划设计研究院", "industries": ["engineering"], "business": "城镇体系规划、市政、风景园林和建筑设计", "intro": "服务于浙江省城乡建设的综合性规划设计机构，承担省内城镇体系、市县规划和风景名胜区规划，也从事给排水、道路交通工程设计。"}
+{"name": "武汉市规划研究院", "industries": ["engineering", "government"], "business": "武汉城市总体规划、专项规划编制与研究", "intro": "武汉市规划主管部门所属的规划机构，承担全市总体规划、重点功能区规划、交通市政专项规划和历史文化保护规划。"}
+{"name": "重庆市规划设计研究院", "industries": ["engineering", "government"], "business": "重庆城乡总体规划、详细规划编制与研究", "intro": "重庆市的专业规划机构，承担全市总体规划、区县规划、山地城市设计和历史文化名城保护等规划的编制与研究。"}
+{"name": "上海勘测设计研究院", "industries": ["engineering", "power"], "business": "水利水电、海上风电和水环境工程勘察设计", "intro": "由上海的水利水电勘测设计院发展而来，现隶属中国长江三峡集团，参与东海大桥海上风电场等项目设计，并从事长江水环境治理和新能源工程。", "founded": 1954}
+{"name": "艾奕康", "industries": ["engineering", "environment"], "business": "交通、水务、建筑和环境工程设计与项目管理", "intro": "美国工程咨询公司AECOM的中国业务，AECOM于1990年由多家工程设计公司组成，在中国承担城市规划、景观、轨道交通和环境工程咨询。", "founded": 1990}
+{"name": "日建设计", "industries": ["engineering"], "business": "超高层、轨交枢纽综合体设计与城市规划", "intro": "日本的综合性建筑设计事务所，历史可追溯到1900年的住友本店临时建筑部，设计过东京晴空塔，在中国有上海、广州等地的办公和综合体项目。", "founded": 1900}
+{"name": "万邦工程顾问", "industries": ["engineering"], "business": "工程设计与咨询"}
+{"name": "戴德梁行", "industries": ["property_services", "consulting"], "business": "商业地产租赁代理、估价、投资顾问和物业管理", "intro": "国际房地产服务公司Cushman & Wakefield在中国使用的名称，由原戴德梁行与高纬环球合并而成，为业主、租户和投资者提供租赁、估价与资产管理服务。", "founded": 1917}
+{"name": "仲量联行", "industries": ["property_services", "asset_management", "consulting"], "business": "写字楼租赁代理、物业管理和房地产投资顾问", "intro": "英文简称JLL，由伦敦的仲量行与美国LaSalle Partners合并而成，提供租赁、设施管理、估价服务，并通过LaSalle从事房地产投资管理。", "founded": 1783}
+{"name": "世邦魏理仕", "industries": ["property_services", "asset_management", "consulting"], "business": "商业地产租赁、估价、设施管理和投资顾问", "intro": "英文名CBRE，1906年起源于美国旧金山，为企业租户、业主和投资者提供租赁代理、物业与设施管理、资产估值服务，在中国多个城市设有机构。", "founded": 1906, "standing": ["sp500"]}
+{"name": "高力国际", "industries": ["property_services", "consulting"], "business": "商业地产租赁代理、估价、物业管理和顾问", "intro": "总部位于加拿大多伦多的房地产服务公司，英文名Colliers，在中国为业主、企业租户和投资者提供租赁、投资、估价及项目管理服务。"}
+{"name": "凯德集团", "industries": ["real_estate", "asset_management", "property_services"], "business": "购物中心、产业园区投资管理与住宅开发", "intro": "总部位于新加坡、淡马锡为主要股东的房地产集团，1990年代进入中国，持有或管理“来福士”综合体、“凯德广场”购物中心和雅诗阁服务公寓。", "founded": 2000}
+{"name": "太古地产", "industries": ["real_estate", "property_services", "travel"], "business": "商场、写字楼、酒店等综合项目开发与经营", "intro": "香港太古集团旗下的地产公司，1972年创立，在香港持有太古广场、太古城中心，在内地经营北京三里屯太古里、广州太古汇、成都太古里等项目。", "founded": 1972}
+{"name": "新鸿基地产", "industries": ["real_estate", "property_services"], "business": "住宅开发、写字楼和商场投资经营", "intro": "香港主要房地产开发商之一，由郭得胜等人创办，在香港建有国际金融中心、环球贸易广场，在上海经营国金中心和环贸广场，在广州、南京也有项目。", "standing": ["hsi"]}
+{"name": "九龙仓集团", "industries": ["real_estate", "shipping", "travel"], "business": "内地与香港房地产投资、酒店和码头物流", "intro": "1886年以码头和仓库业务起家于香港，后转向地产，在成都、长沙等内地城市建有国际金融中心（IFS），另有酒店管理和现代货箱码头业务。", "founded": 1886}
+{"name": "瑞安房地产", "industries": ["real_estate", "property_services"], "business": "城市更新、商业综合体开发与物业经营", "intro": "瑞安集团旗下的内地房地产公司，由罗康瑞主持创立，以上海石库门改造项目“新天地”闻名，在武汉、重庆、佛山等地也开发过类似社区。", "founded": 2004}
+{"name": "新世界中国", "industries": ["real_estate", "property_services", "travel"], "business": "内地综合体、写字楼、商场和住宅开发经营", "intro": "香港新世界发展的内地物业业务主体，是较早进入内地的港资地产企业之一，在广州、武汉、沈阳、北京等城市开发住宅，并经营K11商业项目。"}
+{"name": "清水建设中国", "industries": ["construction"], "business": "工厂、办公楼和商业设施的设计与施工", "intro": "日本综合建筑企业清水建设在中国的业务机构，清水建设1804年创业于江户，在中国主要为日资企业承建工厂、研发和办公设施。"}
+{"name": "金地集团", "industries": ["real_estate", "property_services"], "business": "住宅开发、商业与产业园区运营和物业服务", "intro": "1988年起步于深圳福田，由区属企业发展为全国性房地产开发商，住宅产品有“格林”“褐石”“名仕”等系列，旗下物业公司为金地智慧服务。", "founded": 1988}
+{"name": "旭辉集团", "industries": ["real_estate", "property_services"], "business": "住宅开发、商业运营和代建服务", "intro": "由林中于2000年在上海创办，以长三角及国内主要城市的住宅开发为主，旗下有旭辉建管，物业公司旭辉永升服务单独上市。", "founded": 2000}
+{"name": "中梁控股", "industries": ["real_estate"], "business": "住宅与配套商业物业开发", "intro": "由温州籍企业家杨剑创办，从温州起步，后将总部迁至上海，曾以三四线城市的住宅开发为主要业务，并采用合伙人跟投机制。"}
+{"name": "中南置地", "industries": ["real_estate"], "business": "住宅与城市综合体开发", "intro": "中南集团旗下的房地产业务主体，由陈锦石创办的南通建筑企业发展而来，以江苏及长三角地区为主开发住宅和“中南城”综合体项目。"}
+{"name": "弘阳地产", "industries": ["real_estate", "property_services"], "business": "住宅开发、商业广场运营", "intro": "弘阳集团旗下的房地产公司，由曾焕沙创办的南京建材家居市场业务发展而来，在江苏等地开发住宅，并经营南京弘阳广场等商业项目。"}
+{"name": "龙光集团", "industries": ["real_estate"], "business": "住宅开发、城市更新与商业经营", "intro": "1996年由纪海鹏在汕头创办，后总部设于深圳，主要在粤港澳大湾区、粤东和广西南宁等地开发住宅，并参与大湾区旧城改造。", "founded": 1996}
+{"name": "时代中国", "industries": ["real_estate"], "business": "住宅开发、城市更新和产业园区运营", "intro": "由岑钊雄于1999年在广州创办，以广州、佛山等珠三角城市的住宅和旧城改造为主，建有广州时代美术馆，旗下物业公司为时代邻里。", "founded": 1999}
+{"name": "佳兆业集团", "industries": ["real_estate", "property_services"], "business": "住宅开发、城市更新与物业经营", "intro": "由郭英成等人于1999年在深圳创办，早期以收购改造烂尾楼起步，后以深圳等大湾区城市的旧城改造为特色，旗下有佳兆业美好物业公司。", "founded": 1999}
+{"name": "合景泰富", "industries": ["real_estate", "property_services", "travel"], "business": "住宅、写字楼、商场和酒店开发经营", "intro": "1995年由孔健岷等兄弟在广州创办，在广州、苏州、北京、上海等城市开发住宅，并持有“悠方”购物中心和酒店，旗下物业公司为合景悠活。", "founded": 1995}
+{"name": "富力地产", "industries": ["real_estate", "travel"], "business": "住宅、写字楼开发与酒店经营", "intro": "1994年由李思廉、张力在广州创办，以旧厂改造和珠江新城项目起家，曾收购万达旗下的一批酒店，也开发过马来西亚等境外住宅项目。", "founded": 1994}
+{"name": "华夏幸福", "industries": ["real_estate"], "business": "产业新城、产业园区和住宅开发", "intro": "1998年由王文学创办于河北廊坊，以与地方政府合作开发产业新城的模式为人所知，代表项目为固安产业新城，中国平安曾为其重要股东。", "founded": 1998}
+{"name": "泰禾集团", "industries": ["real_estate"], "business": "高端住宅与城市综合体开发", "intro": "1996年由黄其森在福州创办，以“院子系”中式住宅为代表产品，如北京“中国院子”，曾建设“泰禾广场”等商业项目，后从深圳证券交易所退市。", "founded": 1996}
+{"name": "禹洲集团", "industries": ["real_estate", "property_services"], "business": "住宅开发、商业投资运营与物业管理", "intro": "1994年由林龙安在厦门创办，从海西地区扩展到长三角等区域开发住宅，并经营商业、酒店和物业服务，房地产业务在香港上市。", "founded": 1994}
+{"name": "阳光城集团", "industries": ["real_estate"], "business": "住宅与商业物业开发", "intro": "福建阳光集团旗下的房地产公司，由林腾蛟主持，曾从福州扩展到长三角、珠三角等地开发住宅项目，后从深圳证券交易所退市。"}
+{"name": "蓝光发展", "industries": ["real_estate"], "business": "住宅与商业地产开发", "intro": "由杨铿在成都创办的蓝光系企业，以西南地区住宅和商业开发为主，旗下曾有物业公司蓝光嘉宝和生物打印业务，后从上海证券交易所退市。"}
+{"name": "华宇集团", "industries": ["real_estate", "property_services"], "business": "住宅、商业物业开发与物业服务", "intro": "由蒋业华在重庆创办的民营房地产企业，以重庆为基地，在成都、西安、苏州等城市开发住宅，并经营商业项目和物业服务。"}
+{"name": "仁恒置地", "industries": ["real_estate", "property_services"], "business": "高端住宅、服务公寓和商业物业开发经营", "intro": "由钟声坚创办的新加坡上市公司仁恒置地集团的内地业务，在上海、南京、苏州、珠海、成都等城市开发“仁恒”品牌住宅与综合体。"}
+{"name": "荣盛发展", "industries": ["real_estate", "construction"], "business": "住宅开发、产业园区和康旅项目建设", "intro": "1996年由耿建明在河北廊坊创办，以京津冀周边及中等城市的住宅开发为主，旗下还有荣盛兴城产业园区、康旅度假和物业服务业务。", "founded": 1996}
+{"name": "大华集团", "industries": ["real_estate", "property_services"], "business": "住宅社区开发、城市更新和商业经营", "intro": "从上海宝山大场的农村动迁住宅建设起步，开发了大华社区等大型居住区，后扩展到南京、武汉、西安及澳大利亚等市场。", "founded": 1988}
+{"name": "红星美凯龙", "industries": ["property_services", "furniture", "retail"], "business": "家居商场的投资、经营与招商管理", "intro": "由车建新创办的家居卖场企业，以自营和委托管理方式经营“红星美凯龙”家居商场，向家具建材品牌招商，后由厦门建发股份取得控股权。", "ownership": "state"}
+{"name": "绿城服务", "industries": ["property_services"], "business": "住宅物业管理、园区生活服务和代管咨询", "intro": "1998年从绿城系住宅的物业管理起步，后独立发展并在香港上市，管理住宅、写字楼和公建项目，还提供幼儿教育、社区零售等园区服务。", "founded": 1998}
+{"name": "雅生活智慧城市服务", "industries": ["property_services"], "business": "住宅与公共建筑物业管理、城市环卫服务", "intro": "由雅居乐集团的物业业务发展而来，曾引入绿地控股为股东并收购中民物业，形成住宅、公共建筑物业管理和城市环卫并行的业务结构。"}
+{"name": "永升服务", "industries": ["property_services"], "business": "住宅、写字楼和公共物业管理", "intro": "旭辉集团体系内的物业公司，2002年起步于上海，除旭辉开发的住宅外，还承接第三方住宅、写字楼、医院、学校等物业项目。", "founded": 2002}
+{"name": "新城悦服务", "industries": ["property_services"], "business": "住宅物业管理、社区增值与设施维护服务", "intro": "由新城控股体系的物业公司发展而来，以江苏和长三角地区的住宅管理为主，也提供智慧园区、团餐和电梯等设施维护服务。", "founded": 1996}
+{"name": "金科服务", "industries": ["property_services", "catering"], "business": "住宅与商办物业管理、社区增值和餐饮服务", "intro": "由金科地产的物业业务分拆而来，以重庆和西南地区为主要市场，后由博裕资本取得控股权，除物业管理外还经营团餐和酒店服务。"}
+{"name": "建发物业", "industries": ["property_services"], "business": "住宅、写字楼物业管理和社区增值服务", "intro": "厦门建发集团体系内的物业公司，从厦门本地物业管理起步，主要服务建发房产开发的住宅，也管理写字楼、学校和公共设施。"}
+{"name": "越秀服务", "industries": ["property_services"], "business": "住宅、写字楼、商场和地铁站物业管理", "intro": "越秀集团旗下由越秀地产分拆的物业公司，以广州和大湾区为主要市场，除住宅与商业物业外，还承接地铁车站和车辆段的物业服务。"}
+{"name": "滨江服务", "industries": ["property_services"], "business": "中高端住宅物业管理和业主增值服务", "intro": "从滨江集团开发的杭州住宅项目物业管理起步，在香港单独上市，以杭州和浙江省内的中高端住宅为主，并提供装修、房屋经纪等服务。", "founded": 1995}
+{"name": "时代邻里", "industries": ["property_services"], "business": "住宅、产业园和公共物业管理服务", "intro": "由时代中国的物业业务分拆而来，以广州、佛山等大湾区城市为主要市场，管理住宅、产业园、学校、政府办公楼等物业。"}
+{"name": "远洋服务", "industries": ["property_services"], "business": "住宅、写字楼物业管理与社区增值服务", "intro": "从远洋集团开发项目的物业管理起步，在香港单独上市，以北京、环渤海地区的中高端住宅和写字楼为主要服务对象。"}
+{"name": "万达商业管理", "industries": ["property_services", "real_estate"], "business": "“万达广场”商业综合体的招商与运营管理", "intro": "万达体系内负责“万达广场”运营的公司，由王健林创办的大连万达集团发展而来，采用自持和轻资产委托管理模式，后引入太盟投资集团等投资者。"}
+{"name": "宝能地产", "industries": ["real_estate"], "business": "住宅、写字楼和城市综合体开发", "intro": "姚振华控制的宝能集团旗下房地产企业，总部位于深圳，在深圳、沈阳等城市开发住宅、写字楼和“宝能环球金融中心”等综合体项目。"}
+{"name": "恒大物业", "industries": ["property_services"], "business": "住宅、商业物业管理和社区增值服务", "intro": "由中国恒大集团的物业板块分拆而来，在香港单独上市，主要管理恒大开发的住宅小区，也承接第三方住宅、商业和公共物业。"}
+{"name": "美的集团", "industries": ["appliances", "robotics", "auto_parts", "medical_devices"], "business": "空调、冰箱、洗衣机、小家电与工业机器人", "intro": "1968年由何享健等人在顺德创办，旗下品牌有美的、小天鹅、COLMO、东芝家电，并控股德国机器人企业库卡，业务延伸到楼宇科技和医疗设备。", "founded": 1968, "standing": ["global500", "hsi"]}
+{"name": "格力电器", "industries": ["appliances", "machinery"], "business": "家用空调、中央空调、冰箱与生活电器", "intro": "1991年由珠海的空调厂组建而成，以空调产品闻名，自有凌达压缩机、凯邦电机等零部件企业，旗下品牌有格力、大松和晶弘。", "founded": 1991}
+{"name": "海尔智家", "industries": ["appliances", "iot"], "business": "冰箱、洗衣机、空调等家电与智慧家庭方案", "intro": "海尔集团的家电业务主体，源自张瑞敏1984年接手的青岛电冰箱总厂，旗下品牌有海尔、卡萨帝、统帅、GE Appliances、斐雪派克和Candy。", "founded": 1984, "standing": ["global500", "hsi"]}

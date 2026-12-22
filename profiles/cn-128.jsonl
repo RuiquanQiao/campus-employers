@@ -1,0 +1,60 @@
+{"name": "中远海运客运", "industries": ["shipping", "travel"], "business": "渤海湾客货滚装运输与旅客航线经营", "intro": "中国远洋海运集团旗下的客运航运企业，以大连为基地，经营大连至烟台等渤海湾航线的客滚船运输，承运旅客及货运车辆。"}
+{"name": "中远海运船务代理", "industries": ["shipping", "logistics"], "business": "国际航行船舶代理、口岸手续与货运代理", "intro": "中国远洋海运集团旗下的船舶代理企业，为到港船舶办理进出口岸手续、安排引航靠泊和装卸，并提供相关货运代理服务。"}
+{"name": "招商轮船", "industries": ["shipping", "oil_gas"], "business": "原油、干散货、液化天然气、汽车滚装与集装箱运输", "intro": "招商局集团旗下的远洋运输企业，2004年成立，运营超大型油轮（VLCC）和超大型矿砂船船队，并经营滚装、集装箱及LNG运输业务。", "founded": 2004}
+{"name": "招商局物流集团", "industries": ["logistics"], "business": "合同物流、仓储配送与供应链管理", "intro": "招商局集团旗下的第三方物流企业，以快消、化工等行业的仓储配送和合同物流见长，后与中国外运整合，业务并入中国外运体系。"}
+{"name": "招商公路", "industries": ["transport", "software"], "business": "高速公路投资运营、交通科技与智慧交通", "intro": "招商局集团旗下的公路投资企业，由华建交通经济开发中心改制而来，参股多家公路上市公司，并拥有招商局重庆交通科研设计院等科技单位。", "founded": 1993}
+{"name": "海丰国际", "industries": ["shipping", "logistics"], "business": "亚洲区域内集装箱班轮运输与物流服务", "intro": "由杨绍鹏创办的航运物流企业，英文简称SITC，专注亚洲区内航线，以高频次的中小型集装箱船航线网络连接中国、日本、韩国和东南亚港口。", "founded": 1991}
+{"name": "中谷海运", "industries": ["shipping", "logistics"], "business": "内贸集装箱海运与多式联运物流服务", "intro": "由卢宗俊创办的民营航运企业，以国内沿海和长江集装箱运输为主业，提供公铁水多式联运服务，亦向国际航线运营方出租船舶。"}
+{"name": "安通控股", "industries": ["shipping", "logistics"], "business": "内贸集装箱海运与多式联运物流服务", "intro": "以沿海内贸集装箱运输为主业的航运企业，由郭东泽、郭东圣兄弟创办的安通物流发展而来，后完成破产重整并更换主要股东。"}
+{"name": "宁波远洋", "industries": ["shipping"], "business": "近洋、沿海与长江集装箱运输及船舶代理", "intro": "浙江省海港集团、宁波舟山港集团旗下的航运企业，经营近洋航线、内贸航线和长江支线，为宁波舟山港集疏运提供运力。", "founded": 1992}
+{"name": "宁波海运", "industries": ["shipping", "transport"], "business": "沿海电煤等干散货运输与收费公路经营", "intro": "浙江省能源集团控股的航运企业，以沿海电煤运输为主业，并持有宁波绕城高速公路西段的收费经营权。", "founded": 1997}
+{"name": "福建国航远洋", "industries": ["shipping"], "business": "国际远洋、沿海及长江干散货运输", "intro": "由王炎平创办的民营航运企业，以巴拿马型等干散货船从事煤炭、铁矿石和粮食等货物运输，业务涵盖国际远洋和国内沿海航线。", "ownership": "private"}
+{"name": "江苏远洋运输", "industries": ["shipping", "logistics"], "business": "远洋、近洋货物运输与船舶管理", "intro": "江苏省港口集团旗下的航运企业，从事干散货、油品和集装箱等货物的海上运输，并开展船舶管理和船员派遣等业务。"}
+{"name": "山东海运", "industries": ["shipping"], "business": "干散货、油品与液化气海上运输及船舶管理", "intro": "山东省属的航运企业，由山东海洋集团发起设立，运营超大型矿砂船、散货船、油轮和液化乙烷运输船等。", "founded": 2010}
+{"name": "招商局南京油运", "industries": ["shipping", "oil_gas"], "business": "成品油、原油、化学品与气体水上运输", "intro": "招商局集团旗下的油轮运输企业，原为中国外运长航集团的南京长江油运公司，以中型成品油轮（MR）船队从事国际和沿海油品运输。"}
+{"name": "马士基中国", "industries": ["shipping", "logistics"], "business": "集装箱海运、仓储、空运与供应链服务", "intro": "丹麦A.P.穆勒-马士基集团在中国的业务机构，集团1904年创立于斯文堡，为国际集装箱班轮公司，现同时经营仓储、陆运和报关等物流业务。"}
+{"name": "达飞轮船中国", "industries": ["shipping", "logistics"], "business": "集装箱班轮运输与综合物流服务", "intro": "法国达飞海运集团（CMA CGM）在中国的业务机构，集团1978年由雅克·萨德创立于马赛，在中国提供远洋和近洋航线订舱及物流服务。"}
+{"name": "地中海航运中国", "industries": ["shipping", "logistics"], "business": "集装箱班轮运输与内陆物流服务", "intro": "地中海航运公司（MSC）在中国的业务机构，集团1970年由阿庞特创立，总部在瑞士日内瓦，集装箱船队运力居世界首位。"}
+{"name": "赫伯罗特中国", "industries": ["shipping", "logistics"], "business": "集装箱班轮运输、冷藏与特种箱运输", "intro": "德国赫伯罗特（Hapag-Lloyd）在中国的业务机构，集团总部在汉堡，历史可追溯至1847年，与马士基共同组成“双子星联盟”。"}
+{"name": "长荣海运中国", "industries": ["shipping", "logistics"], "business": "集装箱班轮运输与船务代理", "intro": "台湾长荣集团的集装箱航运业务在大陆的机构，长荣海运由张荣发于1968年创立，以“EVERGREEN LINE”品牌经营全球航线。"}
+{"name": "中邮科技", "industries": ["machinery", "logistics", "robotics"], "business": "快递分拣系统、输送设备与智能专用车研制", "intro": "中国邮政集团控股的物流装备企业，由邮政科研与机械制造单位发展而来，产品有交叉带分拣机、输送系统和智能快递车，客户包括快递与机场货站。"}
+{"name": "德邦快递", "industries": ["logistics"], "business": "大件快递、零担快运、整车与仓储供应链服务", "intro": "1996年由崔维星创办，以零担快运起家，后转向大件快递，2022年被京东物流收购，现为京东物流旗下的快运品牌。", "founded": 1996}
+{"name": "中通快运", "industries": ["logistics"], "business": "零担快运、大票货物运输与加盟网络运营", "intro": "中通品牌旗下的零担快运企业，2016年起网，以加盟制网络经营大件、小票和大票零担运输，与中通快递共享品牌。", "founded": 2016}
+{"name": "顺心捷达", "industries": ["logistics"], "business": "零担快运与加盟网络运营", "intro": "顺丰控股旗下的加盟制快运品牌，2018年起网，与直营的顺丰快运互补，面向电商大件、工厂和批发市场提供零担运输。", "founded": 2018}
+{"name": "优速快递", "industries": ["logistics"], "business": "大包裹快递与零担运输", "intro": "以大包裹快递为主的快递品牌，创办于2009年，后与快运企业壹米滴答整合。", "founded": 2009}
+{"name": "递四方", "industries": ["logistics", "ecommerce"], "business": "跨境电商快递专线、海外仓与转运服务", "intro": "英文名4PX，2004年创办于深圳的跨境电商物流企业，提供国际小包、海外仓和集货转运服务，菜鸟网络为其主要股东。", "founded": 2004}
+{"name": "燕文物流", "industries": ["logistics", "ecommerce"], "business": "跨境电商小包、专线与出口清关服务", "intro": "1998年由周文兴创办的跨境物流企业，由集邮票品业务转型而来，为速卖通、eBay、亚马逊等平台的卖家提供出口小包和专线服务。", "founded": 1998}
+{"name": "云途物流", "industries": ["logistics", "ecommerce"], "business": "跨境电商直发专线小包与清关配送", "intro": "英文名YunExpress，纵腾集团旗下的跨境直发物流品牌，为独立站和电商平台卖家提供欧洲、美国等方向的专线小包服务。"}
+{"name": "纵腾集团", "industries": ["logistics", "ecommerce"], "business": "海外仓、跨境专线物流与供应链服务", "intro": "由王钻创办的跨境电商物流集团，早期从事跨境电商零售，旗下有海外仓品牌“谷仓”和直发专线品牌“云途物流”。", "founded": 2009}
+{"name": "大田集团", "industries": ["logistics"], "business": "国际货运代理、仓储配送与公路运输", "intro": "由王树生于1992年创办的民营物流企业，曾与联邦快递合资经营国际快递业务，现从事国际货代、仓储和国内运输。", "founded": 1992}
+{"name": "中储股份", "industries": ["logistics", "trading"], "business": "仓储、大宗商品供应链与网络货运平台", "intro": "中国物流集团旗下的仓储物流企业，在多个城市拥有物流园区和铁路专用线，经营有色金属、钢材等期货交割库，并运营“中储智运”平台。"}
+{"name": "宝供物流", "industries": ["logistics"], "business": "第三方物流、物流园区与供应链服务", "intro": "1994年由刘武在广州创办，是中国较早的第三方物流企业，早期以宝洁公司为主要客户，现经营仓储运输和物流基地业务。", "founded": 1994}
+{"name": "长久物流", "industries": ["logistics", "auto"], "business": "商品车整车运输、仓储与零部件物流", "intro": "由薄世久创办的第三方汽车物流企业，承接多家汽车厂商的商品车运输，并开展中欧班列、国际滚装船和二手车物流业务。"}
+{"name": "风神物流", "industries": ["logistics", "auto"], "business": "汽车零部件物流、整车运输与仓储", "intro": "东风汽车体系的汽车物流企业，以东风日产为主要客户，从事零部件入厂物流、整车运输和售后备件仓储配送。", "founded": 2002}
+{"name": "安吉物流", "industries": ["logistics", "auto", "shipping"], "business": "整车物流、零部件物流与汽车滚装船运输", "intro": "上汽集团旗下的汽车物流企业，2000年成立，服务上汽大众、上汽通用等厂商，并运营远洋汽车运输船队，承运汽车出口。", "founded": 2000}
+{"name": "长安民生物流", "industries": ["logistics", "auto"], "business": "整车运输、零部件物流与轮胎分装", "intro": "由长安汽车体系与民生实业等股东合资组建的汽车物流企业，以长安汽车、长安福特为主要客户，提供商品车和零部件物流服务。", "founded": 2001}
+{"name": "一汽物流", "industries": ["logistics", "auto"], "business": "整车物流、零部件物流与备件仓储", "intro": "中国第一汽车集团旗下的汽车物流企业，总部在长春，为一汽红旗、一汽解放、一汽-大众等品牌提供整车与零部件物流服务。"}
+{"name": "嘉诚国际", "industries": ["logistics"], "business": "制造业全程供应链物流、保税仓储与跨境物流", "intro": "由段容文家族创办于2000年的物流企业，长期为松下空调等制造企业提供原料、生产和成品物流，并在广州南沙经营跨境电商仓储。", "founded": 2000}
+{"name": "飞力达", "industries": ["logistics"], "business": "电子信息制造业供应链管理与国际货运代理", "intro": "1993年创办于江苏昆山的物流企业，为笔记本电脑等电子制造企业提供保税仓储、物料配送和空海运货代服务。", "founded": 1993}
+{"name": "希杰荣庆物流", "industries": ["logistics"], "business": "冷链运输、仓储与零担普货物流", "intro": "前身为1985年由张玉庆创办的荣庆物流，曾由韩国CJ大韩通运控股，从事食品、医药的冷藏运输及普货零担业务，后恢复使用荣庆物流名称。", "founded": 1985}
+{"name": "鲜生活冷链", "industries": ["logistics", "food"], "business": "食品餐饮冷链运输、仓储与供应链服务", "intro": "新希望集团体系孵化的冷链物流企业，2016年成立，为乳品、肉类、连锁餐饮和零售客户提供冷链干线、城配和仓储服务。", "founded": 2016}
+{"name": "普洛斯", "industries": ["real_estate", "private_equity", "cloud", "logistics"], "business": "物流园区、数据中心与新能源基础设施投资运营", "intro": "英文名GLP，总部在新加坡，由梅志明等人创办，在中国投资和运营物流仓储与产业园区，并通过隐山资本从事物流领域投资。", "founded": 2003}
+{"name": "万纬物流", "industries": ["logistics", "real_estate"], "business": "高标准仓库、冷链仓储与供应链服务", "intro": "万科旗下的物流仓储平台，2015年成立，在国内主要城市开发和运营高标准仓库与冷库，冷链仓储是其主要业务之一。", "founded": 2015}
+{"name": "安博中国", "industries": ["real_estate", "logistics"], "business": "物流仓储设施的开发、租赁与运营", "intro": "美国物流地产公司安博（Prologis）在中国的业务机构，集团1983年创立，总部在旧金山，在华为电商、第三方物流和零售客户提供仓储设施。"}
+{"name": "嘉民中国", "industries": ["real_estate", "logistics"], "business": "物流园区与工业地产的开发、管理和投资", "intro": "澳大利亚嘉民集团（Goodman Group）在中国的业务机构，集团1989年由格雷格·古德曼创立于悉尼，在华开发和管理物流仓储设施。"}
+{"name": "DHL中国", "industries": ["logistics"], "business": "国际空运、海运、报关与供应链服务", "intro": "德国DHL集团旗下货运代理业务（DHL Global Forwarding）在中国的公司；DHL品牌1969年创立于美国旧金山，国际快递业务由中外运敦豪经营。"}
+{"name": "联邦快递中国", "industries": ["logistics"], "business": "国际快递、国际货运与清关服务", "intro": "美国联邦快递（FedEx）在中国的业务机构，集团由弗雷德·史密斯创办，1973年开始营运，其亚太区转运中心设在广州白云国际机场。"}
+{"name": "UPS中国", "industries": ["logistics"], "business": "国际快递、货运代理与供应链服务", "intro": "美国联合包裹（UPS）在中国的业务机构，集团1907年创立于西雅图，在华以国际快递为主，在上海和深圳设有航空转运中心。"}
+{"name": "德迅中国", "industries": ["logistics"], "business": "海运、空运、陆运货代与合同物流", "intro": "瑞士德迅集团（Kuehne+Nagel）在中国的业务机构，集团1890年创立于德国不来梅，海运和空运货代业务规模居世界前列。"}
+{"name": "嘉里物流", "industries": ["logistics"], "business": "国际货运代理、综合物流与供应链管理", "intro": "由郭鹤年家族的嘉里集团创办的物流企业，总部在香港，以国际货代和亚洲综合物流为主业，2021年由顺丰控股收购控股权。"}
+{"name": "日本通运中国", "industries": ["logistics"], "business": "国际空运、海运货代与仓储配送", "intro": "日本通运（现属NX集团）在中国的业务机构，以在华日资汽车、电子等制造企业为主要客户，提供国际货代、仓储和国内运输。"}
+{"name": "闪送", "industries": ["logistics", "internet"], "business": "同城一对一急送服务", "intro": "2014年由薛鹏等创办的同城即时配送平台，采用一名配送员一次只送一单的“一对一急送”模式，运送文件、鲜花、蛋糕等物品。", "founded": 2014}
+{"name": "快狗打车", "industries": ["logistics", "internet"], "business": "同城货运、搬家与企业配送平台", "intro": "由58到家旗下的货运业务发展而来，原名58速运，2017年与香港GoGoVan合并，在香港及亚洲其他市场使用GOGOX品牌。"}
+{"name": "福佑卡车", "industries": ["logistics", "internet"], "business": "整车公路货运交易与运力调度平台", "intro": "2015年由单丹丹创办的公路整车货运平台，以算法定价和智能调度撮合物流企业与个体司机，提供整车运输履约服务。", "founded": 2015}
+{"name": "怡亚通", "industries": ["logistics", "retail", "trading"], "business": "快消与3C产品分销、品牌运营及供应链服务", "intro": "1997年由周国辉创办于深圳的供应链企业，经营“380”深度分销平台，并运营白酒等消费品牌，深圳投控为其第一大股东。", "founded": 1997}
+{"name": "利丰", "industries": ["trading", "logistics", "fashion"], "business": "服装等消费品的全球采购与供应链管理", "intro": "1906年由冯柏燎与李道明创立于广州，后迁至香港，由冯氏家族经营，为欧美零售商和品牌提供产品设计、采购、生产管理和物流服务。", "founded": 1906}
+{"name": "苏美达", "industries": ["trading", "machinery", "shipbuilding", "textiles"], "business": "大宗商品与机电贸易、发电设备、船舶及纺织服装", "intro": "国机集团旗下的贸易与制造企业，1978年成立于南京，业务涵盖钢材等大宗商品贸易、柴油发电机组、船舶制造、户外动力工具和校服品牌“伊顿纪德”。", "founded": 1978}
+{"name": "广新集团", "industries": ["conglomerate", "materials", "metals", "food"], "business": "新材料、生物医药与食品、数字创意等产业投资", "intro": "广东省属国有资本投资公司，由外贸企业发展而来，控股星湖科技、佛塑科技、省广集团和国义招标等上市公司，并为兴发铝业的主要股东。"}
+{"name": "广物控股", "industries": ["trading", "chemicals", "auto", "logistics"], "business": "大宗商品贸易、丙烯化工、汽车销售与物流", "intro": "广东省属国有企业，由物资流通系统发展而来，经营金属、能源化工贸易和汽车经销，旗下巨正源公司从事丙烷脱氢制丙烯和聚丙烯生产。"}
+{"name": "粤高速", "industries": ["transport"], "business": "高速公路投资、收费运营与养护管理", "intro": "广东省交通集团控股的公路企业，主要经营佛开高速、京珠高速广珠段等路段，并参股省内多条高速公路。", "founded": 1993}
+{"name": "赣粤高速", "industries": ["transport", "construction"], "business": "高速公路运营、养护工程与智慧交通", "intro": "江西省交通投资集团控股的公路企业，经营昌九、昌樟、昌泰等高速公路路段，并从事公路工程、机电和服务区经营业务。", "founded": 1998}

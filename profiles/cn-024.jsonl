@@ -1,0 +1,60 @@
+{"name": "中国能建安徽电建第一工程", "industries": ["construction", "power"], "business": "火电、核电常规岛与新能源工程的施工安装", "intro": "安徽电建一公司位于合肥，隶属于中国能建，从事大型火电机组、输变电和新能源工程的建筑安装，并参与核电站常规岛建设。"}
+{"name": "中国能建安徽电建第二工程", "industries": ["construction", "power"], "business": "火电、新能源与房屋建筑工程施工", "intro": "安徽电建二公司位于合肥，隶属于中国能建，长期从事火电厂的土建与安装施工，业务延伸至新能源和房屋建筑工程。"}
+{"name": "中国能建湖南火电建设", "industries": ["construction", "power"], "business": "火电、输变电与新能源工程的施工安装", "intro": "湖南火电位于湖南，隶属于中国能建，承担湖南省内外火电机组的建筑安装，并从事风电、光伏、输变电和海外电站工程。"}
+{"name": "中国能建广东火电工程", "industries": ["construction", "power", "nuclear"], "business": "火电、核电常规岛与海上风电工程施工", "intro": "广东火电位于广州，隶属于中国能建，承担广东地区大型火电机组建设，并参与岭澳、阳江等核电站常规岛的安装。"}
+{"name": "中国能建天津电力建设", "industries": ["construction", "power"], "business": "火电、核电常规岛与新能源工程的施工安装", "intro": "天津电建位于天津，隶属于中国能建，从事火电、燃机电站、核电常规岛和新能源工程的建筑安装，并承接海外电站项目。"}
+{"name": "中国能建山西电建", "industries": ["construction", "power"], "business": "火电、输变电与新能源工程的施工安装", "intro": "山西电建位于太原，隶属于中国能建，由山西省内电力施工企业发展而来，从事火电、风电、光伏和输变电工程建设。"}
+{"name": "中国能建江苏电力建设第一工程", "industries": ["construction", "power", "nuclear"], "business": "火电、核电常规岛与新能源工程的施工安装", "intro": "江苏电建一公司位于南京，隶属于中国能建，承担江苏等地大型火电机组建设，并从事燃机电站、新能源和电站检修维护业务。"}
+{"name": "中国能建数科集团", "industries": ["software", "power"], "business": "能源数字化、数据中心与智慧能源技术服务", "intro": "中能建数科集团是中国能建的数字化业务平台，从事能源与数字技术融合相关业务，参与压缩空气储能和算力设施项目的投资建设。"}
+{"name": "中国能建城市发展", "industries": ["real_estate", "construction"], "business": "城市综合开发与房地产投资建设", "intro": "中能建城市发展公司隶属于中国能建，从事城市综合开发、房地产和相关基础设施项目的投资与建设。"}
+{"name": "中国能建国际集团", "industries": ["construction", "power", "trading"], "business": "海外电力、水利与交通工程承包和市场开发", "intro": "中国能建国际集团是中国能建的国际业务平台，统筹集团海外市场开发，承揽境外水电、火电、新能源和基础设施工程。"}
+{"name": "中国能建建筑集团", "industries": ["construction"], "business": "房屋建筑、工业厂房与市政工程施工", "intro": "中能建建筑集团隶属于中国能建，以房屋建筑施工为主业，也承担工业、电力配套和市政工程。"}
+{"name": "中电工程", "industries": ["engineering", "power", "consulting"], "business": "电力工程勘察设计、规划咨询与总承包", "intro": "中电工程即中国电力工程顾问集团，隶属于中国能建，旗下有华北、华东、中南、西南、西北、东北六家大区电力设计院。"}
+{"name": "中国一冶", "industries": ["construction", "steel"], "business": "冶金工程、房屋建筑、市政与钢结构施工", "intro": "中国一冶位于武汉，隶属于中国中冶，因建设武汉钢铁公司而组建，现业务以房屋建筑、市政路桥、钢结构和冶金工程为主。", "founded": 1954}
+{"name": "中国二十冶", "industries": ["construction", "steel"], "business": "冶金工程、房屋建筑与市政基础设施施工", "intro": "中国二十冶位于上海，隶属于中国中冶，参与了宝钢各期工程建设，业务涵盖冶金工程、房屋建筑、市政和机电安装。"}
+{"name": "中国十七冶", "industries": ["construction", "steel"], "business": "冶金工程、房屋建筑与市政基础设施施工", "intro": "中国十七冶位于安徽马鞍山，隶属于中国中冶，因建设马鞍山钢铁基地而发展，业务扩展至房屋建筑、市政、公路和钢结构。"}
+{"name": "中国五冶", "industries": ["construction", "steel", "real_estate"], "business": "房屋建筑、冶金工程、市政与钢结构施工", "intro": "中国五冶位于成都，隶属于中国中冶，参与过鞍钢、武钢、攀钢和宝钢等钢铁基地建设，现承担公共建筑、市政和工业工程。", "founded": 1948}
+{"name": "中国十九冶", "industries": ["construction", "steel"], "business": "冶金工程、房屋建筑与市政基础设施施工", "intro": "中国十九冶隶属于中国中冶，因建设攀枝花钢铁基地而组建，总部后设于成都，业务涵盖冶金、公路桥梁、市政和房屋建筑。", "founded": 1966}
+{"name": "中冶天工", "industries": ["construction", "steel"], "business": "冶金工程、房屋建筑与市政基础设施施工", "intro": "中冶天工位于天津，隶属于中国中冶，由冶金施工企业重组而成，承担钢铁厂、房屋建筑、市政路桥和机电安装工程。"}
+{"name": "中冶建工", "industries": ["construction", "building_materials"], "business": "房屋建筑、市政工程施工与预拌混凝土生产", "intro": "中冶建工位于重庆，隶属于中国中冶，由早年的冶金建设队伍发展而来，在重庆地区承担公共建筑、市政和工业项目。"}
+{"name": "中冶宝冶", "industries": ["construction", "steel"], "business": "冶金工程、场馆建筑、主题乐园与钢结构施工", "intro": "中冶宝冶位于上海，隶属于中国中冶，因宝钢建设而发展，承建了北京冬奥会国家雪车雪橇中心，并参与北京环球影城等主题乐园建设。"}
+{"name": "中冶长天", "industries": ["engineering", "environment", "metals"], "business": "烧结球团、烟气净化与矿山工程的设计和总承包", "intro": "中冶长天位于长沙，前身为长沙黑色冶金矿山设计研究院，隶属于中国中冶，以铁矿烧结、球团工艺设计及活性炭烟气净化技术为专长。"}
+{"name": "中冶沈勘", "industries": ["engineering", "metals"], "business": "矿山设计、岩土工程勘察与尾矿库工程", "intro": "中冶沈勘位于沈阳，由冶金工业部所属勘察研究机构发展而来，从事岩土工程勘察、矿山设计、尾矿工程和测绘业务。"}
+{"name": "中冶置业", "industries": ["real_estate"], "business": "住宅、商业地产开发与城市综合开发", "intro": "中冶置业原为中国中冶的房地产开发企业，总部位于北京，在北京、南京、天津等城市开发住宅和综合体项目，现归属中国五矿旗下地产板块。"}
+{"name": "中冶交通建设集团", "industries": ["construction"], "business": "公路、桥梁、市政与轨道交通工程施工", "intro": "中冶交通建设集团是中国中冶从事交通基础设施业务的企业，承担高速公路、桥梁、市政道路和轨道交通工程。"}
+{"name": "中冶武勘", "industries": ["engineering"], "business": "岩土工程勘察、测绘地理信息与地基基础施工", "intro": "中冶武勘位于武汉，原为冶金工业部武汉勘察研究机构，因武钢建设需要而设立，从事工程勘察、测绘、岩土治理和智慧城市数据服务。", "founded": 1955}
+{"name": "中国化学工程", "industries": ["construction", "engineering", "chemicals"], "business": "化工、石化、煤化工工程承包与化工新材料生产", "intro": "中国化学工程集团由化学工业部所属设计施工单位发展而来，旗下有天辰、成达、五环、东华、赛鼎等工程公司，并投资己二腈、气凝胶等实业。", "founded": 1953}
+{"name": "中国天辰工程", "industries": ["engineering", "chemicals"], "business": "化工、石化、矿物工程的设计与总承包", "intro": "天辰公司位于天津，前身为化学工业部第一设计院，隶属于中国化学工程，承担纯碱、己内酰胺等项目，并在山东投资建设己二腈生产基地。", "founded": 1953}
+{"name": "中国五环工程", "industries": ["engineering", "chemicals"], "business": "煤气化、合成氨、磷复肥等化工工程设计与总承包", "intro": "五环公司位于武汉，前身为化学工业部第四设计院，隶属于中国化学工程，在煤气化、合成氨尿素和磷化工项目方面积累较多。", "founded": 1958}
+{"name": "中国成达工程", "industries": ["engineering", "chemicals"], "business": "天然气化工、氯碱、纯碱工程设计与总承包", "intro": "成达公司位于成都，前身为化学工业部第八设计院，隶属于中国化学工程，在印度尼西亚、越南等国承担化肥、纯碱和电站总承包项目。"}
+{"name": "东华工程科技", "industries": ["engineering", "chemicals", "environment"], "business": "煤制乙二醇、钛白粉、磷化工与环保工程总承包", "intro": "东华科技位于合肥，前身为化学工业部第三设计院，隶属于中国化学工程，从事化工设计与总承包，并投资可降解材料等实业。", "founded": 1963}
+{"name": "华陆工程科技", "industries": ["engineering", "chemicals"], "business": "煤化工、多晶硅、石油化工工程设计与总承包", "intro": "华陆公司位于西安，前身为化学工业部第六设计院，隶属于中国化学工程，承担煤气化、有机硅和多晶硅项目，并参与气凝胶产业化。", "founded": 1965}
+{"name": "赛鼎工程", "industries": ["engineering", "chemicals", "coal"], "business": "煤制天然气、甲醇、焦化等煤化工工程设计", "intro": "赛鼎公司位于太原，前身为化学工业部第二设计院，隶属于中国化学工程，以碎煤加压气化、煤制天然气和焦炉气利用工程见长。", "founded": 1958}
+{"name": "中国化学工程第三建设", "industries": ["construction", "chemicals"], "business": "石油化工、煤化工装置的土建与安装施工", "intro": "中化三建隶属于中国化学工程，前身为化学工业部所属施工企业，长期以安徽为基地，承担化肥、煤化工、石化装置和大型储罐安装。"}
+{"name": "中国化学工程第七建设", "industries": ["construction", "chemicals"], "business": "石油化工、天然气化工装置施工与总承包", "intro": "中化七建位于成都，隶属于中国化学工程，前身为化学工业部所属施工企业，海外业务较多，承担了俄罗斯波罗的海化工综合体项目。"}
+{"name": "中国化学工程第十一建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十一建位于河南开封，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化肥、煤化工和石油化工装置建设。"}
+{"name": "中国化学工程第十三建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十三建总部在河北，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化工、石化、市政和环保工程施工。"}
+{"name": "中国化学工程第十四建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十四建位于南京，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化工、石化装置和基础设施工程施工。"}
+{"name": "中国核工业建设", "industries": ["construction", "nuclear"], "business": "核电站核岛、国防军工与工业民用工程建设", "intro": "中国核建隶属于中核集团，承担了中国大陆绝大多数核电机组的核岛土建与安装，旗下有中核二三、中核五公司、中核华兴和中核二二等企业。"}
+{"name": "中核二三建设", "industries": ["construction", "nuclear"], "business": "核岛设备与管道安装、核电检修与工业安装", "intro": "中核二三位于北京，是中国核建旗下以核工程安装为主业的企业，承担大亚湾、岭澳等核电站的核岛安装，并从事石化和检修工程。", "founded": 1958}
+{"name": "中核五公司", "industries": ["construction", "nuclear"], "business": "核电站安装、核级管道预制与石化工程安装", "intro": "中核五公司位于上海，是中国核建的成员企业，参与秦山、三门等核电站的建设安装，也承担石化和工业安装工程。"}
+{"name": "中国核工业华兴建设", "industries": ["construction", "nuclear"], "business": "核电站土建、房屋建筑与市政工程施工", "intro": "中核华兴位于南京，是中国核建的成员企业，承担了大亚湾、岭澳、田湾等核电站的核岛土建施工，并从事公共建筑和基础设施工程。", "founded": 1958}
+{"name": "中国核工业第二二建设", "industries": ["construction", "nuclear"], "business": "核电站土建、房屋建筑与市政工程施工", "intro": "中核二二位于武汉，是中国核建的成员企业，承担秦山、昌江等核电站的土建工程，并从事工业与民用建筑、市政施工。", "founded": 1958}
+{"name": "中核坤华能源", "industries": ["power", "construction"], "business": "能源项目的投资与建设", "intro": "中核坤华能源隶属于中国核建，从事能源相关项目的投资建设。"}
+{"name": "中核勘察设计研究院", "industries": ["engineering", "nuclear"], "business": "核工程与民用工程的勘察、测绘和设计", "intro": "中核勘察设计研究院隶属于中国核工业系统，从事核设施和工业民用工程的岩土勘察、测绘与设计咨询。"}
+{"name": "中国建材集团", "industries": ["building_materials", "materials", "engineering"], "business": "水泥、石膏板、玻璃纤维、风电叶片与碳纤维", "intro": "中国建材集团由原中国建材与中材集团重组而成，旗下有天山股份、北新建材、中国巨石、中材科技、中复神鹰等企业，业务覆盖建材与无机新材料。", "founded": 1984, "standing": ["global500"]}
+{"name": "中国中材国际工程", "industries": ["engineering", "construction", "machinery"], "business": "水泥生产线设计、装备制造、总承包与运维", "intro": "中材国际隶属于中国建材集团，在海外承建了大量水泥生产线，旗下有天津、南京、成都、合肥等地的水泥设计研究机构和装备企业。"}
+{"name": "北新建材", "industries": ["building_materials", "chemicals"], "business": "石膏板、轻钢龙骨、防水材料与建筑涂料", "intro": "北新建材是中国建材集团旗下企业，拥有“龙牌”“泰山”“梦牌”等石膏板品牌，后进入防水和涂料领域，并控股嘉宝莉。", "founded": 1979}
+{"name": "中国建材总院", "industries": ["research", "building_materials", "testing"], "business": "水泥、玻璃、陶瓷等建材研究与检验认证", "intro": "中国建材总院是中国建材集团的科研机构，从事水泥混凝土、特种玻璃、石英和陶瓷材料研究，旗下国检集团从事建材检验认证。"}
+{"name": "中国国际工程咨询", "industries": ["consulting", "engineering"], "business": "重大项目评估、规划咨询与政策研究", "intro": "中咨公司是由国务院国资委管理的中央企业，承担国家重大建设项目的前期评估论证，参与过三峡工程、西气东输、京沪高铁等项目咨询。", "founded": 1982}
+{"name": "中煤地质总局", "industries": ["metals", "coal", "engineering"], "business": "煤炭等矿产地质勘查、地理信息与生态修复", "intro": "中国煤炭地质总局是从事煤炭地质勘查的中央单位，下设多家省级煤田地质机构和航测遥感、水文地质单位，业务扩展至化工矿产与环境治理。", "founded": 1953}
+{"name": "中煤科工集团", "industries": ["coal", "machinery", "engineering", "research"], "business": "煤矿采掘装备制造、安全技术、设计与工程", "intro": "中国煤炭科工集团由煤炭科学研究总院和中煤国际工程设计研究总院合并组建，旗下有天地科技，产品包括采煤机、掘进机、液压支架和瓦斯防治装备。", "founded": 2008}
+{"name": "中煤科工集团重庆设计研究院", "industries": ["engineering", "coal", "environment"], "business": "煤矿、市政、建筑与环保工程的设计和总承包", "intro": "重庆设计院隶属于中国煤炭科工集团，由煤炭工业部所属设计机构发展而来，从事煤矿设计、瓦斯利用、市政公用和建筑设计。"}
+{"name": "中煤科工集团西安设计工程", "industries": ["engineering", "coal"], "business": "煤矿、选煤厂与民用建筑的设计和工程总承包", "intro": "西安设计公司隶属于中国煤炭科工集团，前身为煤炭工业部西安设计研究院，承担陕西、内蒙古等地大型煤矿和选煤厂设计。"}
+{"name": "中煤第三建设", "industries": ["construction", "coal"], "business": "矿井建设、矿山机电安装与房建市政施工", "intro": "中煤三建位于安徽，隶属于中煤矿山建设集团，从事煤矿及非煤矿井的井筒、巷道和地面工程施工，并承担市政与地铁工程。"}
+{"name": "中煤第五建设", "industries": ["construction", "coal"], "business": "矿井井筒、巷道施工与矿山机电安装", "intro": "中煤五建从事煤矿建设施工，承担立井井筒、冻结凿井、巷道掘进和矿山地面建筑安装工程，也承接市政和隧道项目。"}
+{"name": "中煤第一建设", "industries": ["construction", "coal"], "business": "矿井井筒、巷道施工与矿山机电安装", "intro": "中煤一建从事煤矿建设施工，承担立井、斜井、巷道和地面建筑安装工程，业务也涉及煤矿生产承包和市政项目。"}
+{"name": "中国有色工程", "industries": ["engineering", "metals"], "business": "有色金属矿山、冶炼工程的设计与总承包"}
+{"name": "中国恩菲工程技术", "industries": ["engineering", "metals", "environment"], "business": "有色金属采矿、冶炼、多晶硅与环保工程设计", "intro": "中国恩菲前身为北京有色冶金设计研究总院，隶属于中国五矿系统，开发了氧气底吹炼铜技术，参与三山岛金矿、巴布亚新几内亚瑞木镍钴等项目。", "founded": 1953}
+{"name": "中国瑞林工程技术", "industries": ["engineering", "metals", "environment"], "business": "铜等有色金属采选冶工程设计与总承包", "intro": "中国瑞林位于南昌，前身为南昌有色冶金设计研究院，承担了贵溪冶炼厂等铜冶炼项目设计，并从事市政、环保工程和冶金装备业务。", "founded": 1957}
+{"name": "中国十五冶金建设", "industries": ["construction", "metals"], "business": "有色金属矿山与冶炼厂的建设、采矿承包", "intro": "中国十五冶长期以湖北为基地，隶属于中国有色矿业集团，承担铜、铝等有色冶炼工程施工，并在赞比亚等国从事矿山建设与采矿服务。", "founded": 1953}

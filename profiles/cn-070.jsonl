@@ -1,0 +1,60 @@
+{"name": "SHEIN", "industries": ["ecommerce", "fashion", "internet"], "business": "时尚服饰、家居等商品的跨境线上零售与平台业务", "intro": "SHEIN主要面向海外消费者，通过自有应用和网站销售女装、男装、配饰及家居用品，以小批量试产、按销量返单的柔性供应链模式著称，供应链集中在广东。"}
+{"name": "同程旅行", "industries": ["internet", "travel"], "business": "机票、火车票、酒店、景区门票等在线旅行预订", "intro": "同程旅行由同程网络与艺龙旅行网合并而成，用户大量来自微信小程序入口，业务覆盖交通票务、住宿预订和度假服务，并经营酒店管理业务。", "founded": 2004}
+{"name": "汽车之家", "industries": ["internet", "auto", "advertising"], "business": "汽车资讯内容、线上营销、二手车交易信息服务", "intro": "汽车之家以车型库、评测内容和车主论坛起家，主要客户是汽车厂商和经销商，旗下还有二手车平台“二手车之家”和拍卖平台“天天拍车”。", "founded": 2005}
+{"name": "58同城", "industries": ["internet"], "business": "房产、招聘、二手车、本地服务等分类信息平台", "intro": "58同城由姚劲波创办，后与赶集网合并，旗下有房产平台安居客等业务；到家服务、二手交易平台转转均由其内部孵化。", "founded": 2005}
+{"name": "去哪儿网", "industries": ["internet", "travel"], "business": "机票、酒店、火车票和度假产品的搜索与预订", "intro": "去哪儿网以机票比价搜索起步，后发展为综合在线旅行预订平台，2015年与携程达成合并，现为携程集团旗下品牌。", "founded": 2005}
+{"name": "BOSS直聘", "industries": ["internet", "hr"], "business": "求职者与招聘方直接沟通的移动招聘平台", "intro": "BOSS直聘由赵鹏创办，运营主体为看准科技，以求职者与用人经理在线直接聊天的“直聘”模式和算法推荐区别于传统简历投递网站。", "founded": 2014}
+{"name": "360集团", "industries": ["cybersecurity", "internet", "ai"], "business": "安全软件、浏览器、搜索、政企安全与人工智能产品", "intro": "360集团由周鸿祎创办，以免费的360安全卫士、360杀毒进入市场，另有360安全浏览器、360搜索和智能硬件，并面向政府和企业提供网络安全服务。", "founded": 2005}
+{"name": "搜狐", "industries": ["internet", "media", "games"], "business": "新闻门户、视频平台与网络游戏", "intro": "搜狐由张朝阳创办，是中国早期的门户网站之一，旗下有搜狐新闻、搜狐视频，以及以《天龙八部》系列游戏为代表的畅游公司。", "founded": 1996}
+{"name": "新浪", "industries": ["internet", "media"], "business": "新闻门户、移动资讯与财经信息服务", "intro": "新浪由四通利方与华渊资讯网合并而来，是中国早期的门户网站之一，旗下有新浪新闻、新浪财经、新浪体育等，也是微博的控股股东。", "founded": 1998}
+{"name": "哈啰", "industries": ["internet", "transport"], "business": "共享单车、共享电动自行车、顺风车与电动车销售", "intro": "哈啰原名哈罗单车，从共享单车起步，后与永安行旗下公共自行车业务合并，陆续扩展至助力车、顺风车、租车和两轮电动车等出行业务。", "founded": 2016}
+{"name": "货拉拉", "industries": ["internet", "logistics"], "business": "同城与跨城货运、搬家、跑腿、企业物流的线上平台", "intro": "货拉拉由周胜馥创办，最初在中国香港以EasyVan名称运营，海外市场使用Lalamove品牌，平台连接货主与社会货车司机，提供即时用车服务。", "founded": 2013}
+{"name": "满帮集团", "industries": ["internet", "logistics"], "business": "公路货运车货匹配、货运信息与交易平台", "intro": "满帮集团由运满满与货车帮于2017年合并组成，两个平台连接货主与卡车司机，并为双方提供运单交易及相关增值服务。"}
+{"name": "喜马拉雅", "industries": ["internet", "media"], "business": "有声书、播客、音频课程与直播等在线音频服务", "intro": "喜马拉雅由余建军等人创办，是中国主要的综合音频平台之一，内容包括有声书、相声评书、儿童故事和知识课程，收入来自会员、广告与直播。", "founded": 2012}
+{"name": "虎牙", "industries": ["internet", "games", "entertainment"], "business": "游戏直播、电竞赛事直播与游戏相关服务", "intro": "虎牙前身为YY直播旗下的游戏直播业务，后从欢聚集团分拆并由腾讯控股，主要转播英雄联盟、王者荣耀等游戏内容和电竞赛事。", "founded": 2014}
+{"name": "斗鱼", "industries": ["internet", "games", "entertainment"], "business": "游戏直播、赛事直播与泛娱乐直播", "intro": "斗鱼脱胎于AcFun弹幕网的生放送直播业务，由陈少杰等人创办，以游戏主播和电竞赛事直播为主要内容，腾讯为其主要股东。", "founded": 2014}
+{"name": "陌陌", "industries": ["internet"], "business": "基于地理位置的移动社交与直播应用", "intro": "陌陌由唐岩创办，以基于位置的陌生人社交起步，后加入直播等功能；其上市主体现名挚文集团，旗下还有社交应用探探。", "founded": 2011}
+{"name": "豆瓣", "industries": ["internet", "culture"], "business": "图书、电影、音乐评分点评与兴趣小组社区", "intro": "豆瓣由杨勃创办，以用户对图书、电影和音乐的评分、评论闻名，另有豆瓣小组、同城活动和阅读等产品，豆瓣评分是观影和选书的常用参考。", "founded": 2005}
+{"name": "苏宁易购", "industries": ["retail", "ecommerce"], "business": "家电、手机、电脑等商品的线上线下零售", "intro": "苏宁易购由张近东创办，以空调专卖店起家，发展为全国性家电连锁零售商，经营直营门店、县镇加盟店“零售云”和线上商城。", "founded": 1990}
+{"name": "叮咚买菜", "industries": ["ecommerce", "retail", "food"], "business": "生鲜食品、日用品的线上销售与即时配送", "intro": "叮咚买菜由梁昌霖创办，采用前置仓模式，在社区周边设仓并由骑手配送蔬菜、肉禽、水产等商品，业务以江浙沪地区为主，另有自有品牌食品。", "founded": 2017}
+{"name": "途牛", "industries": ["internet", "travel"], "business": "跟团游、自助游等休闲旅游产品的在线预订", "intro": "途牛由于敦德、严海锋创办，以跟团游线路预订起步，销售旅行社和自营的国内、出境度假产品，“牛人专线”为其自营跟团游品牌。", "founded": 2006}
+{"name": "马蜂窝", "industries": ["internet", "travel"], "business": "旅游攻略、游记社区与旅行产品预订", "intro": "马蜂窝由陈罡、吕刚创办，以用户撰写的游记、攻略和目的地问答积累内容，并在此基础上提供酒店、当地玩乐和度假产品预订。", "founded": 2006}
+{"name": "当当", "industries": ["ecommerce", "retail", "media"], "business": "图书、音像制品及百货的线上销售", "intro": "当当由李国庆、俞渝创办，是中国较早的网上书店，以图书零售为主，兼营百货商品和电子书，并开设实体书店。", "founded": 1999}
+{"name": "得到", "industries": ["education", "internet", "media"], "business": "音频课程、听书、电子书等知识服务产品", "intro": "得到由罗振宇创办的思维造物公司运营，源于“罗辑思维”节目，产品包括得到App的付费课程和每天听本书，并举办“时间的朋友”跨年演讲。"}
+{"name": "链家", "industries": ["property_services", "internet"], "business": "二手房买卖、新房销售与房屋租赁经纪服务", "intro": "链家由左晖在北京创办，以直营门店从事房产经纪，建有真实房源数据库“楼盘字典”；贝壳找房由其发展而来，链家现为贝壳旗下品牌。", "founded": 2001}
+{"name": "车好多", "industries": ["internet", "auto", "ecommerce"], "business": "二手车线上交易及相关检测、金融与售后服务", "intro": "车好多集团由杨浩涌创办，核心业务为瓜子二手车，该业务由赶集网孵化后独立，最初采用个人对个人的直卖模式，后转向平台与严选经营。", "founded": 2015}
+{"name": "易车", "industries": ["internet", "auto", "advertising"], "business": "汽车资讯、导购内容与汽车厂商营销服务", "intro": "易车由李斌创办，提供车型报价、评测视频和购车导购，为汽车厂商及经销商提供数字营销；公司曾在纽约上市，后由腾讯等牵头完成私有化。", "founded": 2000}
+{"name": "赛维时代", "industries": ["ecommerce", "fashion"], "business": "服饰、家居等自有品牌商品的跨境线上零售", "intro": "赛维时代主要通过亚马逊、沃尔玛等海外平台销售服装和非服饰类商品，拥有家居服品牌Ekouaer、男装品牌Coofandy等自有品牌。", "founded": 2012}
+{"name": "傲基股份", "industries": ["ecommerce", "furniture", "logistics"], "business": "家具家居类产品的跨境销售与海外物流服务", "intro": "傲基股份以跨境电商起步，通过亚马逊等海外平台销售自有品牌家具、家居及电动工具等产品，并向其他卖家提供大件商品的海外仓储物流服务。", "founded": 2010}
+{"name": "致欧科技", "industries": ["ecommerce", "furniture"], "business": "自有品牌家具、家居、宠物用品的研发与跨境销售", "intro": "致欧科技由宋川创办，主要通过亚马逊等平台向欧洲和北美消费者销售家居产品，旗下品牌有SONGMICS、VASAGLE和FEANDREA。", "founded": 2010}
+{"name": "通拓科技", "industries": ["ecommerce"], "business": "电子、家居等多品类商品的跨境出口零售", "intro": "通拓科技主要通过亚马逊、eBay、速卖通等第三方平台向海外消费者销售多品类商品，曾为上市公司华鼎股份的子公司。"}
+{"name": "华凯易佰", "industries": ["ecommerce"], "business": "汽车配件、家居、工业用品等商品的跨境出口零售", "intro": "华凯易佰前身为从事展馆设计的华凯创意，收购易佰网络后转以跨境电商为主业，通过亚马逊等平台销售商品，并向其他卖家提供运营服务。"}
+{"name": "跨境通", "industries": ["ecommerce"], "business": "跨境出口零售与母婴等商品的进口分销", "intro": "跨境通前身为服装企业百圆裤业，收购环球易购后转向跨境电商；其进口业务由子公司优壹电商经营，向国内渠道分销母婴等品类商品。"}
+{"name": "兰亭集势", "industries": ["ecommerce", "fashion"], "business": "服装等商品面向海外消费者的线上零售", "intro": "兰亭集势由郭去疾等人创办，是中国较早从事跨境出口零售的电商企业，以婚纱礼服定制销售起步，主要通过自营网站面向海外个人消费者。", "founded": 2007}
+{"name": "执御", "industries": ["ecommerce", "fashion"], "business": "面向中东市场的服饰、家居等商品移动电商", "intro": "执御主要在中东市场运营移动电商应用Jollychic，向沙特阿拉伯、阿联酋等国消费者销售服饰、家居和电子产品，是较早进入该地区的中国电商企业。", "founded": 2012}
+{"name": "有赞", "industries": ["software", "ecommerce"], "business": "微商城、门店管理、客户管理等零售SaaS软件", "intro": "有赞由白鸦创办，原名“口袋通”，为商家提供在微信等渠道开设网店的工具，产品包括有赞微商城、有赞零售、有赞美业和有赞CRM。", "founded": 2012}
+{"name": "微盟集团", "industries": ["software", "advertising", "ecommerce"], "business": "商家SaaS软件与微信等渠道的广告投放服务", "intro": "微盟集团由孙涛勇创办，依托微信生态为商家提供微商城、智慧零售、智慧餐饮等软件，同时代理腾讯等平台的精准营销广告。", "founded": 2013}
+{"name": "蘑菇街", "industries": ["internet", "ecommerce", "fashion"], "business": "女性时尚导购、直播电商与人工智能创作工具", "intro": "蘑菇街由陈琪等人创办，以女性时尚导购社区起步，后与美丽说合并，转向以直播带货为主的时尚电商，并开发面向商家的人工智能工具。", "founded": 2011}
+{"name": "洋码头", "industries": ["ecommerce"], "business": "海外商品的跨境进口零售平台", "intro": "洋码头由曾碧波创办，主打由海外买手入驻并直接向国内消费者销售商品的“买手制”模式，并建有国际物流服务“贝海国际”。"}
+{"name": "转转集团", "industries": ["internet", "ecommerce"], "business": "二手手机、数码及其他闲置物品的交易与质检服务", "intro": "转转由58同城孵化，后与二手手机交易平台找靓机合并，以官方验机服务为特色，并曾引入腾讯投资，后收购二手奢侈品平台红布林。", "founded": 2015}
+{"name": "万物新生", "industries": ["ecommerce", "environment", "retail"], "business": "手机等二手电子产品的回收、检测与销售", "intro": "万物新生原名爱回收，由陈雪峰创办，旗下有回收门店“爱回收”、商家交易平台“拍机堂”和零售平台“拍拍”，京东为其主要股东。", "founded": 2011}
+{"name": "多点Dmall", "industries": ["software", "retail", "cloud"], "business": "零售企业数字化系统与线上线下一体化服务", "intro": "多点Dmall由物美集团创始人张文中创办，为超市、便利店等零售企业提供Dmall OS操作系统及相关软件，客户包括物美、麦德龙中国等。", "founded": 2015}
+{"name": "朴朴超市", "industries": ["ecommerce", "retail", "food"], "business": "生鲜食品和日用商品的30分钟即时配送", "intro": "朴朴超市采用自营前置仓模式，用户通过手机下单后由骑手配送到家，业务从福州起步，扩展至厦门、深圳、广州等城市。", "founded": 2016}
+{"name": "本来生活", "industries": ["ecommerce", "food", "agriculture"], "business": "水果、蔬菜、肉禽水产等生鲜食品的线上销售", "intro": "本来生活由媒体人喻华峰创办，以产地直采的生鲜食品为主要商品，曾因推广褚时健种植的“褚橙”而为消费者熟知。", "founded": 2012}
+{"name": "云集", "industries": ["ecommerce", "retail"], "business": "会员制社交电商平台", "intro": "云集由肖尚略创办，采用会员制电商模式，由会员通过社交渠道分享商品，经营美妆、食品、家居等品类及自有品牌。", "founded": 2015}
+{"name": "红布林", "industries": ["ecommerce", "fashion"], "business": "二手奢侈品及时尚商品的寄卖、鉴定与销售", "intro": "红布林原名Plum，由徐薇创办，为个人用户提供闲置箱包、服饰、腕表的寄卖服务，并承担鉴定、定价和护理等环节，后被转转集团收购。", "founded": 2017}
+{"name": "多抓鱼", "industries": ["ecommerce", "retail", "culture"], "business": "二手书及二手服饰的回收、清洁翻新与销售", "intro": "多抓鱼由猫助创办，名称取自法语“déjà vu”的谐音，以二手书统一回收、消毒翻新后再售的模式为特色，并在北京、上海开设实体店。", "founded": 2017}
+{"name": "土巴兔", "industries": ["internet", "furniture", "construction"], "business": "家庭装修撮合、装修质检与家居信息服务", "intro": "土巴兔由王国彬创办，平台连接业主与装修公司，提供报价、装修保和工程质检等服务，并发布装修案例和知识内容。"}
+{"name": "齐家网", "industries": ["internet", "furniture", "ecommerce"], "business": "家庭装修撮合平台与建材家居团购", "intro": "齐家网由邓华金创办，以建材团购起步，后转为连接业主与装修公司的装修服务平台，其上市主体为齐屹科技。"}
+{"name": "群核科技", "industries": ["software", "furniture", "ai"], "business": "云端三维室内设计软件与空间数据服务", "intro": "群核科技由黄晓煌等人创办，核心产品为云端室内设计软件酷家乐，国际版名为Coohom，用户包括家居企业、设计师和装修公司，可在线快速渲染效果图。", "founded": 2011}
+{"name": "宝尊电商", "industries": ["ecommerce", "advertising", "software"], "business": "品牌电商代运营、数字营销、仓储物流与品牌管理", "intro": "宝尊电商由仇文彬创办，为国际服饰、电子、快消等品牌在华运营官方网店，并收购了Gap大中华区业务，开展品牌管理。", "founded": 2007}
+{"name": "壹网壹创", "industries": ["ecommerce", "advertising", "beauty"], "business": "美妆、个护等快消品牌的网店代运营与营销", "intro": "壹网壹创以运营百雀羚天猫旗舰店起步，为美妆、个人护理、食品等品牌提供网店运营、视觉设计、营销策划和线上分销服务。", "founded": 2012}
+{"name": "丽人丽妆", "industries": ["ecommerce", "beauty", "retail"], "business": "化妆品品牌官方旗舰店的线上零售与代运营", "intro": "丽人丽妆由黄韬创办，主要在天猫平台为国际及国内化妆品品牌开设和运营官方旗舰店，多采用买断商品后销售的电商零售模式。"}
+{"name": "若羽臣", "industries": ["ecommerce", "advertising", "beauty"], "business": "消费品牌电商代运营、品牌管理与自有品牌经营", "intro": "若羽臣由王玉创办，为母婴、美妆、保健品等品牌提供线上代运营服务，并经营自有家庭清洁品牌“绽家”和保健品品牌“斐萃”。", "founded": 2011}
+{"name": "吉宏股份", "industries": ["ecommerce", "paper_packaging"], "business": "跨境社交电商与食品等快消品的纸质包装", "intro": "吉宏股份以彩色包装印刷起家，为食品、日化企业生产彩盒、纸袋等包装，后发展跨境社交电商，通过社交媒体广告向东南亚等地消费者销售商品。", "founded": 2003}
+{"name": "虎扑", "industries": ["internet", "sports", "media"], "business": "篮球、足球、电竞赛事资讯与体育社区", "intro": "虎扑由程杭创办，以篮球论坛起步，提供NBA、足球和电竞赛事的比分、资讯与讨论，“步行街”为其用户讨论区，并孵化了导购平台识货。", "founded": 2004}
+{"name": "快看漫画", "industries": ["internet", "entertainment", "culture"], "business": "原创漫画阅读平台与漫画版权开发", "intro": "快看漫画由漫画作者陈安妮创办，平台以条漫形式的原创作品为主，并将漫画作品授权改编为动画、影视剧和衍生品。", "founded": 2014}
+{"name": "36氪", "industries": ["media", "internet", "business_services"], "business": "科技与创业资讯、广告营销和企业服务", "intro": "36氪由刘成城创办，主要报道科技公司、创业投资和新经济领域，并为企业和投资机构提供营销、活动及研究咨询服务。", "founded": 2010}
+{"name": "虎嗅", "industries": ["media", "internet"], "business": "商业与科技资讯、评论及会员内容服务", "intro": "虎嗅由媒体人李岷创办，发布商业、科技和社会话题的报道与评论文章，并经营会员内容、广告营销和线下活动。", "founded": 2012}
+{"name": "即刻", "industries": ["internet"], "business": "以兴趣圈子为单位的内容分享与社交应用", "intro": "即刻最初是由用户订阅主题、接收信息推送的工具，后转为兴趣社区，用户在“圈子”中发表动态；其团队还开发了播客应用小宇宙。", "founded": 2015}
+{"name": "Soul", "industries": ["internet", "ai"], "business": "基于兴趣与性格匹配的社交应用", "intro": "Soul由张璐创办，用户以虚拟形象和性格测试结果匹配交流，不以真实照片为主要社交依据，并在产品中引入人工智能对话等功能。"}

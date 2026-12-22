@@ -18,8 +18,43 @@ from logos import groups  # noqa: E402
 
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["name", "full_name", "aliases", "nature", "industry", "sub", "parent", "hq", "cities", "listed", "scale",
-          "website", "campus_site", "system", "hires", "roles", "notes", "logo"]
+          "website", "campus_site", "system", "hires", "roles", "notes", "logo", "industries", "business", "intro", "facts"]
 ORDER = ["cn", "au", "sg", "hk", "gb", "us", "jp", "de"]
+
+
+LISTS = ("aliases", "cities", "hires", "roles", "industries")
+OWNERS = {"央企", "地方国企"}   # who owns an employer, not what it does: `nature` says it
+
+
+def profiles(cc: str) -> dict[str, dict]:
+    """profiles/<cc>-NNN.jsonl (PROFILE_BRIEF.md), by the employer's name."""
+    out = {}
+    for f in sorted((ROOT / "profiles").glob(f"{cc}-*.jsonl")):
+        for line in f.read_text(encoding="utf-8").splitlines():
+            if line.strip():
+                p = json.loads(line)
+                out[p["name"]] = p
+    return out
+
+
+def enrich(recs: list[dict], cc: str, fin: dict[str, dict], names: dict[str, tuple[str, str]]) -> None:
+    """What each employer does and how strong it is: its profile, and the figures of data/finance.json (scripts/finance.py).
+    `industry` keeps a readable name, for readers that know only it: the main industry, never an ownership."""
+    ps = profiles(cc)
+    for r in recs:
+        p, f = ps.get(r["name"]) or {}, fin.get(f"{cc}:{r['name']}") or {}
+        r["industries"], r["business"], r["intro"] = p.get("industries") or [], p.get("business") or "", p.get("intro") or ""
+        if r["industries"]:
+            r["industry"] = names[r["industries"][0]][0 if cc == "cn" else 1]
+        elif r["industry"] in OWNERS:
+            r["industry"] = ""
+        facts = {k: v for k, v in f.items() if k not in ("business", "controller", "founded") and v not in ("", None)}
+        year = p.get("founded") or (f.get("founded") if not f.get("group") else None)   # the business's, before the legal entity's
+        if year:
+            facts["founded"] = year
+        if p.get("standing"):
+            facts["standing"] = p["standing"]
+        r["facts"] = facts
 
 
 def group_logos(recs: list[dict], marks: dict[str, str]) -> int:
@@ -51,6 +86,9 @@ def main() -> int:
     countries = []
     f = ROOT / "dist" / "logos.json"   # scripts/logos_pick.py: homepage -> its picture in docs/logos/
     logos = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    fin = json.loads((ROOT / "data" / "finance.json").read_text(encoding="utf-8"))
+    names = {x[0]: (x[1], x[2]) for x in (y.split("\t") for y in (ROOT / "data" / "industries.tsv").read_text(encoding="utf-8").splitlines())
+             if len(x) == 4 and not x[0].startswith("#")}
     marks = {g: logos[page] for g, page in groups() if page in logos}
     for f in sorted((ROOT / "dist").glob("*.json"), key=lambda p: (ORDER.index(p.stem) if p.stem in ORDER else 99, p.stem)):
         if len(f.stem) != 2:
@@ -59,7 +97,8 @@ def main() -> int:
         for r in recs:
             r["logo"] = logos.get(r.get("website") or "") or logos.get(r.get("campus_site") or "", "")
         group_logos(recs, marks)
-        rows = [[r.get(k) or ("" if k not in ("aliases", "cities", "hires", "roles") else []) for k in FIELDS]
+        enrich(recs, f.stem, fin, names)
+        rows = [[r.get(k) or ([] if k in LISTS else {} if k == "facts" else "") for k in FIELDS]
                 for r in recs]
         body = json.dumps({"fields": FIELDS, "rows": rows}, ensure_ascii=False, separators=(",", ":"))
         (out / f"{f.stem}.json").write_text(body, encoding="utf-8")
@@ -67,6 +106,7 @@ def main() -> int:
                           "careers": sum(bool(r.get("campus_site")) for r in recs),
                           "system": sum(bool(r.get("system")) for r in recs),
                           "logos": sum(bool(r["logo"]) for r in recs),
+                          "intros": sum(bool(r["intro"]) for r in recs),
                           "sha": hashlib.sha256(body.encode("utf-8")).hexdigest()[:12]})
         print(f"{f.stem}: {len(recs)} employers")
     # "version" is the build time, so a copy built later the same day is still told apart; "sha" lets a reader

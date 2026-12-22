@@ -1,0 +1,60 @@
+{"name": "创世纪", "industries": ["machinery"], "business": "钻铣加工中心、立式加工中心与龙门加工中心", "intro": "数控机床上市公司，前身为消费电子结构件厂商劲胜精密，现以子公司深圳创世纪为经营主体，“台群”品牌钻攻机主要用于手机等金属件加工。"}
+{"name": "纽威数控", "industries": ["machinery"], "business": "大型加工中心、数控车床与镗铣床", "intro": "位于苏州的数控机床企业，与工业阀门制造商纽威股份同源，生产龙门加工中心、卧式车床和立式加工中心，用于汽车、能源和工程机械行业。"}
+{"name": "拓斯达", "industries": ["robotics", "machinery"], "business": "工业机器人、注塑机与数控机床", "intro": "位于东莞的智能装备企业，由注塑机辅助设备和机械手起步，产品扩展至多关节机器人、注塑机及五轴数控机床，旗下埃弗米从事机床业务。", "founded": 2007}
+{"name": "华锐精密", "industries": ["machinery", "materials"], "business": "硬质合金数控刀片与整体刀具", "intro": "位于硬质合金产业集聚地株洲的刀具制造商，产品以车削、铣削和钻削用数控刀片为主，应用于汽车、模具、通用机械等金属加工。", "founded": 2007, "standing": ["little_giant"]}
+{"name": "欧科亿", "industries": ["machinery", "materials"], "business": "数控刀片与硬质合金锯齿、圆片制品", "intro": "位于株洲的硬质合金企业，由锯齿刀片等硬质合金制品起步，后发展数控刀片，用于车削、铣削加工，产品内销并出口。", "standing": ["little_giant"]}
+{"name": "豪迈科技", "industries": ["machinery", "auto_parts"], "business": "轮胎模具、大型铸锻件精加工与数控机床", "intro": "位于山东高密的装备制造企业，由张恭运创办，以子午线轮胎活络模具为主业，客户包括全球主要轮胎厂商，并为风电、燃气轮机加工大型零部件。", "standing": ["single_champion"]}
+{"name": "双环传动", "industries": ["auto_parts", "machinery"], "business": "乘用车、商用车传动齿轮与机器人减速器", "intro": "位于浙江玉环的齿轮制造商，为新能源汽车电驱、自动变速器和工程机械提供传动齿轮，旗下环动科技生产工业机器人用RV减速器。"}
+{"name": "中大力德", "industries": ["machinery", "robotics"], "business": "微型减速电机、行星减速器与RV减速器", "intro": "位于宁波慈溪的传动部件企业，产品由小型齿轮减速电机扩展至行星、RV和谐波减速器，用于物流设备、工业机器人和自动化机械。", "founded": 2006}
+{"name": "雷赛智能", "industries": ["robotics", "machinery"], "business": "步进系统、伺服系统与运动控制卡", "intro": "位于深圳的运动控制企业，由李卫平创办，以步进电机驱动器起步，产品包括伺服驱动、控制器和小型PLC，用于电子、包装和物流设备。", "founded": 1997}
+{"name": "禾川科技", "industries": ["robotics", "machinery"], "business": "伺服系统、可编程逻辑控制器与变频器", "intro": "浙江衢州的工业自动化企业，主要产品为伺服驱动器、伺服电机和PLC，客户集中于光伏、锂电池和物流等设备制造行业。"}
+{"name": "信捷电气", "industries": ["robotics", "machinery"], "business": "小型可编程逻辑控制器、伺服与人机界面", "intro": "位于无锡的工控企业，以国产小型PLC闻名，并生产伺服驱动、变频器、触摸屏和机器视觉产品，服务纺织、包装、印刷等机械厂商。"}
+{"name": "伟创电气", "industries": ["robotics", "power_equipment"], "business": "变频器、伺服系统与运动控制器", "intro": "位于苏州的电气传动企业，产品以通用和行业专用变频器为主，应用于起重、轨道交通、石油化工和压缩机等设备，并生产伺服与控制器。"}
+{"name": "英威腾", "industries": ["power_equipment", "robotics"], "business": "变频器、不间断电源、伺服与光伏逆变器", "intro": "位于深圳的电气企业，由低压变频器起步，业务扩展至数据中心电源、伺服系统、新能源汽车电控及光伏储能产品。", "founded": 2002}
+{"name": "蓝海华腾", "industries": ["auto_parts", "power_equipment", "robotics"], "business": "电动汽车电机控制器、变频器与伺服驱动器", "intro": "位于深圳的电力电子企业，主要向新能源商用车、物流车等整车厂供应电机控制器，同时生产工业用中低压变频器和电梯控制产品。", "founded": 2006}
+{"name": "山河智能", "industries": ["machinery", "aerospace"], "business": "桩工机械、挖掘机、起重机与通用航空设备", "intro": "位于长沙的工程机械企业，由中南大学教授何清华创办，以静力压桩机和旋挖钻机等地下工程装备起家，另有飞机租赁等航空业务，现由广州国资控股。", "founded": 1999, "ownership": "state"}
+{"name": "捷佳伟创", "industries": ["machinery", "solar", "semiconductor"], "business": "太阳能电池制绒、扩散、镀膜与清洗设备", "intro": "位于深圳的光伏设备企业，覆盖晶硅电池主要工艺环节，提供PECVD、扩散炉和湿法设备，并开发钙钛矿及半导体清洗设备。", "founded": 2003}
+{"name": "晶盛机电", "industries": ["machinery", "semiconductor", "solar", "materials"], "business": "单晶炉、半导体设备、蓝宝石与碳化硅衬底", "intro": "位于绍兴上虞的装备企业，以光伏和半导体用单晶硅生长炉起家，延伸至切片、抛光、外延设备，并生产蓝宝石、碳化硅材料与石英坩埚。", "founded": 2006}
+{"name": "奥特维", "industries": ["machinery", "solar", "semiconductor", "battery"], "business": "光伏串焊机、单晶炉与半导体键合机", "intro": "位于无锡的自动化设备企业，以光伏组件用串焊机为代表产品，业务延伸至锂电池模组线和半导体封装用铝线键合机。", "founded": 2010}
+{"name": "帝尔激光", "industries": ["machinery", "solar"], "business": "太阳能电池激光消融、掺杂与转印设备", "intro": "位于武汉的激光设备企业，由李志刚创办，主要为PERC、TOPCon和背接触电池提供激光加工设备，并拓展至显示与半导体封装领域。", "founded": 2008}
+{"name": "金辰股份", "industries": ["machinery", "solar"], "business": "光伏组件自动化生产线与电池镀膜设备", "intro": "位于辽宁营口的光伏设备企业，以组件封装自动化生产线和层压机为传统产品，后进入晶硅电池用PECVD等工艺设备领域。"}
+{"name": "罗博特科", "industries": ["machinery", "solar", "semiconductor"], "business": "光伏电池自动化设备与光电子封测设备", "intro": "位于苏州的自动化设备企业，早期为光伏电池工厂提供上下料自动化与制造执行系统，后收购德国ficonTEC，进入硅光与光模块封装测试设备领域。"}
+{"name": "伊之密", "industries": ["machinery"], "business": "注塑机、压铸机与橡胶注射成型机", "intro": "位于佛山顺德的成型装备企业，产品以注塑机和压铸机为主，并开发镁合金半固态注射成型设备，持有美国压铸机品牌HPM。", "founded": 2002}
+{"name": "日发精机", "industries": ["machinery", "aerospace"], "business": "数控机床、磨床与航空零部件加工设备", "intro": "位于浙江的机床上市公司，隶属日发集团，产品包括数控车床、加工中心和轴承磨床，旗下意大利MCM公司生产航空用卧式加工中心。", "founded": 2000}
+{"name": "巨星科技", "industries": ["machinery"], "business": "手工具、激光测量仪器、工具箱柜与电动工具", "intro": "位于杭州的工具企业，由仇建平创办，早期为欧美大型零售商代工，后以自有与收购品牌经营，旗下有Arrow、Lista等品牌。", "founded": 1993}
+{"name": "诺力股份", "industries": ["machinery", "logistics"], "business": "手动与电动搬运车、叉车及智能物流系统", "intro": "位于浙江长兴的物流装备企业，由丁毅创办，以手动托盘搬运车起家，通过收购无锡中鼎和法国Savoye进入自动化仓储系统集成领域。", "founded": 2000}
+{"name": "先惠技术", "industries": ["machinery", "battery", "robotics"], "business": "动力电池模组与电池包、汽车底盘自动化产线", "intro": "位于上海松江的智能装备企业，主要为整车厂和电池厂提供电池模组、电池包装配线，以及汽车底盘、变速器等部件的自动化生产线。", "founded": 2007}
+{"name": "聚光科技", "industries": ["instruments", "environment"], "business": "环境监测仪器、工业过程分析仪与质谱仪", "intro": "位于杭州的分析仪器企业，由归国留学人员创办，产品由激光气体分析仪扩展至环境在线监测系统，旗下谱育科技从事高端质谱仪研发。", "founded": 2002}
+{"name": "汉威科技", "industries": ["instruments", "iot", "components"], "business": "气体传感器、气体检测仪表与物联网系统", "intro": "位于郑州的传感器企业，由任红军创办，以气体传感器和燃气报警仪表为核心产品，旗下炜盛科技制造传感器，并提供燃气、水务信息化系统。", "founded": 1998}
+{"name": "中控技术", "industries": ["robotics", "software", "instruments"], "business": "集散控制系统、工业软件与自动化仪表", "intro": "位于杭州的流程工业自动化企业，由浙江大学教师褚健等人创办，集散控制系统（DCS）是其核心产品，用于石化、化工、电力和制药等行业。"}
+{"name": "天瑞仪器", "industries": ["instruments", "environment", "testing"], "business": "X射线荧光光谱仪、质谱仪与环境监测仪器", "intro": "位于江苏昆山的分析仪器企业，由刘召贵创办，以能量色散X射线荧光光谱仪起家，用于重金属、贵金属和有害物质检测，并延伸至检测服务。"}
+{"name": "安科瑞", "industries": ["instruments", "power_equipment", "software"], "business": "电力监控仪表、电量传感器与能效管理系统", "intro": "总部位于上海的用电管理企业，在江苏江阴设有生产基地，为工商业用户提供电力仪表、微电网控制设备以及能源管理云平台。"}
+{"name": "万讯自控", "industries": ["instruments", "robotics"], "business": "流量、压力、液位仪表与执行器", "intro": "位于深圳的自动化仪表企业，产品用于过程工业的测量与控制，并投资MEMS传感器、机器人3D视觉和数控系统业务。", "founded": 1994}
+{"name": "苏试试验", "industries": ["instruments", "testing", "semiconductor"], "business": "振动试验设备、环境可靠性试验与芯片检测", "intro": "位于苏州的试验设备与检测服务企业，前身为苏州试验仪器总厂，以电动振动台为代表产品，在多地设有实验室，并开展集成电路分析验证。"}
+{"name": "东华测试", "industries": ["instruments", "testing"], "business": "结构力学测试系统、设备状态监测与电化学仪器", "intro": "位于江苏靖江的测试仪器企业，由刘士钢创办，产品为动静态应变与振动数据采集分析系统，用于航空航天、桥梁和装备试验。", "founded": 1993}
+{"name": "汉钟精机", "industries": ["machinery", "semiconductor"], "business": "螺杆式制冷压缩机、空气压缩机与真空泵", "intro": "位于上海金山的流体机械企业，渊源为台湾汉钟精机，螺杆制冷压缩机用于中央空调和冷链，干式真空泵用于光伏与半导体制造。"}
+{"name": "鲍斯股份", "industries": ["machinery"], "business": "螺杆压缩机主机、整机、真空泵与液压泵", "intro": "位于宁波奉化的流体机械企业，由螺杆主机制造起步，生产空气压缩机、真空泵和高压叶片泵，并涉及切削刀具业务。", "founded": 2005}
+{"name": "开山股份", "industries": ["machinery", "power"], "business": "螺杆空气压缩机、膨胀发电机与地热发电", "intro": "源于浙江衢州的压缩机制造商，以螺杆空压机为主业，由此延伸至螺杆膨胀发电技术，并在印度尼西亚、美国等地投资地热电站。"}
+{"name": "新界泵业", "industries": ["machinery"], "business": "农用水泵、屏蔽泵、污水泵与控制设备", "intro": "位于浙江温岭的水泵企业，由许敏田创办，产品以农用潜水泵、小型家用泵为主，供应国内农村市场并出口，原上市主体已由天山铝业借壳。", "founded": 1984}
+{"name": "南方中金环境", "industries": ["machinery", "environment"], "business": "不锈钢离心泵、供水设备与环境治理", "intro": "由杭州南方泵业发展而来的水泵企业，以不锈钢冲压焊接离心泵起家，用于建筑供水和水处理，后进入环保领域，现由无锡市国资控股。", "ownership": "state"}
+{"name": "五洲新春", "industries": ["auto_parts", "machinery"], "business": "轴承套圈、成品轴承与汽车零部件", "intro": "位于浙江新昌的轴承企业，由张峰创办，以精密轴承套圈为基础，向国际轴承厂商配套，并生产汽车安全气囊气体发生器部件与丝杠产品。"}
+{"name": "长盛轴承", "industries": ["machinery", "auto_parts", "materials"], "business": "金属塑料、双金属与非金属自润滑轴承", "intro": "位于浙江嘉善的自润滑轴承企业，由孙志华创办，产品用于汽车、工程机械、风电和农业机械，向国内外主机厂供货并大量出口。", "founded": 1995}
+{"name": "杰克股份", "industries": ["machinery"], "business": "工业缝纫机、裁床、铺布机与电机电控", "intro": "位于浙江台州的缝制设备企业，以“杰克”品牌工业平缝机、包缝机供应服装工厂，并收购德国自动裁床品牌奔马与意大利缝制设备企业。"}
+{"name": "巨轮智能", "industries": ["machinery", "robotics"], "business": "子午线轮胎模具、液压硫化机与工业机器人", "intro": "位于广东揭阳的装备制造企业，以汽车子午线轮胎活络模具起家，后生产液压式硫化机、机器人及精密减速器，主要客户为轮胎制造商。"}
+{"name": "华曙高科", "industries": ["machinery", "materials"], "business": "金属、高分子激光3D打印设备与粉末材料", "intro": "位于长沙的工业级增材制造企业，由许小曙创办，英文名为Farsoon，研制激光粉末床熔融设备与配套材料，用于航空航天、模具和医疗领域。", "founded": 2009}
+{"name": "杰普特", "industries": ["machinery", "semiconductor"], "business": "脉冲光纤激光器、固体激光器与检测微加工设备", "intro": "位于深圳的激光器企业，以MOPA脉冲光纤激光器为代表产品，并向消费电子、半导体和被动元件厂商提供激光调阻、检测等装备。", "founded": 2006}
+{"name": "柏楚电子", "industries": ["software", "robotics"], "business": "激光切割控制系统、智能切割头与套料软件", "intro": "位于上海的工业软件与控制企业，由上海交通大学校友创办，为激光切割设备制造商提供控制软件、板卡和总线系统，并开发智能焊接机器人系统。", "founded": 2007}
+{"name": "日月重工", "industries": ["machinery", "wind"], "business": "风电轮毂、底座与注塑机、柴油机大型铸件", "intro": "位于宁波的球墨铸铁件制造商，由傅明康创办，主要为风力发电机组提供轮毂、底座和齿轮箱铸件，并为注塑机厂商配套。"}
+{"name": "通裕重工", "industries": ["machinery", "wind"], "business": "风电主轴、大型锻件、铸件与管模", "intro": "位于山东禹城的铸锻件企业，以风力发电机主轴为代表产品，并生产球墨铸铁管模、压力容器锻件和结构件，现由珠海市国资控股。", "ownership": "state"}
+{"name": "纽威股份", "industries": ["machinery"], "business": "球阀、闸阀、截止阀、止回阀与核电阀门", "intro": "位于苏州的工业阀门制造商，英文品牌为Neway，产品用于石油天然气、炼化、海工和核电等领域，向国内外能源企业与工程公司供货。"}
+{"name": "江苏神通", "industries": ["machinery", "nuclear"], "business": "冶金特种阀门、核级蝶阀、球阀与法兰锻件", "intro": "位于江苏启东的特种阀门企业，由吴建新创办，产品用于高炉煤气除尘系统和核电站，核级蝶阀与球阀供应国内多座核电机组。", "founded": 2001}
+{"name": "节卡机器人", "industries": ["robotics"], "business": "协作机器人、复合机器人与控制软件", "intro": "源于上海交通大学机器人研究团队的协作机器人企业，以“节卡Zu”系列六轴协作机器人为代表产品，用于汽车零部件、电子和半导体生产。", "founded": 2014}
+{"name": "固高科技", "industries": ["robotics", "machinery"], "business": "运动控制器、驱控一体机与工业自动化系统", "intro": "由香港科技大学李泽湘等学者创办的运动控制企业，为数控机床、机器人和电子制造设备厂商提供控制卡、伺服驱动及开发平台。", "founded": 1999}
+{"name": "华沿机器人", "industries": ["robotics"], "business": "协作机器人、复合移动机器人与关节部件", "intro": "由大族激光旗下大族机器人发展而来的机器人企业，主要产品为Elfin系列协作机器人，用于焊接、装配、搬运等工业场景。"}
+{"name": "星河动力", "industries": ["aerospace"], "business": "小型固体与中型液体运载火箭、发射服务", "intro": "北京的民营商业航天企业，研制“谷神星”固体火箭与“智神星”可重复使用液体火箭，谷神星一号已多次执行商业卫星发射任务。", "standing": ["little_giant"]}
+{"name": "天兵科技", "industries": ["aerospace"], "business": "液氧煤油运载火箭、发动机与发射服务", "intro": "民营商业火箭企业，研制“天龙”系列液体运载火箭与“天火”发动机，天龙二号于2023年首飞入轨，是中国民营企业首枚成功入轨的液体火箭。"}
+{"name": "银河航天", "industries": ["aerospace", "telecom_equipment"], "business": "低轨宽带通信卫星、遥感卫星与卫星载荷", "intro": "由徐鸣创办的民营卫星企业，研制低轨宽带通信卫星和平板式可堆叠卫星，并在南通建有卫星批量制造工厂，参与卫星互联网建设。", "founded": 2018}
+{"name": "星际荣耀", "industries": ["aerospace"], "business": "运载火箭、液氧甲烷发动机与发射服务", "intro": "北京的民营火箭企业，双曲线一号固体火箭于2019年成功入轨，为中国民营运载火箭首次入轨，后续研制可重复使用的双曲线三号液氧甲烷火箭。", "founded": 2016}
+{"name": "东方空间", "industries": ["aerospace"], "business": "“引力”系列运载火箭、发动机与发射服务", "intro": "民营商业火箭企业，研制“引力”系列运载火箭和“原力”系列发动机，引力一号为全固体捆绑式火箭，于2024年在山东海阳附近海域首飞成功。", "founded": 2020}
+{"name": "深蓝航天", "industries": ["aerospace"], "business": "可回收液体运载火箭、发动机与发射服务", "intro": "由霍亮创办的民营火箭企业，研制“星云”系列可回收液体运载火箭和“雷霆”液氧煤油发动机，曾开展火箭垂直起降回收飞行试验。", "founded": 2016}
+{"name": "零壹空间", "industries": ["aerospace"], "business": "固体运载火箭、亚轨道飞行器与航天技术服务", "intro": "民营商业火箭企业，由舒畅创办，2018年发射OS-X亚轨道火箭，次年以OS-M火箭尝试入轨未获成功，在重庆两江新区设有基地。", "founded": 2015}

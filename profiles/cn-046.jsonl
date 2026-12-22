@@ -1,0 +1,60 @@
+{"name": "宇瞳光学", "industries": ["components"], "business": "安防监控、车载、机器视觉光学镜头", "intro": "宇瞳光学以安防监控镜头为主要产品，向视频监控设备厂商供货，并将光学设计与玻璃、塑料镜片加工能力延伸至车载和机器视觉镜头。", "founded": 2011}
+{"name": "福光股份", "industries": ["components", "defense"], "business": "特种光学镜头、光电系统及安防、车载镜头", "intro": "福光股份的特种光学产品用于航天、国防等领域，曾为国家航天任务配套镜头；民用产品包括安防变焦镜头、车载镜头和红外镜头。", "founded": 2004}
+{"name": "蓝特光学", "industries": ["components"], "business": "玻璃非球面透镜、光学棱镜与玻璃晶圆", "intro": "蓝特光学位于浙江嘉兴，光学棱镜用于手机潜望式摄像头和望远镜等光学仪器，玻璃非球面透镜用于车载镜头、激光雷达和光通信。"}
+{"name": "美迪凯", "industries": ["components", "semiconductor"], "business": "光学滤光片、半导体声光学器件与微纳加工", "intro": "美迪凯以精密光学镀膜和冷加工起步，为指纹识别、影像传感器和智能终端提供光学元件，并发展MEMS、射频芯片等晶圆级加工业务。", "founded": 2010}
+{"name": "奥来德", "industries": ["materials", "machinery"], "business": "OLED有机发光材料与蒸发源设备", "intro": "奥来德从事OLED上游材料和设备，一方面向面板厂商供应有机发光材料，另一方面研制蒸镀机所用的线性蒸发源。", "founded": 2005}
+{"name": "清越科技", "industries": ["components"], "business": "PMOLED显示屏、电子纸模组及硅基OLED", "intro": "清越科技位于江苏昆山，由维信诺体系的PMOLED业务发展而来，显示屏用于家电、医疗和工控仪表，电子纸模组主要用于电子价签。", "founded": 2010}
+{"name": "和辉光电", "industries": ["components"], "business": "手机、平板、笔记本电脑等用AMOLED面板", "intro": "和辉光电是上海国资背景的AMOLED面板制造商，在上海金山设有生产线，产品用于智能穿戴、智能手机、平板与笔记本电脑和车载显示。", "founded": 2012}
+{"name": "奥拓电子", "industries": ["components", "software"], "business": "LED显示屏、影视虚拟拍摄系统与金融网点设备", "intro": "奥拓电子的LED显示系统用于广告传媒、会议、体育赛事和影视虚拟拍摄，另有银行网点智能设备和景观照明工程业务。", "founded": 1993}
+{"name": "东软载波", "industries": ["semiconductor", "iot"], "business": "电力线载波通信芯片与模块、集抄系统及MCU", "intro": "东软载波以电力线载波通信芯片起步，产品大量用于国内智能电表的用电信息采集，并经营微控制器芯片和建筑智能化业务。"}
+{"name": "中电港", "industries": ["components", "business_services"], "business": "芯片等电子元器件分销、供应链与设计支持服务", "intro": "中电港是中国电子旗下的电子元器件分销企业，代理国内外芯片原厂产品，经营供应链服务平台“亿安仓”和数据平台“芯查查”。", "founded": 2014}
+{"name": "深圳华强", "industries": ["components", "property_services"], "business": "电子元器件授权分销、电子专业市场与线上现货交易", "intro": "深圳华强的分销业务代理国内外电子元器件原厂产品，并在华强北经营“华强电子世界”电子专业市场，控股股东为深圳华强集团。", "ownership": "private"}
+{"name": "北斗星通", "industries": ["semiconductor", "components"], "business": "卫星导航芯片、板卡、天线与微波陶瓷元器件", "intro": "北斗星通长期从事卫星导航定位业务，旗下和芯星通开发高精度与标准精度导航芯片，另有导航天线、陶瓷元器件和定位数据服务。", "founded": 2000}
+{"name": "国巨电子中国", "industries": ["components"], "business": "片式电阻、积层陶瓷电容、电感等被动元件", "intro": "国巨是总部位于中国台湾的被动元件制造商，以片式电阻和积层陶瓷电容著称，旗下有基美（KEMET）、普思（Pulse）等品牌，苏州为其在大陆的主要基地之一。"}
+{"name": "紫米科技", "industries": ["electronics", "battery"], "business": "移动电源、充电器、电池及充电配件", "intro": "紫米以ZMI为品牌，早期作为小米生态链企业研制小米移动电源，后并入小米，产品以移动电源、充电器和数据线为主。", "founded": 2012}
+{"name": "倍思", "industries": ["electronics"], "business": "充电器、移动电源、数据线、耳机及车载配件", "intro": "倍思的英文品牌为Baseus，主要通过电商平台和线下渠道在国内外销售手机、电脑周边的充电、音频和车载配件。"}
+{"name": "中维世纪", "industries": ["iot", "electronics"], "business": "网络摄像机、硬盘录像机及视频云平台", "intro": "中维世纪的品牌为JOVISION，由视频监控产品的研发制造起步，经营智能摄像机、录像机和解码设备，以及慧视云等视频平台。"}
+{"name": "乐橙科技", "industries": ["iot", "electronics"], "business": "家用摄像机、智能门锁、可视门铃及云服务", "intro": "乐橙的海外品牌为Imou，源自大华股份的民用智能安防业务，面向家庭和小微商户销售联网摄像机、智能门锁等产品并提供云存储。"}
+{"name": "武汉虹信技术", "industries": ["telecom_equipment"], "business": "移动通信网络设备与网络技术服务", "intro": "武汉虹信是中国信科旗下的移动通信企业，由武汉邮电科学研究院的无线通信业务发展而来，业务围绕移动网络覆盖展开。"}
+{"name": "铂科新材", "industries": ["materials", "components"], "business": "金属软磁粉、金属软磁粉芯与芯片电感", "intro": "铂科新材以铁硅系金属软磁粉芯为主要产品，用于光伏逆变器、变频空调、充电桩和新能源汽车，芯片电感则用于为处理器供电。", "founded": 2009}
+{"name": "中瓷电子", "industries": ["materials", "semiconductor"], "business": "电子陶瓷外壳、氮化镓射频芯片与碳化硅功率模块", "intro": "中瓷电子由中国电科第十三研究所控股，以光通信器件用电子陶瓷外壳起步，重组后增加了基站射频芯片和第三代半导体功率业务。", "founded": 2009}
+{"name": "上海合晶", "industries": ["semiconductor", "materials"], "business": "半导体硅外延片及硅材料加工", "intro": "上海合晶具备晶体成长、衬底成型和外延生长的完整工序，外延片主要供晶圆厂制造功率器件和模拟芯片，控股方为台湾合晶科技体系。", "founded": 1994}
+{"name": "康强电子", "industries": ["semiconductor", "materials"], "business": "引线框架、键合丝与电极丝", "intro": "康强电子位于浙江宁波，生产半导体封装所需的冲压和蚀刻引线框架、键合金丝与铜丝，客户主要为封装测试企业。", "founded": 1992}
+{"name": "华微电子", "industries": ["semiconductor"], "business": "IGBT、MOSFET、双极晶体管等功率半导体", "intro": "华微电子位于吉林省吉林市，集芯片设计、晶圆制造和封装测试于一体，功率器件用于家电、汽车电子、光伏逆变和工业控制。"}
+{"name": "晶华微", "industries": ["semiconductor"], "business": "高精度ADC、医疗测量SoC与工业控制仪表芯片", "intro": "晶华微以高精度模数转换技术为基础，芯片用于红外测温枪、电子体重秤、数字万用表以及HART协议工业仪表等产品。", "founded": 2005}
+{"name": "灿瑞科技", "industries": ["semiconductor"], "business": "磁传感器、电机驱动、电源管理与光传感器芯片", "intro": "灿瑞科技由霍尔等磁传感器芯片起步，产品用于智能家居、手机、计算机和工业设备，并自建封装测试产线。", "founded": 2005}
+{"name": "天德钰", "industries": ["semiconductor"], "business": "显示驱动、摄像头音圈马达驱动、快充协议及电子标签芯片", "intro": "天德钰源自富士康体系，采用无晶圆厂模式，以智能手机和平板的触控显示驱动芯片为主，电子价签驱动芯片是另一条产品线。", "founded": 2010}
+{"name": "英集芯", "industries": ["semiconductor"], "business": "移动电源SoC、快充协议与无线充电芯片", "intro": "英集芯以移动电源主控芯片起步，将充放电管理与多种快充协议集成在单颗芯片上，产品用于移动电源、充电器、车充和TWS耳机充电仓。", "founded": 2014}
+{"name": "明微电子", "industries": ["semiconductor"], "business": "LED显示屏驱动、照明驱动与电源管理芯片", "intro": "明微电子的LED驱动芯片用于显示屏、景观照明和家居照明，除芯片设计外还自设封装测试环节。", "founded": 2003}
+{"name": "赛腾股份", "industries": ["robotics", "semiconductor"], "business": "消费电子自动化组装、检测设备与晶圆检测设备", "intro": "赛腾股份主要为苹果公司产业链提供组装和检测自动化设备，并通过收购日本Optima进入半导体晶圆缺陷检测领域。", "founded": 2007}
+{"name": "联得装备", "industries": ["machinery", "semiconductor"], "business": "显示模组绑定贴合设备、半导体封装与锂电设备", "intro": "联得装备以平板显示后段模组的绑定和贴合设备为主，客户为显示面板及模组厂商，并开发引线框架类封装设备和锂电池装备。", "founded": 2002}
+{"name": "精智达", "industries": ["semiconductor", "machinery"], "business": "AMOLED面板检测设备与DRAM测试设备", "intro": "精智达由新型显示器件检测设备起步，用于AMOLED面板的光学检测与校正，后将业务扩展至存储芯片的老化、测试机和探针卡。", "founded": 2011}
+{"name": "光力科技", "industries": ["semiconductor", "machinery"], "business": "半导体划片机、空气主轴与煤矿安全监控设备", "intro": "光力科技以煤矿安全监控装备起家，后收购英国LP、LPB和以色列ADT，形成晶圆划切机及其核心部件空气主轴业务。", "founded": 1994}
+{"name": "劲拓股份", "industries": ["machinery", "semiconductor"], "business": "回流焊、波峰焊设备及半导体热工设备", "intro": "劲拓股份以电路板组装用的回流焊和波峰焊设备为主要产品，并将热工技术延伸至芯片封装设备和显示模组贴合设备。", "founded": 2004}
+{"name": "大族数控", "industries": ["machinery"], "business": "PCB钻孔、曝光、成型、检测与贴附设备", "intro": "大族数控由大族激光分拆而来，设备覆盖印制电路板的钻孔、曝光、成型和电性能测试等工序，客户为电路板制造企业。", "founded": 2002}
+{"name": "德龙激光", "industries": ["machinery", "semiconductor"], "business": "半导体、显示、新能源用激光加工设备与激光器", "intro": "德龙激光自产固体超快激光器，精密加工设备用于碳化硅晶圆切割、显示面板切割和电子元件加工，总部位于苏州。", "founded": 2005}
+{"name": "华兴源创", "industries": ["instruments", "semiconductor"], "business": "显示面板、芯片及智能穿戴检测设备", "intro": "华兴源创是科创板首批上市公司之一，由平板显示检测设备起步，延伸至可穿戴设备整机检测、SoC测试机和汽车电子检测。", "founded": 2005}
+{"name": "矩子科技", "industries": ["instruments", "machinery"], "business": "自动光学检测设备、控制线缆组件与控制单元", "intro": "矩子科技的机器视觉设备包括用于电路板焊接质量检查的AOI和锡膏检测设备，控制线缆组件配套自助设备与特种车辆等客户。", "founded": 2007}
+{"name": "快克智能", "industries": ["machinery", "robotics", "semiconductor"], "business": "精密焊接、视觉检测与固晶键合封装设备", "intro": "快克智能以锡焊工具和焊接机器人起步，设备用于智能终端、汽车电子等产品的精密组装，并开发用于功率半导体封装的银烧结和固晶设备。", "founded": 1993}
+{"name": "新益昌", "industries": ["semiconductor", "machinery"], "business": "LED与半导体固晶机、电容器及锂电池老化设备", "intro": "新益昌以LED固晶机为代表产品，并将固晶技术用于Mini LED和半导体封装，另生产电容器老化测试设备和锂电池设备。", "founded": 2006}
+{"name": "耐科装备", "industries": ["semiconductor", "machinery"], "business": "半导体自动封装设备、切筋成型设备与挤出模具", "intro": "耐科装备位于安徽铜陵，由塑料型材挤出模具起步，利用成型技术开发出半导体塑料封装设备和自动切筋成型系统。", "founded": 2005}
+{"name": "艾森股份", "industries": ["materials", "chemicals", "semiconductor"], "business": "电镀液、光刻胶及配套试剂", "intro": "艾森股份为集成电路封装、晶圆制造和显示面板企业提供湿电子化学品，由引线框架电镀化学品延伸至先进封装用电镀液和光刻胶。", "founded": 2010}
+{"name": "三旺通信", "industries": ["telecom_equipment", "iot"], "business": "工业以太网交换机、网关与工业无线设备", "intro": "三旺通信的工业级网络设备用于电力、矿山、轨道交通和城市管廊等环境，也提供基于时间敏感网络（TSN）的产品。", "founded": 2001}
+{"name": "映翰通", "industries": ["iot", "telecom_equipment"], "business": "工业路由器、边缘网关、配电网监测与智能售货控制系统", "intro": "映翰通的英文品牌为InHand Networks，工业物联网通信设备销往国内外，智能配电网状态监测系统用于电网故障定位。", "founded": 2001}
+{"name": "恒为科技", "industries": ["telecom_equipment", "software"], "business": "网络可视化设备、嵌入式计算平台与智算系统", "intro": "恒为科技的网络可视化产品用于运营商和政企网络的流量采集与分析，嵌入式平台面向国产化信息技术应用。", "founded": 2003}
+{"name": "菲菱科思", "industries": ["telecom_equipment"], "business": "交换机、路由器、无线产品的ODM/OEM制造", "intro": "菲菱科思为网络设备品牌商制造企业级交换机和路由器等产品，新华三是其重要客户，自身以合作研发加代工的方式经营。", "founded": 1999}
+{"name": "华丰科技", "industries": ["components", "defense"], "business": "防务、通信与汽车用电连接器及线缆组件", "intro": "华丰科技前身为国营第七九六厂，是国内较早从事电连接器研制的企业，由长虹控股体系控股，产品包括高速背板连接器和防务连接器。", "founded": 1958}
+{"name": "中电科思仪", "industries": ["instruments"], "business": "微波毫米波、光电、通信测试仪器与自动测试系统", "intro": "电科思仪是中国电科旗下的电子测量仪器企业，由其研究所的仪器业务整合而成，产品包括频谱分析仪、矢量网络分析仪和信号发生器。", "founded": 2015}
+{"name": "创远信科", "industries": ["instruments", "telecom_equipment"], "business": "频谱分析仪、矢量网络分析仪等无线通信测试仪器", "intro": "创远信科从事射频通信测试仪器研发，产品用于无线网络建设运维、终端与基站研发生产测试，以及卫星和车联网测试。", "founded": 2005}
+{"name": "微星科技", "industries": ["electronics"], "business": "主板、显卡、笔记本电脑与电竞整机", "intro": "微星的品牌为MSI，总部位于中国台湾，以主板和显卡起家，游戏笔记本与电竞设备是其代表性产品，深圳为其在大陆的主要基地之一。", "founded": 1986}
+{"name": "技嘉科技", "industries": ["electronics"], "business": "主板、显卡、服务器、笔记本电脑与显示器", "intro": "技嘉的品牌为GIGABYTE，总部位于中国台湾，以主板和显卡著称，旗下设有电竞品牌AORUS，并经营服务器业务。", "founded": 1986}
+{"name": "中国宝武", "industries": ["steel", "metals", "materials"], "business": "碳钢、不锈钢、特钢制造及矿产、新材料、贸易物流", "intro": "中国宝武由宝钢集团与武钢集团联合重组而成，后相继整合马钢、太钢等企业，是全球粗钢产量最大的钢铁集团，由国务院国资委监管。", "standing": ["global500"]}
+{"name": "宝山钢铁", "industries": ["steel"], "business": "汽车板、硅钢、厚板、钢管等碳钢产品", "intro": "宝钢股份是中国宝武的核心上市公司，设有宝山、青山、东山、梅山等制造基地，以汽车用钢板和取向硅钢为代表产品。"}
+{"name": "宝武集团中南钢铁", "industries": ["steel"], "business": "中厚板、棒材、线材等钢材生产与区域钢铁业务管理", "intro": "宝武中南钢铁总部位于广东韶关，在韶关钢铁基础上组建，是中国宝武面向中南地区的钢铁业务平台，管理韶钢、鄂钢等生产基地。"}
+{"name": "宝武集团鄂城钢铁", "industries": ["steel"], "business": "宽厚板、棒材、线材等钢材", "intro": "鄂城钢铁位于湖北鄂州，始建于1958年，原属武钢集团，随宝钢与武钢重组进入中国宝武，产品用于桥梁、建筑和机械制造。", "founded": 1958}
+{"name": "宝钢湛江钢铁", "industries": ["steel"], "business": "热轧、冷轧薄板与厚板等碳钢板材", "intro": "湛江钢铁位于广东湛江东海岛，是宝钢股份在华南沿海新建的大型钢铁基地，即“东山基地”，产品供应汽车、家电和造船等行业。"}
+{"name": "武汉钢铁", "industries": ["steel"], "business": "硅钢、汽车板、重轨等钢铁产品", "intro": "武汉钢铁源自新中国成立后兴建的第一个特大型钢铁联合企业武钢，1958年建成投产，后与宝钢集团联合重组为中国宝武，以硅钢等板材闻名。", "founded": 1958}
+{"name": "马钢集团", "industries": ["steel", "rail_equipment"], "business": "板材、H型钢、线棒材及火车轮", "intro": "马钢位于安徽马鞍山，由中国宝武控股，产品分为板带、长材和轮轴等类别，火车车轮和H型钢是其具有代表性的产品。"}
+{"name": "太原钢铁", "industries": ["steel"], "business": "不锈钢、冷轧硅钢、高强韧钢材", "intro": "太钢前身为1934年创办的西北实业公司所属炼钢厂，是以不锈钢为主的钢铁企业，超薄不锈钢精密箔材“手撕钢”为其代表产品，后并入中国宝武。", "founded": 1934}
+{"name": "梅山钢铁", "industries": ["steel"], "business": "热轧、冷轧及镀层钢板", "intro": "梅山钢铁位于南京，前身为1969年为上海供应生铁而兴建的梅山工程，现为宝钢股份控股的生产基地，以薄板产品为主。", "founded": 1969}
+{"name": "重庆钢铁", "industries": ["steel"], "business": "热轧薄板、中厚板、螺纹钢与线材", "intro": "重庆钢铁的历史可追溯至1890年创办的汉阳铁厂，抗战时期内迁重庆，现生产基地位于长寿区，经司法重整后进入中国宝武体系。", "founded": 1890}

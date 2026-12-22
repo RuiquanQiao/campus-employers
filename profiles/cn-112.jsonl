@@ -1,0 +1,60 @@
+{"name": "北京中关村实验室", "industries": ["research", "cybersecurity"], "business": "网络空间安全与信息技术领域研究", "intro": "中关村实验室位于北京，是网络信息领域的国家实验室，围绕网络空间安全等方向承担国家科研任务。"}
+{"name": "北京大数据先进技术研究院", "industries": ["research", "software"], "business": "大数据系统软件、数据治理与分析技术研究"}
+{"name": "上海期智研究院", "industries": ["research", "ai", "semiconductor"], "business": "人工智能、量子智能与现代计算机系统研究", "intro": "上海期智研究院由图灵奖得主姚期智领衔，2020年成立，位于上海徐汇，从事人工智能与高性能计算、量子计算等前沿研究。", "founded": 2020}
+{"name": "上海脑科学与类脑研究中心", "industries": ["research", "biotech"], "business": "脑科学基础、脑疾病与类脑智能研究", "intro": "该中心由上海市组建，2018年揭牌，位于张江，是与北京脑科学与类脑研究中心相对应的地方脑科学研究平台，联合在沪科研机构开展研究。", "founded": 2018}
+{"name": "上海临港实验室", "industries": ["research", "biotech", "pharma"], "business": "生命科学与生物医药领域研究", "intro": "临港实验室位于上海，面向生命健康领域开展脑科学、新药研发等相关研究，是上海布局的重大科研平台之一。"}
+{"name": "深圳医学科学院", "industries": ["research", "biotech", "healthcare"], "business": "疾病机理、生物医药基础研究与转化", "intro": "深圳医学科学院由深圳市设立，结构生物学家颜宁任创始院长，除自主研究外还承担医学科研项目资助职能。"}
+{"name": "上海科技大学", "industries": ["higher_education", "research"], "business": "物质、生命、信息、创艺与管理等学科教育和科研", "intro": "上海科技大学由上海市与中国科学院共同举办，2013年获批成立，位于张江，规模较小，参与建设硬X射线自由电子激光等大科学装置。", "founded": 2013, "standing": ["double_first_class"]}
+{"name": "南方科技大学", "industries": ["higher_education", "research"], "business": "理、工、医、商等学科的本科与研究生教育和科研", "intro": "南方科技大学是深圳市举办的公办研究型大学，2012年获教育部批准正式建校，朱清时为创校校长，以书院制、导师制培养学生。", "standing": ["double_first_class"]}
+{"name": "中国农业科学院", "industries": ["research", "agriculture"], "business": "农作物、畜牧兽医、农业资源与农业经济研究", "intro": "中国农业科学院1957年成立，隶属农业农村部，是国家级综合性农业科研机构，下设作物、植保、畜牧、水稻等多个研究所。", "founded": 1957}
+{"name": "中国医学科学院", "industries": ["research", "healthcare", "higher_education"], "business": "基础医学、临床医学、药学与公共卫生研究", "intro": "中国医学科学院1956年成立，与北京协和医学院实行院校合一，下辖北京协和医院、阜外医院、肿瘤医院以及多个研究所。", "founded": 1956}
+{"name": "中国社会科学院", "industries": ["research"], "business": "哲学、经济、法学、历史与国际问题研究", "intro": "中国社会科学院1977年在中国科学院哲学社会科学学部基础上建立，是国家级哲学社会科学研究机构，为中央提供政策咨询。", "founded": 1977}
+{"name": "中国地质科学院", "industries": ["research", "metals"], "business": "基础地质、矿产资源、地质环境与深部探测研究", "intro": "中国地质科学院隶属自然资源部中国地质调查局，下设地质、矿产资源、地质力学、水文地质环境地质等研究所。", "founded": 1956}
+{"name": "中国林业科学研究院", "industries": ["research", "agriculture"], "business": "林木育种、森林生态、木材工业与林产化工研究", "intro": "中国林科院1958年成立，隶属国家林业和草原局，设有林业、木材工业、亚热带林业、热带林业、林产化学工业等研究所。", "founded": 1958}
+{"name": "中国水产科学研究院", "industries": ["research", "agriculture"], "business": "水产养殖、渔业资源、渔业装备与环境研究", "intro": "中国水科院1978年成立，隶属农业农村部，下设黄海、东海、南海、珠江、长江等水产研究所，从事海洋与淡水渔业科研。", "founded": 1978}
+{"name": "中国热带农业科学院", "industries": ["research", "agriculture"], "business": "天然橡胶、木薯、香蕉等热带作物研究", "intro": "中国热科院隶属农业农村部，前身为1954年设立于广州的华南热带林业科学研究所，后迁至海南，从事热带作物育种、栽培与加工研究。", "founded": 1954}
+{"name": "中国环境科学研究院", "industries": ["research", "environment"], "business": "水、大气、土壤污染防治与环境标准、政策研究", "intro": "中国环科院1978年成立，隶属生态环境部，为国家环境管理提供技术支撑，承担大气污染成因和湖泊治理等研究。", "founded": 1978}
+{"name": "中国气象科学研究院", "industries": ["research"], "business": "灾害天气、气候变化、大气成分与人工影响天气研究", "intro": "中国气科院隶属中国气象局，是气象领域国家级科研机构，设有灾害天气国家重点实验室，参与青藏高原和南极气象科考。", "founded": 1956}
+{"name": "中国中医科学院", "industries": ["research", "healthcare", "pharma"], "business": "中医药基础、临床、针灸与中药研究", "intro": "中国中医科学院1955年成立，隶属国家中医药管理局，下设西苑、广安门等医院，屠呦呦在其中药研究所完成青蒿素研究。", "founded": 1955}
+{"name": "中国疾病预防控制中心", "industries": ["healthcare", "research", "government"], "business": "传染病与慢性病防控、公共卫生监测与应急", "intro": "中国疾控中心2002年由中国预防医学科学院等机构改组成立，承担疫情监测、免疫规划和环境、职业健康等技术工作。", "founded": 2002}
+{"name": "中国食品药品检定研究院", "industries": ["testing", "research", "pharma", "medical_devices"], "business": "药品、生物制品、医疗器械与化妆品检验和标准物质", "intro": "中检院隶属国家药品监督管理局，历史可追溯至1950年，承担进口药品检验、疫苗等生物制品批签发和药品标准物质供应。", "founded": 1950}
+{"name": "中国地震局地球物理研究所", "industries": ["research"], "business": "地震学、地球内部结构与地震监测技术研究", "intro": "地球物理所1950年成立，隶属中国地震局，源于中国科学院地球物理研究所，从事地震机理、地震区划和台网观测技术研究。", "founded": 1950}
+{"name": "中国地震局地质研究所", "industries": ["research"], "business": "活动断层、构造物理、火山与地震地质研究", "intro": "地质所隶属中国地震局，研究新构造运动和现今地球动力作用，设有地震动力学国家重点实验室，承担活动断层探测工作。"}
+{"name": "中国地震局工程力学研究所", "industries": ["research", "engineering"], "business": "工程抗震、强震观测与地震灾害评估研究", "intro": "工力所1954年成立于哈尔滨，刘恢先为首任所长，是国内地震工程学研究的发源机构，参与建筑抗震设计规范和烈度标准编制。", "founded": 1954}
+{"name": "自然资源部第一海洋研究所", "industries": ["research", "environment"], "business": "物理海洋、海洋地质与极地大洋科学调查", "intro": "海洋一所1958年成立，位于青岛，隶属自然资源部，运行“向阳红01”号科考船，从事海洋环流数值模式和海岸带研究。", "founded": 1958}
+{"name": "自然资源部第二海洋研究所", "industries": ["research", "environment"], "business": "海底科学、卫星海洋学与大洋矿产资源调查", "intro": "海洋二所1966年成立，位于杭州，隶属自然资源部，在大洋科考、极地考察和海洋遥感方面开展工作，建有卫星海洋学重点实验室。", "founded": 1966}
+{"name": "自然资源部第三海洋研究所", "industries": ["research", "environment", "biotech"], "business": "海洋生物资源、海洋化学与海洋生态保护研究", "intro": "海洋三所1959年成立，位于厦门，隶属自然资源部，在深海微生物资源、海洋生物制品和台湾海峡环境研究方面开展工作。", "founded": 1959}
+{"name": "中国航空研究院", "industries": ["research", "aerospace", "defense"], "business": "航空前沿技术、飞行器总体与仿真技术研究", "intro": "中国航空研究院1960年成立，隶属中国航空工业集团，从事航空基础与前瞻技术研究，并承担研究生培养和国际学术合作。", "founded": 1960}
+{"name": "中国电子技术标准化研究院", "industries": ["research", "testing", "software"], "business": "电子信息技术标准制定、检测认证与软件评估", "intro": "电子标准院（CESI）隶属工业和信息化部，创建于1963年，承担信息技术、人工智能、集成电路等领域国家标准研制与符合性测试。", "founded": 1963}
+{"name": "中国科学技术信息研究所", "industries": ["research", "business_services"], "business": "科技文献服务、科研评价与科技情报研究", "intro": "中信所1956年成立，隶属科学技术部，发布中国科技论文统计结果和“中国科技核心期刊”目录，创办了万方数据。", "founded": 1956}
+{"name": "中国民航科学技术研究院", "industries": ["research", "aviation"], "business": "民航安全、适航审定、机场与航空运输技术研究", "intro": "中国航科院隶属中国民用航空局，从事民航安全管理、事故调查技术、危险品运输和机场设施等方面的研究与技术支持。"}
+{"name": "交通运输部公路科学研究院", "industries": ["research", "transport", "engineering"], "business": "公路工程、桥隧、智能交通与道路安全研究", "intro": "公路院1956年成立，隶属交通运输部，建有北京通州公路交通综合试验场，参与公路行业标准制定和全国高速公路联网收费技术研究。", "founded": 1956}
+{"name": "交通运输部水运科学研究院", "industries": ["research", "shipping"], "business": "水路运输规划、港口装备、航运安全与环保研究", "intro": "水运院隶属交通运输部，位于北京，为港口、航运管理提供政策研究、标准制定、安全评价和信息化技术支持。", "founded": 1956}
+{"name": "交通运输部天津水运工程科学研究院", "industries": ["research", "shipping", "engineering"], "business": "港口航道、海岸工程与水运环境保护研究", "intro": "天科院1974年成立，隶属交通运输部，在天津建有大型波浪水槽等试验设施，为港口、航道和跨海工程提供物理模型试验。", "founded": 1974}
+{"name": "中国水利水电科学研究院", "industries": ["research", "engineering", "power"], "business": "水资源、防洪抗旱、水工结构与水力机械研究", "intro": "中国水科院隶属水利部，1958年由多家水利科研机构合并组建，为三峡、南水北调、小浪底等工程提供科研支撑。", "founded": 1958}
+{"name": "南京水利科学研究院", "industries": ["research", "engineering"], "business": "水利水电、水运工程、大坝安全与水文研究", "intro": "南科院1935年创建于南京，原名中央水工试验所，是中国最早成立的综合性水利科研机构，由水利部、交通运输部、国家能源局共建。", "founded": 1935}
+{"name": "中国农业科学院农业资源与农业区划研究所", "industries": ["research", "agriculture"], "business": "土壤肥料、农业遥感、农业区划与食用菌研究", "intro": "资划所隶属中国农业科学院，2003年由土壤肥料研究所与农业自然资源和农业区划研究所合并而成，从事耕地质量与农业遥感监测。", "founded": 2003}
+{"name": "中国农业科学院作物科学研究所", "industries": ["research", "agriculture", "biotech"], "business": "作物种质资源、遗传育种与栽培技术研究", "intro": "作科所隶属中国农业科学院，2003年由作物育种栽培、作物品种资源等研究所组建，负责国家农作物种质资源库的保存管理。", "founded": 2003}
+{"name": "中国农业科学院蔬菜花卉研究所", "industries": ["research", "agriculture"], "business": "蔬菜、花卉的遗传育种、栽培与病虫害防治", "intro": "蔬菜花卉所1958年成立，隶属中国农业科学院，方智远培育的“中甘”系列甘蓝、黄瓜与马铃薯基因组研究为其代表性工作。", "founded": 1958}
+{"name": "中国农业科学院植物保护研究所", "industries": ["research", "agriculture"], "business": "农作物病虫草害防治、生物防治与农药应用研究", "intro": "植保所1957年成立，隶属中国农业科学院，从事农作物病虫害监测预警、转基因作物安全评价和农药残留等研究。", "founded": 1957}
+{"name": "中国农业科学院北京畜牧兽医研究所", "industries": ["research", "agriculture", "biotech"], "business": "畜禽遗传育种、动物营养与草业科学研究", "intro": "北京牧医所1957年成立，隶属中国农业科学院，参与“北京鸭”新品系和“中新白羽肉鸭”、地方鸡品种的培育与推广。", "founded": 1957}
+{"name": "中国农业科学院农业质量标准与检测技术研究所", "industries": ["research", "agriculture", "testing"], "business": "农产品质量安全检测、风险评估与标准研究", "intro": "质标所2003年成立，隶属中国农业科学院，为农业农村部提供农产品质量安全标准和农兽药残留、污染物检测技术支撑。", "founded": 2003}
+{"name": "中国农业科学院农业信息研究所", "industries": ["research", "agriculture", "software"], "business": "农业信息技术、市场监测预警与农业文献服务", "intro": "信息所1957年成立，隶属中国农业科学院，管理国家农业图书馆，发布农业展望相关研究，并从事智慧农业技术开发。", "founded": 1957}
+{"name": "中国农业科学院深圳农业基因组研究所", "industries": ["research", "agriculture", "biotech"], "business": "农作物、畜禽基因组学与合成生物技术研究", "intro": "基因组所隶属中国农业科学院，位于深圳大鹏新区，在杂交马铃薯、作物重测序和设计育种方面开展研究，黄三文为主要创建者。", "founded": 2014}
+{"name": "中国医学科学院肿瘤医院", "industries": ["healthcare", "research"], "business": "肿瘤诊疗、放化疗、外科手术与癌症防治研究", "intro": "中国医学科学院肿瘤医院1958年建院，是新中国首家肿瘤专科医院，国家癌症中心设于该院，发布全国癌症登记数据。", "founded": 1958}
+{"name": "中国医学科学院阜外医院", "industries": ["healthcare", "research"], "business": "心血管疾病的内外科诊疗、介入治疗与研究", "intro": "阜外医院1956年建院，是三级甲等心血管病专科医院，国家心血管病中心设于该院，在冠脉搭桥、先心病外科等方面技术积累较深。", "founded": 1956}
+{"name": "中国医学科学院北京协和医院", "industries": ["healthcare", "research"], "business": "综合医疗、疑难重症诊治与临床医学教学研究", "intro": "北京协和医院1921年由洛克菲勒基金会资助建成，是三级甲等综合医院，张孝骞、林巧稚等曾在此执业，风湿免疫、妇产科等专科较强。", "founded": 1921}
+{"name": "中国医学科学院药物研究所", "industries": ["research", "pharma"], "business": "天然药物化学、新药研发与药理学研究", "intro": "药物所1958年成立，隶属中国医学科学院，从事天然产物与合成药物研发，丁苯酞、双环醇等药物的研制与其有关。", "founded": 1958}
+{"name": "中国医学科学院病原生物学研究所", "industries": ["research", "biotech"], "business": "病毒、细菌、寄生虫等病原体及感染机制研究", "intro": "病原所隶属中国医学科学院，位于北京，从事新发突发传染病的病原鉴定、致病机理以及诊断试剂和疫苗研究。"}
+{"name": "中国医学科学院基础医学研究所", "industries": ["research", "higher_education", "biotech"], "business": "细胞、生化、生理、病理等基础医学研究与教学", "intro": "基础所1958年成立，隶属中国医学科学院，同时承担北京协和医学院基础学院的教学任务，从事疾病分子机制与人群队列研究。", "founded": 1958}
+{"name": "中国医学科学院医学生物学研究所", "industries": ["research", "biotech", "pharma"], "business": "疫苗研发生产与病毒免疫、实验灵长类研究", "intro": "该所1958年建于昆明，隶属中国医学科学院，顾方舟在此主持研制脊髓灰质炎减毒活疫苗糖丸，后研发Sabin株灭活疫苗。", "founded": 1958}
+{"name": "中国医学科学院血液病医院", "industries": ["healthcare", "research"], "business": "白血病等血液病诊疗、造血干细胞移植与研究", "intro": "血液病医院位于天津，隶属中国医学科学院，与血液学研究所一体运行，是国内血液病专科诊疗、临床试验和造血干细胞研究机构。", "founded": 1957}
+{"name": "中国社会科学院经济研究所", "industries": ["research"], "business": "政治经济学、宏观经济、经济史与经济思想史研究", "intro": "经济所前身为1929年成立的社会调查所，孙冶方等经济学家曾任所长，主办《经济研究》《中国经济史研究》等期刊。", "founded": 1929}
+{"name": "中国社会科学院世界经济与政治研究所", "industries": ["research"], "business": "国际金融、国际贸易、国际政治与全球治理研究", "intro": "世经政所隶属中国社会科学院，主办《世界经济》《世界经济与政治》等期刊，余永定、张宇燕曾任所长。"}
+{"name": "中国社会科学院大学", "industries": ["higher_education", "research"], "business": "哲学、经济、法学、文史等人文社科本科与研究生教育", "intro": "中国社会科学院大学2017年在中国社会科学院研究生院等基础上组建，由中国社会科学院主管，师资多来自该院各研究所。", "founded": 2017}
+{"name": "北京协和医学院", "industries": ["higher_education", "healthcare", "research"], "business": "临床医学八年制、护理、公共卫生与研究生教育", "intro": "北京协和医学院1917年由洛克菲勒基金会创办，与中国医学科学院院校合一，以八年制临床医学教育和高等护理教育著称。", "founded": 1917, "standing": ["double_first_class"]}
+{"name": "国家气候中心", "industries": ["research", "government"], "business": "气候监测、气候预测与气候变化影响评估", "intro": "国家气候中心1995年成立，隶属中国气象局，负责全国汛期降水等短期气候预测，研发气候系统模式并支撑气候变化谈判。", "founded": 1995}
+{"name": "中国国际问题研究院", "industries": ["research", "government"], "business": "国际政治、经济、安全与外交政策研究", "intro": "中国国际问题研究院1956年成立，是外交部直属的研究机构，主办《国际问题研究》期刊，开展对外学术交流与政策咨询。", "founded": 1956}
+{"name": "国务院发展研究中心", "industries": ["government", "research"], "business": "宏观经济、产业、区域与改革开放政策研究", "intro": "国务院发展研究中心是国务院直属的政策研究和咨询机构，主办中国发展高层论坛，马洪、吴敬琏等经济学家曾在此任职。"}
+{"name": "中国科学院科技战略咨询研究院", "industries": ["research", "government"], "business": "科技发展战略、创新政策与科技情报研究", "intro": "战略咨询院2016年由中国科学院原科技政策与管理科学研究所等机构组建，承担国家高端智库职能，发布《研究前沿》等报告。", "founded": 2016}
+{"name": "中国国际经济交流中心", "industries": ["research", "nonprofit"], "business": "宏观经济、国际经贸与区域合作政策研究", "intro": "国经中心2009年成立，曾培炎为首任理事长，是社团法人性质的智库，主办全球智库峰会，为政府和企业提供咨询。", "founded": 2009}

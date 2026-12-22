@@ -1,0 +1,60 @@
+{"name": "通力电梯", "industries": ["machinery"], "business": "电梯、自动扶梯与自动门的制造、安装、维保和更新改造", "intro": "芬兰通力集团在中国的电梯企业，总部和生产基地设在江苏昆山，产品用于住宅、商业楼宇和公共交通设施，并提供安装、维护保养与旧梯改造服务。", "founded": 1910}
+{"name": "日立电梯中国", "industries": ["machinery"], "business": "电梯、自动扶梯的研发、制造、安装与维保", "intro": "日立集团在中国的电梯业务公司，总部位于广州，由日立方面与广日股份合资经营，产品包括乘客电梯、自动扶梯和自动人行道，并从事电梯维保与改造。"}
+{"name": "奥多比中国", "industries": ["software"], "business": "图像、视频、文档软件与数字营销云服务", "intro": "美国软件公司Adobe在中国的机构。Adobe创立于1982年，开发Photoshop、Illustrator、Premiere Pro和Acrobat等软件，也是PDF格式的创造者。", "founded": 1982}
+{"name": "红帽中国", "industries": ["software", "cloud"], "business": "企业级Linux、容器平台与中间件等开源软件及支持服务", "intro": "美国开源软件公司红帽在中国的机构，主要产品有红帽企业Linux、OpenShift容器平台和Ansible自动化平台。红帽创立于1993年，2019年起归IBM所有。", "founded": 1993}
+{"name": "思杰中国", "industries": ["software", "cloud"], "business": "虚拟桌面、应用交付与远程访问软件", "intro": "美国软件公司Citrix在中国的机构。Citrix以虚拟应用和虚拟桌面产品为人所知，2022年被私有化后与TIBCO合并，归属Cloud Software Group。", "founded": 1989}
+{"name": "印孚瑟斯中国", "industries": ["software", "consulting"], "business": "信息技术咨询、软件开发、系统集成与外包服务", "intro": "印度信息技术服务企业Infosys在中国的子公司。Infosys于1981年创立，总部在班加罗尔，为金融、制造、零售等行业的客户提供软件开发、运维和咨询服务。", "founded": 1981}
+{"name": "塔塔咨询服务中国", "industries": ["software", "consulting"], "business": "信息技术咨询、软件开发、系统运维与业务流程外包", "intro": "印度塔塔集团旗下信息技术服务企业TCS在中国的机构。TCS始于1968年，总部在孟买，为银行、制造、零售等行业的跨国客户提供系统开发与运维服务。", "founded": 1968}
+{"name": "思特沃克", "industries": ["software", "consulting"], "business": "定制软件开发、数字化咨询与数据平台建设", "intro": "全球技术咨询公司Thoughtworks在中国的机构，在西安等地设有办公室。Thoughtworks于1993年在美国创立，以推广敏捷开发、持续交付和发布《技术雷达》为业内所知。", "founded": 1993}
+{"name": "源讯中国", "industries": ["software", "cybersecurity"], "business": "信息技术外包、系统集成、云与网络安全服务", "intro": "法国信息技术服务企业Atos在中国的机构。Atos提供基础设施管理、数字化转型和网络安全服务，曾长期担任奥运会信息技术合作伙伴。"}
+{"name": "富士通中国", "industries": ["software", "cloud"], "business": "系统集成、企业软件、服务器与信息技术服务", "intro": "日本富士通集团在中国的信息系统业务公司，面向在华日资企业和本地客户提供系统开发、运维及硬件产品。富士通创立于1935年，业务涵盖计算机、服务器和信息技术服务。", "founded": 1935}
+{"name": "NEC中国", "industries": ["software", "telecom_equipment"], "business": "信息系统集成、通信设备与生物识别解决方案", "intro": "日本电气（NEC）在中国的子公司。NEC创立于1899年，业务涵盖通信网络、信息技术服务、海底光缆系统和人脸识别等生物识别技术。", "founded": 1899}
+{"name": "NTT DATA中国", "industries": ["software", "consulting"], "business": "系统开发、信息技术外包与数字化咨询", "intro": "日本NTT集团旗下信息技术服务企业NTT DATA在中国的机构。NTT DATA于1988年从日本电信电话公司分立，客户集中于金融、公共和制造等领域。", "founded": 1988}
+{"name": "SAS软件中国", "industries": ["software"], "business": "统计分析、数据管理、风险管理与人工智能软件", "intro": "美国分析软件公司SAS在中国的机构。SAS创立于1976年，总部在北卡罗来纳州凯瑞，其统计分析软件广泛用于银行风控、药物临床试验和学术研究，公司由创始人私人持有。", "founded": 1976}
+{"name": "天睿中国", "industries": ["software", "cloud"], "business": "企业级数据仓库与数据分析平台", "intro": "美国数据仓库企业Teradata在中国的机构，主要产品为用于大规模数据分析的数据库平台，客户多为银行、电信和零售企业。公司已宣布结束在中国的直接运营。", "founded": 1979}
+{"name": "微策略中国", "industries": ["software"], "business": "商业智能与数据分析软件的研发", "intro": "美国商业智能软件公司MicroStrategy在中国的机构，在杭州设有研发中心。该公司创立于1989年，后以Strategy为品牌名，亦因大量持有比特币而受到关注。", "founded": 1989}
+{"name": "迈斯沃克中国", "industries": ["software"], "business": "数学计算、建模与仿真软件及技术支持", "intro": "美国MathWorks公司在中国的机构。该公司创立于1984年，开发MATLAB和Simulink，产品广泛用于工程、汽车、航空航天和科研教学中的算法开发与系统仿真。", "founded": 1984}
+{"name": "澳汰尔中国", "industries": ["software"], "business": "工程仿真、高性能计算与数据分析软件", "intro": "美国工程仿真软件公司Altair在中国的机构，以HyperWorks仿真平台和OptiStruct结构优化软件为主要产品，用于汽车、航空航天等行业，现归属西门子。", "founded": 1985}
+{"name": "奔特力中国", "industries": ["software"], "business": "道路、桥梁、水务与工厂等基础设施工程软件", "intro": "美国工程软件公司Bentley Systems在中国的机构，产品包括MicroStation、ProjectWise等，用于基础设施的设计、施工和运营管理。公司创立于1984年。", "founded": 1984}
+{"name": "趋势科技中国", "industries": ["cybersecurity", "software"], "business": "终端、服务器、云与网络安全软件及威胁研究", "intro": "日本上市的网络安全公司趋势科技在中国的机构，在南京设有研发中心。趋势科技创立于1988年，早期以PC-cillin杀毒软件为人所知，业务现以企业安全为主。", "founded": 1988}
+{"name": "慧与中国", "industries": ["cloud", "software"], "business": "服务器、存储、网络与混合云等企业信息技术产品", "intro": "慧与公司（HPE）在中国的机构。慧与于2015年由惠普公司分拆成立，承接其企业级业务，产品涵盖ProLiant服务器、存储、Aruba网络和高性能计算系统。", "founded": 2015}
+{"name": "西部数据中国", "industries": ["components", "electronics"], "business": "机械硬盘与数据存储系统的研发和制造", "intro": "美国数据存储企业西部数据在中国的机构。西部数据创立于1970年，主要产品为面向数据中心、企业和个人的机械硬盘，其闪存业务已分拆为独立的闪迪公司。", "founded": 1970}
+{"name": "希捷中国", "industries": ["components", "electronics"], "business": "机械硬盘、移动硬盘与数据存储系统", "intro": "美国硬盘制造商希捷科技在中国的机构。希捷生产面向数据中心、监控和个人电脑的硬盘，拥有酷狼、酷鹰、银河等系列，并通过LaCie品牌销售外置存储产品。"}
+{"name": "虾皮中国", "industries": ["ecommerce", "internet"], "business": "东南亚等市场的电商平台、跨境卖家服务与技术研发", "intro": "东南亚电商平台Shopee在中国的机构，2015年由新加坡Sea集团推出，在深圳等地设有研发和跨境业务团队，协助中国卖家进入东南亚和拉美市场。", "founded": 2015}
+{"name": "育碧中国", "industries": ["games"], "business": "主机、个人电脑与移动游戏的研发", "intro": "法国游戏公司育碧在中国的机构，设有上海和成都工作室。育碧创立于1986年，旗下作品有《刺客信条》《孤岛惊魂》《舞力全开》和《雷曼》等系列。", "founded": 1986}
+{"name": "艾睿电子中国", "industries": ["components", "retail"], "business": "电子元器件分销与企业计算解决方案", "intro": "美国电子元器件分销商艾睿电子在中国的机构，代理半导体、被动元件和连接器等产品，并向制造企业提供设计支持与供应链服务。公司创立于1935年。", "founded": 1935}
+{"name": "安富利中国", "industries": ["components", "retail"], "business": "电子元器件分销、设计支持与供应链服务", "intro": "美国电子元器件分销商安富利在中国的机构，代理多家半导体原厂的产品，提供方案设计和物流服务。公司创立于1921年，旗下另有e络盟（Farnell）等业务。", "founded": 1921}
+{"name": "台积电中国", "industries": ["semiconductor"], "business": "集成电路晶圆代工", "intro": "台湾积体电路制造公司在中国大陆的业务，在上海松江设有8英寸晶圆厂，在南京设有12英寸晶圆厂。台积电创立于1987年，开创了专业晶圆代工模式。", "founded": 1987}
+{"name": "联发科中国", "industries": ["semiconductor"], "business": "手机、电视、无线连接与物联网芯片设计", "intro": "台湾芯片设计公司联发科技在中国大陆的机构，在北京、上海、深圳等地设有研发团队。主要产品有天玑系列手机芯片、智能电视芯片和Wi-Fi芯片。", "founded": 1997}
+{"name": "安谋科技", "industries": ["semiconductor"], "business": "处理器架构授权、芯片IP研发与技术服务", "intro": "2018年由Arm与中国投资方合资设立，独立运营，在中国提供Arm处理器IP授权，并自主研发“周易”NPU、“星辰”CPU等IP产品，客户为芯片设计企业。", "founded": 2018}
+{"name": "联咏科技中国", "industries": ["semiconductor"], "business": "显示驱动芯片与影像系统芯片设计", "intro": "台湾芯片设计公司联咏科技在中国大陆的机构。联咏成立于1997年，源自联华电子，主要产品为液晶和OLED面板的显示驱动芯片，以及电视和安防监控用系统芯片。", "founded": 1997}
+{"name": "瑞昱半导体中国", "industries": ["semiconductor"], "business": "网络通信、音频与多媒体芯片设计", "intro": "台湾芯片设计公司瑞昱半导体在中国大陆的机构，设于苏州。瑞昱创立于1987年，主要产品有以太网、Wi-Fi、蓝牙和电脑音频芯片，广泛用于个人电脑和网络设备。", "founded": 1987}
+{"name": "日月光中国", "industries": ["semiconductor"], "business": "集成电路封装、测试与系统级封装", "intro": "台湾封装测试企业日月光在中国大陆的机构。日月光创立于1984年，与矽品精密共同归属日月光投资控股，后者还控股电子制造企业环旭电子。", "founded": 1984}
+{"name": "安靠封装测试中国", "industries": ["semiconductor"], "business": "集成电路封装与测试服务", "intro": "美国封装测试企业安靠在中国的机构，工厂位于上海，为芯片设计公司和整机厂商提供倒装芯片、晶圆级封装和测试服务。安靠创立于1968年。", "founded": 1968}
+{"name": "莱迪思半导体中国", "industries": ["semiconductor"], "business": "低功耗FPGA芯片与配套设计软件", "intro": "美国可编程逻辑器件公司莱迪思在中国的机构，在上海设有研发团队。公司创立于1983年，专注中小规模、低功耗FPGA，产品用于通信、工业、汽车和计算设备。", "founded": 1983}
+{"name": "芯源系统中国", "industries": ["semiconductor"], "business": "电源管理与模拟集成电路的设计和测试", "intro": "美国模拟芯片公司MPS在中国的机构，在成都设有研发与测试基地。公司创立于1997年，主要产品为直流转换、电池管理和电机驱动芯片，用于计算、汽车和工业设备。", "founded": 1997}
+{"name": "Qorvo中国", "industries": ["semiconductor"], "business": "射频前端芯片、滤波器与功率放大器", "intro": "美国射频芯片公司Qorvo在中国的机构。Qorvo于2015年由RFMD与TriQuint合并而成，产品用于智能手机、通信基站、无线连接和国防电子设备。", "founded": 2015}
+{"name": "新突触中国", "industries": ["semiconductor"], "business": "触控、显示、无线连接与边缘计算芯片", "intro": "美国人机交互芯片公司Synaptics在中国的机构。公司创立于1986年，以笔记本电脑触控板技术为人所知，产品另有触控显示芯片、无线连接和语音处理芯片。", "founded": 1986}
+{"name": "威世中国", "industries": ["components", "semiconductor"], "business": "二极管、MOSFET、电阻、电容与电感的制造", "intro": "美国电子元器件制造商威世在中国的机构，在天津等地设有工厂。威世创立于1962年，产品涵盖分立半导体与无源元件，用于汽车、工业和消费电子。", "founded": 1962}
+{"name": "英特格中国", "industries": ["materials", "semiconductor"], "business": "半导体制程用化学品、过滤产品与晶圆传送载具", "intro": "美国半导体材料企业英特格在中国的机构。英特格为晶圆制造提供液体和气体过滤器、特种化学品、抛光材料及晶圆盒等产品，客户为晶圆厂与设备厂商。", "founded": 1966}
+{"name": "先进太平洋科技中国", "industries": ["machinery", "semiconductor"], "business": "半导体封装设备与表面贴装设备的研发和制造", "intro": "ASMPT在中国内地的机构，集团总部设于新加坡，业务分半导体解决方案和表面贴装技术两部分，产品有固晶机、焊线机及SIPLACE贴片机等，1975年创立于香港。", "founded": 1975}
+{"name": "是德科技中国", "industries": ["instruments"], "business": "示波器、网络分析仪等电子测量仪器与设计软件", "intro": "美国电子测试测量企业是德科技在中国的机构。公司2014年由安捷伦分拆独立，技术渊源可追溯至惠普的测量仪器业务，产品用于通信、半导体和汽车电子等领域。", "founded": 2014}
+{"name": "泰克科技中国", "industries": ["instruments"], "business": "示波器、信号源与数字源表等测试仪器", "intro": "美国测试测量企业泰克在中国的机构。泰克创立于1946年，以示波器闻名，旗下另有吉时利（Keithley）品牌的精密电测量仪器，用于电子研发、教学和半导体测试。", "founded": 1946}
+{"name": "NI中国", "industries": ["instruments", "software"], "business": "自动化测试系统、数据采集硬件与测试软件", "intro": "美国测试测量企业NI（原美国国家仪器）在中国的机构。NI创立于1976年，以图形化编程软件LabVIEW和PXI模块化仪器为代表产品，现为艾默生旗下业务。", "founded": 1976}
+{"name": "罗德与施瓦茨中国", "industries": ["instruments", "telecom_equipment"], "business": "测试测量仪器、广播设备、安全通信与网络安全产品", "intro": "德国罗德与施瓦茨公司在中国的机构。公司1933年创立于慕尼黑，由家族持有，产品包括频谱分析仪、信号发生器、无线通信测试仪和无线电监测设备。", "founded": 1933}
+{"name": "理光中国", "industries": ["electronics"], "business": "复印机、打印机等办公设备与文档数字化服务", "intro": "日本理光集团在中国的投资公司，管理其在华办公设备、生产印刷和信息服务业务。理光创立于1936年，除复合机外，还生产GR系列相机和THETA全景相机。", "founded": 1936}
+{"name": "爱普生中国", "industries": ["electronics", "robotics"], "business": "打印机、投影机、扫描仪与工业机器人", "intro": "日本精工爱普生在中国的子公司，销售喷墨打印机、投影机、扫描仪，并经营工业机器人与电子元器件业务。精工爱普生始于1942年，以微压电喷墨技术见长。", "founded": 1942}
+{"name": "兄弟中国", "industries": ["electronics", "machinery"], "business": "打印机、标签机、缝纫机与机床的销售和服务", "intro": "日本兄弟工业在中国的机构，经营打印机、一体机、标签打印机、家用与工业缝纫机及机床。兄弟工业的历史始于1908年，早期从事缝纫机修理和制造。", "founded": 1908}
+{"name": "英业达中国", "industries": ["electronics", "components"], "business": "笔记本电脑、服务器与智能设备的代工制造", "intro": "台湾电子代工企业英业达在中国大陆的机构，在上海等地设有研发和生产基地。英业达成立于1975年，为品牌厂商设计制造笔记本电脑、服务器和消费电子产品。", "founded": 1975}
+{"name": "台达电子中国", "industries": ["components", "power_equipment", "robotics"], "business": "开关电源、散热风扇、工业自动化与新能源设备", "intro": "台湾台达电子在中国大陆的机构，在上海、苏州吴江、东莞等地设有研发或生产基地。台达创立于1971年，产品有电源、风扇、变频器、数据中心基础设施和充电设备。", "founded": 1971}
+{"name": "光宝科技中国", "industries": ["components"], "business": "光电半导体、电源供应器与汽车电子部件", "intro": "台湾电子企业光宝科技在中国大陆的机构。光宝创立于1975年，以LED封装起家，产品有光耦合器、云计算电源、电脑外设和车用电子部件，在广州等地设有生产基地。", "founded": 1975}
+{"name": "研华中国", "industries": ["iot", "robotics"], "business": "工业计算机、嵌入式主板与工业物联网平台", "intro": "台湾工业计算机企业研华在中国大陆的机构，在昆山设有生产与研发基地。研华创立于1983年，产品有工控机、嵌入式模块、数据采集设备和WISE物联网平台。", "founded": 1983}
+{"name": "乐金显示中国", "industries": ["components"], "business": "电视、显示器与移动设备用显示面板", "intro": "韩国LG集团旗下面板企业LG Display在中国的机构，在广州设有大尺寸OLED面板工厂。LG Display为电视、显示器、笔记本电脑和车载屏幕供应OLED与液晶面板。"}
+{"name": "三星显示中国", "industries": ["components"], "business": "OLED显示面板与显示模组", "intro": "三星电子旗下面板企业三星显示在中国的机构。三星显示于2012年由三星电子的液晶业务分立并整合而成，主要生产智能手机、笔记本电脑和电视用OLED面板。", "founded": 2012}
+{"name": "三星电机中国", "industries": ["components"], "business": "多层陶瓷电容器、摄像头模组与封装基板", "intro": "韩国三星集团旗下电子元件企业三星电机在中国的机构，在天津设有多层陶瓷电容器工厂。三星电机创立于1973年，产品用于手机、服务器和汽车电子。", "founded": 1973}
+{"name": "米哈游", "industries": ["games"], "business": "二次元游戏的研发与全球发行", "intro": "2012年由蔡浩宇、刘伟、罗宇皓在上海创立，代表作有《崩坏3》《原神》《崩坏：星穹铁道》和《绝区零》，海外业务使用HoYoverse品牌。", "founded": 2012}
+{"name": "网易游戏", "industries": ["games"], "business": "端游与手游的自主研发、运营和代理发行", "intro": "网易公司的游戏业务，自2001年起自主研发网络游戏，代表作有《梦幻西游》《大话西游》《阴阳师》《第五人格》和《蛋仔派对》，并代理暴雪娱乐的游戏。", "founded": 2001}
+{"name": "腾讯互动娱乐事业群", "industries": ["games"], "business": "网络游戏的研发、发行运营与电子竞技", "intro": "腾讯集团负责游戏业务的事业群，下设天美、光子、魔方、北极光等工作室群，运营《王者荣耀》《和平精英》等产品，并投资拳头游戏、Supercell等海外公司。", "founded": 2003}
+{"name": "莉莉丝游戏", "industries": ["games"], "business": "移动游戏的研发与全球发行", "intro": "2013年在上海创立，早期以卡牌手游《小冰冰传奇》成名，此后推出《剑与远征》《万国觉醒》等产品，海外市场是其主要业务方向之一。", "founded": 2013}
+{"name": "三七互娱", "industries": ["games"], "business": "手机游戏与网页游戏的研发、发行和运营", "intro": "2011年起步于网页游戏平台37网游，后转向手机游戏，自研与发行并重，产品有《斗罗大陆：魂师对决》和面向海外的Puzzles & Survival等。", "founded": 2011}
+{"name": "鹰角网络", "industries": ["games"], "business": "二次元移动游戏与单机游戏的研发、发行", "intro": "2017年创立于上海，代表作为策略手游《明日方舟》及其续作《明日方舟：终末地》，围绕该系列开展动画、音乐和周边业务，并设有发行独立游戏的团队。", "founded": 2017}

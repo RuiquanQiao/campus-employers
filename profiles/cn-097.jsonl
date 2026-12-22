@@ -1,0 +1,60 @@
+{"name": "福斯特", "industries": ["solar", "materials", "components"], "business": "EVA、POE光伏封装胶膜、背板与感光干膜", "intro": "福斯特位于杭州临安，由林建华创办，由热熔胶膜业务转入光伏封装材料，主要产品为EVA和POE胶膜，并生产印制电路板用感光干膜。", "founded": 2003}
+{"name": "福莱特", "industries": ["solar", "building_materials"], "business": "光伏玻璃、浮法玻璃、工程玻璃与家居玻璃", "intro": "福莱特位于浙江嘉兴，由阮洪良创办，较早实现光伏压延玻璃国产化，在安徽凤阳和越南设有生产基地，并持有石英砂矿。", "founded": 1998}
+{"name": "双良节能", "industries": ["machinery", "solar", "power_equipment"], "business": "溴化锂机组、空冷系统、多晶硅还原炉与硅片", "intro": "双良节能隶属双良集团，位于江苏江阴利港，以溴化锂吸收式制冷机起家，产品包括电站空冷系统和多晶硅还原炉，后在包头投资单晶硅片业务。", "founded": 1982}
+{"name": "帝科股份", "industries": ["solar", "materials", "semiconductor"], "business": "光伏导电银浆与半导体封装浆料", "intro": "帝科股份位于江苏宜兴，由史卫利创办，主要产品为N型TOPCon等太阳能电池用正面、背面银浆，并开发半导体封装用导电胶。", "founded": 2010}
+{"name": "聚和材料", "industries": ["solar", "materials"], "business": "光伏银浆、导电胶与电子浆料", "intro": "聚和材料位于江苏常州，由刘海东等人创办，以晶硅太阳能电池用银浆为主要产品，曾收购三星SDI的光伏银浆技术资产。", "founded": 2015}
+{"name": "高测股份", "industries": ["machinery", "solar"], "business": "硅片切片机、金刚线与硅片切割加工服务", "intro": "高测股份位于青岛，由张顼创办，以金刚线切片机和金刚线为主要产品，并提供硅片代工，设备也用于半导体、蓝宝石和磁材切割。", "founded": 2006}
+{"name": "京运通", "industries": ["machinery", "solar", "power"], "business": "单晶炉、单晶硅片、光伏风电站与脱硝催化剂", "intro": "京运通位于北京亦庄，由冯焕培创办，以单晶硅生长炉等设备起步，后投资运营光伏、风电站，并在内蒙古乌海、四川乐山建设硅片基地。", "founded": 2002}
+{"name": "中来股份", "industries": ["solar", "materials"], "business": "太阳能电池背板、N型TOPCon电池与户用光伏", "intro": "中来股份位于江苏常熟，以光伏背板起步，旗下泰州中来光电从事N型电池组件制造，控股股东已变更为浙江省能源集团旗下的浙能电力。", "founded": 2008, "ownership": "state"}
+{"name": "亚玛顿", "industries": ["solar", "building_materials"], "business": "光伏减反射镀膜玻璃、超薄钢化玻璃", "intro": "亚玛顿位于江苏常州，由林金锡创办，以光伏玻璃镀膜技术起家，开发2.0毫米及以下超薄物理钢化玻璃，也用于电子玻璃和节能建材。", "founded": 2006}
+{"name": "中信博", "industries": ["solar", "machinery"], "business": "光伏跟踪支架、固定支架与BIPV系统", "intro": "中信博位于江苏昆山，由蔡浩创办，英文品牌为Arctech，以大型地面电站用跟踪支架为主要产品，在印度、沙特阿拉伯等地设有生产基地。", "founded": 2009}
+{"name": "意华股份", "industries": ["components", "solar"], "business": "通讯连接器、消费电子连接器与光伏跟踪支架部件", "intro": "意华股份位于浙江乐清，以RJ45等网络连接器起步，产品包括高速光模块连接器，旗下意华新能源为海外客户代工光伏跟踪支架。", "founded": 1995}
+{"name": "弘元绿能", "industries": ["solar", "machinery"], "business": "单晶硅片、太阳能电池、组件与高硬脆切割设备", "intro": "弘元绿能原名上机数控，位于无锡，由杨建良创办，以光伏切割设备起家，后在包头建设单晶硅和多晶硅基地，形成光伏制造一体化业务。", "founded": 2002}
+{"name": "润阳股份", "industries": ["solar"], "business": "TOPCon太阳能电池片与光伏组件", "intro": "润阳股份位于江苏盐城，以太阳能电池片专业制造为主业，曾为多家组件企业供货，并在泰国、美国等地布局产能。", "founded": 2013}
+{"name": "华晟新能源", "industries": ["solar"], "business": "异质结（HJT）太阳能电池、组件的研发与制造", "intro": "华晟新能源位于安徽宣城，由徐晓华创办，专注于异质结技术路线，主要产品为“喜马拉雅”等系列异质结组件。", "founded": 2020}
+{"name": "一道新能", "industries": ["solar"], "business": "N型TOPCon太阳能电池与光伏组件", "intro": "一道新能位于浙江衢州，由刘勇创办，以N型高效电池和组件为主要产品，供应大型地面电站和分布式项目，并开发海上、柔性等场景组件。", "founded": 2018}
+{"name": "正泰安能", "industries": ["solar", "power"], "business": "户用光伏电站的开发、建设、销售与运维", "intro": "正泰安能是正泰集团旗下的户用光伏企业，由正泰电器控股，通过经销商网络在农村地区开发屋顶光伏，并延伸到售电等综合能源服务。", "founded": 2015}
+{"name": "金风科技", "industries": ["wind", "power", "utilities"], "business": "风力发电机组、风电场运维与风电场投资", "intro": "金风科技由武钢等人创办，源自新疆风能公司，以直驱永磁和中速永磁风电机组为主要产品，在A股和H股上市，并经营水务业务。", "founded": 1998}
+{"name": "明阳智能", "industries": ["wind", "power", "solar"], "business": "陆上、海上风电机组与新能源电站运营", "intro": "明阳智能位于广东中山，由张传卫创办，以半直驱和大兆瓦海上风电机组为主要产品，开发漂浮式风电平台，并涉足光伏电池业务。", "founded": 2006}
+{"name": "远景能源", "industries": ["wind", "battery", "software"], "business": "智能风电机组、储能系统与绿色氢氨", "intro": "远景能源由张雷创办，隶属远景科技集团，以陆上和海上风电机组为主要产品，并经营储能系统和EnOS智能物联平台，在内蒙古赤峰建设绿氢氨项目。", "founded": 2007}
+{"name": "运达股份", "industries": ["wind", "power", "engineering"], "business": "陆上、海上风电机组与新能源电站开发", "intro": "运达股份由浙江省机电集团控股，前身可追溯至浙江省机电设计研究院的风力机研究，是国内较早从事风电机组研制的企业。"}
+{"name": "三一重能", "industries": ["wind", "power"], "business": "双馈风电机组、叶片、发电机与风电场开发", "intro": "三一重能是三一集团旗下的风电企业，以陆上双馈风电机组为主要产品，自制叶片和发电机，并从事风电场的建设、转让与运营。", "founded": 2008}
+{"name": "电气风电", "industries": ["wind"], "business": "海上、陆上风电机组与风电场运维服务", "intro": "电气风电由上海电气控股，以海上风电机组为主要特色，曾引进西门子海上风机技术，并自主开发“海神”等机组平台。", "founded": 2006}
+{"name": "天顺风能", "industries": ["wind", "power", "shipbuilding"], "business": "风电塔筒、叶片、海上单桩和导管架", "intro": "天顺风能起步于江苏太仓，由严俊旭创办，以陆上风塔制造起家，后收购江苏长风进入海上基础结构领域，并投资运营风电场。", "founded": 2005}
+{"name": "大金重工", "industries": ["wind", "shipbuilding"], "business": "海上风电单桩、塔筒与导管架的制造和运输", "intro": "大金重工起步于辽宁阜新，主要制造基地位于山东蓬莱，以海上风电单桩等管桩产品出口欧洲，并自建甲板运输船。"}
+{"name": "泰胜风能", "industries": ["wind", "shipbuilding"], "business": "陆上、海上风电塔筒、管桩与导管架", "intro": "泰胜风能总部位于上海金山，是国内较早专业从事风机塔架制造的企业，旗下蓝岛海工位于南通启东，控股股东为广州开发区国资企业。", "founded": 2001, "ownership": "state"}
+{"name": "东方电缆", "industries": ["power_equipment", "wind", "engineering"], "business": "海底电缆、脐带缆、陆地电缆与海洋工程", "intro": "东方电缆位于宁波北仑，由夏崇耀创办，主要产品为高压交直流海缆，用于海上风电、跨海输电和油气开发，并提供敷设安装服务。", "founded": 1998}
+{"name": "日月股份", "industries": ["machinery", "wind"], "business": "风电轮毂、底座等大型球墨铸铁件与注塑机铸件", "intro": "日月股份位于宁波鄞州，由傅明康创办，主要产品为大型风电铸件，也为注塑机、柴油机和核废料储运容器提供铸件。"}
+{"name": "海力风电", "industries": ["wind", "shipbuilding"], "business": "海上风电塔筒、单桩、导管架与升压站", "intro": "海力风电位于江苏如东，由许世俊等人创办，以海上风电桩基和塔筒为主要产品，主要服务江苏等沿海省份的海上风电项目。", "founded": 2009}
+{"name": "金雷股份", "industries": ["machinery", "wind"], "business": "风电主轴、轴承座等大型铸锻件", "intro": "金雷股份位于济南，由伊廷雷创办，以锻造和铸造风电主轴为主要产品，客户包括国内外风电整机企业，并生产船用、矿山等用途的锻件。", "founded": 2006}
+{"name": "亿华通", "industries": ["auto_parts", "power_equipment"], "business": "氢燃料电池发动机系统与电堆", "intro": "亿华通位于北京，由张国强创办，技术源自清华大学，主要为商用车提供燃料电池系统，与丰田汽车设有合资公司，产品曾用于北京冬奥会车辆。", "founded": 2012}
+{"name": "重塑能源", "industries": ["auto_parts", "power_equipment"], "business": "氢燃料电池系统、膜电极与电解水制氢设备", "intro": "重塑能源由林琦创办，总部位于上海嘉定，以“镜星”等系列燃料电池系统为主要产品，用于重卡、物流车和客车，已在香港上市。", "founded": 2015}
+{"name": "美锦能源", "industries": ["coal", "auto", "power_equipment"], "business": "焦炭、煤炭生产与氢能重卡、加氢站业务", "intro": "美锦能源位于山西太原，由姚俊良家族创办，以煤炭开采和独立商品焦生产为主业，后布局氢能，控股飞驰科技，生产氢燃料电池客车与重卡。"}
+{"name": "隆基氢能", "industries": ["power_equipment"], "business": "碱性电解水制氢设备与制氢系统", "intro": "隆基氢能是隆基绿能旗下的氢能企业，位于无锡，主要产品为“ALK Hi1”等系列碱性水电解槽，用于绿氢、绿氨和化工项目。", "founded": 2021}
+{"name": "阳光氢能", "industries": ["power_equipment"], "business": "碱性、PEM电解槽与柔性制氢系统", "intro": "阳光氢能是阳光电源旗下的氢能子公司，位于合肥，提供制氢电源、电解槽和能量管理系统，面向风电、光伏制氢项目。", "founded": 2021}
+{"name": "雄韬股份", "industries": ["battery"], "business": "阀控密封铅酸蓄电池、锂电池与燃料电池", "intro": "雄韬股份位于深圳大鹏，由张华农创办，以“Vision”品牌的铅酸蓄电池起家，产品用于通信、数据中心备用电源，在越南设有生产基地。", "founded": 1994}
+{"name": "特变电工", "industries": ["power_equipment", "solar", "coal", "metals"], "business": "变压器、线缆、多晶硅、煤炭与新能源电站", "intro": "特变电工总部位于新疆昌吉，由张新创办，以特高压变压器等输变电设备起家，旗下新特能源从事多晶硅业务，天池能源从事煤炭开采。", "founded": 1988}
+{"name": "正泰集团", "industries": ["power_equipment", "solar"], "business": "低压电器、输配电设备、光伏电站与自动化", "intro": "正泰集团由南存辉创办，起步于温州乐清柳市的求精开关厂，以低压电器闻名，旗下有正泰电器、正泰安能、正泰电源等企业。", "founded": 1984}
+{"name": "正泰电器", "industries": ["power_equipment", "solar"], "business": "断路器、接触器、开关等低压电器与光伏电站", "intro": "正泰电器是正泰集团的核心上市公司，生产配电、终端和控制电器，通过广泛的经销网络销售，并控股户用光伏企业正泰安能。", "founded": 1997}
+{"name": "禾望电气", "industries": ["power_equipment", "wind", "battery"], "business": "风电变流器、光伏逆变器、储能变流器与变频器", "intro": "禾望电气位于深圳，由原艾默生网络能源技术人员创办，以大功率风电变流器为主要产品，并生产光伏逆变器和中低压工程型变频器。", "founded": 2007}
+{"name": "动力源", "industries": ["power_equipment", "battery"], "business": "通信电源、高压直流电源、充换电模块与变频器", "intro": "动力源位于北京丰台，由何振亚创办，以通信基站和机房直流电源起家，产品扩展到充电桩、车载电源和光储设备。", "founded": 1995}
+{"name": "通合科技", "industries": ["power_equipment", "defense"], "business": "充电模块、电力操作电源与军工电源", "intro": "通合科技位于石家庄，以谐振电压控制型功率变换技术起步，产品包括充电桩模块和电力直流电源，旗下霍威电源从事定制军工电源业务。", "founded": 1998}
+{"name": "优优绿能", "industries": ["power_equipment"], "business": "直流充电桩用充电模块的研发与销售", "intro": "优优绿能位于深圳，由柏建国等人创办，主要产品为30kW、40kW等规格的直流充电模块，供应国内外充电桩制造商。", "founded": 2015}
+{"name": "英可瑞", "industries": ["power_equipment"], "business": "电动汽车充电电源、电力操作电源与通信电源", "intro": "英可瑞位于深圳，由尹伟创办，由电力操作电源模块起步，后成为充电桩核心部件供应商，并生产轨道交通和储能用电源。", "founded": 2002}
+{"name": "远东股份", "industries": ["power_equipment", "battery", "aviation"], "business": "电线电缆、圆柱锂电池、铜箔与机场工程", "intro": "远东股份是远东控股集团的上市公司，位于江苏宜兴，以“远东电缆”为主要品牌，旗下圣达电气生产铜箔，京航安承接机场专业工程。", "founded": 1985}
+{"name": "金杯电工", "industries": ["power_equipment"], "business": "电力电缆、布电线与扁电磁线", "intro": "金杯电工位于长沙，由吴学愚创办，以“金杯”牌电线电缆为主要产品，扁电磁线用于特高压变压器和新能源汽车电机。", "founded": 1999}
+{"name": "威胜信息", "industries": ["instruments", "iot", "telecom_equipment"], "business": "电力物联网通信模块、采集终端与水气热表", "intro": "威胜信息是威胜控股分拆至科创板上市的子公司，位于长沙，主要为电网、水务和园区提供能源计量与通信产品，并开发电力载波芯片。", "founded": 2004}
+{"name": "林洋能源", "industries": ["instruments", "solar", "battery"], "business": "智能电表、用电信息终端、光伏电站与储能系统", "intro": "林洋能源位于江苏启东，由陆永华创办，以电子式电能表起家，后投资建设分布式光伏电站，并在海外通过EGM等企业销售电表。", "founded": 1995}
+{"name": "特锐德", "industries": ["power_equipment"], "business": "箱式变电站、预制舱变电站与电动汽车充电网", "intro": "特锐德位于青岛，由于德翔创办，以铁路用箱式变电站起步，是创业板首批上市企业之一，旗下特来电经营电动汽车充电网络。", "founded": 2004}
+{"name": "特来电", "industries": ["power_equipment", "power", "transport"], "business": "公共充电场站的投资运营与充电设备制造", "intro": "特来电是特锐德的控股子公司，位于青岛，建设运营覆盖全国多个城市的电动汽车充电网，提供群管群控充电设备和虚拟电厂服务。", "founded": 2014}
+{"name": "万帮数字能源", "industries": ["power_equipment", "power"], "business": "电动汽车充电桩、充电网络运营与能源管理", "intro": "万帮数字能源由邵丹薇创办，位于江苏常州，以“星星充电”品牌制造充电设备并运营公共充电网络，业务还包括家用充电桩和微电网。", "founded": 2014}
+{"name": "天津力神", "industries": ["battery"], "business": "圆柱、方形、聚合物锂离子电池", "intro": "天津力神是国内较早从事锂离子电池研发制造的国有控股企业，早期为手机、笔记本电脑供应电池，后发展动力、储能和电动工具用电池。", "founded": 1997}
+{"name": "宁德新能源科技", "industries": ["battery", "electronics"], "business": "手机、笔记本电脑、可穿戴设备用聚合物锂电池", "intro": "宁德新能源科技是新能源科技有限公司（ATL）在福建宁德的主要企业，隶属日本TDK集团，为全球智能手机和笔记本电脑品牌供应软包锂电池。", "ownership": "foreign"}
+{"name": "巨湾技研", "industries": ["battery"], "business": "XFC极速充电动力电池与超充设备", "intro": "巨湾技研由广汽集团内部孵化，位于广州南沙，以石墨烯相关极速充电电池技术为基础，主要产品为“凤凰”电池，并配套建设超充站。", "founded": 2020}
+{"name": "清陶能源", "industries": ["battery", "materials"], "business": "半固态、固态锂电池与固态电解质材料", "intro": "清陶能源源自清华大学南策文院士团队，位于江苏昆山，从事固态电池产业化，上汽集团为其股东与合作方，产品应用于智己汽车等车型。", "founded": 2016}
+{"name": "卫蓝新能源", "industries": ["battery"], "business": "混合固液电解质电池与全固态电池", "intro": "卫蓝新能源源自中国科学院物理研究所的固态电池研究，由陈立泉院士、李泓、俞会根等人创办，曾为蔚来汽车供应半固态电池包。", "founded": 2016}
+{"name": "捷威动力", "industries": ["battery"], "business": "三元软包、方形磷酸铁锂动力电池", "intro": "捷威动力位于天津，曾由复星集团控股，以软包动力电池为主要产品，为奇瑞、东风等车企的新能源车型配套，后经营陷入停滞。", "founded": 2009}
+{"name": "力信能源", "industries": ["battery"], "business": "动力电池、储能电池与电池系统", "intro": "力信能源从事新能源汽车用锂离子动力电池的研发与制造，产品包括动力电池电芯和电池系统。"}
+{"name": "楚能新能源", "industries": ["battery"], "business": "储能电芯、动力电池与电池系统", "intro": "楚能新能源位于湖北，由恒信汽车集团创始人代德明投资设立，以大容量磷酸铁锂储能电芯为主要产品，在武汉、孝感、宜昌设有基地。", "founded": 2021}
+{"name": "海基新能源", "industries": ["battery"], "business": "磷酸铁锂储能电池与动力电池", "intro": "海基新能源以磷酸铁锂电池为主要产品，业务侧重储能电芯和电池系统。"}
+{"name": "塔菲尔新能源", "industries": ["battery"], "business": "方形铝壳动力电池与电池系统", "intro": "塔菲尔新能源从事新能源汽车用方形动力电池的研发与制造，其业务后与江苏正力新能电池技术有限公司整合。"}

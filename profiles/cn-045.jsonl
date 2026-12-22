@@ -1,0 +1,60 @@
+{"name": "唯捷创芯", "industries": ["semiconductor"], "business": "手机射频功率放大器模组、Wi-Fi射频前端模组及接收端模组", "intro": "唯捷创芯采用无晶圆厂模式，以4G、5G射频功率放大器模组起家，产品主要用于智能手机、平板电脑等移动终端，并延伸至Wi-Fi与车载通信领域。", "founded": 2010}
+{"name": "慧智微", "industries": ["semiconductor"], "business": "4G、5G手机与物联网终端的射频前端芯片及模组", "intro": "慧智微以可重构射频前端架构为技术特点，向智能手机和物联网模组厂商提供4G、5G功率放大器模组及收发模组，自身不设晶圆厂。", "founded": 2011}
+{"name": "飞骧科技", "industries": ["semiconductor"], "business": "射频功率放大器及收发模组、开关、低噪声放大器", "intro": "飞骧科技是无晶圆厂射频芯片设计公司，业务源自国民技术的射频功率放大器团队，产品用于智能手机、Wi-Fi设备、智能家居和车载通信。", "founded": 2015}
+{"name": "昂瑞微", "industries": ["semiconductor"], "business": "射频前端芯片、蓝牙等射频SoC芯片及模拟芯片", "intro": "昂瑞微的产品分为射频前端与射频SoC两条主线，前者用于手机和物联网终端的蜂窝通信，后者包括低功耗蓝牙和2.4GHz无线芯片。", "founded": 2012}
+{"name": "艾为电子", "industries": ["semiconductor"], "business": "音频功放、马达驱动、电源管理与信号链芯片", "intro": "艾为电子以手机音频功放芯片为人所知，产品还包括触觉反馈马达驱动、LED驱动和电源管理芯片，用于手机、可穿戴设备、物联网及汽车电子。", "founded": 2008}
+{"name": "南芯科技", "industries": ["semiconductor"], "business": "电荷泵快充芯片、电池管理与充电协议芯片", "intro": "南芯科技以手机有线快充所用的电荷泵充电芯片著称，产品覆盖从充电器到终端设备内部的完整充电链路，并拓展至汽车电子和工业领域。", "founded": 2015}
+{"name": "杰华特", "industries": ["semiconductor"], "business": "DC-DC、AC-DC、电池管理及信号链模拟芯片", "intro": "杰华特采用虚拟IDM模式，自行开发BCD工艺并在合作晶圆厂投产，电源管理芯片用于通信、计算、工业、汽车和消费电子等领域。", "founded": 2013}
+{"name": "希荻微", "industries": ["semiconductor"], "business": "手机DC-DC、超级快充、端口保护等模拟芯片", "intro": "希荻微的电源管理芯片主要用于智能手机等移动终端，包括为主处理器供电的DC-DC芯片和电荷泵快充芯片，并延伸至车载电子领域。", "founded": 2012}
+{"name": "帝奥微", "industries": ["semiconductor"], "business": "信号链与电源管理模拟芯片", "intro": "帝奥微的模拟芯片分为信号链和电源管理两大类，包括模拟开关、运算放大器、充电管理和LED照明驱动芯片，用于消费电子、照明、通信与工业设备。", "founded": 2010}
+{"name": "泰凌微", "industries": ["semiconductor", "iot"], "business": "低功耗蓝牙、2.4GHz、Zigbee等无线物联网SoC芯片", "intro": "泰凌微专注低功耗无线连接，其蓝牙低功耗、2.4GHz私有协议和Zigbee芯片用于遥控器、键鼠外设、智能照明、电子价签和无线音频设备。", "founded": 2010}
+{"name": "极海半导体", "industries": ["semiconductor"], "business": "工业与汽车级MCU、电机控制及安全芯片", "intro": "极海半导体是纳思达体系内的芯片设计企业，以APM32系列通用微控制器为主要产品，面向工业控制、汽车电子、智能家电等应用。"}
+{"name": "灵动微电子", "industries": ["semiconductor"], "business": "MM32系列32位通用与专用MCU", "intro": "灵动微电子以基于Arm Cortex-M内核的MM32系列微控制器为主要产品，用于工业控制、电机驱动、智能家电、汽车电子和消费类设备。", "founded": 2011}
+{"name": "国科微", "industries": ["semiconductor"], "business": "超高清视频、智慧视觉、固态存储与物联网芯片", "intro": "国科微由直播卫星与机顶盒芯片起步，形成视频解码显示、网络摄像机、固态硬盘主控和无线连接等芯片产品线，自身从事设计而不设晶圆厂。", "founded": 2008}
+{"name": "臻镭科技", "industries": ["semiconductor", "defense"], "business": "射频收发芯片、高速高精度ADC/DAC、电源管理芯片及微系统", "intro": "臻镭科技的芯片和微系统主要面向特种行业，用于无线通信终端、通信雷达系统及卫星等装备，产品包括射频收发器、数据转换器与电源管理芯片。", "founded": 2015}
+{"name": "铖昌科技", "industries": ["semiconductor", "defense"], "business": "星载、机载、地面相控阵雷达及卫星通信T/R芯片", "intro": "铖昌科技设计微波毫米波相控阵T/R芯片，产品应用于星载、机载、舰载和地面雷达以及卫星通信，控股股东为智能控制器企业和而泰。", "founded": 2010}
+{"name": "国博电子", "industries": ["semiconductor", "defense", "telecom_equipment"], "business": "有源相控阵T/R组件、基站射频芯片与射频模块", "intro": "国博电子由中国电科第五十五研究所体系控股，T/R组件用于有源相控阵雷达等军用装备，射频放大类和控制类芯片用于移动通信基站。", "founded": 2000}
+{"name": "雷电微力", "industries": ["defense", "components"], "business": "毫米波有源相控阵微系统", "intro": "雷电微力的毫米波有源相控阵微系统集成天线、射频与控制电路，主要用于精确制导、雷达和通信等国防装备。", "founded": 2007}
+{"name": "振芯科技", "industries": ["semiconductor", "aerospace", "defense"], "business": "北斗导航芯片与终端、射频与高速接口芯片、视觉系统", "intro": "振芯科技较早进入北斗导航产业，业务从北斗芯片、终端和运营服务延伸到频率合成器、高速接口等集成电路，以及机器视觉和无人平台。", "founded": 2003}
+{"name": "海格通信", "industries": ["telecom_equipment", "defense", "aerospace", "software"], "business": "军用无线通信、北斗导航、模拟仿真及通信网络服务", "intro": "海格通信是广州无线电集团旗下的军工电子企业，由原国营第七五〇厂发展而来，为军队和行业用户提供无线通信、北斗导航与飞行模拟产品。", "founded": 2000}
+{"name": "四创电子", "industries": ["defense", "instruments"], "business": "气象雷达、空管雷达、低空监视雷达及电源产品", "intro": "四创电子由中国电科第三十八研究所发起设立，气象雷达和空中交通管制雷达是其代表性产品，用户包括气象、民航等部门。", "founded": 2000}
+{"name": "中国普天", "industries": ["telecom_equipment", "software"], "business": "通信设备制造、信息技术服务与产业园区", "intro": "中国普天前身为邮电部所属的中国邮电工业总公司，曾是独立的中央企业，后整体并入中国电子科技集团，成为其全资子公司。"}
+{"name": "中信科移动", "industries": ["telecom_equipment"], "business": "4G、5G基站系统设备、天线及移动网络技术服务", "intro": "中信科移动由大唐移动与武汉虹信的移动通信业务整合而成，隶属中国信科，承接了TD-SCDMA、TD-LTE等标准的技术积累，客户以电信运营商为主。"}
+{"name": "大唐电信", "industries": ["semiconductor"], "business": "身份证、社保卡、金融支付安全芯片与指纹识别芯片", "intro": "大唐电信源自原电信科学技术研究院，现为中国信科旗下的安全芯片企业，产品包括二代身份证芯片、社保卡芯片和指纹传感器。", "founded": 1998}
+{"name": "共进股份", "industries": ["telecom_equipment"], "business": "光猫、路由器、交换机等接入设备及小基站制造", "intro": "共进股份前身“同维”创办于1991年，以ODM、JDM方式为通信设备商和运营商生产宽带接入终端，并开展交换机与4G、5G小基站业务。", "founded": 1991}
+{"name": "通宇通讯", "industries": ["telecom_equipment"], "business": "基站天线、微波天线、射频器件及光模块", "intro": "通宇通讯以移动通信基站天线为核心产品，向国内外电信运营商和设备集成商供货，并从事微波天线、射频器件和光模块业务。", "founded": 1996}
+{"name": "武汉凡谷", "industries": ["telecom_equipment", "components"], "business": "基站双工器、滤波器等射频器件与子系统", "intro": "武汉凡谷主要为通信主设备商配套移动通信基站所用的滤波器和双工器，具备从结构件加工、表面处理到装配测试的制造环节。", "founded": 1989}
+{"name": "盛路通信", "industries": ["telecom_equipment", "defense"], "business": "通信天线、射频器件及微波电子组件", "intro": "盛路通信由通信天线制造起家，民用业务供应基站天线、微波天线和室内分布设备，另设面向国防装备的微波电子业务。", "founded": 1998}
+{"name": "世嘉科技", "industries": ["telecom_equipment", "machinery"], "business": "基站滤波器、天线及电梯轿厢等精密箱体", "intro": "世嘉科技原以电梯轿厢和专用设备箱体制造为主，后通过收购波发特进入移动通信领域，生产基站滤波器和天线。", "founded": 1990}
+{"name": "华为数字能源", "industries": ["power_equipment", "solar", "battery"], "business": "光伏逆变器、储能、站点与数据中心能源、充电设施", "intro": "华为数字能源是华为旗下从事数字能源业务的子公司，由通信电源业务发展而来，产品包括智能光伏逆变器、数据中心供配电与温控、电动汽车充电设备。", "founded": 2021}
+{"name": "华脉科技", "industries": ["telecom_equipment"], "business": "光通信网络设备、光缆、配线架及无源器件", "intro": "华脉科技为电信运营商等客户提供通信网络物理连接设备，产品包括光纤配线、光缆交接箱、光缆和无线网络配套设备。"}
+{"name": "星宸科技", "industries": ["semiconductor"], "business": "网络摄像机、行车记录仪等视频影像SoC芯片", "intro": "星宸科技的英文品牌为SigmaStar，专注端侧视觉SoC设计，芯片用于安防摄像机、视频会议、行车记录仪和智能机器人等设备。", "founded": 2017}
+{"name": "兆日科技", "industries": ["fintech", "semiconductor"], "business": "电子支付密码系统、票据防伪与纸纹防伪技术", "intro": "兆日科技以银行票据用的电子支付密码器及配套安全芯片起家，并开发纸纹防伪技术和面向银行对公业务的软件平台。", "founded": 2003}
+{"name": "力合微", "industries": ["semiconductor", "iot"], "business": "电力线载波通信芯片、模块及物联网系统", "intro": "力合微源自清华大学相关技术团队，专注电力线通信芯片，产品用于智能电网用电信息采集、智能家居、路灯控制和光伏等场景。", "founded": 2002}
+{"name": "芯导科技", "industries": ["semiconductor"], "business": "TVS、MOSFET、肖特基器件及电源管理芯片", "intro": "芯导科技以Prisemi为品牌，瞬态电压抑制二极管等保护器件和功率器件主要用于手机等消费电子产品，并开发充电类功率集成电路。", "founded": 2009}
+{"name": "恒烁股份", "industries": ["semiconductor"], "business": "NOR Flash存储芯片与通用MCU", "intro": "恒烁股份的主要产品为NOR Flash存储芯片和基于Arm Cortex-M内核的微控制器，用于物联网、可穿戴、显示屏和工控设备，并研究存算一体技术。", "founded": 2015}
+{"name": "安凯微", "industries": ["semiconductor", "iot"], "business": "物联网摄像机芯片与音频应用处理器芯片", "intro": "安凯微以家用网络摄像机的主控芯片为主要产品，另有用于楼宇门禁、智能门锁和生物识别的应用处理器芯片，自身从事设计而不设晶圆厂。", "founded": 2001}
+{"name": "思科瑞", "industries": ["testing", "defense"], "business": "军用电子元器件筛选、破坏性物理分析与可靠性试验", "intro": "思科瑞为军工集团及其配套单位检测电子元器件，服务包括可靠性检测筛选、破坏性物理分析、失效分析以及设备环境试验。", "founded": 2014}
+{"name": "苏州固锝", "industries": ["semiconductor", "solar", "materials"], "business": "二极管、整流桥等分立器件封测及光伏银浆", "intro": "苏州固锝以整流二极管制造起步，形成分立器件和集成电路封装测试业务，并通过子公司晶银新材生产太阳能电池用导电银浆。", "founded": 1990}
+{"name": "台基股份", "industries": ["semiconductor"], "business": "大功率晶闸管、整流管、模块及固态脉冲开关", "intro": "台基股份位于湖北襄阳，采用从芯片制造到封装测试的IDM模式，大功率晶闸管及模块用于冶金铸造、电机驱动、电源和电力系统。"}
+{"name": "银河微电", "industries": ["semiconductor"], "business": "二极管、三极管、桥式整流器等分立器件", "intro": "银河微电以IDM模式生产小信号器件、功率二极管、MOSFET和光电耦合器等，用于计算机、家电、通信、工业控制和汽车电子。"}
+{"name": "蓝箭电子", "industries": ["semiconductor"], "business": "分立器件制造与集成电路封装测试", "intro": "蓝箭电子前身可追溯至佛山的国营无线电厂，既生产自有品牌的三极管、场效应管等器件，也为芯片设计公司提供封装测试服务。"}
+{"name": "创耀科技", "industries": ["semiconductor"], "business": "接入网与电力线通信芯片、芯片版图设计服务", "intro": "创耀科技的业务包括宽带接入网芯片、电力线载波通信芯片，以及为集成电路企业提供的物理层版图设计服务。", "founded": 2006}
+{"name": "美芯晟", "industries": ["semiconductor"], "business": "无线充电芯片、LED照明驱动芯片与光学传感器", "intro": "美芯晟由LED照明驱动芯片起步，后开发手机无线充电接收与发射芯片及光学传感器，产品用于智能手机、可穿戴设备和照明。", "founded": 2008}
+{"name": "盛科通信", "industries": ["semiconductor", "telecom_equipment"], "business": "以太网交换芯片、交换芯片模组及定制交换机", "intro": "盛科通信的以太网交换芯片用于企业网络、运营商网络、数据中心和工业网络，是国内从事商用以太网交换芯片设计的主要企业之一。", "founded": 2005}
+{"name": "裕太微", "industries": ["semiconductor"], "business": "以太网物理层芯片、网卡芯片与车载以太网芯片", "intro": "裕太微由以太网物理层芯片起步，产品按百兆、千兆、2.5G等速率划分，用于路由器、交换机、工业设备和车载网络。", "founded": 2017}
+{"name": "联芸科技", "industries": ["semiconductor"], "business": "固态硬盘主控芯片与信号传输芯片", "intro": "联芸科技的英文品牌为Maxio，主控芯片用于消费级、企业级和工业级固态硬盘，海康威视是其重要股东。", "founded": 2014}
+{"name": "得一微电子", "industries": ["semiconductor"], "business": "固态硬盘、嵌入式存储与存储卡主控芯片", "intro": "得一微电子的英文品牌为YEESTOR，设计SSD、eMMC、UFS及存储卡所用的闪存控制芯片，面向手机、电脑、汽车和工业存储。"}
+{"name": "集创北方", "industries": ["semiconductor"], "business": "面板显示驱动、LED显示驱动及电源管理芯片", "intro": "集创北方的显示芯片覆盖液晶与OLED面板驱动、LED显示屏驱动、触控显示集成和电源管理，客户主要为面板厂商和显示屏厂商。", "founded": 2008}
+{"name": "新相微", "industries": ["semiconductor"], "business": "LCD与AMOLED显示驱动芯片及显示屏电源芯片", "intro": "新相微设计整合型与分离型显示驱动芯片，用于功能手机、智能穿戴、智能手机、显示器和电视等产品，客户以显示面板及模组厂商为主。", "founded": 2005}
+{"name": "云英谷科技", "industries": ["semiconductor"], "business": "AMOLED显示驱动芯片与Micro-OLED微显示背板", "intro": "云英谷科技的英文品牌为Viewtrix，AMOLED驱动芯片主要用于智能手机，硅基微显示背板用于VR、AR头戴设备。", "founded": 2012}
+{"name": "青岛芯恩", "industries": ["semiconductor"], "business": "特色工艺晶圆制造与光掩模", "intro": "青岛芯恩由集成电路业内人士张汝京牵头创办，以协同式集成电路制造（CIDM）模式为特点，在青岛设有晶圆制造工厂。", "founded": 2018}
+{"name": "方正微电子", "industries": ["semiconductor"], "business": "碳化硅、氮化镓等功率器件的晶圆制造", "intro": "方正微电子原属方正集团，在深圳设有晶圆生产线，由硅基功率器件制造延伸至碳化硅MOSFET和氮化镓等第三代半导体器件。", "founded": 2003}
+{"name": "海思半导体", "industries": ["semiconductor", "ai"], "business": "手机处理器、AI处理器、视频与联接芯片设计", "intro": "海思是华为旗下的芯片设计企业，以麒麟手机芯片、昇腾AI处理器、鲲鹏服务器芯片和巴龙基带芯片闻名，并对外供应视频监控、机顶盒等芯片。", "founded": 2004}
+{"name": "中兴微电子", "industries": ["semiconductor", "telecom_equipment"], "business": "无线基站、有线网络与终端通信芯片设计", "intro": "中兴微电子是中兴通讯的芯片设计子公司，由其早年的集成电路设计部门发展而来，产品主要用于中兴的基站、交换路由、光接入等设备。", "founded": 2003}
+{"name": "同兴达", "industries": ["components", "semiconductor"], "business": "液晶与OLED显示模组、摄像头模组及先进封测", "intro": "同兴达为手机、平板电脑和车载显示厂商生产显示模组与摄像头模组，并在昆山建设显示驱动芯片等产品的凸块与封装测试业务。", "founded": 2004}
+{"name": "共达电声", "industries": ["components"], "business": "硅微麦克风、驻极体麦克风、扬声器及车载声学模组", "intro": "共达电声总部位于山东潍坊，产品以微型麦克风、受话器和扬声器为主，用于手机、可穿戴设备、智能家居和汽车语音系统。", "founded": 2001}
+{"name": "佳禾智能", "industries": ["electronics"], "business": "蓝牙耳机、头戴耳机、音箱及智能穿戴产品代工", "intro": "佳禾智能以ODM、OEM方式为国内外消费电子品牌设计和制造耳机、音箱、智能手表与智能眼镜等产品，生产基地主要在广东东莞。", "founded": 2013}
+{"name": "奋达科技", "industries": ["electronics", "appliances", "beauty"], "business": "音箱、美发护理电器、智能穿戴与智能门锁", "intro": "奋达科技以扬声器制造起步，主要为国际品牌代工多媒体音箱、电吹风等健康电器和智能穿戴产品，也经营自有音响品牌“奋达”。", "founded": 1993}
+{"name": "国光电器", "industries": ["components", "electronics", "battery"], "business": "扬声器、音箱、音响系统及锂电池", "intro": "国光电器是历史较长的电声企业，为国际音响和消费电子品牌制造扬声器单元与整机，产品延伸至智能音箱、车载音响和VR声学模组。", "founded": 1951, "ownership": "private"}
+{"name": "联合光电", "industries": ["components"], "business": "安防变焦镜头、投影、车载及视讯光学镜头", "intro": "联合光电以高倍率变焦镜头见长，主要供应安防监控设备厂商，并开发视频会议、智能投影、激光雷达和车载所用镜头。", "founded": 2005}

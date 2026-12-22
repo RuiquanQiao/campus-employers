@@ -1,0 +1,60 @@
+{"name": "乐鑫科技", "industries": ["semiconductor", "iot"], "business": "Wi-Fi、蓝牙物联网微控制器芯片与模组", "intro": "乐鑫科技由新加坡籍工程师张瑞安创办，ESP8266和ESP32系列芯片在全球开发者和创客群体中使用广泛，配套开源的ESP-IDF开发框架，用于智能家居等设备。", "founded": 2008}
+{"name": "晶晨股份", "industries": ["semiconductor"], "business": "智能机顶盒、智能电视、音视频终端用SoC芯片", "intro": "晶晨股份由钟培峰创办，是全球主要的机顶盒和智能电视主控芯片供应商，产品用于运营商机顶盒、流媒体设备和智能音箱，并开发Wi-Fi与汽车电子芯片。", "founded": 2003}
+{"name": "瑞芯微", "industries": ["semiconductor", "ai"], "business": "智能应用处理器SoC、电源管理等配套芯片", "intro": "瑞芯微由励民创办，早期以MP3和平板电脑芯片闻名，现以RK3588等带神经网络处理单元的处理器面向工控、机器视觉、车载和智能家居设备。", "founded": 2001}
+{"name": "恒玄科技", "industries": ["semiconductor"], "business": "蓝牙耳机、智能手表、智能眼镜用低功耗SoC芯片", "intro": "恒玄科技以真无线蓝牙耳机主控芯片为人所知，客户包括手机品牌和专业音频厂商，后将产品扩展到智能手表、智能眼镜和无线麦克风等低功耗终端。", "founded": 2015}
+{"name": "中颖电子", "industries": ["semiconductor"], "business": "家电、电机控制微控制器，锂电池管理与显示驱动芯片", "intro": "中颖电子以白色家电和小家电的主控微控制器见长，锂电池管理芯片用于手机、笔记本电脑和电动自行车，另有AMOLED驱动芯片。", "founded": 1994}
+{"name": "思瑞浦", "industries": ["semiconductor"], "business": "信号链、电源管理等模拟及数模混合芯片", "intro": "思瑞浦以运算放大器、数据转换器和接口芯片等信号链产品起家，早期主要供应通信设备客户，后扩展到电源管理和汽车芯片，并收购创芯微。", "founded": 2012}
+{"name": "纳芯微", "industries": ["semiconductor", "auto_parts"], "business": "传感器、数字隔离器、栅极驱动等模拟芯片", "intro": "纳芯微由王升杨等人创办，以传感器信号调理芯片起步，凭数字隔离芯片进入新能源汽车和光伏逆变器市场，后收购磁传感器企业麦歌恩。", "founded": 2013}
+{"name": "芯海科技", "industries": ["semiconductor"], "business": "高精度ADC、微控制器与健康测量、电源管理芯片", "intro": "芯海科技由卢国建创办，以高精度模数转换技术为基础，产品用于体脂秤、压力触控、锂电池管理和笔记本电脑嵌入式控制器等，总部位于深圳。", "founded": 2003}
+{"name": "富瀚微", "industries": ["semiconductor"], "business": "安防摄像机、录像机与车载视频处理芯片", "intro": "富瀚微由杨小奇等人创办，以图像信号处理器（ISP）和网络摄像机SoC为主要产品，海康威视为其重要客户，控股眸芯科技后补充了录像机芯片。", "founded": 2004}
+{"name": "国民技术", "industries": ["semiconductor", "battery"], "business": "通用微控制器、安全芯片与锂电池负极材料", "intro": "国民技术早期承担国家信息安全芯片项目，以网银U盾主控芯片为人所知，后以N32系列通用32位微控制器为主，子公司内蒙古斯诺从事石墨负极材料。", "founded": 2000}
+{"name": "杰理科技", "industries": ["semiconductor"], "business": "蓝牙音箱、耳机、智能穿戴用SoC芯片", "intro": "杰理科技总部位于珠海，以蓝牙音频主控芯片为主要产品，大量用于蓝牙音箱、蓝牙耳机、智能手表和儿童玩具等中小品牌消费电子产品。", "founded": 2010}
+{"name": "炬芯科技", "industries": ["semiconductor"], "business": "蓝牙音箱、无线麦克风等低功耗音频SoC芯片", "intro": "炬芯科技源自珠海炬力的芯片业务，后者曾以MP3播放器芯片闻名；公司现供应蓝牙音箱、无线家庭影院和智能手表芯片，并开发存内计算的端侧AI音频芯片。", "founded": 2014}
+{"name": "中科蓝讯", "industries": ["semiconductor"], "business": "蓝牙耳机、蓝牙音箱等无线音频SoC芯片", "intro": "中科蓝讯采用RISC-V指令集架构开发蓝牙音频芯片，以“讯龙”系列等产品供应耳机和音箱厂商，早期主要面向白牌市场，后逐步进入品牌客户。", "founded": 2016}
+{"name": "芯原股份", "industries": ["semiconductor", "software"], "business": "芯片定制服务与半导体IP授权", "intro": "芯原股份由戴伟民创办，自有图形处理器、神经网络处理器、视频处理器等IP，按客户需求提供从设计到量产的芯片定制，本身不销售自有品牌芯片。", "founded": 2001}
+{"name": "龙芯中科", "industries": ["semiconductor"], "business": "龙芯系列通用处理器、桥片及配套软硬件", "intro": "龙芯中科源自中国科学院计算技术研究所的龙芯课题组，由胡伟武主持研发，采用自主指令集LoongArch，产品用于电子政务电脑、服务器和工业控制。", "founded": 2008}
+{"name": "芯朋微", "industries": ["semiconductor"], "business": "家电、充电器与工业用电源管理、电机驱动芯片", "intro": "芯朋微由张立新等人创办，以高低压集成技术为基础，电源管理芯片用于白色家电、手机充电器和智能电表等产品，总部位于无锡。", "founded": 2005}
+{"name": "晶丰明源", "industries": ["semiconductor"], "business": "LED照明驱动、AC/DC电源、电机控制与DC/DC芯片", "intro": "晶丰明源由胡黎强创办，是国内主要的LED照明驱动芯片供应商，收购凌鸥创芯后增加电机控制微控制器，并开发服务器与显卡用多相电源芯片。", "founded": 2008}
+{"name": "富满微", "industries": ["semiconductor"], "business": "电源管理、LED显示驱动、MOSFET与射频芯片", "intro": "富满微由刘景裕创办，自有封装测试产线，芯片用于充电器、LED显示屏和家电等产品，并投入5G射频开关等射频前端芯片的开发。", "founded": 2001}
+{"name": "钜泉科技", "industries": ["semiconductor"], "business": "智能电表计量芯片、微控制器与载波通信芯片", "intro": "钜泉科技专注智能电表终端用芯片，单相和三相电能计量芯片供应国内电表厂商，最终用户多为国家电网和南方电网，产品还包括电表主控微控制器。", "founded": 2005}
+{"name": "峰岹科技", "industries": ["semiconductor"], "business": "无刷直流电机驱动控制专用芯片", "intro": "峰岹科技由毕磊、毕超等人创办，以硬件化算法和自有电机控制内核开发BLDC电机主控芯片，用于吸尘器、电动工具、风扇、变频家电和散热风机。", "founded": 2010}
+{"name": "灿芯半导体", "industries": ["semiconductor"], "business": "芯片定制设计与量产服务", "intro": "灿芯半导体从事芯片设计服务，与中芯国际合作紧密，后者为其主要股东之一；公司以自有接口IP和SoC平台协助芯片设计企业和系统厂商完成流片与量产。", "founded": 2008}
+{"name": "格科微", "industries": ["semiconductor", "components"], "business": "CMOS图像传感器与显示驱动芯片", "intro": "格科微由赵立新创办，以中低像素手机图像传感器起家，出货量居全球前列，后向高像素产品扩展，并在上海临港自建12英寸晶圆特色工艺产线。", "founded": 2003}
+{"name": "思特威", "industries": ["semiconductor"], "business": "安防、机器视觉、汽车与手机用CMOS图像传感器", "intro": "思特威由徐辰创办，以安防监控用图像传感器见长，在该领域出货量居全球前列，后以高阶产品进入智能手机主摄和车载摄像头市场。"}
+{"name": "翱捷科技", "industries": ["semiconductor"], "business": "蜂窝基带芯片、物联网芯片、芯片定制与IP授权", "intro": "翱捷科技由锐迪科创始人戴保家创办，曾收购Marvell的移动通信业务，是国内少数具备全制式蜂窝基带研发能力的企业，产品以物联网和智能手机芯片为主。", "founded": 2015}
+{"name": "紫光展锐", "industries": ["semiconductor"], "business": "手机、物联网、智能穿戴用通信与应用处理器芯片", "intro": "紫光展锐由展讯通信与锐迪科合并而成，隶属新紫光集团，是全球少数能够自研5G手机基带的芯片企业，产品用于传音、海信等品牌的手机和各类物联网设备。", "founded": 2013}
+{"name": "平头哥半导体", "industries": ["semiconductor", "ai", "cloud"], "business": "数据中心AI芯片、服务器CPU、处理器IP与存储主控", "intro": "平头哥由阿里巴巴整合中天微与达摩院芯片团队而成，推出玄铁RISC-V处理器、倚天710服务器CPU和含光800推理芯片，产品服务于阿里云等客户。", "founded": 2018}
+{"name": "沐曦", "industries": ["semiconductor", "ai"], "business": "人工智能训练、推理与图形渲染用GPU", "intro": "沐曦由曾任职AMD的陈维良等人创办，面向智算中心开发通用GPU，产品包括曦思N系列推理芯片和曦云C系列训推一体芯片，并自研MXMACA软件栈。", "founded": 2020}
+{"name": "比特大陆", "industries": ["semiconductor", "ai"], "business": "加密货币矿机、专用算力芯片与AI芯片", "intro": "比特大陆由詹克团和吴忌寒创办，以蚂蚁矿机（Antminer）闻名，是全球主要的比特币矿机厂商，并曾以“算丰”品牌推出人工智能芯片。", "founded": 2013}
+{"name": "嘉楠科技", "industries": ["semiconductor", "ai"], "business": "比特币矿机、专用算力芯片与端侧AI芯片", "intro": "嘉楠科技由张楠赓创办，以阿瓦隆（Avalon）矿机为人所知，其初代产品是较早的ASIC比特币矿机，曾推出基于RISC-V的勘智K210人工智能芯片。", "founded": 2013}
+{"name": "芯驰科技", "industries": ["semiconductor", "auto_parts"], "business": "智能座舱、智能驾驶、网关与车控微控制器芯片", "intro": "芯驰科技由仇雨菁、张强创办，专注车规级芯片，产品包括X9系列座舱处理器、G9系列网关芯片和E3系列微控制器，用于国内多个汽车品牌。", "founded": 2018}
+{"name": "国芯科技", "industries": ["semiconductor", "cybersecurity", "auto_parts"], "business": "嵌入式CPU、汽车电子芯片与信息安全芯片", "intro": "国芯科技由郑茳等人创办，早期引进摩托罗拉M*Core处理器技术，后开展PowerPC和RISC-V架构的嵌入式CPU研发，提供IP授权、芯片定制和自主芯片。", "founded": 2001}
+{"name": "兆芯", "industries": ["semiconductor"], "business": "兼容x86指令集的通用处理器与配套芯片", "intro": "兆芯由上海联和投资与台湾威盛电子合资设立，开发兼容x86指令集的开先系列桌面处理器和开胜系列服务器处理器，用于国产电脑和服务器整机。", "founded": 2013}
+{"name": "长鑫存储", "industries": ["semiconductor"], "business": "DRAM存储芯片的设计、研发、制造与销售", "intro": "长鑫存储是中国大陆主要的DRAM制造商，采用设计制造一体化模式，由合肥国资与兆易创新创始人朱一明推动设立，产品包括DDR4、LPDDR4X和DDR5。", "founded": 2016}
+{"name": "长江存储", "industries": ["semiconductor"], "business": "3D NAND闪存芯片与固态硬盘", "intro": "长江存储在武汉新芯的基础上组建，是中国大陆主要的3D NAND闪存制造商，自主开发Xtacking晶栈架构，并以“致态”品牌销售消费级固态硬盘。", "founded": 2016}
+{"name": "东芯股份", "industries": ["semiconductor"], "business": "中小容量SLC NAND、NOR Flash与DRAM芯片", "intro": "东芯股份是国内少数同时提供NAND、NOR和DRAM设计的企业，产品用于通信设备、安防监控和可穿戴设备，控股韩国Fidelix公司，并投资砺算科技进入GPU领域。", "founded": 2014}
+{"name": "普冉股份", "industries": ["semiconductor"], "business": "NOR Flash、EEPROM存储芯片与微控制器", "intro": "普冉股份以SONOS工艺的低功耗小容量NOR Flash见长，产品用于蓝牙耳机、手机屏幕和物联网模组，并在存储芯片基础上开发微控制器和音圈马达驱动芯片。", "founded": 2016}
+{"name": "聚辰股份", "industries": ["semiconductor"], "business": "EEPROM存储芯片、音圈马达驱动芯片与智能卡芯片", "intro": "聚辰股份是全球主要的EEPROM供应商之一，产品用于手机摄像头模组和汽车电子，并与澜起科技合作开发DDR5内存条用串行检测（SPD）芯片。", "founded": 2009}
+{"name": "江波龙", "industries": ["semiconductor", "electronics"], "business": "嵌入式存储、固态硬盘、内存条与存储主控芯片", "intro": "江波龙由蔡华波创办，以存储产品分销和设计起家，旗下行业品牌为FORESEE，并拥有收购自美光的消费存储品牌雷克沙（Lexar），另收购了巴西存储厂商。", "founded": 1999}
+{"name": "佰维存储", "industries": ["semiconductor", "electronics"], "business": "嵌入式存储、固态硬盘等存储器与先进封测服务", "intro": "佰维存储由孙日欣家族创办，产品包括用于手机和智能穿戴的嵌入式存储器以及固态硬盘，获惠普、宏碁等品牌授权经营存储产品，并建设晶圆级封测产线。", "founded": 2010}
+{"name": "德明利", "industries": ["semiconductor", "electronics"], "business": "闪存主控芯片、固态硬盘、存储卡与嵌入式存储", "intro": "德明利由李虎创办，自研闪存主控芯片和固件方案，早期以存储卡、U盘等移动存储产品为主，后扩展至固态硬盘、嵌入式存储和企业级存储。", "founded": 2008}
+{"name": "朗科科技", "industries": ["electronics", "semiconductor"], "business": "闪存盘、固态硬盘、移动硬盘、内存条等存储产品", "intro": "朗科科技由邓国顺、成晓华创办，以发明闪存盘（优盘）并持有相关基础专利为人所知，曾以专利授权为重要收入来源，现以存储产品销售为主业。", "founded": 1999}
+{"name": "大普微电子", "industries": ["semiconductor", "cloud"], "business": "数据中心企业级固态硬盘与存储主控芯片", "intro": "大普微电子总部位于深圳，自研企业级固态硬盘主控芯片和固件，推出NVMe固态硬盘和大容量QLC产品，客户包括云服务商、服务器厂商和通信运营商。", "founded": 2016}
+{"name": "忆恒创源", "industries": ["semiconductor", "cloud"], "business": "数据中心企业级NVMe固态硬盘", "intro": "忆恒创源总部位于北京，品牌为Memblaze，是国内较早开发企业级固态硬盘的厂商，以PBlaze系列NVMe固态硬盘供应互联网和行业数据中心客户。", "founded": 2011}
+{"name": "安路科技", "industries": ["semiconductor"], "business": "FPGA、FPSoC芯片与配套EDA软件", "intro": "安路科技是国内主要的民用FPGA厂商之一，产品包括ELF、EAGLE和PHOENIX等系列，用于工业控制、网络通信和显示控制，华大半导体为其主要股东。", "founded": 2011}
+{"name": "紫光同创", "industries": ["semiconductor"], "business": "FPGA、CPLD芯片与配套EDA软件", "intro": "紫光同创隶属新紫光集团，由紫光国微参股，产品包括高性能的Titan、中端的Logos和CPLD产品Compact系列，用于通信、工业和视频图像处理。", "founded": 2013}
+{"name": "高云半导体", "industries": ["semiconductor"], "business": "FPGA芯片、IP核与配套开发软件", "intro": "高云半导体由朱璟辉等人创办，产品有内嵌闪存的小蜜蜂系列和面向中端应用的晨熙系列，用于消费电子、工业控制和汽车，并在海外市场销售。", "founded": 2014}
+{"name": "成都华微电子", "industries": ["semiconductor", "defense"], "business": "特种FPGA、存储器、数据转换与电源管理芯片", "intro": "成都华微承担国家“909”工程集成电路设计项目，由中国电子旗下中国振华控股，产品以高可靠的可编程逻辑器件和高速高精度ADC为主，用于电子、航空航天等领域。", "founded": 2000, "ownership": "state"}
+{"name": "士兰微", "industries": ["semiconductor", "components"], "business": "功率器件与模块、模拟电路、MEMS传感器与LED芯片", "intro": "士兰微由陈向东等人创办，由芯片设计转为设计制造一体化模式，在杭州、厦门、成都建有产线，智能功率模块广泛用于国产白色家电，并供应车用IGBT。", "founded": 1997}
+{"name": "斯达半导", "industries": ["semiconductor", "auto_parts"], "business": "IGBT、碳化硅功率芯片与模块", "intro": "斯达半导由沈华创办，总部位于嘉兴，是国内主要的IGBT模块供应商，产品用于变频器、光伏逆变器和新能源汽车主电机控制器，自研芯片并开发碳化硅模块。", "founded": 2005}
+{"name": "扬杰科技", "industries": ["semiconductor"], "business": "二极管、整流桥、MOSFET、IGBT等功率器件", "intro": "扬杰科技由梁勤创办，从二极管和整流桥产品起家，采用自有制造模式，覆盖硅片、芯片到封装测试，海外以收购的美国MCC品牌销售。", "founded": 2000}
+{"name": "华润微", "industries": ["semiconductor"], "business": "功率器件、智能传感器与晶圆代工、封装测试", "intro": "华润微前身可追溯至中国华晶等企业，是国内采用设计制造一体化模式的主要功率半导体企业，MOSFET产品规模居国内前列，在无锡、重庆等地设有晶圆厂。"}
+{"name": "新洁能", "industries": ["semiconductor"], "business": "MOSFET、IGBT等功率器件的设计与销售", "intro": "新洁能由朱袁正创办，采用以芯片设计为主、委托代工的模式，提供沟槽型、屏蔽栅和超结MOSFET以及IGBT，用于电动工具、光伏储能和汽车电子。", "founded": 2013}
+{"name": "捷捷微电", "industries": ["semiconductor"], "business": "晶闸管、防护器件、MOSFET等功率半导体", "intro": "捷捷微电由黄善兵创办，以可控硅（晶闸管）产品起家，是国内该品类的主要厂商，后扩展到TVS等防护器件和MOSFET，在启东、南通设有晶圆及封装产线。", "founded": 1995}
+{"name": "宏微科技", "industries": ["semiconductor"], "business": "IGBT、快恢复二极管芯片、单管与功率模块", "intro": "宏微科技由赵善麒创办，专注IGBT和快恢复二极管（FRED），模块用于变频器、逆变焊机、光伏逆变器和新能源汽车，总部位于常州。", "founded": 2006}
+{"name": "比亚迪半导体", "industries": ["semiconductor", "auto_parts"], "business": "车规级IGBT、碳化硅模块、微控制器与传感器", "intro": "比亚迪半导体是比亚迪的控股子公司，由其微电子部门发展而来，自主研发制造的IGBT和碳化硅模块用于比亚迪新能源汽车，另供应微控制器和图像传感器。", "founded": 2004}
+{"name": "三安光电", "industries": ["semiconductor", "components", "materials"], "business": "LED外延片与芯片、射频和碳化硅化合物半导体", "intro": "三安光电由林秀成创办，是全球规模居前的LED芯片制造商，子公司三安集成从事砷化镓射频和光通信芯片，湖南三安从事碳化硅，并与意法半导体合资建厂。", "founded": 2000}
+{"name": "芯联集成", "industries": ["semiconductor", "auto_parts"], "business": "功率器件、MEMS传感器等晶圆代工与模组封测", "intro": "芯联集成原名中芯集成，由中芯国际与绍兴地方资本共同设立，是国内主要的车规级IGBT、碳化硅MOSFET和MEMS代工厂，提供从晶圆制造到模组封装的服务。", "founded": 2018}
+{"name": "中芯国际", "industries": ["semiconductor"], "business": "集成电路晶圆代工、光掩模制造与设计支持服务", "intro": "中芯国际由张汝京创办，是中国大陆规模最大、工艺最先进的晶圆代工企业，在上海、北京、深圳和天津设有8英寸和12英寸晶圆厂，工艺覆盖0.35微米至FinFET。", "founded": 2000, "standing": ["hsi"]}
+{"name": "华虹公司", "industries": ["semiconductor"], "business": "嵌入式存储、功率器件等特色工艺晶圆代工", "intro": "华虹公司即华虹半导体，由华虹NEC与宏力半导体合并而成，承接国家“909”工程的产业基础，在上海和无锡设有晶圆厂，智能卡芯片和功率器件代工规模居前。"}
+{"name": "晶合集成", "industries": ["semiconductor"], "business": "显示驱动、图像传感器等芯片的12英寸晶圆代工", "intro": "晶合集成由合肥市建设投资控股集团与台湾力晶合资设立，以液晶面板显示驱动芯片代工为主，后拓展CMOS图像传感器和电源管理芯片，与合肥面板产业相配套。", "founded": 2015}

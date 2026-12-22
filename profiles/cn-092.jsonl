@@ -1,0 +1,60 @@
+{"name": "天仪研究院", "industries": ["aerospace"], "business": "商业SAR遥感卫星、科研卫星的研制与遥感数据服务", "intro": "天仪研究院现用名天仪空间，是中国较早从事微小卫星研制的商业航天企业，研制了C波段商业SAR遥感卫星“海丝一号”，并提供科研载荷搭载和遥感数据服务。", "founded": 2016, "standing": ["little_giant"]}
+{"name": "微纳星空", "industries": ["aerospace"], "business": "卫星整星及部组件的设计、制造、试验与在轨测运控", "intro": "微纳星空是总部位于北京的商业航天企业，以卫星整星研制为主业，为客户提供从论证、设计、制造到发射、测运控的星地一体化服务。", "founded": 2017, "standing": ["little_giant"]}
+{"name": "时空道宇", "industries": ["aerospace", "telecom"], "business": "低轨通信卫星星座的研制、建设与卫星通信服务", "intro": "时空道宇是吉利控股集团投资的商业航天企业，建设并运营低轨卫星星座“吉利未来出行星座”，业务涉及卫星研制、卫星通信与高精度定位，应用于汽车和物联网等领域。", "founded": 2018}
+{"name": "爱乐达", "industries": ["aerospace"], "business": "航空零部件精密数控加工、特种工艺处理与部组件装配", "intro": "爱乐达位于成都，为飞机主机厂配套机身、机翼等部位的结构零件，业务覆盖军用飞机与民用客机，工序包括数控加工、热表处理、无损检测和部组件装配。", "founded": 2004}
+{"name": "派克新材", "industries": ["aerospace", "machinery", "metals"], "business": "环形锻件、自由锻件与模锻件的研发和生产", "intro": "派克新材位于无锡，以高温合金、钛合金等材料的锻件为主要产品，用于航空发动机、运载火箭、石化装备、风电和核电设备等。", "founded": 2006}
+{"name": "航宇科技", "industries": ["aerospace", "machinery"], "business": "航空难变形金属材料环形锻件的研发与生产", "intro": "航宇科技位于贵阳，主要产品为航空发动机用高温合金、钛合金环形锻件，客户包括国内航空发动机企业和GE航空、普惠、赛峰等国际发动机制造商。", "founded": 2006, "standing": ["little_giant"]}
+{"name": "图南股份", "industries": ["metals", "aerospace"], "business": "高温合金、特种不锈钢及其铸件、管材等制品", "intro": "图南股份位于江苏丹阳，产品包括铸造高温合金、变形高温合金、精密铸件和特种不锈钢管材，主要用于航空发动机、燃气轮机和核电等领域。", "founded": 1991}
+{"name": "应流股份", "industries": ["machinery", "aerospace", "nuclear"], "business": "泵阀铸件、核电部件、燃气轮机与航空发动机铸件", "intro": "应流股份属于安徽应流集团，以铸造技术起家，生产石油天然气泵阀铸件、核电站主泵泵壳等核能部件，以及燃气轮机和航空发动机用高温合金叶片。", "founded": 1990}
+{"name": "光威复材", "industries": ["materials", "aerospace"], "business": "碳纤维、织物、预浸料及碳纤维复合材料制品", "intro": "光威复材由威海光威集团发展而来，集团早期生产钓具，后自主研制碳纤维。公司产品涵盖碳纤维、织物、树脂、预浸料和复合材料构件，用于航空航天、风电和体育器材。", "founded": 1992}
+{"name": "中简科技", "industries": ["materials", "aerospace"], "business": "航空航天用高性能碳纤维及碳纤维织物", "intro": "中简科技位于常州，专注于高性能碳纤维的工程产业化，主要产品为ZT7系列碳纤维及织物，应用于航空航天领域。", "founded": 2008}
+{"name": "扬子江船业", "industries": ["shipbuilding", "shipping"], "business": "集装箱船、散货船、油轮和气体运输船的建造", "intro": "扬子江船业是江苏的大型民营造船集团，在新加坡上市，旗下有新扬子、扬子鑫福等船厂，建造大型集装箱船、散货船、油轮和LNG船，并经营航运业务。", "founded": 1956}
+{"name": "新时代造船", "industries": ["shipbuilding"], "business": "油轮、散货船、集装箱船等远洋船舶的设计与建造", "intro": "新时代造船位于江苏靖江，是大型民营造船企业，前身为地方船厂，产品包括成品油轮、原油轮、散货船和LNG双燃料动力船。", "founded": 1971}
+{"name": "恒力重工", "industries": ["shipbuilding", "machinery"], "business": "散货船、油轮、集装箱船及船用发动机的制造", "intro": "恒力重工是恒力集团旗下的造船企业，在收购原STX大连造船资产的基础上建成，位于大连长兴岛，业务包括船舶总装建造和船用发动机制造。", "founded": 2022}
+{"name": "太平洋造船", "industries": ["shipbuilding"], "business": "散货船、海洋工程辅助船的设计与建造", "intro": "太平洋造船集团隶属春和集团，曾拥有扬州大洋造船、浙江造船等船厂，以自主设计的皇冠系列散货船和海洋工程辅助船为主要产品。"}
+{"name": "恒逸石化", "industries": ["chemicals", "textiles", "oil_gas"], "business": "炼油、PTA、己内酰胺、聚酯瓶片与涤纶长丝", "intro": "恒逸石化是恒逸集团的上市平台，在文莱大摩拉岛建有炼化一体化项目，国内业务覆盖PTA、己内酰胺和聚酯纤维，形成从原油加工到化纤的产业链。"}
+{"name": "恒逸集团", "industries": ["chemicals", "textiles", "oil_gas"], "business": "石油化工、聚酯化纤的投资、生产与贸易", "intro": "恒逸集团总部位于杭州萧山，由纺织印染企业发展为石化化纤集团，旗下上市公司为恒逸石化，主要资产包括文莱炼化项目以及PTA、己内酰胺和聚酯生产基地。", "founded": 1994, "standing": ["global500"]}
+{"name": "桐昆股份", "industries": ["chemicals", "textiles"], "business": "涤纶长丝及PTA、乙二醇等上游原料的生产", "intro": "桐昆股份是桐昆集团的上市公司，以民用涤纶长丝为主业，产品包括POY、FDY、DTY等，并参股浙江石油化工有限公司，向上游炼化延伸。", "founded": 1981}
+{"name": "新凤鸣", "industries": ["chemicals", "textiles"], "business": "民用涤纶长丝、涤纶短纤和PTA的生产", "intro": "新凤鸣位于浙江桐乡，是国内主要的涤纶长丝生产商之一，产品以POY、FDY和DTY为主，用于服装、家纺和产业用纺织品，并自建PTA装置。", "founded": 2000}
+{"name": "东方盛虹", "industries": ["chemicals", "materials", "textiles", "oil_gas"], "business": "炼化、EVA等化工新材料与涤纶长丝", "intro": "东方盛虹是盛虹集团的上市公司，原为东方丝绸市场，后注入化纤与石化资产，旗下有盛虹炼化、斯尔邦石化和国望高科，产品包括光伏级EVA、丙烯腈和差别化涤纶长丝。"}
+{"name": "盛虹集团", "industries": ["chemicals", "textiles", "oil_gas"], "business": "石化炼化、化工新材料、化纤与印染", "intro": "盛虹集团总部位于苏州吴江盛泽，由印染业务起步，发展为涵盖炼化、新材料、化纤和纺织印染的产业集团，旗下上市公司为东方盛虹。", "founded": 1992, "standing": ["global500"]}
+{"name": "荣盛控股集团", "industries": ["chemicals", "textiles", "oil_gas"], "business": "炼油化工、PTA、聚酯及化纤的生产与贸易", "intro": "荣盛控股集团总部位于杭州萧山，旗下上市公司包括荣盛石化和宁波联合，由荣盛石化控股的浙江石油化工有限公司在舟山运营大型炼化一体化基地。", "founded": 1989, "standing": ["global500"]}
+{"name": "恒力集团", "industries": ["chemicals", "textiles", "oil_gas", "shipbuilding"], "business": "炼油、石化、聚酯新材料、纺织与造船", "intro": "恒力集团起步于苏州吴江的织造业务，发展为从原油炼化到纺织的全产业链企业，旗下有恒力石化、恒力重工等，在大连长兴岛建有炼化一体化基地。", "founded": 1994, "standing": ["global500"]}
+{"name": "恒申控股集团", "industries": ["chemicals", "textiles"], "business": "己内酰胺、锦纶切片、锦纶长丝与氨纶", "intro": "恒申控股集团位于福州长乐，形成从己内酰胺、聚合到纺丝、织造的锦纶产业链，曾收购荷兰福邦特的己内酰胺业务，旗下有上市公司恒申新材。"}
+{"name": "华峰集团", "industries": ["chemicals", "materials", "metals"], "business": "聚氨酯、氨纶、己二酸、超纤革与铝材", "intro": "华峰集团总部位于温州瑞安，以聚氨酯材料起家，主要产品包括聚氨酯原液、氨纶、己二酸、超细纤维革和铝热传输材料，旗下有华峰化学、华峰铝业等上市公司。", "founded": 1991}
+{"name": "华峰化学", "industries": ["chemicals", "textiles"], "business": "氨纶纤维、聚氨酯原液和己二酸的生产", "intro": "华峰化学是华峰集团旗下的上市公司，前身为华峰氨纶，后并入华峰新材的聚氨酯原液与己二酸业务，产品用于纺织服装、制鞋和尼龙等行业。", "founded": 1999}
+{"name": "华峰铝业", "industries": ["metals", "auto_parts", "battery"], "business": "铝热传输材料、电池料等铝板带箔的生产", "intro": "华峰铝业是华峰集团旗下的上市公司，主要生产用于汽车散热器、空调等热交换系统的铝热传输复合材料，以及新能源汽车电池用铝材。", "founded": 2008}
+{"name": "浙江龙盛", "industries": ["chemicals", "real_estate"], "business": "分散染料、活性染料、助剂及间苯二胺等中间体", "intro": "浙江龙盛位于绍兴上虞，由乡镇染料助剂厂发展而来，控股国际染料企业德司达，除染料和化工中间体外还经营房地产等业务。", "founded": 1970}
+{"name": "闰土股份", "industries": ["chemicals"], "business": "分散、活性、阳离子等系列染料及化工中间体", "intro": "闰土股份位于绍兴上虞，是国内主要的染料生产企业之一，产品涵盖分散染料、活性染料、阳离子染料和纺织印染助剂，用于各类纤维的染色与印花。", "founded": 1986}
+{"name": "龙佰集团", "industries": ["chemicals", "metals", "battery"], "business": "钛白粉、海绵钛、锆制品及锂电正负极材料", "intro": "龙佰集团总部位于河南焦作，原名佰利联，收购四川龙蟒钛业后更为现名，业务从钒钛磁铁矿采选延伸至钛白粉和海绵钛，形成钛产业链。"}
+{"name": "联泓新科", "industries": ["chemicals", "materials", "solar"], "business": "EVA光伏胶膜料、聚丙烯专用料、环氧乙烷衍生物", "intro": "联泓新科是联想控股旗下的化工新材料企业，主要生产基地在山东滕州，产品包括光伏胶膜用EVA、薄壁注塑聚丙烯和特种表面活性剂。", "founded": 2009}
+{"name": "川恒股份", "industries": ["chemicals", "metals", "battery"], "business": "磷矿石、饲料级磷酸二氢钙、磷酸一铵与磷酸铁", "intro": "川恒股份的主要基地位于贵州福泉，依托当地磷矿资源从事磷矿开采和磷化工生产，产品用于饲料、肥料、消防和锂电池材料。", "founded": 2002}
+{"name": "万润股份", "industries": ["materials", "chemicals", "pharma"], "business": "沸石系列环保材料、液晶与OLED材料及医药产品", "intro": "万润股份位于烟台，隶属中国节能环保集团，从液晶材料起步，拓展至车用沸石分子筛、OLED材料、半导体材料和医药中间体等领域。", "founded": 1995, "ownership": "state"}
+{"name": "瑞联新材", "industries": ["materials", "components", "pharma"], "business": "液晶单体、OLED前端材料和医药中间体", "intro": "瑞联新材位于西安，从事专用有机新材料的合成与纯化，主要产品为单体液晶和OLED升华前材料，供应显示材料厂商，并生产创新药中间体。", "founded": 1999}
+{"name": "雅克科技", "industries": ["semiconductor", "materials", "chemicals"], "business": "半导体前驱体、光刻胶、电子特气与LNG保温板材", "intro": "雅克科技位于江苏宜兴，由阻燃剂企业转型而来，通过收购韩国UP Chemical、科美特等进入半导体前驱体和电子特气领域，并为LNG船提供液货舱保温绝热材料。", "founded": 1997}
+{"name": "彤程新材", "industries": ["chemicals", "semiconductor", "materials"], "business": "轮胎用酚醛树脂、光刻胶与可降解材料", "intro": "彤程新材总部位于上海，以橡胶用酚醛树脂为传统主业，控股半导体光刻胶企业北京科华，产品还包括显示面板光刻胶和PBAT可降解材料。", "founded": 1999}
+{"name": "圣泉集团", "industries": ["chemicals", "materials", "battery"], "business": "酚醛树脂、呋喃树脂、电子级树脂与生物质材料", "intro": "圣泉集团位于济南章丘，以铸造用呋喃树脂和酚醛树脂起步，产品延伸到电子树脂、多孔碳等电子与电池材料，并从秸秆中提取木质素、纤维素等生物质产品。", "founded": 1979, "standing": ["single_champion"]}
+{"name": "道恩股份", "industries": ["materials", "chemicals"], "business": "改性塑料、热塑性弹性体与色母粒的生产", "intro": "道恩股份位于山东龙口，属于道恩集团，主要产品包括动态硫化热塑性弹性体TPV、增强增韧改性塑料和色母粒，用于汽车、家电等行业。", "founded": 2002}
+{"name": "红宝丽", "industries": ["chemicals", "materials"], "business": "聚氨酯硬泡组合聚醚、异丙醇胺和环氧丙烷", "intro": "红宝丽位于南京高淳，主要产品为冰箱冷柜保温用硬泡组合聚醚，以及用于水泥外加剂、医药等领域的异丙醇胺，并向上游环氧丙烷延伸。"}
+{"name": "建龙微纳", "industries": ["materials", "chemicals"], "business": "分子筛吸附剂与催化剂的研发、生产和销售", "intro": "建龙微纳位于洛阳，主要产品为制氧、制氢等气体分离用分子筛原粉、活化粉和成型分子筛，应用于工业气体、医疗制氧和尾气脱硝等领域。", "founded": 1998, "standing": ["little_giant"]}
+{"name": "凯赛生物", "industries": ["biotech", "materials", "chemicals"], "business": "长链二元酸、生物基戊二胺和生物基聚酰胺", "intro": "凯赛生物总部位于上海，以生物法生产长链二元酸而为业内所知，并开发生物基戊二胺和生物基聚酰胺，产品用于尼龙、香料、涂料和复合材料等。", "founded": 2000, "standing": ["single_champion"]}
+{"name": "华恒生物", "industries": ["biotech", "chemicals"], "business": "丙氨酸、缬氨酸等氨基酸及生物基产品的发酵生产", "intro": "华恒生物总部位于合肥，以微生物发酵和酶法生产氨基酸，主要产品为L-丙氨酸、L-缬氨酸和泛酸钙，用于日化、饲料营养和医药等领域。", "founded": 2005, "standing": ["single_champion"]}
+{"name": "蓝晓科技", "industries": ["materials", "chemicals", "environment"], "business": "吸附分离树脂及配套系统装置、技术服务", "intro": "蓝晓科技位于西安，主要产品为吸附与离子交换树脂，应用于生物医药、盐湖提锂、金属提取、超纯水制备和食品加工等领域。", "founded": 2001}
+{"name": "万盛股份", "industries": ["chemicals", "materials"], "business": "磷系阻燃剂、胺助剂等功能性精细化学品", "intro": "万盛股份位于浙江临海，主要产品为有机磷系阻燃剂，用于工程塑料和聚氨酯泡沫，并生产特种胺、涂料助剂等精细化学品。"}
+{"name": "皇马科技", "industries": ["chemicals"], "business": "特种表面活性剂与高性能聚醚的研发和生产", "intro": "皇马科技位于绍兴上虞，以环氧乙烷、环氧丙烷衍生的特种表面活性剂为主业，产品用于有机硅、印染、涂料、水处理和农化等行业。"}
+{"name": "赞宇科技", "industries": ["chemicals", "beauty"], "business": "表面活性剂、油脂化学品及洗护用品代工", "intro": "赞宇科技总部位于杭州，由科研院所转制而来，主要产品包括AES、磺酸等日化用表面活性剂和硬脂酸等油脂化学品，供应洗涤与个人护理用品企业。", "founded": 2000}
+{"name": "联化科技", "industries": ["chemicals", "pharma", "cro"], "business": "农药、医药原料药及中间体的定制研发与生产", "intro": "联化科技位于台州黄岩，以为国际植保和制药企业提供中间体与原药的定制生产为主要业务模式，并经营功能化学品和设备与工程服务。", "founded": 1985}
+{"name": "利尔化学", "industries": ["chemicals"], "business": "草铵膦、毕克草、毒莠定等除草剂原药与制剂", "intro": "利尔化学总部位于四川绵阳，由中国工程物理研究院所属单位控股，以氯代吡啶类除草剂和草铵膦为主要产品，并经营农药制剂和化工中间体。", "founded": 1993, "ownership": "state"}
+{"name": "润丰股份", "industries": ["chemicals", "agriculture"], "business": "除草剂、杀虫剂、杀菌剂的原药、制剂与国际登记销售", "intro": "润丰股份以Rainbow为国际品牌，主要面向海外市场经营农药，在多国开展产品登记并设立销售网络，产品以除草剂制剂为主。", "founded": 2005}
+{"name": "科思股份", "industries": ["chemicals", "beauty"], "business": "防晒剂等化妆品活性成分及合成香料", "intro": "科思股份位于南京，主要产品为阿伏苯宗、奥克立林等化学防晒剂以及铃兰醛等合成香料，客户为国际化妆品与香料企业。", "founded": 2000}
+{"name": "伟星新材", "industries": ["building_materials"], "business": "PPR、PE、PVC等塑料管道及防水、净水产品", "intro": "伟星新材位于浙江临海，与上市公司伟星股份同属伟星集团，以“伟星管”家装给水管为消费者所知，并经营“咖乐”防水和前置过滤器等产品。", "founded": 1999}
+{"name": "公元股份", "industries": ["building_materials", "solar"], "business": "PVC、PPR、PE塑料管道及太阳能产品", "intro": "公元股份位于台州黄岩，原名永高股份，以“公元”品牌的塑料管道和管件为主业，用于建筑给排水、市政和燃气工程，另有太阳能产品业务。", "founded": 1993}
+{"name": "中国联塑", "industries": ["building_materials", "furniture"], "business": "塑料管道管件及水暖卫浴、门窗等建材家居产品", "intro": "中国联塑总部位于佛山顺德，以“联塑”品牌的PVC、PE、PPR管道系统为主要产品，用于给排水、电力通信、燃气和农业灌溉。", "founded": 1986}
+{"name": "科顺股份", "industries": ["building_materials", "construction"], "business": "防水卷材、防水涂料的生产与防水工程服务", "intro": "科顺股份位于佛山顺德，主要产品为沥青与高分子防水卷材、防水涂料，用于建筑、地下和交通工程，并经营建筑修缮与减隔震业务。", "founded": 1996}
+{"name": "三棵树", "industries": ["building_materials", "chemicals"], "business": "墙面涂料、木器涂料、防水材料与保温一体化板", "intro": "三棵树总部位于福建莆田，是国内建筑涂料品牌，产品分为家装墙面漆和工程漆两大类，并拓展到防水、保温、胶粘剂和基辅材等领域。", "founded": 2002}
+{"name": "坚朗五金", "industries": ["building_materials"], "business": "门窗、幕墙五金及智能家居等建筑配套件", "intro": "坚朗五金位于东莞塘厦，以门窗五金、幕墙构配件和点支承配件为主要产品，采用直销模式向建筑工程客户供应，并扩展到智能门锁、卫浴和安防产品。", "founded": 2003}
+{"name": "旗滨集团", "industries": ["building_materials", "solar"], "business": "浮法玻璃、节能建筑玻璃和光伏玻璃", "intro": "旗滨集团以优质浮法玻璃为基础业务，延伸到节能镀膜玻璃、光伏玻璃、电子玻璃和药用玻璃，在福建漳州、湖南醴陵等地设有生产基地。"}
+{"name": "国恩股份", "industries": ["materials", "chemicals"], "business": "改性塑料、复合材料、聚苯乙烯和人造草坪", "intro": "国恩股份位于青岛，由家电用改性塑料业务起步，扩展到绿色石化材料、复合材料与人造草坪，并控股明胶生产企业东宝生物，进入健康领域。", "founded": 2000}
+{"name": "会通股份", "industries": ["materials", "chemicals"], "business": "聚烯烃、聚苯乙烯及工程塑料类改性材料", "intro": "会通股份位于合肥，与美的集团渊源较深，主要产品为低散发、高稳定、增强等改性塑料，用于家用电器和汽车零部件。", "founded": 2008}
+{"name": "普利特", "industries": ["materials", "battery"], "business": "汽车用改性塑料、液晶高分子材料与锂离子电池", "intro": "普利特总部位于上海，以汽车内外饰用改性塑料起步，发展LCP薄膜与纤维等ICT材料，并收购海四达进入锂离子与钠离子电池领域。", "founded": 1999}
+{"name": "沧州明珠", "industries": ["building_materials", "materials", "battery"], "business": "PE燃气给水管道、BOPA薄膜和锂电池隔膜", "intro": "沧州明珠位于河北沧州，主要产品包括燃气和给水用聚乙烯管道、用于食品包装的尼龙薄膜，以及干法、湿法锂离子电池隔膜。", "founded": 1995}

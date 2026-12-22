@@ -1,0 +1,60 @@
+{"name": "上海申通地铁集团", "industries": ["transport", "real_estate"], "business": "上海城市轨道交通的投资、建设与运营管理", "intro": "上海市属国有企业，负责上海地铁网络的投融资、建设和运营，各条线路由旗下多家运营公司分别管理，旗下有上市公司申通地铁。", "founded": 2000}
+{"name": "上海浦东发展(集团)", "industries": ["construction", "real_estate", "environment"], "business": "浦东新区基础设施建设、区域开发与城市运营", "intro": "简称“浦发集团”，隶属浦东新区国资，承担浦东的重大基础设施、保障性住房和区域综合开发，旗下有工程建设类上市公司浦东建设。", "founded": 1997}
+{"name": "上海陆家嘴金融贸易区开发", "industries": ["real_estate", "property_services", "other_finance"], "business": "陆家嘴金融城的土地开发、商办物业租赁与经营", "intro": "浦东开发的主要主体之一，负责陆家嘴金融贸易区的成片开发，持有并经营区内大量写字楼、商业和酒店物业，控股股东为上海陆家嘴（集团）有限公司。", "founded": 1990}
+{"name": "上海城建(集团)", "industries": ["construction", "engineering"], "business": "隧道、轨道交通、道路桥梁等市政工程的设计与施工", "intro": "以盾构隧道和地下工程施工著称的上海市属建筑企业，参与了上海多条越江隧道和地铁线路的建设，核心业务由上市公司隧道股份承载。"}
+{"name": "上海百联集团", "industries": ["retail", "property_services"], "business": "百货商场、购物中心、连锁超市与便利店经营", "intro": "由上海一百、华联、友谊和物资四家集团归并组建的市属商贸流通企业，旗下有第一百货商业中心、东方商厦、联华超市、世纪联华等品牌。", "founded": 2003}
+{"name": "上海环境集团", "industries": ["environment"], "business": "生活垃圾焚烧发电、危废医废处置与污水处理", "intro": "由上海城投控股分立上市的环保企业，实际由上海市国资控制，在上海和多个外省城市投资运营生活垃圾焚烧发电厂、填埋场和污水处理厂。"}
+{"name": "上海大众公用事业(集团)", "industries": ["utilities", "transport", "private_equity"], "business": "城市燃气、污水处理、公共交通与创业投资", "intro": "前身为上海浦东大众出租汽车股份有限公司，业务由出租车扩展到燃气、污水处理等公用事业，是上市公司大众交通的主要股东，并在香港上市。", "founded": 1991, "ownership": "private"}
+{"name": "上海东方明珠新媒体", "industries": ["media", "culture", "travel"], "business": "有线电视与新媒体运营、文化旅游及文化地产", "intro": "上海广播电视台、上海文化广播影视集团旗下的上市平台，由东方明珠与百视通合并而成，经营东方明珠广播电视塔和百视通互联网电视等业务。", "founded": 1992}
+{"name": "上海城投控股", "industries": ["real_estate", "asset_management"], "business": "住宅、保障性租赁住房与科技园区的开发和运营", "intro": "上海城投集团旗下的房地产上市公司，在上海开发商品住宅和保障性住房，参与露香园等历史风貌街区改造，经营“城投宽庭”租赁住房品牌。"}
+{"name": "上海市政工程设计研究总院(集团)", "industries": ["engineering"], "business": "给排水、道路桥梁、轨道交通等市政工程的设计与咨询", "intro": "简称“上海市政总院”，国内主要的市政工程设计院之一，业务涵盖水务、交通、环境和综合管廊等领域，隶属于上海城投集团。", "founded": 1954}
+{"name": "上海外服", "industries": ["hr", "business_services"], "business": "人事管理、薪酬福利、人才派遣、招聘与业务外包", "intro": "最早为外国企业驻沪机构提供中方雇员服务的上海市属企业，现为综合性人力资源服务上市公司，隶属于东浩兰生集团。", "founded": 1984}
+{"name": "上海建科集团", "industries": ["engineering", "testing", "environment"], "business": "工程监理与咨询、建筑检测认证及环境技术服务", "intro": "前身为上海市建筑科学研究院，由科研院所改制而来，承担重大工程的监理、项目管理和检测业务，并从事绿色建筑和建筑节能研究，由上海市国资委控股。", "founded": 1958}
+{"name": "上海数据集团", "industries": ["software", "cloud"], "business": "公共数据授权运营、数据产品开发与数据基础设施", "intro": "上海市为推进数据要素市场化配置而设立的市属国有企业，承担上海公共数据的授权运营，并建设数据基础设施、开发数据产品。", "founded": 2022}
+{"name": "上海纺织(集团)", "industries": ["textiles", "fashion", "trading"], "business": "纺织品服装的贸易、制造与品牌经营", "intro": "由上海市纺织工业管理部门改制而来的国有企业，后并入东方国际集团，旗下有三枪内衣等老品牌，并与上市公司申达股份有产权关系。"}
+{"name": "江苏交通控股", "industries": ["transport", "other_finance", "power"], "business": "高速公路等交通基础设施的投资、建设与运营", "intro": "江苏省属国有企业，负责全省大部分高速公路的投融资和运营管理，旗下有上市公司宁沪高速和江苏租赁，并经营过江桥梁与清洁能源业务。", "founded": 2000}
+{"name": "江苏苏豪控股集团", "industries": ["trading", "textiles", "other_finance"], "business": "进出口贸易、纺织服装、供应链服务与金融投资", "intro": "江苏省属国有贸易企业，由多家省属外贸企业重组整合而成，以丝绸、纺织服装等进出口业务起家，旗下有苏豪汇鸿、苏豪弘业等上市公司。"}
+{"name": "江苏省东部机场集团", "industries": ["aviation"], "business": "南京禄口等江苏省内机场的运营与管理", "intro": "江苏省属机场管理企业，以南京禄口国际机场为核心整合省内多座民用机场，负责机场航空保障、地面服务和配套商业经营。", "founded": 2018}
+{"name": "江苏省港口集团", "industries": ["shipping", "logistics"], "business": "沿江沿海港口码头、航运与物流的投资运营", "intro": "江苏省为整合沿江沿海港口资源组建的省属企业，经营集装箱、散杂货码头以及航运、物流业务，旗下有南京港、镇江港等港口企业。", "founded": 2017}
+{"name": "江苏铁路发展集团", "industries": ["transport", "construction"], "business": "江苏省内铁路项目的投资、建设与运营管理", "intro": "江苏省属铁路投融资与建设运营主体，代表省方参与省内高速铁路、城际铁路等项目，并从事铁路沿线综合开发。"}
+{"name": "江苏省农垦集团", "industries": ["agriculture", "food", "pharma"], "business": "稻麦种植、种业、粮食加工与农场经营", "intro": "由江苏省农垦系统改制而来的省属农业企业，在沿海等地拥有多家国有农场，旗下有上市公司苏垦农发，并经营“苏垦”系列农产品。"}
+{"name": "江苏悦达集团", "industries": ["conglomerate", "machinery", "auto_parts", "coal"], "business": "汽车及零部件、农机、煤炭、新能源与现代服务业投资", "intro": "盐城市属综合性企业集团，因与起亚合资生产汽车而为人所知，另经营拖拉机等农业机械、专用车和煤炭业务，旗下有上市公司悦达投资。", "founded": 1979}
+{"name": "江苏省国际信托", "industries": ["other_finance", "asset_management"], "business": "信托业务、股权投资与资产管理", "intro": "简称“江苏信托”，江苏省属信托公司，控股股东为江苏省国信集团，经重组注入上市公司江苏国信，并持有江苏银行等金融机构股权。"}
+{"name": "苏豪汇鸿", "industries": ["trading", "logistics", "textiles"], "business": "纺织服装、食品生鲜、再生资源与大宗商品供应链", "intro": "江苏苏豪控股集团旗下的上市外贸企业，原名江苏汇鸿国际集团，由传统进出口贸易转向供应链运营，经营纺织服装、浆纸、板材和冷链食品等品类。"}
+{"name": "江苏省建筑工程集团", "industries": ["construction"], "business": "房屋建筑、市政及海外工程的承包施工", "intro": "江苏省属建筑施工企业，具有工程总承包能力，承接公共建筑、住宅和基础设施项目，并开展对外工程承包。"}
+{"name": "江苏省盐业集团", "industries": ["chemicals", "food"], "business": "食盐、工业盐与盐化工产品的生产和销售", "intro": "江苏省属盐业企业，利用淮安等地的井矿盐资源制盐并生产纯碱，经营“淮盐”品牌食盐，旗下有上市公司苏盐井神。"}
+{"name": "江苏苏盐井神", "industries": ["chemicals", "food"], "business": "井矿盐采选、食盐、工业盐、纯碱及盐穴利用", "intro": "江苏省盐业集团控股的上市公司，在淮安开采井矿盐，产品有“淮盐”牌食盐、两碱用盐和纯碱，并参与盐穴压缩空气储能等盐腔综合利用。"}
+{"name": "江苏凤凰出版传媒集团", "industries": ["media", "retail", "culture"], "business": "图书与教材出版、发行、印刷及影视文化业务", "intro": "江苏省属文化企业，拥有译林出版社、江苏人民出版社、江苏凤凰文艺出版社等多家出版社，控股上市公司凤凰传媒和凤凰股份。", "founded": 2001}
+{"name": "江苏宁沪高速公路", "industries": ["transport"], "business": "沪宁高速江苏段等收费路桥的投资、经营与管理", "intro": "江苏交通控股旗下的公路上市公司，在上海和香港两地上市，核心资产为沪宁高速公路江苏段，另持有苏南多条收费公路和过江大桥的权益。", "founded": 1992}
+{"name": "江苏省环保集团", "industries": ["environment", "engineering"], "business": "污水处理、固废处置、环境监测与环保工程", "intro": "江苏省为统筹生态环境治理设立的省属企业，承接污染防治设施投资运营、环境工程和环境咨询服务，为省内园区和地方政府提供治理业务。"}
+{"name": "江苏省医药集团", "industries": ["pharma", "retail"], "business": "药品与医疗器械的批发、配送及零售", "intro": "江苏省属医药流通企业，向省内医疗机构和药店供应药品、医疗器械，并承担药品储备任务。"}
+{"name": "江苏金财投资集团", "industries": ["private_equity", "asset_management"], "business": "政府投资基金管理与股权投资", "intro": "江苏省财政系统出资设立的投资平台，受托管理省级政府投资基金，以股权投资支持省内产业发展。"}
+{"name": "江苏省新华发行集团", "industries": ["media", "retail"], "business": "图书、教材与音像制品的发行和书店经营", "intro": "江苏省新华书店系统的发行企业，负责全省中小学教材发行和各地新华书店经营，隶属于凤凰出版传媒集团体系。"}
+{"name": "南京新工投资集团", "industries": ["private_equity", "pharma", "machinery"], "business": "工业国有资产经营、医药与先进制造产业投资", "intro": "南京市属产业投资集团，承接南京工业系统的国有资产，旗下控股或参股南京医药、金陵药业、南京化纤等上市公司。"}
+{"name": "南京城建集团", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资、城市更新、水务燃气与房地产", "intro": "南京市属城市建设投融资主体，承担市内道路、公用设施和历史片区建设，业务涉及供水、燃气、旅游等城市服务，旗下有上市公司南京公用。"}
+{"name": "南京交通建设投资控股(集团)", "industries": ["transport", "construction"], "business": "公路、桥隧、铁路等交通项目的投资、建设与运营", "intro": "南京市属交通投融资与建设主体，参与长江过江通道、高速公路和铁路枢纽等项目，并经营相关交通资产。"}
+{"name": "南京地铁集团", "industries": ["transport"], "business": "南京地铁的建设、运营与沿线资源开发", "intro": "负责南京市轨道交通网络建设和运营的市属企业，南京地铁1号线于2005年开通，线路延伸至溧水、高淳等郊区以及省外滁州方向。"}
+{"name": "南京栖霞建设集团", "industries": ["real_estate", "property_services"], "business": "商品住宅与保障房开发、租赁及物业管理", "intro": "起步于南京栖霞区的房地产开发企业，项目集中在南京、无锡和苏州，曾开发多个保障性住房小区，旗下上市公司为栖霞建设。"}
+{"name": "南京高科", "industries": ["real_estate", "private_equity", "environment"], "business": "房地产开发、园区市政服务与股权投资", "intro": "依托南京经济技术开发区发展起来的上市公司，由南京市国资委实际控制，除地产和市政业务外，长期持有南京银行等企业股权。", "founded": 1992}
+{"name": "南京港(集团)", "industries": ["shipping", "logistics"], "business": "长江港口货物装卸、仓储与物流", "intro": "经营南京段长江港口的国有企业，从事集装箱、原油、液体化工和散杂货装卸，旗下有上市公司南京港，现纳入江苏省港口集团体系。"}
+{"name": "南京公用控股", "industries": ["utilities", "transport", "real_estate"], "business": "燃气供应、出租汽车运营与公用事业投资", "intro": "南京市属公用事业企业，与上市公司南京公用相关联，业务以城市管道燃气销售和“中北”出租汽车客运服务为主。"}
+{"name": "南京紫金投资集团", "industries": ["other_finance", "securities", "banking"], "business": "银行、证券、信托等金融股权的投资与管理", "intro": "南京市属金融控股平台，为南京银行、南京证券和紫金信托等金融机构的重要股东，并开展担保、小额贷款和创业投资业务。", "founded": 2008}
+{"name": "南京扬子国资投资集团", "industries": ["real_estate", "construction", "private_equity"], "business": "江北新区基础设施建设、产业投资与资产运营", "intro": "服务南京江北新区开发建设的国有投资企业，承担区内基础设施、园区和安置房项目，并管理产业投资与国有资产。"}
+{"name": "南京市政工程设计研究院", "industries": ["engineering"], "business": "道路、桥梁、给排水等市政工程的勘察设计与咨询", "intro": "以南京为基地的市政设计院，为城市道路、桥隧、排水和水处理等项目提供设计与技术咨询服务。"}
+{"name": "苏州国际发展集团", "industries": ["other_finance", "securities", "insurance", "private_equity"], "business": "证券、信托、担保、保险等金融业务的投资控股", "intro": "简称“国发集团”，苏州市属金融控股企业，控股东吴证券、苏州信托，参与设立东吴人寿，并开展创业投资和融资担保业务。", "founded": 1995}
+{"name": "苏州轨道交通集团", "industries": ["transport", "property_services"], "business": "苏州城市轨道交通的投资、建设与运营", "intro": "负责苏州轨道交通线网建设和运营的市属企业，1号线于2012年开通，其中11号线在昆山与上海轨道交通11号线衔接。"}
+{"name": "苏州城市建设投资发展", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资建设、公用事业与资产经营", "intro": "简称“苏州城投”，苏州市属城市建设投融资主体，承担市区道路桥梁、环境整治和古城保护等项目，并投资燃气等公用事业。"}
+{"name": "苏州创元投资集团", "industries": ["conglomerate", "machinery", "power_equipment"], "business": "先进制造、贸易流通、房地产与产业投资", "intro": "苏州市属综合性国有企业，由市工业系统资产改制组建，旗下有上市公司创元科技和苏州电梯配套、绝缘子、轴承等制造企业。", "founded": 1995}
+{"name": "苏州苏高新集团", "industries": ["real_estate", "private_equity", "travel"], "business": "苏州高新区的开发建设、产业投资与文旅经营", "intro": "苏州高新区的主要国有开发主体，参与狮山、科技城等片区建设，控股上市公司苏州高新，投资经营苏州乐园等旅游项目。"}
+{"name": "苏州工业园区国有资本投资运营控股", "industries": ["private_equity", "real_estate", "asset_management"], "business": "苏州工业园区国有资本投资、产业载体与股权运营", "intro": "简称“园区国控”，代表苏州工业园区管委会开展国有资本运作，管理区内国有股权，投资产业园区载体和战略性新兴产业项目。"}
+{"name": "苏州新区高新技术产业股份", "industries": ["real_estate", "private_equity", "environment"], "business": "房地产开发、产业园运营、节能环保与战略投资", "intro": "简称“苏州高新”，苏州高新区的国有上市公司，以地产开发和产业园经营为基础，另从事污水处理、旅游和产业投资。", "founded": 1994}
+{"name": "苏州金融租赁", "industries": ["other_finance"], "business": "设备融资租赁与售后回租", "intro": "由苏州银行发起设立的金融租赁公司，持有金融租赁牌照，为制造业、公用事业和医疗等领域的企业提供设备融资。", "founded": 2015}
+{"name": "无锡产业发展集团", "industries": ["private_equity", "semiconductor", "auto_parts"], "business": "集成电路、高端制造等领域的产业投资与控股", "intro": "无锡市属产业投资集团，由市工业系统国有资产整合而来，控股太极实业，并为威孚高科的主要股东，参与无锡集成电路产业投资。"}
+{"name": "无锡地铁集团", "industries": ["transport"], "business": "无锡城市轨道交通的投资、建设与运营", "intro": "负责无锡地铁建设运营的市属企业，1号线于2014年开通，并投资建设连接江阴的市域线路，开展站点商业与沿线物业开发。"}
+{"name": "无锡市交通产业集团", "industries": ["transport", "logistics", "aviation"], "business": "公交客运、公路交通、机场与物流业务的投资运营", "intro": "无锡市属交通企业，负责城市公共交通和公路客运，参与苏南硕放国际机场等交通设施的投资经营。"}
+{"name": "无锡市国联发展(集团)", "industries": ["other_finance", "securities", "power"], "business": "证券、信托等金融业务与能源环保实业投资", "intro": "无锡市属投资控股集团，金融板块有国联民生证券、国联信托和国联期货，实业板块有华光环能、一棉纺织等企业。", "founded": 1999}
+{"name": "无锡市政公用", "industries": ["utilities", "environment"], "business": "供水、排水、燃气与环境卫生等市政公用服务", "intro": "无锡市属公用事业企业，承担市区自来水供应、污水处理和垃圾处置等服务，并参与燃气业务投资。"}
+{"name": "无锡城建发展", "industries": ["construction", "real_estate"], "business": "城市基础设施、保障性住房与片区开发", "intro": "无锡市属城市建设投融资主体，承担市区道路、桥梁、公共建筑和城市更新项目的投资与建设管理。"}
+{"name": "南通产业控股集团", "industries": ["private_equity"], "business": "产业投资、国有股权管理与园区建设"}
+{"name": "南通城建集团", "industries": ["construction", "real_estate", "property_services"], "business": "城市基础设施建设、房地产开发与城市服务", "intro": "南通市属城市建设企业，承担市区基础设施、公共建筑和安置房项目，并从事房地产开发与资产经营。"}
+{"name": "常州产业投资集团", "industries": ["private_equity", "other_finance"], "business": "产业投资、基金管理与金融服务", "intro": "常州市属产业投资平台，通过股权投资和政府产业基金支持本地制造业与新兴产业，并经营担保等金融服务。"}

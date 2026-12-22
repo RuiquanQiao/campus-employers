@@ -1,0 +1,60 @@
+{"name": "中国航空工业空气动力研究院（航空工业气动院）", "industries": ["aerospace", "research", "testing"], "business": "航空空气动力研究与风洞试验", "intro": "航空工业空气动力研究院隶属航空工业集团，在沈阳、哈尔滨设有高速与低速风洞，为各型飞机提供气动设计和试验服务。"}
+{"name": "航空工业洛阳电光设备研究所（613所）", "industries": ["aerospace", "defense", "instruments", "research"], "business": "机载光电瞄准、火控与平视显示系统研制", "intro": "洛阳电光设备研究所隶属航空工业集团，从事航空火力控制、平视显示器、光电吊舱和综合显示系统的研制生产。", "founded": 1970}
+{"name": "航空工业北京长城计量测试技术研究院（304所）", "industries": ["testing", "instruments", "aerospace", "research"], "business": "计量测试技术与校准、检测服务", "intro": "北京长城计量测试技术研究所隶属航空工业集团，是国防系统计量机构，从事几何量、力学、热学等计量标准与测试设备研究。", "founded": 1961}
+{"name": "航空工业北京航空材料研究院（621所）", "industries": ["materials", "aerospace", "research"], "business": "高温合金、钛合金、复合材料等航空材料研制", "intro": "北京航空材料研究院现隶属中国航空发动机集团，从事航空先进材料的研究、工艺开发与检测，旗下有航材股份。", "founded": 1956}
+{"name": "航空工业北京航空精密机械研究所（303所）", "industries": ["machinery", "aerospace", "research"], "business": "精密机床、测量机与惯导测试设备研制", "intro": "北京航空精密机械研究所隶属航空工业集团，从事超精密加工设备、三坐标测量机、仿真转台等产品的研制。", "founded": 1956}
+{"name": "航空工业济南特种结构研究所", "industries": ["aerospace", "materials", "defense", "research"], "business": "雷达罩与电磁功能复合材料结构研制", "intro": "济南特种结构研究所隶属航空工业集团，主要从事飞机雷达罩等高性能透波复合材料结构的设计、制造和测试。", "founded": 1970}
+{"name": "航空工业西安飞行自动控制研究所（618所）", "industries": ["aerospace", "instruments", "defense", "research"], "business": "飞行控制、惯性导航与液压伺服产品研制", "intro": "西安飞行自动控制研究所隶属航空工业集团，为军民用飞机研制飞行控制系统、惯性导航系统及伺服作动部件。", "founded": 1960}
+{"name": "航空工业西安航空计算技术研究所", "industries": ["aerospace", "electronics", "software", "research"], "business": "机载计算机、航空软件与集成电路研制", "intro": "西安航空计算技术研究所隶属航空工业集团，从事机载计算机、弹载计算机、航空操作系统和专用集成电路研制。", "founded": 1958}
+{"name": "航空工业南京机电液压工程研究中心（609所）", "industries": ["aerospace", "machinery", "research"], "business": "航空机电、液压、燃油与环境控制系统研制", "intro": "南京机电液压工程研究中心隶属航空工业集团，从事飞机液压、燃油、环境控制、第二动力等机载机电系统的研制。"}
+{"name": "航空工业中国航空综合技术研究所", "industries": ["aerospace", "testing", "research"], "business": "航空标准化、质量工程与可靠性研究", "intro": "中国航空综合技术研究所又称航空工业综合所，从事航空行业标准制定、适航、质量与可靠性研究及认证检测服务。", "founded": 1970}
+{"name": "中国航空无线电电子研究所（航空工业无线电所，631所）", "industries": ["aerospace", "electronics", "research"], "business": "航空电子综合、显示控制与通信系统研制", "intro": "中国航空无线电电子研究所隶属航空工业集团，从事航空电子系统总体与综合、座舱显示和任务处理设备研制，位于上海。", "founded": 1957}
+{"name": "中国航发沈阳发动机研究所（606所）", "industries": ["aerospace", "defense", "research"], "business": "大中型涡喷、涡扇发动机与燃气轮机研制", "intro": "沈阳发动机研究所隶属中国航发，是大中型航空发动机设计研究单位，承担“太行”“昆仑”等发动机的设计。", "founded": 1961}
+{"name": "中国航发四川燃气涡轮研究院（624所）", "industries": ["aerospace", "testing", "research"], "business": "航空发动机预研、设计与高空模拟试验", "intro": "四川燃气涡轮研究院隶属中国航发，从事航空发动机设计、部件试验和整机高空模拟试验，在江油建有高空台。", "founded": 1965}
+{"name": "中国航发湖南动力机械研究所（608所）", "industries": ["aerospace", "defense", "research"], "business": "涡轴、涡桨与小型涡扇发动机研制", "intro": "湖南动力机械研究所隶属中国航发，从事中小型航空发动机和直升机传动系统研制，承担“玉龙”涡轴发动机设计。", "founded": 1968}
+{"name": "中国航发控制系统研究所（614所）", "industries": ["aerospace", "instruments", "research"], "business": "航空发动机与燃气轮机控制系统研制", "intro": "中国航发控制系统研究所又称航空动力控制系统研究所，从事发动机全权限数字电子控制系统和燃油调节装置的研制。"}
+{"name": "中国航发北京航空材料研究院", "industries": ["materials", "aerospace", "research"], "business": "高温合金、钛合金、复合材料与检测技术研制", "intro": "北京航空材料研究院隶属中国航发，专业覆盖金属、非金属和复合材料，研制涡轮叶片、航空透明件与橡胶密封件等产品。", "founded": 1956}
+{"name": "中国航发商用航空发动机有限责任公司", "industries": ["aerospace", "research"], "business": "民用大涵道比涡扇发动机的研制", "intro": "中国航发商用航空发动机有限责任公司负责国产商用航空发动机研制，主要产品为面向C919客机的长江-1000A发动机。", "founded": 2009}
+{"name": "中国航发研究院", "industries": ["aerospace", "research"], "business": "航空发动机基础与前沿技术研究", "intro": "中国航空发动机集团直属研究机构，从事航空发动机共性基础研究、仿真技术和前沿动力技术研究。"}
+{"name": "中国兵器科学研究院", "industries": ["defense", "research"], "business": "兵器科学技术研究与科研规划管理", "intro": "中国兵器科学研究院隶属中国兵器工业集团，从事兵器科技发展规划、基础与前沿技术研究及科研项目组织。"}
+{"name": "西安近代化学研究所（兵器204所）", "industries": ["defense", "chemicals", "research"], "business": "火炸药、推进剂与含能材料研究", "intro": "西安近代化学研究所隶属中国兵器工业集团，从事火炸药、固体推进剂研究，民用方向包括液晶材料和含氟化学品。"}
+{"name": "中国北方车辆研究所（兵器201所）", "industries": ["defense", "machinery", "research"], "business": "坦克装甲车辆总体与底盘、传动技术研究", "intro": "中国北方车辆研究所隶属中国兵器工业集团，从事坦克装甲车辆总体设计、传动、悬挂和车辆电子系统研制。", "founded": 1959}
+{"name": "西安机电信息技术研究所（兵器205所）", "industries": ["defense", "electronics", "research"], "business": "机电一体化、引信与传感控制技术研究", "intro": "西安机电信息技术研究所隶属中国兵器工业集团，从事引信及机电信息、近程探测技术的研究与产品研制。"}
+{"name": "中国兵器工业第二〇八研究所", "industries": ["defense", "machinery", "research"], "business": "轻武器及弹药的研究、设计与试验", "intro": "中国兵器工业第二〇八研究所是轻武器专业研究所，从事枪械、弹药与瞄具研究，出版《轻兵器》杂志。"}
+{"name": "北方信息控制研究院集团有限公司", "industries": ["defense", "software", "research"], "business": "陆军指挥控制与信息系统研制", "intro": "北方信息控制研究院集团有限公司隶属中国兵器工业集团，由南京的兵器自动化研究机构发展而来，从事火控、指控与信息系统研制。"}
+{"name": "中国兵器工业第二一四研究所", "industries": ["semiconductor", "components", "defense", "research"], "business": "混合集成电路、微机电器件与微电子产品研制", "intro": "中国兵器工业第二一四研究所位于安徽蚌埠，从事微电子与微机电技术研究，生产混合集成电路和传感器件。"}
+{"name": "中国兵器工业第二一〇研究所", "industries": ["defense", "research", "consulting"], "business": "兵器科技信息、情报与发展战略研究", "intro": "中国兵器工业第二一〇研究所从事兵器领域的科技情报、信息资源、软科学研究和期刊出版工作。"}
+{"name": "中国兵器工业集团第五三研究所", "industries": ["materials", "defense", "testing", "research"], "business": "工程塑料、橡胶、复合材料与非金属材料研制", "intro": "中国兵器工业集团第五三研究所位于济南，从事非金属材料研究、标准物质研制和理化检测。"}
+{"name": "中国兵器工业集团第五二研究所", "industries": ["materials", "defense", "research"], "business": "装甲材料、金属材料与防护技术研究", "intro": "中国兵器工业集团第五二研究所从事金属及复合装甲材料、表面工程与材料检测技术研究，本部在包头，另有宁波、烟台等机构。"}
+{"name": "中国兵器工业集团第五五研究所", "industries": ["components", "defense", "research"], "business": "平板显示器件、像增强器与电真空器件研制", "intro": "中国兵器工业集团第五五研究所位于南京，从事军用显示、微光夜视和光电器件的研究与生产。"}
+{"name": "兵器工业第二〇二研究所", "industries": ["defense", "machinery", "research"], "business": "火炮武器系统的研究与设计", "intro": "兵器工业第二〇二研究所又称西北机电工程研究所，从事自行火炮、高炮等火炮系统的总体设计与试验。"}
+{"name": "兵器工业第二〇三研究所", "industries": ["defense", "aerospace", "research"], "business": "战术导弹与制导武器系统研制", "intro": "兵器工业第二〇三研究所又称西安现代控制技术研究所，从事反坦克导弹等制导武器的总体设计与研制。"}
+{"name": "中国兵器工业导航与控制技术研究所", "industries": ["defense", "instruments", "research"], "business": "制导武器用导航、惯性器件与控制系统研制", "intro": "中国兵器工业导航与控制技术研究所从事惯性导航、卫星导航和制导控制技术的研究与产品研制，位于北京。"}
+{"name": "中国兵器装备集团自动化研究所", "industries": ["robotics", "machinery", "defense", "research"], "business": "工业自动化、智能制造与特种自动化装备研制", "intro": "中国兵器装备集团自动化研究所位于绵阳，从事自动化生产线、测控设备和机器人技术研究，服务兵器与民用制造。"}
+{"name": "中国兵器装备研究院", "industries": ["defense", "research"], "business": "兵器装备前沿技术与系统研究", "intro": "中国兵器装备研究院隶属中国兵器装备集团，从事集团科技发展研究、前沿技术开发和系统集成。"}
+{"name": "西南技术工程研究所", "industries": ["materials", "machinery", "defense", "research"], "business": "精密成形、表面防护与环境试验技术研究", "intro": "西南技术工程研究所又称五九所，隶属中国兵器装备集团，从事精密塑性成形、表面工程和自然环境试验研究。"}
+{"name": "中国兵器装备集团上海电控研究所", "industries": ["defense", "electronics", "instruments", "research"], "business": "电子控制、电源与火控设备研制", "intro": "中国兵器装备集团上海电控研究所位于上海，从事车辆电气控制、电源管理和武器控制设备的研制。"}
+{"name": "中国钢研科技集团有限公司（钢铁研究总院）", "industries": ["steel", "materials", "testing", "research"], "business": "钢铁冶金、高温合金与金属功能材料研制及检测", "intro": "中国钢研由原钢铁研究总院等院所组建，是从事冶金材料研究的中央企业，旗下有安泰科技、钢研高纳和钢研纳克。", "founded": 1952}
+{"name": "有研科技集团有限公司（北京有色金属研究总院）", "industries": ["metals", "semiconductor", "materials", "research"], "business": "有色金属、稀土与半导体材料研究及生产", "intro": "中国有研原名北京有色金属研究总院，是中央企业，业务涵盖半导体硅材料、稀土和粉体材料，旗下有有研新材、有研硅、有研粉材。", "founded": 1952}
+{"name": "矿冶科技集团有限公司（北京矿冶研究总院）", "industries": ["metals", "engineering", "materials", "research"], "business": "采矿、选矿、冶金技术与矿山装备研究", "intro": "矿冶集团原名北京矿冶研究总院，是中央企业，提供矿产资源开发技术、工程设计与磁性材料，旗下有北矿科技、当升科技。", "founded": 1956}
+{"name": "中国铁道科学研究院集团有限公司", "industries": ["transport", "rail_equipment", "testing", "research"], "business": "铁路机车车辆、通信信号与工程技术研究", "intro": "铁科院隶属中国国家铁路集团，参与高速铁路、列车运行控制和12306售票系统等研发，在北京建有环形铁道试验基地。", "founded": 1950}
+{"name": "中国汽车技术研究中心有限公司", "industries": ["testing", "auto", "research", "consulting"], "business": "汽车检测认证、标准制定与产业政策研究", "intro": "中汽中心是从事汽车检测、标准和政策研究的中央企业，开展中国新车评价规程（C-NCAP）等测评工作，总部位于天津。", "founded": 1985}
+{"name": "中国机械科学研究总院集团有限公司", "industries": ["machinery", "materials", "research", "testing"], "business": "机械制造工艺、装备与基础零部件技术研究", "intro": "中国机械总院是从事装备制造技术研究的中央企业，下设铸造、焊接、热处理、齿轮等专业院所，分布于北京、沈阳、郑州等地。", "founded": 1956}
+{"name": "中国建筑材料科学研究总院", "industries": ["building_materials", "materials", "testing", "research"], "business": "水泥、玻璃、陶瓷与特种无机材料研究", "intro": "中国建筑材料科学研究总院隶属中国建材集团，从事建材工艺、石英玻璃、光学纤维等材料研究及检验认证，旗下有国检集团。", "founded": 1950}
+{"name": "中国农业机械化科学研究院集团有限公司", "industries": ["machinery", "agriculture", "research"], "business": "农业机械、食品加工装备与草原机械研制", "intro": "中国农机院隶属国机集团，前身为农业机械化研究所，从事耕作、收获和农产品加工装备研究，出版《农业机械学报》。", "founded": 1956}
+{"name": "中国煤炭科工集团煤炭科学研究总院", "industries": ["coal", "machinery", "research", "testing"], "business": "煤矿安全、开采与洁净煤技术研究", "intro": "煤炭科学研究总院隶属中国煤炭科工集团，从事矿井建设、开采、安全和煤化工技术研究，并承担煤炭检测与期刊出版。", "founded": 1957}
+{"name": "煤科院西安研究院", "industries": ["coal", "machinery", "engineering", "research"], "business": "煤田地质勘探、水害防治与坑道钻机研制", "intro": "中煤科工西安研究院隶属中国煤炭科工集团，从事煤矿地质保障研究，生产定向钻机等煤矿井下钻探装备。", "founded": 1956}
+{"name": "煤科院重庆研究院", "industries": ["coal", "machinery", "instruments", "research"], "business": "煤矿瓦斯、粉尘防治与安全监控装备研制", "intro": "中煤科工重庆研究院隶属中国煤炭科工集团，从事瓦斯灾害防治、安全监测监控系统和煤矿安全仪器的研制。", "founded": 1965}
+{"name": "中煤科工集团沈阳研究院", "industries": ["coal", "machinery", "testing", "research"], "business": "煤矿安全技术、防爆电气与矿用装备研制", "intro": "中煤科工沈阳研究院隶属中国煤炭科工集团，前身为抚顺煤矿安全研究机构，从事瓦斯、火灾防治与矿用产品检验。"}
+{"name": "中煤科工集团北京华宇工程有限公司", "industries": ["engineering", "coal", "environment"], "business": "煤矿、选煤厂与工业环保工程设计和总承包", "intro": "北京华宇工程有限公司隶属中国煤炭科工集团，从事矿井、选煤、电力和水处理等工程的咨询、设计与总承包。"}
+{"name": "中国化工集团沈阳化工研究院", "industries": ["chemicals", "agriculture", "testing", "research"], "business": "农药、染料与精细化工技术研究", "intro": "沈阳化工研究院隶属中国中化，以农药创制和染料研究见长，并开展化学品安全评价，开发过氟吗啉等农药品种。", "founded": 1949}
+{"name": "中化化工科学技术研究总院", "industries": ["chemicals", "materials", "research"], "business": "化工新材料、催化剂与精细化工技术研发", "intro": "中化化工科学技术研究总院隶属中国中化，从事化工新材料、水处理和化工工艺技术的研究开发与转化。"}
+{"name": "中国电子信息产业集团有限公司第六研究所", "industries": ["software", "cybersecurity", "iot", "research"], "business": "工业控制系统、嵌入式计算机与工控安全", "intro": "中国电子第六研究所又称华北计算机系统工程研究所，从事工业控制计算机、控制系统和工业信息安全技术研究。", "founded": 1965}
+{"name": "中国电子信息产业集团中国电子系统技术有限公司", "industries": ["engineering", "construction", "cloud", "software"], "business": "洁净室工程、政务云与数据治理服务", "intro": "中国电子系统技术有限公司隶属中国电子，从事半导体等高科技工业厂房洁净工程，以及现代数字城市和供热业务。"}
+{"name": "中国电子信息产业集团有限公司第十五研究所", "industries": ["software", "electronics", "research"], "business": "计算机与信息系统技术研究"}
+{"name": "中国软件评测中心", "industries": ["testing", "software", "research"], "business": "软件与信息系统测试、评估和认证服务", "intro": "中国软件评测中心隶属中国电子信息产业发展研究院（赛迪研究院），为政府和企业的信息系统、软件产品及智能网联产品提供第三方测评。", "founded": 1990}
+{"name": "武汉邮电科学研究院", "industries": ["telecom_equipment", "components", "research"], "business": "光通信技术研究与光通信设备、光纤研制", "intro": "武汉邮电科学研究院即烽火科技，1976年拉出中国较早的实用化光纤，现属中国信科集团，旗下有烽火通信和光迅科技。", "founded": 1974}
+{"name": "电信科学技术研究院有限公司（大唐电信科技）", "industries": ["telecom_equipment", "semiconductor", "research"], "business": "移动通信标准、芯片与通信设备研发", "intro": "电信科学技术研究院又称大唐电信集团，提出TD-SCDMA第三代移动通信标准，现与武汉邮科院同属中国信科集团。", "founded": 1957}
+{"name": "中国联通研究院", "industries": ["telecom", "research", "ai"], "business": "通信网络、大数据与人工智能技术研究", "intro": "中国联通研究院是中国联通的技术研究机构，从事网络架构、5G与6G、算力网络和通信业务战略研究。"}
+{"name": "中国移动通信研究院", "industries": ["telecom", "research", "ai"], "business": "移动通信、网络与人工智能技术研究", "intro": "中国移动研究院是中国移动的技术研究机构，从事移动通信标准、云化无线接入网、物联网和人工智能研究。"}
+{"name": "中国电信研究院", "industries": ["telecom", "research", "cloud", "ai"], "business": "云网融合、5G与信息网络技术研究", "intro": "中国电信研究院是中国电信的技术研究机构，从事通信网络、云计算、量子通信应用和业务产品研发。"}

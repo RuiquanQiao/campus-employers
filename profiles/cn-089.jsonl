@@ -1,0 +1,60 @@
+{"name": "兴发集团", "industries": ["chemicals", "materials"], "business": "磷矿、草甘膦、磷酸盐、有机硅与电子化学品", "intro": "总部位于宜昌兴山的磷化工上市公司，拥有磷矿和水电资源，产品涵盖食品级磷酸盐、草甘膦、有机硅，以及用于芯片制造的湿电子化学品。", "founded": 1994}
+{"name": "湖北长江出版传媒集团", "industries": ["media", "education"], "business": "图书期刊出版、教材发行与印刷", "intro": "湖北省国有出版传媒企业，旗下有湖北人民出版社、长江文艺出版社、湖北教育出版社等机构以及上市公司长江传媒。"}
+{"name": "武汉航空港发展集团", "industries": ["real_estate", "construction"], "business": "临空经济区基础设施建设与园区开发", "intro": "武汉市国有企业，服务于天河机场周边临空经济区，从事基础设施、产业园区和配套项目的投资建设。"}
+{"name": "武汉燃气集团", "industries": ["utilities"], "business": "天然气输配、销售与燃气工程", "intro": "武汉市国有燃气企业，从事城市天然气的储运、输配和销售以及燃气工程建设。"}
+{"name": "武汉市政建设集团", "industries": ["construction"], "business": "道路、桥梁、隧道与市政工程施工", "intro": "武汉市国有市政施工企业，从事城市道路、桥梁、隧道和地下管网等基础设施的投资与施工。"}
+{"name": "武汉工业国有控股集团", "industries": ["private_equity", "asset_management"], "business": "工业领域国有资产经营与产业投资", "intro": "武汉市国有工业资产经营平台，从事国有工业企业的股权管理、资产处置和产业投资。"}
+{"name": "武汉农业集团", "industries": ["agriculture", "food"], "business": "农产品生产、加工、流通与种业投资", "intro": "武汉市属国有农业企业，从事农业产业投资、“菜篮子”农产品生产供应和农产品流通。"}
+{"name": "武汉高科国有控股集团", "industries": ["real_estate", "private_equity"], "business": "产业园区开发运营与科技产业投资", "intro": "武汉东湖新技术开发区的国有控股企业，从事园区开发建设、招商运营和科技企业股权投资，项目包括武汉船舶配套工业园。"}
+{"name": "武汉经开投资集团", "industries": ["real_estate", "private_equity"], "business": "产业园区开发与汽车等产业投资", "intro": "武汉经济技术开发区的国有投资平台，从事区内产业园区、基础设施建设，以及汽车相关产业的股权投资。"}
+{"name": "湖南机场管理集团", "industries": ["aviation"], "business": "长沙黄花国际机场及省内支线机场运营", "intro": "湖南省国有机场企业，管理长沙黄花国际机场、张家界荷花国际机场以及常德、怀化等支线机场，提供航空保障与地面服务。"}
+{"name": "湖南农业发展投资集团", "industries": ["agriculture", "food"], "business": "粮油、畜牧、种业与农业产业投资", "intro": "湖南省属国有农业企业，由省内农业、粮食类国有企业重组而成，业务涉及粮油收储加工、畜禽养殖和农业项目投资。"}
+{"name": "湖南发展集团", "industries": ["power"], "business": "水力发电与光伏发电项目的投资运营", "intro": "湖南省国有控股的清洁能源上市公司，经营湘江株洲航电枢纽等水电站，并开发光伏发电及自然资源相关业务。"}
+{"name": "长沙市城市建设投资开发集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资建设与片区开发", "intro": "长沙市属国有城市建设投资平台，承担市内道路、桥梁和片区开发项目的投融资与建设，并经营城市资产。"}
+{"name": "株洲市国有资产投资控股集团", "industries": ["private_equity", "real_estate"], "business": "产业股权投资与城市建设项目投资", "intro": "株洲市属国有投资平台，围绕本市轨道交通、航空动力等制造业开展股权投资，并参与园区与基础设施建设。"}
+{"name": "株冶集团", "industries": ["metals"], "business": "锌及锌合金、铅锌精矿、金精矿与稀贵金属", "intro": "湖南的铅锌冶炼与矿业上市公司，前身为株洲冶炼厂，现属中国五矿集团体系，以“火炬”牌锌及锌合金产品为代表，并经营铅锌、黄金矿山。", "founded": 1956}
+{"name": "粤电力", "industries": ["power"], "business": "燃煤、燃气发电与风电、光伏项目", "intro": "广东省能源集团控股的发电上市公司，全称广东电力发展股份有限公司，在省内经营多座燃煤与燃气电厂，并开发海上风电和光伏项目。"}
+{"name": "广弘控股", "industries": ["food", "agriculture", "logistics"], "business": "冷冻食品储藏供应与畜禽养殖", "intro": "广东省广新控股集团旗下上市公司，经营广州等地的冷库和冻品交易市场，提供肉类冷藏、批发服务，并从事种猪和家禽养殖。"}
+{"name": "广州医药集团", "industries": ["pharma", "food", "retail"], "business": "中成药、化学药、凉茶饮料与医药流通", "intro": "广州市属国有医药集团，简称广药集团，旗下有上市公司白云山以及陈李济、潘高寿、敬修堂等中药老字号，“王老吉”凉茶亦为其品牌。", "standing": ["global500"]}
+{"name": "广电运通", "industries": ["fintech", "iot", "ai"], "business": "自动柜员机等智能终端、金融服务外包与大数据", "intro": "广州无线电集团控股的上市公司，以银行自动柜员机起家，现为银行、交通和政务机构提供智能终端、运维服务及人工智能解决方案。", "founded": 1999}
+{"name": "广州纺织工贸企业集团", "industries": ["textiles", "trading"], "business": "纺织品服装的生产、贸易与物业经营", "intro": "广州市国有纺织企业，由市内纺织行业的工业与贸易企业整合而来，从事纺织服装经营、进出口贸易和园区物业。"}
+{"name": "广日股份", "industries": ["machinery"], "business": "电梯、自动扶梯及电梯零部件制造", "intro": "广州工业投资控股集团旗下上市公司，拥有“广日”电梯品牌，从事整机、零部件制造与物流，并参股日立电梯（中国）。"}
+{"name": "广州白云国际机场股份", "industries": ["aviation"], "business": "广州白云国际机场的运营与商业服务", "intro": "广东省机场管理集团控股的机场上市公司，运营广州白云国际机场，提供航空器起降、旅客候机、地面保障服务以及航站楼商业与广告经营。"}
+{"name": "广州港股份", "industries": ["shipping", "logistics"], "business": "集装箱、煤炭、粮食与汽车的港口装卸", "intro": "广州港集团控股的港口上市公司，经营南沙、新沙、黄埔等港区码头，从事集装箱、散杂货和商品汽车的装卸、仓储与物流。"}
+{"name": "广东省广播电视网络股份", "industries": ["telecom", "media"], "business": "有线电视、宽带接入与广电5G服务", "intro": "广东省国有广播电视网络运营企业，经营省内有线电视传输网络，向家庭和政企用户提供电视、宽带、专线及信息化服务。"}
+{"name": "广东省建筑科学研究院集团", "industries": ["testing", "engineering", "research"], "business": "建筑工程检测、设计咨询与建筑技术研究", "intro": "广东省国有建筑科研企业，从事建设工程质量检测、鉴定加固、设计咨询，以及岩土、结构和绿色建筑等领域的技术研究。"}
+{"name": "广东省电子信息产业集团", "industries": ["components", "electronics"], "business": "电子元器件与电子信息产品的研发制造", "intro": "广东省国有电子信息企业，从事电子信息产品制造、相关贸易与产业投资。"}
+{"name": "深圳市粮食集团", "industries": ["food", "agriculture", "trading"], "business": "粮油储备、加工、贸易与仓储服务", "intro": "深圳市国有粮食企业，承担市级粮油储备任务，经营大米、面粉、食用油的加工与销售，旗下业务已注入上市公司深粮控股。"}
+{"name": "深圳国际控股", "industries": ["transport", "logistics", "shipping"], "business": "收费公路、物流园、港口与环保业务", "intro": "深圳市国有控股的香港上市公司，控股深圳高速公路集团，在全国多个城市投资“深国际”物流港，并参股深圳航空。"}
+{"name": "特发信息", "industries": ["telecom_equipment", "components"], "business": "光纤光缆、光通信设备与智慧服务", "intro": "深圳市特发集团旗下的通信上市公司，生产光纤、光缆、配线与光接入设备，并经营数据中心和智慧城市相关服务。"}
+{"name": "深圳港集团", "industries": ["shipping", "logistics"], "business": "港口码头投资、运营与临港物流", "intro": "深圳市属国有港口企业，由原深圳市盐田港集团发展而来，投资和经营盐田等港区的码头、物流园区，是上市公司盐田港的控股股东。"}
+{"name": "深圳市赛格集团", "industries": ["property_services", "electronics", "components"], "business": "电子专业市场经营、物业租赁与电子产业投资", "intro": "深圳市国有控股的电子商贸企业，以华强北赛格电子市场和赛格广场闻名，旗下有上市公司深赛格，业务另涉检测服务与新能源。", "founded": 1986}
+{"name": "深圳市深福保集团", "industries": ["real_estate", "logistics", "property_services"], "business": "保税园区与产业园区的开发、运营和物业", "intro": "深圳市属国有园区企业，源于福田保税区的开发建设，从事产业园区投资、运营、物业管理和保税物流服务。"}
+{"name": "深圳市东部公共交通", "industries": ["transport"], "business": "城市公共汽车客运与出租车服务", "intro": "深圳市主要公交企业之一，经营罗湖、盐田、龙岗等东部片区的公共汽车线路，车辆已实现全面电动化。"}
+{"name": "珠海港控股集团", "industries": ["shipping", "logistics", "power"], "business": "港口航运、物流供应链与新能源投资", "intro": "珠海市属国有港口企业，经营高栏港等港口的码头与物流业务，旗下有上市公司珠海港，并投资风电等新能源及装备制造。"}
+{"name": "珠海水控集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水环境治理", "intro": "珠海市属国有水务企业，经营市内供水、排水和水环境治理，并承担向澳门供应原水的任务。"}
+{"name": "广西新发展交通集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设与运营", "intro": "广西壮族自治区国有交通企业，从事区内高速公路等交通基础设施的投资、建设、运营和沿线开发。"}
+{"name": "柳州市城市投资建设发展集团", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资建设与公用事业经营", "intro": "柳州市属国有城市建设投资企业，承担市内道路、桥梁、水务和土地开发等项目的投融资与建设。"}
+{"name": "南宁威宁投资集团", "industries": ["private_equity", "retail", "property_services"], "business": "商贸流通、资产经营与股权投资", "intro": "南宁市属国有投资企业，经营市内农贸市场、商业物业等资产，并从事股权投资，是上市公司南宁百货的主要股东。"}
+{"name": "南宁产业投资集团", "industries": ["private_equity", "real_estate"], "business": "工业产业投资、园区建设与企业股权管理", "intro": "南宁市政府直属的国有独资企业，负责市级工业产业投资和园区建设，管理多家全资、控股及授权经营企业。", "founded": 2013}
+{"name": "海南高速公路", "industries": ["real_estate", "travel", "transport"], "business": "房地产开发、代建、酒店与文体旅游服务", "intro": "海南省交通投资控股旗下上市公司，早期投资建设海南东线高速公路，现以房地产、酒店、广告和文体旅游业务为主。"}
+{"name": "海南自贸港建设投资集团", "industries": ["construction", "real_estate"], "business": "自由贸易港基础设施与园区项目投资建设", "intro": "海南省国有建设投资企业，服务于自由贸易港建设，从事基础设施和园区项目的投资、建设与运营。"}
+{"name": "重庆新华出版集团", "industries": ["media", "retail"], "business": "图书出版、教材发行与书店经营", "intro": "重庆市国有出版发行企业，由市内出版与新华书店发行业务整合组建，从事图书出版、教材教辅发行和实体书店经营。"}
+{"name": "重庆市地产集团", "industries": ["real_estate", "construction"], "business": "土地整治、保障性住房与公租房建设", "intro": "重庆市属国有地产企业，承担土地储备整治、公共租赁住房和重点功能区开发建设，并经营房地产项目。"}
+{"name": "重庆市水利投资集团", "industries": ["utilities", "power", "construction"], "business": "水利工程、城乡供水与水力发电", "intro": "重庆市国有水利投资企业，从事市内水源工程的投融资与建设，经营区县供水、排水和水电业务。"}
+{"name": "三峰环境", "industries": ["environment", "power", "machinery"], "business": "垃圾焚烧发电项目投资运营与焚烧设备制造", "intro": "总部位于重庆的垃圾焚烧发电上市公司，引进德国马丁焚烧技术并实现国产化，业务涵盖项目投资、工程总承包、焚烧炉设备制造与运营。"}
+{"name": "渝开发", "industries": ["real_estate", "property_services"], "business": "房地产开发、会展场馆与物业经营", "intro": "重庆市国有控股的房地产上市公司，由重庆城投集团控股，在重庆开发住宅与商业项目，并经营石黄隧道、国际会议展览中心等资产。"}
+{"name": "重庆国创投资", "industries": ["private_equity"], "business": "产业股权投资与基金管理", "intro": "重庆市国有投资企业，从事产业项目股权投资、基金投资与资产管理。"}
+{"name": "四川煤炭产业集团", "industries": ["coal", "power"], "business": "煤炭开采、洗选、贸易与综合利用", "intro": "四川省属国有煤炭企业，由攀枝花、达竹、广旺、芙蓉等矿区企业重组而成，产品包括炼焦煤、无烟煤和动力煤。", "founded": 2005}
+{"name": "四川省公路规划勘察设计研究院", "industries": ["engineering"], "business": "公路、桥梁、隧道的勘察设计与咨询", "intro": "蜀道投资集团所属的公路勘察设计机构，承担四川省内山区高速公路、大跨径桥梁和特长隧道的勘察、设计、咨询与科研。"}
+{"name": "乐山电力", "industries": ["power", "utilities"], "business": "电力供应、天然气与自来水供应", "intro": "总部位于四川乐山的公用事业上市公司，拥有区域电网和水电站，向乐山、眉山部分地区供电，并经营市区天然气、自来水业务。"}
+{"name": "宜宾天原集团", "industries": ["chemicals", "materials", "battery"], "business": "聚氯乙烯、烧碱、钛白粉与锂电材料", "intro": "总部位于四川宜宾的氯碱化工企业，前身为1944年建厂的天原化工厂，产品由聚氯乙烯、烧碱扩展至氯化法钛白粉和锂电池正极材料。", "founded": 1944}
+{"name": "成都天府新区投资集团", "industries": ["construction", "real_estate", "private_equity"], "business": "天府新区基础设施建设、城市开发与投资", "intro": "四川天府新区成都片区的国有投资建设平台，承担区内基础设施、公共配套与产业载体的投资、建设和运营。"}
+{"name": "成都空港城市发展集团", "industries": ["construction", "real_estate"], "business": "空港片区基础设施建设与城市开发", "intro": "成都市双流区国有企业，服务于空港片区建设，从事基础设施、产业园区与配套项目的开发运营。"}
+{"name": "云南磷化集团", "industries": ["metals", "chemicals"], "business": "磷矿采选与磷化工产品生产", "intro": "云天化体系内的磷矿企业，在昆明滇池周边等地开采磷矿，拥有大型露天矿山和中低品位磷矿浮选装置，为磷肥生产供应原料。"}
+{"name": "云南煤化工集团", "industries": ["chemicals", "coal"], "business": "煤炭、焦炭、化肥与煤化工产品", "intro": "云南省国有煤化工企业，由省内煤炭、焦化和化肥企业整合组建，曾为上市公司云维股份的控股股东，后进入司法重整。"}
+{"name": "云南冶金集团", "industries": ["metals"], "business": "铝、铅、锌等有色金属的采选冶炼", "intro": "云南的有色金属企业，业务涵盖铝、铅锌、锰、硅等产品，旗下曾有云铝股份、驰宏锌锗两家上市公司，后并入中国铝业集团。"}
+{"name": "云南省康旅控股集团", "industries": ["travel", "real_estate", "healthcare"], "business": "文化旅游、健康服务、城市开发与水务", "intro": "云南省属国有文旅康养企业，前身为云南省城市建设投资集团，业务由房地产开发转向旅游、酒店和健康服务，并参与环保水务投资。", "founded": 2005}
+{"name": "云南省机场集团", "industries": ["aviation"], "business": "昆明长水国际机场及省内支线机场运营", "intro": "云南省国有机场企业，管理昆明长水国际机场以及丽江、西双版纳、大理、腾冲等支线机场，提供航空保障与地面服务。"}
+{"name": "红塔集团", "industries": ["tobacco"], "business": "“玉溪”“红塔山”等品牌卷烟的生产", "intro": "中国烟草总公司体系内的卷烟企业，隶属于云南中烟工业公司，总部位于玉溪，由玉溪卷烟厂发展而来，以“红塔山”“玉溪”品牌闻名。", "founded": 1956}
+{"name": "贵阳市工业投资集团", "industries": ["private_equity", "real_estate"], "business": "工业产业投资与工业园区建设", "intro": "贵阳市国有工业投资平台，从事工业企业股权投资、国有工业资产经营和园区建设。"}

@@ -1,0 +1,60 @@
+{"name": "月之暗面", "industries": ["ai"], "business": "通用大语言模型与 Kimi 智能助手的研发及 API 服务", "intro": "月之暗面（Moonshot AI）由杨植麟等人创立，主要产品为 Kimi 智能助手，以长文本处理能力为人所知，并开源了 Kimi K2 等大语言模型。", "founded": 2023}
+{"name": "智谱 AI", "industries": ["ai"], "business": "GLM 系列大模型、智谱清言助手与模型开放平台", "intro": "智谱源自清华大学知识工程实验室的技术成果，研发 GLM 系列大语言模型，产品包括智谱清言、代码工具及面向企业的模型开放平台，海外品牌为 Z.ai。", "founded": 2019}
+{"name": "MiniMax", "industries": ["ai"], "business": "文本、语音、视频多模态大模型及 AI 原生应用", "intro": "MiniMax（稀宇科技）由闫俊杰等人创立，自研多模态大模型，产品包括海螺 AI、角色对话应用星野与 Talkie，以及面向开发者的开放平台。", "founded": 2021}
+{"name": "百川智能", "industries": ["ai"], "business": "Baichuan 系列大语言模型及医疗领域大模型应用", "intro": "百川智能由搜狗创始人王小川创立，早期以 Baichuan 系列开源大语言模型为人所知，其后将业务重心转向医疗大模型及相关应用。", "founded": 2023}
+{"name": "阶跃星辰", "industries": ["ai"], "business": "Step 系列语言与多模态大模型的研发及开放平台", "intro": "阶跃星辰由原微软全球副总裁姜大昕创立，自研 Step 系列语言、视觉、语音等基础模型，并面向手机、汽车等智能终端提供模型能力。", "founded": 2023}
+{"name": "深度求索 DeepSeek", "industries": ["ai"], "business": "DeepSeek 系列开源大语言模型、对话助手与 API 服务", "intro": "深度求索由量化投资机构幻方量化的创始人梁文锋创立，以开源大模型 DeepSeek-V3 和推理模型 DeepSeek-R1 为国际业界所知。", "founded": 2023}
+{"name": "零一万物", "industries": ["ai"], "business": "Yi 系列大模型与企业级大模型应用解决方案", "intro": "零一万物由创新工场董事长李开复创办，曾发布 Yi 系列开源大语言模型，现主要面向企业提供大模型应用平台与行业解决方案。", "founded": 2023}
+{"name": "面壁智能", "industries": ["ai"], "business": "MiniCPM 端侧大模型及其在终端设备上的应用", "intro": "面壁智能的核心团队来自清华大学自然语言处理实验室，以可在手机、汽车等终端本地运行的 MiniCPM“小钢炮”系列开源模型为代表产品。", "founded": 2022}
+{"name": "澜舟科技", "industries": ["ai", "software"], "business": "孟子大模型及机器翻译、文档处理等企业应用", "intro": "澜舟科技由自然语言处理学者周明创立，孵化于创新工场，以自研的孟子大模型为基础，向金融等行业的企业客户提供语言智能产品。", "founded": 2021}
+{"name": "无问芯穹", "industries": ["ai", "cloud"], "business": "大模型训练与推理算力平台、异构芯片适配与优化", "intro": "无问芯穹由清华大学电子工程系汪玉教授发起，其平台将多种大模型与多种芯片统一适配，向模型厂商和企业提供智能算力服务。", "founded": 2023}
+{"name": "硅基流动", "industries": ["ai", "cloud"], "business": "大模型 API 云服务、推理加速引擎与企业模型平台", "intro": "硅基流动由深度学习框架 OneFlow 的创始人袁进辉创立，其 SiliconCloud 平台向开发者和企业提供各类开源大模型的调用与部署服务。", "founded": 2023}
+{"name": "潞晨科技", "industries": ["ai", "software"], "business": "大模型训练与推理加速软件、视频生成模型及云平台", "intro": "潞晨科技由新加坡国立大学学者尤洋创立，开发了大模型并行训练框架 Colossal-AI 和开源视频生成模型 Open-Sora。", "founded": 2021}
+{"name": "科大讯飞", "industries": ["ai", "software", "electronics", "education"], "business": "智能语音与大模型技术及教育、医疗、办公、汽车产品", "intro": "科大讯飞由中国科学技术大学的语音技术团队创办，以语音识别与合成技术起家，产品包括讯飞星火大模型、讯飞输入法、学习机、翻译机和办公本。", "founded": 1999}
+{"name": "商汤科技", "industries": ["ai", "cloud", "software"], "business": "日日新大模型、商汤大装置算力平台与视觉人工智能软件", "intro": "商汤科技由香港中文大学汤晓鸥教授等人创立，以计算机视觉起家，现以“日日新”大模型体系和 SenseCore 人工智能基础设施为核心业务。", "founded": 2014}
+{"name": "旷视科技", "industries": ["ai", "iot", "software"], "business": "人脸识别等视觉算法、智能终端与物联网解决方案", "intro": "旷视科技由印奇、唐文斌、杨沐三位清华大学校友创立，早期以 Face++ 人脸识别开放平台为人所知，业务涵盖消费电子算法、城市物联网和供应链物流。", "founded": 2011}
+{"name": "云从科技", "industries": ["ai", "software"], "business": "人机协同操作系统与金融、治理、出行行业智能方案", "intro": "云从科技由周曦创立，团队源自中国科学院重庆绿色智能技术研究院，人脸识别等产品较早用于银行和机场，并研发“从容”大模型。", "founded": 2015}
+{"name": "依图科技", "industries": ["ai", "software"], "business": "人脸识别、智能安防与医疗影像等人工智能产品", "intro": "依图科技由朱珑等人创立，与商汤、旷视、云从并称计算机视觉“AI 四小龙”，业务以城市治理、安防和医疗等场景的智能识别为主。", "founded": 2012}
+{"name": "格灵深瞳", "industries": ["ai", "software", "iot"], "business": "视觉算法、智能分析平台与视觉智能终端设备", "intro": "格灵深瞳由赵勇等人创立，将计算机视觉技术用于银行网点安全管理、城市治理和体育教学等场景，并开展视觉大模型研发。", "founded": 2013}
+{"name": "创新奇智", "industries": ["ai", "software"], "business": "面向钢铁、工程建设等制造业的工业 AI 软硬件方案", "intro": "创新奇智由创新工场孵化，以“AI＋制造”为主要方向，把机器视觉和工业大模型用于钢铁冶金、汽车装备、工程建设等行业的生产环节。", "founded": 2018, "standing": ["little_giant"]}
+{"name": "第四范式", "industries": ["ai", "software"], "business": "企业级人工智能平台、决策类 AI 应用与开发工具", "intro": "第四范式由戴文渊创立，以“先知”AI 平台为核心产品，帮助金融、零售、能源等行业的企业构建预测与决策类机器学习应用。", "founded": 2014}
+{"name": "明略科技", "industries": ["ai", "software", "advertising"], "business": "营销与运营智能软件、广告监测及企业知识图谱", "intro": "明略科技由吴明辉创立，旗下秒针系统长期从事广告效果监测与营销数据分析，客户以消费品、零售和汽车等行业的品牌企业为主。"}
+{"name": "云知声", "industries": ["ai", "software"], "business": "智能语音、医疗语音录入与病历质控、大模型智能体", "intro": "云知声以语音识别技术起家，语音交互方案用于家电与交通场景，医疗产品包括语音病历录入和病历质控系统，并自研“山海”大模型。", "founded": 2012}
+{"name": "思必驰", "industries": ["ai", "software", "iot"], "business": "车载与家居对话式语音系统、语音芯片及办公会议设备", "intro": "思必驰由高始兴、俞凯等人在英国剑桥创立，后落户苏州，提供全链路语音交互技术，应用于智能汽车、智能家居和会议办公产品。", "founded": 2007}
+{"name": "出门问问", "industries": ["ai", "electronics"], "business": "智能手表、AI 录音笔记设备与配音创作软件", "intro": "出门问问由前谷歌科学家李志飞创立，以中文语音搜索起步，产品包括 TicWatch 智能手表、AI 录音硬件 TicNote 和配音工具“魔音工坊”。", "founded": 2012}
+{"name": "海天瑞声", "industries": ["ai"], "business": "语音、文本、图像等 AI 训练数据集与数据定制服务", "intro": "海天瑞声从事人工智能训练数据的设计、采集与标注，数据产品涵盖多语种语音识别、语音合成、计算机视觉和自然语言处理。", "founded": 2005}
+{"name": "标贝科技", "industries": ["ai"], "business": "语音合成技术、声音定制与人工智能训练数据服务", "intro": "标贝科技以语音合成和语音数据业务为主，向智能终端、互联网等领域的企业提供声音复刻、语音交互接口及数据采集标注服务。", "founded": 2016}
+{"name": "竹间智能", "industries": ["ai", "software"], "business": "对话机器人、智能客服与企业知识管理软件", "intro": "竹间智能由曾任职于微软的简仁贤创立，早期以情感计算和对话机器人为特色，向金融等行业提供智能客服与大模型应用平台。", "founded": 2015}
+{"name": "达观数据", "industries": ["ai", "software"], "business": "智能文档处理、知识管理与办公智能体软件", "intro": "达观数据由陈运文创立，专长于文本智能处理，产品用于合同审阅、票据识别、文档写作和搜索推荐，客户以金融机构、大型企业和政府部门为主。", "founded": 2015}
+{"name": "拓尔思", "industries": ["software", "ai", "cybersecurity"], "business": "中文全文检索、大数据、内容管理与数据安全软件", "intro": "拓尔思（TRS）以中文全文检索技术起家，其检索、内容管理和舆情分析软件长期用于政府机关、新闻媒体和金融机构。", "founded": 1993}
+{"name": "虹软科技", "industries": ["ai", "software", "smart_driving"], "business": "手机影像、智能座舱与商用拍摄的视觉算法授权", "intro": "虹软科技由邓晖创立，长期向安卓手机厂商授权拍照与影像增强算法，业务已扩展至车载视觉和面向电商的 AI 商拍工具。", "founded": 1994}
+{"name": "实在智能", "industries": ["ai", "software"], "business": "企业级智能体与机器人流程自动化（RPA）软件", "intro": "实在智能由孙林君创立，核心团队有阿里巴巴人工智能研发背景，产品“实在 Agent”可识别屏幕内容并操作各类软件完成业务流程。", "founded": 2018}
+{"name": "来也科技", "industries": ["software", "ai"], "business": "机器人流程自动化、智能文档处理与数字员工平台", "intro": "来也科技由汪冠春等人创立，后与流程自动化软件 UiBot 合并，向企业和政府机构提供 RPA、对话机器人和智能体平台。", "founded": 2015}
+{"name": "昆仑万维", "industries": ["internet", "ai", "games", "entertainment"], "business": "天工大模型、Opera 浏览器、音乐社交与短剧平台", "intro": "昆仑万维以网络游戏起家，由周亚辉创立，现经营 Opera 浏览器、StarMaker 音乐社交等海外业务，并研发天工系列大模型与 AI 应用。", "founded": 2008}
+{"name": "汉王科技", "industries": ["ai", "electronics", "software"], "business": "手写识别、文字识别、电子纸与笔触控终端产品", "intro": "汉王科技源自中国科学院自动化研究所的手写识别研究，由刘迎建创立，以手写识别、汉王笔和电纸书为代表产品，并向大数据服务和绘画板扩展。", "founded": 1998}
+{"name": "小i机器人", "industries": ["ai", "software"], "business": "智能客服、对话机器人与认知智能平台", "intro": "小i机器人早期以 MSN 等即时通信平台上的聊天机器人为人所知，后转向企业服务，为通信、金融和政务机构提供智能客服系统。", "founded": 2001}
+{"name": "智齿科技", "industries": ["software", "ai"], "business": "在线客服、呼叫中心、工单与智能客服机器人系统", "intro": "智齿科技（Sobot）向企业提供云端客户联络软件，把在线客服、呼叫中心、机器人和工单整合于同一平台，并向出海企业提供 WhatsApp 等渠道接入。", "founded": 2014}
+{"name": "极视角", "industries": ["ai", "software"], "business": "AI 视觉算法商城、算法开发平台与视觉大模型方案", "intro": "极视角以“算法商城”模式汇集开发者的视觉算法，供政府与企业按场景选用，应用涉及城市管理、能源、化工和交通等领域。", "founded": 2015}
+{"name": "思谋科技", "industries": ["ai", "software", "robotics"], "business": "工业视觉检测软件、智能传感器与质检设备", "intro": "思谋科技（SmartMore）由香港中文大学贾佳亚教授创立，将计算机视觉用于消费电子、汽车、半导体等行业的外观缺陷检测与工艺控制。", "founded": 2019}
+{"name": "宇视科技", "industries": ["iot", "ai"], "business": "网络摄像机、视频存储与管理平台等视频物联产品", "intro": "宇视科技由原 H3C 的视频监控业务独立而来，后并入千方科技，产品包括网络摄像机、录像机、门禁和视频管理软件，用于城市、交通和园区安防。", "founded": 2011}
+{"name": "Rokid", "industries": ["electronics", "ai"], "business": "AR 眼镜、AI 眼镜及配套操作系统与内容平台", "intro": "Rokid 由祝铭明创立，消费级产品包括 Rokid Max 系列 AR 眼镜和 Rokid Glasses，并为工业巡检和博物馆导览提供 AR 设备。", "founded": 2014}
+{"name": "智源研究院", "industries": ["research", "ai"], "business": "大模型、具身智能、类脑等人工智能基础研究", "intro": "智源研究院（BAAI）是北京市支持设立的新型研发机构，发布了“悟道”“悟界”系列模型和 BGE 向量模型，每年举办北京智源大会。", "founded": 2018}
+{"name": "上海人工智能实验室", "industries": ["research", "ai"], "business": "书生系列大模型、科学智能与人工智能开源体系", "intro": "上海人工智能实验室是人工智能领域的新型科研机构，发布并开源“书生”（Intern）系列大模型，以及评测工具 OpenCompass 等开发工具链。", "founded": 2020}
+{"name": "之江实验室", "industries": ["research", "ai"], "business": "智能计算、智能感知与科学计算等领域的研究", "intro": "之江实验室由浙江省人民政府主导举办，与浙江大学等单位共建，以智能计算为主攻方向，建设计算平台与重大科研装置。", "founded": 2017}
+{"name": "鹏城实验室", "industries": ["research", "ai", "telecom_equipment"], "business": "网络通信、网络空间安全与网络智能的研究", "intro": "鹏城实验室是设在深圳的国家级科研机构，以网络通信领域的战略性研究为使命，建有“鹏城云脑”大型人工智能算力平台。", "founded": 2018}
+{"name": "深势科技", "industries": ["ai", "software", "biotech"], "business": "分子模拟、药物与材料设计的科学计算软件及平台", "intro": "深势科技由张林峰、孙伟杰等人创立，把机器学习与物理模型结合用于分子模拟，产品包括科研平台玻尔（Bohrium）和药物设计平台 Hermite。", "founded": 2018}
+{"name": "晶泰科技", "industries": ["cro", "ai", "robotics", "biotech"], "business": "AI 药物发现、晶型研究与自动化实验室服务", "intro": "晶泰科技由三位在麻省理工学院从事博士后研究的物理学者创立，以量子物理计算、人工智能和机器人实验室为药企提供药物发现与固态研究服务。", "founded": 2015}
+{"name": "寒武纪", "industries": ["semiconductor", "ai"], "business": "云端、边缘与终端人工智能芯片及加速卡", "intro": "寒武纪由陈天石、陈云霁兄弟创立，团队出自中国科学院计算技术研究所，主要产品为思元系列云端智能芯片、加速卡及配套软件平台。", "founded": 2016}
+{"name": "壁仞科技", "industries": ["semiconductor", "ai"], "business": "面向数据中心训练与推理的通用 GPU 芯片及系统", "intro": "壁仞科技由张文创立，研发壁砺（BR）系列通用 GPU、加速卡和服务器产品，并配套 BIRENSUPA 软件平台，用于人工智能计算。", "founded": 2019}
+{"name": "摩尔线程", "industries": ["semiconductor", "ai"], "business": "全功能 GPU、智算加速卡与桌面显卡的研发和销售", "intro": "摩尔线程由曾任英伟达中国区总经理的张建中创立，产品覆盖 MTT S 系列显卡与智算集群，自研 MUSA 统一计算架构。", "founded": 2020}
+{"name": "沐曦集成电路", "industries": ["semiconductor", "ai"], "business": "人工智能计算与图形渲染 GPU 芯片及加速卡", "intro": "沐曦由陈维良等曾任职于 AMD 的工程师创立，产品包括用于智算推理的曦思 N 系列和用于通用计算的曦云 C 系列 GPU。", "founded": 2020}
+{"name": "燧原科技", "industries": ["semiconductor", "ai"], "business": "云端人工智能训练与推理芯片、加速卡及计算集群", "intro": "燧原科技由赵立东、张亚林创立，研发“邃思”系列云端 AI 芯片及“云燧”加速卡，腾讯是其重要股东和客户。", "founded": 2018}
+{"name": "天数智芯", "industries": ["semiconductor", "ai"], "business": "通用 GPU 芯片、训练与推理加速卡及软件平台", "intro": "天数智芯从事云端通用 GPU 的设计，产品线包括面向训练的“天垓”系列和面向推理的“智铠”系列。", "founded": 2015}
+{"name": "昆仑芯", "industries": ["semiconductor", "ai"], "business": "云端人工智能芯片、加速卡与算力集群", "intro": "昆仑芯前身为百度智能芯片及架构部，2021 年独立运营，仍由百度控股，自研昆仑芯系列 AI 芯片，用于搜索、大模型训练与推理等业务。"}
+{"name": "地平线", "industries": ["smart_driving", "semiconductor", "ai"], "business": "智能驾驶计算芯片“征程”系列与辅助驾驶方案", "intro": "地平线由原百度深度学习研究院常务副院长余凯创立，提供征程系列车载芯片、算法和 Horizon SuperDrive 辅助驾驶系统，客户包括多家整车企业。", "founded": 2015}
+{"name": "黑芝麻智能", "industries": ["semiconductor", "smart_driving"], "business": "车规级智能驾驶与跨域计算芯片及配套算法", "intro": "黑芝麻智能由单记章创立，主要产品为华山系列智能驾驶芯片和武当系列跨域计算芯片，客户为整车企业与汽车零部件供应商。", "founded": 2016}
+{"name": "爱芯元智", "industries": ["semiconductor", "ai"], "business": "终端视觉、边缘推理与智能汽车系统级芯片", "intro": "爱芯元智由仇肖莘创立，自研爱芯智眸图像处理技术与爱芯通元神经网络处理器，芯片用于智能摄像机、车载辅助驾驶和边缘计算设备。", "founded": 2019}
+{"name": "云天励飞", "industries": ["ai", "semiconductor", "iot"], "business": "AI 推理芯片、视觉算法与行业及消费类智能产品", "intro": "云天励飞由陈宁、田第鸿创立，早期以动态人像识别系统用于城市治理，自研神经网络处理器与 DeepEdge 系列边缘推理芯片。", "founded": 2014}
+{"name": "知存科技", "industries": ["semiconductor", "ai"], "business": "基于闪存的存内计算芯片，用于低功耗语音等场景", "intro": "知存科技由王绍迪创立，研发模拟存内计算技术，其 WTM 系列芯片已用于可穿戴设备的语音识别与降噪。", "founded": 2017}
+{"name": "鲲云科技", "industries": ["ai", "semiconductor"], "business": "数据流架构 AI 芯片、加速卡与视频分析系统", "intro": "鲲云科技由牛昕宇创立，技术源自帝国理工学院的定制计算研究，推出数据流 AI 芯片 CAISA，并提供工业、能源等场景的视频分析方案。"}
+{"name": "Momenta", "industries": ["smart_driving", "ai"], "business": "量产辅助驾驶软件与 L4 级自动驾驶技术", "intro": "Momenta 由曹旭东创立，以数据驱动的算法为乘用车提供量产辅助驾驶方案，合作车企包括上汽、奔驰、丰田等，同时开展无人驾驶出租车研发。", "founded": 2016}

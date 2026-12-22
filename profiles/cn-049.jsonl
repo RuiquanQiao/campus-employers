@@ -1,0 +1,60 @@
+{"name": "中国石油辽阳石化", "industries": ["oil_gas", "chemicals"], "business": "炼油、芳烃、聚酯与聚烯烃", "intro": "辽阳石化前身为20世纪70年代引进成套装置兴建的辽阳石油化纤总厂，主要加工俄罗斯原油，生产对二甲苯、聚酯切片等产品。", "founded": 1972}
+{"name": "中国石油锦州石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、针状焦、顺丁橡胶与润滑油添加剂", "intro": "锦州石化位于辽宁锦州，是中国石油所属的燃料化工型炼厂，除成品油外，油系针状焦和顺丁橡胶是其特色产品。"}
+{"name": "中国石油锦西石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油、聚丙烯与石油焦", "intro": "锦西石化位于辽宁葫芦岛，由早年的锦西炼油厂发展而来，加工大庆、辽河等油田原油，生产成品油和石化原料。"}
+{"name": "中国石油呼和浩特石化", "industries": ["oil_gas"], "business": "原油加工、成品油与聚丙烯", "intro": "呼和浩特石化是中国石油在内蒙古的炼油企业，主要加工长庆油田及二连等地原油，成品油供应内蒙古和周边地区。"}
+{"name": "中国石油大港石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与聚丙烯", "intro": "大港石化位于天津滨海新区，由1965年建设的炼油装置发展而来，加工大港油田等原油，成品油主要供应京津冀地区。", "founded": 1965}
+{"name": "中国石油华北石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油、聚丙烯与氢气", "intro": "华北石化位于河北任丘，毗邻华北油田，经改扩建达到千万吨级炼油规模，为北京、河北等地供应成品油和航空煤油。"}
+{"name": "中国石油广西石化", "industries": ["oil_gas", "chemicals"], "business": "炼油、乙烯与聚烯烃", "intro": "广西石化位于广西钦州港，是中国石油在西南沿海布局的千万吨级炼油企业，主要加工进口原油，并建设乙烯等化工装置。"}
+{"name": "中国石油四川石化", "industries": ["oil_gas", "chemicals"], "business": "炼油、乙烯、聚乙烯与顺丁橡胶", "intro": "四川石化位于成都彭州，是中国石油与地方共同出资建设的西南地区首个大型炼化一体化项目，生产成品油和乙烯下游产品。"}
+{"name": "中国石油云南石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与聚丙烯", "intro": "云南石化位于昆明安宁，主要加工经中缅原油管道输入的进口原油，是云南省首座大型炼油厂，成品油供应西南地区。"}
+{"name": "中国石油广东石化", "industries": ["oil_gas", "chemicals"], "business": "劣质重油加工、乙烯与芳烃", "intro": "广东石化位于揭阳市大南海石化工业区，是中国石油的大型炼化一体化基地，炼油装置按加工劣质重质原油设计，配套乙烯和芳烃装置。"}
+{"name": "中国石油润滑油", "industries": ["oil_gas", "chemicals"], "business": "车用、工业与船用润滑油、润滑脂及车辅产品", "intro": "该公司经营中国石油的“昆仑”润滑油品牌，设有润滑油研发中心和多个调合厂，产品用于汽车、工程机械、电力和船舶等领域。"}
+{"name": "中国石油兰州化工研究中心", "industries": ["research", "chemicals"], "business": "炼油催化剂、合成橡胶与合成树脂技术研发", "intro": "该中心由兰州石化的科研机构发展而来，隶属中国石油石油化工研究院，以催化裂化催化剂和合成橡胶研究为主要方向。"}
+{"name": "中国石油独山子石化研究院", "industries": ["research", "chemicals"], "business": "聚烯烃等合成材料与炼化工艺研究", "intro": "该院隶属中国石油石油化工研究院，位于新疆克拉玛依独山子区，研究工作与独山子石化的炼油和乙烯生产相衔接。"}
+{"name": "中国石油西南油气田天然气研究院", "industries": ["research", "oil_gas"], "business": "天然气净化、分析测试与气田化学技术研究", "intro": "天然气研究院隶属西南油气田分公司，从事含硫天然气脱硫净化、天然气质量检测和标准制定、气田腐蚀防护等研究。"}
+{"name": "中盐内蒙古化工", "industries": ["chemicals"], "business": "金属钠、纯碱、聚氯乙烯、烧碱与原盐", "intro": "中盐化工依托内蒙古吉兰泰盐湖资源发展，是中国盐业集团的盐化工上市平台，金属钠和氯酸钠是其特色产品。"}
+{"name": "万华化学", "industries": ["chemicals", "materials"], "business": "MDI、TDI、聚醚、石化产品与精细化学品", "intro": "万华化学以聚氨酯原料MDI的自主技术起家，前身为烟台合成革总厂，是全球主要的MDI生产商之一，旗下有匈牙利BorsodChem公司。", "founded": 1978}
+{"name": "宝丰能源", "industries": ["chemicals", "coal"], "business": "煤制聚乙烯、聚丙烯、焦炭与精细化工产品", "intro": "宝丰能源以宁夏宁东能源化工基地为主要生产基地，形成煤、焦、甲醇、烯烃一体化产业链，并在内蒙古建设煤制烯烃项目。", "founded": 2005}
+{"name": "华鲁恒升", "industries": ["chemicals"], "business": "尿素、醋酸、DMF、己二酸与碳酸二甲酯", "intro": "华鲁恒升以煤气化为基础，联产化肥、有机胺和新能源材料等产品，位于山东德州，并在湖北荆州设有生产基地，隶属华鲁集团。"}
+{"name": "鲁西化工", "industries": ["chemicals", "materials"], "business": "聚碳酸酯、尼龙6、多元醇、甲烷氯化物与化肥", "intro": "鲁西化工由聊城地区的化肥企业发展而来，在聊城建有化工园区，产品由化肥转向化工新材料，控股方为中国中化。", "founded": 1976}
+{"name": "巨化股份", "industries": ["chemicals", "materials"], "business": "制冷剂、含氟聚合物与食品包装材料", "intro": "巨化股份由巨化集团控股，位于浙江衢州，是国内主要的氟制冷剂生产企业，产业链从氯碱、氢氟酸延伸到含氟聚合物。", "founded": 1998}
+{"name": "新安股份", "industries": ["chemicals", "materials", "agriculture"], "business": "草甘膦等农药、有机硅单体与硅橡胶", "intro": "新安股份前身为浙江建德的化工厂，利用草甘膦与有机硅生产中的氯元素循环，形成作物保护和硅基材料两条主线。", "founded": 1965}
+{"name": "扬农化工", "industries": ["chemicals"], "business": "拟除虫菊酯杀虫剂、除草剂与杀菌剂", "intro": "扬农化工以拟除虫菊酯类杀虫剂著称，产品用于农业和家庭卫生用药，生产基地包括扬州、如东等地，隶属先正达集团。", "founded": 1999}
+{"name": "盐湖股份", "industries": ["chemicals", "metals"], "business": "氯化钾与碳酸锂", "intro": "盐湖股份依托青海察尔汗盐湖生产钾肥，是国内最大的钾肥生产企业，并利用提钾后的老卤提取锂，生产电池级碳酸锂。", "founded": 1958}
+{"name": "新洋丰", "industries": ["chemicals", "agriculture"], "business": "磷酸一铵、复合肥、磷酸铁与磷石膏制品", "intro": "新洋丰依托湖北的磷矿资源经营磷肥和复合肥，以“洋丰”为主要肥料品牌，并将磷化工延伸至电池材料磷酸铁。", "founded": 1982}
+{"name": "史丹利", "industries": ["chemicals", "agriculture"], "business": "高塔复合肥、缓控释肥与水溶肥", "intro": "史丹利总部位于山东临沭，以复合肥为主业，拥有“史丹利”“三安”等肥料品牌，通过县乡经销网络面向种植户销售。", "founded": 1998}
+{"name": "金正大", "industries": ["chemicals", "agriculture"], "business": "复合肥、缓控释肥、水溶肥与土壤调理剂", "intro": "金正大总部位于山东临沂，以缓控释肥的产业化推广为人所知，产品包括硝基肥、水溶肥等，并为种植户提供技术服务。", "founded": 1998}
+{"name": "云图控股", "industries": ["chemicals", "agriculture"], "business": "复合肥、磷酸一铵、纯碱、氯化铵与食用盐", "intro": "云图控股原名新都化工，以“桂湖”等品牌经营复合肥，向上游布局盐矿、磷矿和合成氨，形成氮、磷产业链。", "founded": 1995}
+{"name": "芭田股份", "industries": ["chemicals", "agriculture", "metals"], "business": "复合肥、磷矿石与硝酸等化工产品", "intro": "芭田股份以“芭田”品牌经营复合肥，在贵州瓮安拥有小高寨磷矿，并利用冰法硝酸磷肥工艺加工磷矿资源。", "founded": 1989}
+{"name": "心连心化学工业集团", "industries": ["chemicals", "agriculture"], "business": "尿素、复合肥、甲醇、三聚氰胺与DMF", "intro": "心连心前身为1969年建立的新乡县化肥厂，以煤制尿素为主业，在河南新乡、新疆和江西设有生产基地，主推高效肥产品。", "founded": 1969}
+{"name": "滨化股份", "industries": ["chemicals"], "business": "烧碱、环氧丙烷、三氯乙烯与氢氟酸", "intro": "滨化股份位于山东滨州，前身为1968年建立的滨州化工厂，利用氯碱平台生产环氧丙烷、油田助剂和含氟化学品。", "founded": 1968}
+{"name": "海化集团", "industries": ["chemicals"], "business": "纯碱、原盐、氯化钙、溴素与氯化镁", "intro": "海化集团位于山东潍坊滨海地区，利用莱州湾沿岸的地下卤水资源发展海洋化工，以纯碱为主要产品，旗下有上市公司山东海化。"}
+{"name": "齐翔腾达", "industries": ["chemicals", "trading"], "business": "甲乙酮、顺酐、顺丁橡胶与丙烯等碳四衍生物", "intro": "齐翔腾达以碳四原料深加工为主业，甲乙酮和顺酐是其代表产品，现由山东能源集团控股，并兼营化工品供应链贸易。", "founded": 2002, "ownership": "state"}
+{"name": "京博控股", "industries": ["oil_gas", "chemicals", "materials"], "business": "炼油、丁基橡胶、聚烯烃与精细化工", "intro": "京博控股总部位于山东博兴，核心企业为京博石化，业务从原油加工延伸至丁基橡胶等高分子材料、农化和物流。"}
+{"name": "东明石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与化工产品", "intro": "东明石化位于山东东明，是山东地方炼油企业中规模较大的一家，业务包括炼油化工、原油贸易、管道物流和加油站。", "founded": 1987}
+{"name": "利华益集团", "industries": ["oil_gas", "chemicals"], "business": "炼油、聚碳酸酯、苯酚丙酮与丁辛醇", "intro": "利华益集团总部位于山东利津，由地方炼油企业发展而来，下属利津石化、维远股份等企业，业务从炼油延伸至聚碳酸酯等材料。", "founded": 1993}
+{"name": "万达控股集团", "industries": ["oil_gas", "chemicals", "shipping", "auto_parts"], "business": "石油化工、轮胎制造、港口码头与国际贸易", "intro": "万达控股集团总部位于山东东营，创建于1988年，是以石油化工为主的民营企业集团，兼营港口码头和国际贸易，与大连万达集团无隶属关系。", "founded": 1988}
+{"name": "金能科技", "industries": ["chemicals", "coal"], "business": "丙烯、聚丙烯、炭黑、焦炭与山梨酸钾", "intro": "金能科技由山东齐河的焦化与精细化工业务起步，利用焦炉副产品生产炭黑等，后在青岛建设丙烷脱氢制丙烯和聚丙烯项目。", "founded": 2004}
+{"name": "东华能源", "industries": ["chemicals", "oil_gas"], "business": "丙烷脱氢制丙烯、聚丙烯及液化石油气销售", "intro": "东华能源由液化石油气进口分销起家，后以进口丙烷为原料生产丙烯和聚丙烯，生产基地位于张家港、宁波和茂名等地。", "founded": 1996}
+{"name": "浙江石油化工", "industries": ["oil_gas", "chemicals"], "business": "炼油、芳烃、乙烯与下游化工新材料", "intro": "浙石化在舟山鱼山岛建有4000万吨/年炼化一体化项目，由荣盛石化控股，生产对二甲苯、成品油、聚乙烯、聚碳酸酯等产品。", "founded": 2015}
+{"name": "盛虹炼化", "industries": ["oil_gas", "chemicals"], "business": "炼油、对二甲苯、乙烯与化工原料", "intro": "盛虹炼化位于连云港徐圩新区，建有1600万吨/年炼化一体化项目，为东方盛虹的聚酯化纤和新材料业务供应原料。"}
+{"name": "裕龙石化", "industries": ["oil_gas", "chemicals"], "business": "炼油、乙烯、芳烃与聚烯烃", "intro": "裕龙石化位于山东龙口的裕龙岛，由南山集团控股、山东国资参股，承担整合山东地方炼油产能的大型炼化一体化项目。"}
+{"name": "君正集团", "industries": ["chemicals", "power", "shipping"], "business": "聚氯乙烯、烧碱、硅铁、电力与化工物流", "intro": "君正集团以内蒙古乌海为基地，形成煤电、电石、氯碱一体化产业链，并通过收购的君正船务等从事液体化学品船运和罐箱物流。", "founded": 2003}
+{"name": "久泰能源", "industries": ["chemicals", "coal"], "business": "煤制甲醇、二甲醚、烯烃与乙二醇", "intro": "久泰能源以煤为原料生产甲醇及其下游产品，主要生产基地位于内蒙古鄂尔多斯，早期以二甲醚业务为人所知。"}
+{"name": "三美股份", "industries": ["chemicals"], "business": "氟制冷剂、发泡剂与氢氟酸", "intro": "三美股份位于浙江武义，主要产品为HFC、HCFC类制冷剂和无水氢氟酸，用于空调、冰箱、汽车和发泡材料。", "founded": 2001}
+{"name": "永和股份", "industries": ["chemicals", "materials"], "business": "制冷剂、含氟高分子材料与氢氟酸", "intro": "永和股份总部位于浙江衢州，拥有内蒙古萤石资源，经营“冰龙”牌制冷剂，并生产FEP、PTFE、HFP等氟材料与单体。", "founded": 2004}
+{"name": "中欣氟材", "industries": ["chemicals", "pharma"], "business": "含氟医药、农药中间体、新材料单体与制冷剂", "intro": "中欣氟材位于绍兴上虞杭州湾经开区，以含氟芳香族中间体为主，用于喹诺酮类药物、农药和聚醚醚酮等材料的合成。", "founded": 2000}
+{"name": "江山股份", "industries": ["chemicals"], "business": "草甘膦、酰胺类除草剂、敌敌畏、氯碱与阻燃剂", "intro": "江山股份由原南通农药厂发展而来，以除草剂和有机磷杀虫剂为主，并经营氯碱、特种化学品和工业园区供热。"}
+{"name": "利民股份", "industries": ["chemicals", "agriculture"], "business": "代森锰锌、霜脲氰、嘧霉胺等杀菌剂", "intro": "利民化学是利民控股集团的核心子公司，位于江苏新沂，以代森类保护性杀菌剂为主要产品，另有杀虫剂和除草剂。"}
+{"name": "苏盐井神", "industries": ["chemicals", "food"], "business": "食用盐、工业盐、纯碱与盐穴储气", "intro": "苏盐井神由江苏省盐业集团控股，利用淮安等地的井矿盐资源生产食盐和纯碱，品牌有“淮盐”，并将采盐形成的盐穴用于储气储能。"}
+{"name": "华谊集团", "industries": ["chemicals", "auto_parts", "materials"], "business": "甲醇、醋酸、丙烯酸、氯碱、轮胎与涂料", "intro": "华谊集团是上海市属的化工企业，由上海化工系统的国有企业整合而成，旗下有双钱轮胎、氯碱化工等企业，并在广西钦州建有化工基地。"}
+{"name": "上海化工研究院", "industries": ["research", "chemicals", "testing"], "business": "聚烯烃新材料、稳定同位素与化学品检测", "intro": "上海化工研究院创建于1956年，研究领域包括化肥、超高分子量聚乙烯和稳定同位素，并提供化学品运输鉴定等检测服务。", "founded": 1956}
+{"name": "上海氯碱化工", "industries": ["chemicals"], "business": "烧碱、液氯、二氯乙烷与聚氯乙烯", "intro": "上海氯碱化工隶属上海华谊，生产基地位于上海化学工业区，向区内化工企业管道供应烧碱和氯气，并在广西钦州设有项目。"}
+{"name": "上海焦化", "industries": ["chemicals", "coal"], "business": "焦炭、甲醇、醋酐等煤化工产品及工业气体", "intro": "上海焦化位于上海吴泾，曾是上海城市煤气的主要供应单位，后转向以煤气化为基础的甲醇等化工产品，隶属华谊集团。"}
+{"name": "上海赛科", "industries": ["chemicals"], "business": "乙烯、聚乙烯、聚丙烯、苯乙烯与丙烯腈", "intro": "上海赛科位于上海化学工业区，最初由中国石化、上海石化与BP合资设立，后BP退出，英力士入股，现为中外合资的大型乙烯企业。", "founded": 2001}
+{"name": "华鲁集团", "industries": ["chemicals", "pharma", "environment"], "business": "化工、医药与环保业务的投资经营", "intro": "华鲁集团是山东省属国有企业，控股华鲁恒升、新华制药、鲁抗医药三家上市公司，业务以煤化工和化学制药为主。", "founded": 2005}
+{"name": "兖矿鲁南化工", "industries": ["chemicals", "coal"], "business": "醋酸、醋酸乙酯、聚甲醛与己内酰胺", "intro": "鲁南化工位于山东滕州，由1967年建设的鲁南化肥厂发展而来，较早在国内应用水煤浆加压气化技术，隶属山东能源集团。", "founded": 1967}
+{"name": "建峰化工", "industries": ["chemicals"], "business": "尿素、合成氨与三聚氰胺等化工产品", "intro": "建峰化工位于重庆涪陵，源自八一六核工业工程转民用后兴办的化肥企业，以天然气为原料生产“建峰”牌尿素。"}
+{"name": "四川化工控股", "industries": ["chemicals"], "business": "化肥及天然气化工产品", "intro": "四川化工控股由川化集团与泸天化集团等省属化工企业组建，两家企业均以天然气制合成氨和尿素起家。"}
+{"name": "北方华锦化学工业", "industries": ["oil_gas", "chemicals"], "business": "炼油、乙烯、ABS树脂、化肥与道路沥青", "intro": "北方华锦位于辽宁盘锦，由辽河化肥厂发展而来，现为中国兵器工业集团的石油化工业务平台，旗下有上市公司华锦股份。"}
+{"name": "沧州大化", "industries": ["chemicals"], "business": "TDI、聚碳酸酯、烧碱与双酚A", "intro": "沧州大化由沧州化肥厂发展而来，转型后以聚氨酯原料TDI为主要产品，并生产聚碳酸酯和双酚A，由中国中化体系控股。"}

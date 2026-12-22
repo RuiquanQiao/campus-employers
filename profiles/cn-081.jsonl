@@ -1,0 +1,60 @@
+{"name": "绍兴文化旅游集团", "industries": ["travel", "culture"], "business": "景区运营、文化旅游项目投资与酒店服务", "intro": "绍兴市属国有文化旅游企业，经营鲁迅故里、兰亭、沈园等当地历史文化景区，并从事旅游项目的投资开发。"}
+{"name": "金华市金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、融资担保与基金管理", "intro": "金华市属国有金融控股企业，从事金融股权投资和面向当地企业的金融服务。"}
+{"name": "金华市交通投资集团", "industries": ["transport", "logistics", "construction"], "business": "交通基础设施投资建设与陆港物流", "intro": "金华市属国有交通企业，承担公路等交通基础设施的投资建设，现以金华市国际陆港集团的名称开展陆港与物流业务。"}
+{"name": "台州市国有资本运营集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "台州市的国有资本运营平台，持有并管理交通等领域的市属企业股权，台州市交通投资集团为其成员企业。"}
+{"name": "台州市交通投资集团", "industries": ["transport", "construction"], "business": "公路、铁路等交通设施的投资、建设与运营", "intro": "台州市国有资本运营集团旗下的交通企业，负责当地交通基础设施的投融资、建设和经营。"}
+{"name": "衢州工业控股集团", "industries": ["private_equity", "conglomerate"], "business": "工业领域国有资本投资与资产经营", "intro": "衢州市属国有产业投资企业，以工业项目投资、国有工业资产经营和产业平台建设为主要业务。"}
+{"name": "舟山海洋综合开发投资有限公司", "industries": ["real_estate", "construction", "private_equity"], "business": "海洋产业投资、海岛开发与基础设施建设", "intro": "舟山市属国有开发投资企业，从事海岛与临港区域的开发建设，并参股位于舟山绿色石化基地的浙江石油化工有限公司。"}
+{"name": "舟山交通投资集团", "industries": ["transport", "shipping", "construction"], "business": "公路、水路客运与交通基础设施建设运营", "intro": "舟山市属国有交通企业，围绕群岛地区的陆路和水路交通，从事基础设施建设与运输服务。"}
+{"name": "湖州交通投资集团", "industries": ["transport", "construction"], "business": "公路等交通基础设施的投资、建设与运营", "intro": "湖州市属国有交通企业，负责当地公路等交通设施的投融资、建设与经营。"}
+{"name": "丽水市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与资产运营", "intro": "丽水市属国有城市建设企业，承担市区基础设施和公共项目的投资建设。"}
+{"name": "财通证券", "industries": ["securities"], "business": "证券经纪、投资银行、资产管理与自营投资", "intro": "浙江省属综合性证券公司，前身为浙江财政证券公司，由浙江省金融控股有限公司控股，旗下有财通资管等子公司，并参股永安期货和财通基金。", "founded": 1993}
+{"name": "浙江省商业集团", "industries": ["retail", "trading", "real_estate"], "business": "商贸流通、商业地产与资产经营", "intro": "浙江省的国有商贸企业集团，由原省商业系统改组而来，从事商品流通和商业资产经营。"}
+{"name": "浙江省发展资产经营有限公司", "industries": ["asset_management", "conglomerate"], "business": "国有股权管理、资产经营与投资", "intro": "浙江省属的国有资产经营企业，从事国有股权持有、资产处置和投资业务。"}
+{"name": "杭州环境集团", "industries": ["environment"], "business": "生活垃圾填埋、处理与资源化利用", "intro": "杭州市的国有环境服务企业，长期运营天子岭垃圾处理场，从事生活垃圾处置、渗滤液处理和填埋气发电等业务。"}
+{"name": "杭州市燃气集团", "industries": ["utilities"], "business": "城市天然气输配、销售与燃气设施运营", "intro": "杭州市的城市燃气供应企业，隶属于杭州市城市建设投资集团，为市区居民和工商业用户供应管道天然气。"}
+{"name": "杭氧集团", "industries": ["machinery", "chemicals"], "business": "空分设备、低温石化装备与工业气体", "intro": "国内大型空气分离设备的主要制造商之一，产品用于钢铁、煤化工和石化等行业，并投资运营工业气体工厂；核心上市公司为杭氧股份。", "founded": 1950}
+{"name": "杭州汽轮动力集团", "industries": ["machinery", "power_equipment"], "business": "工业汽轮机、燃气轮机的设计、制造与服务", "intro": "以工业驱动用汽轮机为主要产品的装备制造企业，产品用于炼油、化工、冶金和电站等领域，属杭州市国有资本旗下企业。", "founded": 1958}
+{"name": "杭叉集团", "industries": ["machinery", "robotics"], "business": "叉车、高空作业平台与智能物流装备", "intro": "国内主要叉车制造商之一，产品包括内燃叉车、电动叉车和自动导引车，控股方为杭州巨星科技实际控制人旗下企业，另有杭州国有资本参股。", "founded": 1956, "ownership": "private"}
+{"name": "杭州市公共交通集团", "industries": ["transport"], "business": "城市公共汽车客运、公共自行车与场站运营", "intro": "杭州市地面公共交通的主要运营企业，经营市内公共汽车线路，并较早在国内推行公共自行车服务。"}
+{"name": "杭州钱塘新区产业发展集团", "industries": ["real_estate", "private_equity"], "business": "产业园区开发、载体运营与产业投资", "intro": "杭州钱塘区的国有企业，承担区内产业平台的开发运营和产业项目投资。"}
+{"name": "杭州滨江投资控股集团", "industries": ["real_estate", "private_equity"], "business": "园区开发、国有资产经营与产业投资", "intro": "杭州市滨江区的国有投资控股企业，从事区内产业载体建设、资产经营和产业投资。"}
+{"name": "杭州临平产业发展集团", "industries": ["real_estate", "private_equity"], "business": "产业平台建设、园区运营与产业投资", "intro": "杭州市临平区的国有产业发展企业，从事区内产业平台建设和项目投资。"}
+{"name": "宁波市文化旅游投资集团", "industries": ["travel", "culture"], "business": "文化旅游项目投资、景区与文化设施运营", "intro": "宁波市属国有文化旅游企业，从事文旅项目的投资开发和文化设施的经营管理。"}
+{"name": "宁波建工股份", "industries": ["construction", "building_materials"], "business": "房屋建筑、市政工程施工与预制构件生产", "intro": "前身为宁波市第一建筑工程公司，以房屋建筑和市政道路桥梁施工为主业，并生产预拌混凝土、装配式建筑构件和钢结构。", "founded": 1951}
+{"name": "宁波工业投资集团", "industries": ["private_equity", "conglomerate"], "business": "工业领域国有资本投资与资产经营", "intro": "宁波市属国有工业投资企业，持有并管理当地工业企业股权，开展产业项目投资。"}
+{"name": "宁波市轨道交通集团有限公司", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与沿线开发", "intro": "宁波市属国有企业，负责全市地铁及市域轨道线路的建设与运营，同时从事场站上盖和沿线资源的开发经营。"}
+{"name": "宁波空港投资控股", "industries": ["aviation", "real_estate"], "business": "机场配套设施投资与临空区域开发", "intro": "宁波市的国有空港投资企业，围绕当地机场及临空区域开展投资与资产经营。"}
+{"name": "福建省大数据集团", "industries": ["software", "cloud", "internet"], "business": "公共数据运营、数字政务平台与信息化服务", "intro": "福建省属国有数字经济企业，承担省内公共数据汇聚、开发与政务信息化项目，为上市公司实达集团的控股方。"}
+{"name": "福建省水利投资开发集团", "industries": ["construction", "utilities"], "business": "水利工程、供水与水电项目的投资建设运营", "intro": "福建省属国有水利企业，承担省内重点水利工程的投融资、建设，并经营供水和水电资产。"}
+{"name": "福建省广播影视集团", "industries": ["media", "entertainment"], "business": "广播电视节目制作播出与新媒体业务", "intro": "福建省属广播电视机构，旗下有东南卫视、海峡卫视等频道，节目面向福建并兼顾对台传播。"}
+{"name": "福建省国有资产管理有限公司", "industries": ["asset_management", "conglomerate"], "business": "国有股权管理、资产经营与处置", "intro": "福建省的国有资产经营企业，从事省属国有股权的持有、管理和资产处置。"}
+{"name": "福建省闽东电力", "industries": ["power", "real_estate"], "business": "水力、风力发电与电力项目投资", "intro": "宁德市国资控股的电力上市公司，以闽东地区的水电开发起家，后扩展至风电和光伏发电，并兼营房地产等业务。", "founded": 1998}
+{"name": "福建水泥", "industries": ["building_materials"], "business": "水泥与熟料的生产、销售", "intro": "福建省属国有水泥企业，在省内拥有多个生产基地，产品使用“建福”“炼石”等商标，主要用于当地基础设施和房屋建设。"}
+{"name": "福州新区开发投资集团", "industries": ["construction", "real_estate"], "business": "福州新区基础设施建设与区域综合开发", "intro": "承担福州新区开发建设的国有企业，负责区内基础设施、公共配套和产业载体的投资建设。"}
+{"name": "福州水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水环境治理", "intro": "福州市属国有水务企业，负责城区供水、排水和污水处理，并从事水环境治理等相关业务。"}
+{"name": "福州公交集团", "industries": ["transport"], "business": "城市公共汽车客运与场站运营", "intro": "福州市地面公共交通的主要运营企业，经营市区公共汽车线路和配套场站。"}
+{"name": "厦门市政集团", "industries": ["utilities", "environment", "construction"], "business": "供水、排水、燃气、环卫与市政设施建设运营", "intro": "厦门市属国有公用事业集团，业务覆盖城市供水与污水处理、管道燃气、垃圾处置和市政设施的建设养护。"}
+{"name": "厦门海翼集团", "industries": ["trading", "logistics", "machinery"], "business": "供应链服务、贸易与工程机械相关业务", "intro": "厦门市属国有企业，起步于机电制造，曾控股工程机械企业厦工股份，后并入厦门国贸控股集团，以供应链业务为主。"}
+{"name": "厦门安居集团", "industries": ["real_estate", "property_services"], "business": "保障性住房的投资、建设与运营管理", "intro": "厦门市属国有住房企业，负责保障性租赁住房、公共租赁住房等项目的建设、配租和运营。"}
+{"name": "厦门信息集团", "industries": ["software", "cloud", "real_estate"], "business": "信息化服务、信息基础设施与软件园区运营", "intro": "厦门市属国有信息产业企业，参与当地软件园区的开发运营，并承担城市信息化平台和信息基础设施建设。"}
+{"name": "厦门钨业", "industries": ["metals", "materials", "battery"], "business": "钨钼制品、稀土材料与锂电池正极材料", "intro": "覆盖钨矿采选、冶炼、粉末、硬质合金和切削刀具的产业链企业，旗下有厦门金鹭和科创板上市公司厦钨新能，隶属福建省冶金（控股）公司。"}
+{"name": "厦门市公交集团", "industries": ["transport"], "business": "城市公共汽车客运与场站运营", "intro": "厦门市公共汽车客运的主要运营企业，经营岛内外公交线路和快速公交系统相关运营。"}
+{"name": "厦门文化产业集团", "industries": ["culture", "entertainment"], "business": "文化项目投资、文化场馆运营与演艺活动", "intro": "厦门市属国有文化企业，从事文化产业投资、文化设施运营和文化活动组织。"}
+{"name": "漳州发展", "industries": ["utilities", "power", "construction"], "business": "水务、新能源、数智科技与资本运营", "intro": "漳州市国资控股的上市公司，控股股东为福建漳龙集团，长期经营当地供水、污水处理业务，后拓展至光伏等新能源项目。"}
+{"name": "漳州市九龙江集团", "industries": ["conglomerate", "pharma", "chemicals"], "business": "医药、石化等产业的国有资本投资与经营", "intro": "漳州市属国有综合性集团，为中药企业片仔癀的控股股东，并参与古雷石化基地的产业投资与配套建设。"}
+{"name": "漳州市城市建设投资", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "漳州市属国有城市建设企业，承担当地市政设施和城市开发项目的投资与建设。"}
+{"name": "泉州市金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、融资服务与基金管理", "intro": "泉州市属国有金融控股企业，从事金融机构股权投资，并为当地企业提供融资服务。"}
+{"name": "泉州文旅集团", "industries": ["travel", "culture"], "business": "文旅项目投资、景区与酒店经营", "intro": "泉州市属国有文化旅游企业，依托当地海上丝绸之路历史文化资源，从事文旅项目投资与经营。"}
+{"name": "莆田市国有资产投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "莆田市的国有资产投资平台，从事国有资本投资和市属资产的经营管理。"}
+{"name": "龙岩市国有资产投资经营集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "龙岩市的国有资产投资经营平台，持有并管理当地国有企业股权。"}
+{"name": "三明市国有资产投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "三明市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
+{"name": "南平市国有资产投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "南平市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
+{"name": "宁德市国有资产投资经营集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "宁德市的国有资产投资经营平台，从事市属国有资本投资，并持有当地国有企业股权。"}
+{"name": "山东重工集团", "industries": ["machinery", "auto", "auto_parts"], "business": "发动机、重型卡车、工程机械与农业装备", "intro": "山东省属装备制造集团，旗下有潍柴动力、中国重汽、山推股份、中通客车、潍柴雷沃等企业，并控股德国凯傲集团和意大利法拉帝。", "founded": 2009}
+{"name": "山东省人才发展集团", "industries": ["hr"], "business": "人才引进、人力资源服务与人才产业投资", "intro": "山东省属国有人力资源企业，为政府部门和企业提供人才招聘、培训、测评和人才项目服务。"}
+{"name": "山东铁路投资控股集团", "industries": ["transport", "construction"], "business": "铁路项目的投融资、建设管理与运营", "intro": "代表山东省出资参与省内铁路建设的国有企业，参与投资建设济青高铁、鲁南高铁等线路，并开发铁路沿线资源。"}
+{"name": "山东省科创集团", "industries": ["private_equity", "business_services"], "business": "科技成果转化、创业投资与科技服务", "intro": "山东省属国有科技投资企业，从事科技型企业投资、科技园区运营和技术成果转化服务。"}
+{"name": "山东省广电网络", "industries": ["media", "telecom"], "business": "有线电视网络建设、节目传输与宽带服务", "intro": "山东省有线电视网络的运营企业，向省内用户提供数字电视、宽带接入和政企信息化服务。"}
+{"name": "山东大众传媒", "industries": ["media", "advertising"], "business": "新闻资讯、报刊经营、新媒体与广告业务", "intro": "山东大众报业集团旗下的传媒企业，从事新媒体、广告和文化传播等经营业务。"}
+{"name": "山东高速投资", "industries": ["transport", "private_equity"], "business": "交通基础设施投资与股权投资", "intro": "山东高速集团旗下的投资企业，围绕交通基础设施及相关产业开展投资。"}

@@ -1,0 +1,60 @@
+{"name": "深业集团", "industries": ["real_estate", "property_services"], "business": "城市开发、产业园区与商业物业运营", "intro": "深圳市属国有房地产企业，起步于深圳市政府在香港设立的窗口公司，旗下有港股上市公司深圳控股，开发运营住宅、写字楼和产业园区。", "founded": 1983}
+{"name": "广州地铁集团", "industries": ["transport", "engineering", "real_estate"], "business": "地铁与城际铁路的建设、运营及沿线开发", "intro": "广州市属国有轨道交通企业，负责全市地铁线路的建设与运营，并从事轨道交通设计咨询、广东省内城际铁路运营和沿线物业开发。", "founded": 1992}
+{"name": "越秀集团", "industries": ["conglomerate", "real_estate", "banking", "food"], "business": "金融、房地产、基础设施与乳制品等多元业务", "intro": "广州市属综合性企业集团，在香港成立，旗下有越秀地产、越秀资本、越秀交通基建、创兴银行等企业，乳业品牌包括风行和辉山。", "founded": 1985}
+{"name": "越秀资本", "industries": ["other_finance", "private_equity", "power"], "business": "融资租赁、不良资产管理、基金与期货业务", "intro": "越秀集团旗下的金融上市公司，由广州友谊集团重组转型而来，主要成员有越秀租赁和广州资产管理，并持有中信证券股份。"}
+{"name": "越秀地产", "industries": ["real_estate", "property_services"], "business": "住宅、写字楼与商业综合体的开发及经营", "intro": "越秀集团旗下的香港上市房地产企业，以广州及大湾区为重点，在国内多个城市开发住宅，代表项目有广州国际金融中心，并参与地铁上盖开发。"}
+{"name": "广州港集团", "industries": ["shipping", "logistics"], "business": "集装箱、煤炭、粮食、汽车等货物的港口装卸", "intro": "广州港的主要经营者，运营南沙、新沙、黄埔等港区，提供装卸、仓储、拖轮、理货和物流服务，旗下上市公司为广州港股份。"}
+{"name": "广州产业投资控股集团", "industries": ["conglomerate", "private_equity", "power"], "business": "产业投资、基金管理与能源、消费等实业经营", "intro": "由广州国资发展控股更名而来的广州市属国有资本投资平台，持有广州发展、珠江啤酒等上市公司股权，并管理产业投资基金。"}
+{"name": "广州工业投资控股集团", "industries": ["conglomerate", "machinery", "auto_parts"], "business": "电梯、轮胎、轨道装备与新材料等工业投资", "intro": "由广州钢铁、万力等市属工业企业整合形成的工业投资集团，旗下有广日股份、万力轮胎、润邦股份等企业，涉及电梯、轮胎和高端装备。", "standing": ["global500"]}
+{"name": "广州发展集团", "industries": ["power", "utilities", "coal"], "business": "发电、城市天然气、煤炭与成品油供应", "intro": "广州产业投资控股集团控股的能源上市公司，经营燃煤和燃气发电、风电光伏、广州市管道天然气以及煤炭和油品的贸易储运。", "founded": 1992}
+{"name": "广州珠江实业集团", "industries": ["real_estate", "property_services"], "business": "房地产开发、工程服务与城市物业运营", "intro": "广州市属国有房地产企业，早年参与广州多处涉外酒店与地标建筑的建设，旗下上市公司珠江股份从事物业管理和体育场馆运营。", "founded": 1979}
+{"name": "广州城投集团", "industries": ["construction", "real_estate", "travel"], "business": "城市基础设施投资、片区开发与文旅资产运营", "intro": "广州市属国有城市建设投资企业，承担城市道路等基础设施的投融资建设，并经营广州塔等城市文旅资产。"}
+{"name": "广州交通投资集团", "industries": ["transport", "construction"], "business": "高速公路的投资、建设与运营", "intro": "广州市属国有交通投资企业，负责市域高速公路等交通基础设施的投融资、建设、收费运营和养护。"}
+{"name": "广州建筑集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政工程施工与工程设计", "intro": "广州市属国有建筑企业集团，业务涵盖房屋建筑、市政与轨道交通施工、工程设计和机械设备，承建过当地多项公共建筑。"}
+{"name": "广州国资发展控股", "industries": ["conglomerate", "private_equity", "power"], "business": "国有资本运营与能源、消费等产业投资", "intro": "广州市属国有资本投资平台，曾持有广州发展、珠江啤酒等企业股权，后更名为广州产业投资控股集团。"}
+{"name": "广州环保投资集团", "industries": ["environment", "power"], "business": "生活垃圾焚烧发电、填埋与环卫服务", "intro": "广州市属国有环保企业，负责全市生活垃圾的焚烧发电和生物质处理设施的建设运营，旗下上市公司为永兴股份。"}
+{"name": "广州无线电集团", "industries": ["electronics", "telecom_equipment", "testing", "software"], "business": "金融自助设备、无线通信、北斗导航与计量检测", "intro": "由广州无线电厂发展而来的电子信息企业集团，旗下有广电运通、海格通信、广电计量等上市公司，后更名为广州数字科技集团。", "founded": 1956}
+{"name": "广州岭南集团", "industries": ["travel", "catering"], "business": "酒店经营管理、旅行社与会展服务", "intro": "广州市属国有旅游企业，拥有广州花园酒店、中国大酒店、东方宾馆等酒店和旅行社品牌“广之旅”，旗下上市公司为岭南控股。"}
+{"name": "广州金融控股集团", "industries": ["other_finance", "securities", "banking"], "business": "银行、证券、期货、信托等金融股权投资与管理", "intro": "广州市属国有金融控股平台，控股万联证券，并持有广州银行等地方金融机构股权，同时经营融资担保和股权投资业务。"}
+{"name": "广州公交集团", "industries": ["transport"], "business": "城市公共汽车、出租车、水上巴士客运", "intro": "广州市属国有公共交通企业，经营市内公共汽车、出租车和珠江水上巴士，旗下“羊城通”为当地通用的公共交通支付卡。"}
+{"name": "广东恒健投资控股", "industries": ["private_equity", "asset_management"], "business": "国有资本运营、产业基金与战略性股权投资", "intro": "广东省级国有资本运营公司，持有核电、钢铁等领域大型企业的省方股权，并管理多支产业投资基金。"}
+{"name": "广东省广晟控股集团", "industries": ["metals", "components", "environment"], "business": "有色金属采选冶炼、电子元器件与工程环保", "intro": "广东省属矿业与电子信息企业集团，旗下上市公司包括中金岭南、风华高科、国星光电和佛山照明，业务从铅锌铜矿延伸至电容和照明器件。", "founded": 1999}
+{"name": "广晟有色", "industries": ["metals", "materials"], "business": "稀土开采、冶炼分离与钨等有色金属业务", "intro": "以广东稀土资源为主的上市公司，从事稀土矿开采、分离和深加工，原由广东省广晟控股集团控股，后划归中国稀土集团并更名为中稀有色。"}
+{"name": "粤海集团", "industries": ["utilities", "environment", "property_services", "food"], "business": "供水、水环境治理、城市综合体与食品业务", "intro": "广东省政府在境外规模较大的国有企业，经营向香港、深圳和东莞供水的东深供水工程，旗下港股上市公司有粤海投资。"}
+{"name": "广东省交通集团", "industries": ["transport", "construction"], "business": "高速公路投资建设运营与道路客货运输", "intro": "广东省属国有交通企业，投资经营省内大部分高速公路，承担过多项跨江跨海桥隧项目建设，旗下有上市公司粤高速和粤运交通。", "founded": 2000}
+{"name": "广东省能源集团", "industries": ["power", "nuclear"], "business": "火力发电、燃气发电、风电与光伏发电", "intro": "广东省属发电企业，前身为粤电集团，在省内运营大量燃煤、燃气电厂并投资海上风电，核心上市公司为粤电力。", "founded": 2001}
+{"name": "广东省铁路建设投资集团", "industries": ["transport", "construction", "real_estate"], "business": "铁路项目投资、建设管理与沿线土地开发", "intro": "代表广东省出资参与铁路和城际轨道交通建设的国有企业，负责省内铁路项目的投融资与沿线土地综合开发。"}
+{"name": "广东省建筑工程集团", "industries": ["construction", "power", "engineering"], "business": "房屋建筑、水利水电工程施工与清洁能源", "intro": "广东省属国有建筑企业集团，主要成员有省水电集团及多家省级建筑、安装和机械施工公司，旗下上市公司为广东建工。"}
+{"name": "广东省广新控股集团", "industries": ["conglomerate", "materials", "food", "trading"], "business": "新材料、食品生物、数字创意与对外贸易", "intro": "由广东省外贸集团发展而来的省属企业，旗下有兴发铝业、佛塑科技、星湖科技、省广集团等企业，涉及铝型材、薄膜、氨基酸和营销服务。", "founded": 2000}
+{"name": "广东粤财控股", "industries": ["other_finance", "asset_management"], "business": "信托、不良资产管理、融资担保与股权投资", "intro": "广东省属国有金融控股企业，旗下有粤财信托、粤财资产等机构，同时是易方达基金的主要股东之一。"}
+{"name": "广东省农垦集团", "industries": ["agriculture", "food"], "business": "天然橡胶、糖业、乳业与畜牧业", "intro": "中央直属垦区企业，农场主要分布在湛江、茂名等粤西地区，拥有广垦橡胶和上市公司燕塘乳业，并在东南亚经营橡胶种植加工。"}
+{"name": "广东省机场管理集团", "industries": ["aviation"], "business": "机场建设运营、航空地面服务与临空产业", "intro": "广东省属机场管理企业，负责广州白云国际机场以及省内揭阳、湛江等机场的运营，旗下上市公司为白云机场。"}
+{"name": "广东省港航集团", "industries": ["shipping", "transport"], "business": "水上客货运输、港口与航道设施投资运营", "intro": "广东省属国有港航企业，由省航运系统企业整合而来，成员包括在香港经营粤港水路运输的珠江船务。"}
+{"name": "广东省现代农业集团", "industries": ["agriculture", "food"], "business": "农业科技、种养业与农产品流通", "intro": "广东省属国有农业企业，从事现代农业项目投资和农产品生产经营。"}
+{"name": "广东省环保集团", "industries": ["environment", "chemicals"], "business": "污水与固废处理、环保工程及民爆化工", "intro": "由广东省广业集团更名而来的省属环保企业，承担省内多地污水处理设施的建设运营，旗下上市公司宏大控股从事矿山工程服务与民用爆破。"}
+{"name": "广东省盐业集团", "industries": ["food", "retail"], "business": "食盐、调味品的生产、储备与配送", "intro": "广东省的国有食盐经营企业，产品以“粤盐”品牌销售，承担省内食盐供应和政府食盐储备任务。"}
+{"name": "广东省南粤交通投资建设", "industries": ["transport", "construction"], "business": "政府还贷高速公路的投资、建设与运营管理", "intro": "广东省的国有交通建设企业，主要负责省内粤东西北地区政府还贷高速公路项目的建设和运营管理。"}
+{"name": "广东省建筑设计研究院集团", "industries": ["engineering"], "business": "建筑设计、城市规划、市政工程与工程咨询", "intro": "广东省属国有建筑设计机构，简称“GDAD”，业务涵盖民用建筑、体育场馆、交通枢纽和市政工程的设计、勘察与总承包。", "founded": 1952}
+{"name": "广西投资集团", "industries": ["conglomerate", "power", "metals", "securities"], "business": "能源、铝业、医药与金融等产业投资", "intro": "广西壮族自治区直属国有资本投资公司，旗下有国海证券、中恒集团等上市公司，业务横跨电力、铝加工、医药和金融。", "founded": 1988}
+{"name": "广西北部湾投资集团", "industries": ["construction", "transport", "environment"], "business": "高速公路、水务环保与园区口岸投资建设", "intro": "广西壮族自治区直属国有企业，从事公路等交通基础设施投资与施工，并经营水务、环保和产业园区业务。"}
+{"name": "广西交通投资集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设、运营与物流服务", "intro": "广西壮族自治区直属国有交通企业，承担区内多条高速公路的投融资、建设和运营，并经营服务区与现代物流。", "founded": 2008}
+{"name": "广西柳工集团", "industries": ["machinery"], "business": "装载机、挖掘机、起重机等工程机械", "intro": "位于柳州的国有工程机械集团，以轮式装载机起家，核心企业为上市公司柳工，产品线延伸至挖掘机、矿山机械、叉车和农业机械。", "founded": 1958}
+{"name": "柳工", "industries": ["machinery"], "business": "装载机、挖掘机、推土机与起重机等工程机械", "intro": "广西柳工集团的核心上市公司，中国较早研制轮式装载机的企业，收购过波兰HSW公司的工程机械业务，在海外多国设有制造基地。", "founded": 1958}
+{"name": "广西玉柴机器集团", "industries": ["machinery", "auto_parts"], "business": "柴油机、燃气发动机与新能源动力系统", "intro": "位于玉林的国有动力制造集团，所产“玉柴”发动机用于卡车、客车、工程机械、农业机械和船舶。", "founded": 1951}
+{"name": "广西建工集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政工程施工与设备安装", "intro": "由广西多家国有建筑、安装企业组成的建筑集团，承接房屋建筑、基础设施和工业安装工程，并开展境外工程承包。"}
+{"name": "广西能源集团", "industries": ["power", "oil_gas"], "business": "水电、火电、新能源发电与电网供电", "intro": "广西投资集团旗下的能源企业，经营发电、区域供电和油气业务，旗下上市公司广西能源原名桂东电力。"}
+{"name": "广西农垦集团", "industries": ["agriculture", "food"], "business": "甘蔗制糖、生猪养殖、剑麻与茶叶等农产品", "intro": "由广西垦区国有农场改制而来的农业企业集团，以糖业和畜牧业为主，并从事剑麻、木薯加工及垦区土地开发。", "founded": 1951}
+{"name": "广西旅游发展集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文旅、康养项目投资", "intro": "广西壮族自治区直属国有旅游企业，从事区内旅游资源的整合开发，经营景区、酒店和旅游交通等业务。"}
+{"name": "广西北部湾港", "industries": ["shipping", "logistics"], "business": "集装箱与散杂货装卸、堆存及港口服务", "intro": "经营广西沿海钦州、防城港、北海三个港区的上市公司，隶属广西北部湾国际港务集团，是西部陆海新通道的海运出海口。"}
+{"name": "南宁轨道交通集团", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与沿线开发", "intro": "南宁市属国有企业，负责全市地铁线路的建设和运营，并从事沿线土地与商业资源开发。"}
+{"name": "广西华锡集团", "industries": ["metals"], "business": "锡、锑、锌、铅等有色金属的采选与冶炼", "intro": "以广西河池一带的锡多金属矿为资源基础的国有矿业企业，隶属广西北部湾国际港务集团，旗下上市公司为华锡有色。"}
+{"name": "海南省发展控股", "industries": ["conglomerate", "aviation", "real_estate"], "business": "机场、免税、能源与区域开发等产业投资", "intro": "海南省属综合性国有投资企业，控股海南机场、海南发展等上市公司，业务涉及航空、免税、能源和重点园区开发。", "founded": 2005}
+{"name": "海南港航控股", "industries": ["shipping"], "business": "港口装卸、客滚运输港口与航运服务", "intro": "经营海口秀英港、新海港等港口的企业，服务于琼州海峡轮渡和岛内货运，旗下上市公司为海峡股份，后归中国远洋海运集团控股。"}
+{"name": "海南省农垦投资控股", "industries": ["agriculture", "food", "real_estate"], "business": "天然橡胶、热带水果、畜牧与垦区土地开发", "intro": "由海南农垦总局及所属农场改制而成的省属农业集团，控股海南橡胶，经营热带作物、畜牧养殖、茶业和垦区资源开发。"}
+{"name": "海南机场设施股份", "industries": ["aviation", "real_estate", "retail"], "business": "机场运营管理、免税商业与房地产", "intro": "原名海航基础，海航集团破产重整后由海南省发展控股控股，管理三亚凤凰、琼海博鳌等机场，并经营免税商业场地和地产业务。"}
+{"name": "海南省旅游投资发展", "industries": ["travel", "retail"], "business": "离岛免税零售、旅游项目投资与酒店", "intro": "海南省属国有旅游投资企业，经营三亚的海旅免税城，并投资酒店、旅游交通和文旅项目。"}
+{"name": "海南省交通投资控股", "industries": ["transport", "construction"], "business": "公路等交通基础设施的投资、建设与运营", "intro": "海南省属国有交通企业，承担省内公路等交通基础设施的投融资、建设、养护和配套经营。"}
+{"name": "海南天然橡胶产业集团", "industries": ["agriculture", "trading", "materials"], "business": "天然橡胶的种植、加工、贸易与橡胶木加工", "intro": "海南农垦旗下的天然橡胶企业，在海南拥有大面积胶园，生产浓缩胶乳和标准胶，并通过收购新加坡合盛农业扩展海外加工与贸易。", "founded": 2005}
+{"name": "湖北省联合发展投资集团", "industries": ["construction", "real_estate", "environment"], "business": "园区开发、城市更新、工程建设与环保", "intro": "为武汉城市圈建设而设立的湖北省属投资企业，从事产业园区、住宅和基础设施开发，旗下上市公司为东湖高新。", "founded": 2008}
+{"name": "湖北交通投资集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设、运营与交通服务", "intro": "湖北省属国有交通企业，负责省内多条高速公路和长江大桥的投资、建设与运营，旗下上市公司为楚天高速。", "founded": 2010}
+{"name": "湖北长江产业投资集团", "industries": ["private_equity", "conglomerate"], "business": "战略性新兴产业投资、基金管理与实业经营", "intro": "湖北省属国有产业投资企业，从事省级产业基金管理和战略性新兴产业投资，控股双环科技、万润科技等上市公司。"}

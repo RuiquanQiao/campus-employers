@@ -1,0 +1,60 @@
+{"name": "恒天然中国", "industries": ["food"], "business": "乳品原料、餐饮专用奶油黄油与乳制品销售", "intro": "恒天然2001年由新西兰奶农合作社合并组成，在华供应奶粉、乳蛋白等原料，并通过“安佳专业乳品”业务服务烘焙、茶饮和餐饮企业。", "founded": 2001}
+{"name": "爱氏晨曦中国", "industries": ["food"], "business": "牛奶、奶酪、婴幼儿奶粉与乳品原料的销售", "intro": "爱氏晨曦（Arla）是丹麦、瑞典等国奶农共同拥有的乳品合作社，旗下有Arla、Lurpak等品牌，在中国与蒙牛有长期合作关系。", "founded": 2000}
+{"name": "宜家中国", "industries": ["furniture", "retail"], "business": "家具、家居用品的零售与家居商场运营", "intro": "宜家1943年由英格瓦·坎普拉德在瑞典创立，以平板包装和自助提货模式著称，1998年在上海开设中国内地首家商场，并设有电商渠道。", "founded": 1943}
+{"name": "沃尔玛中国", "industries": ["retail", "ecommerce"], "business": "大卖场、会员店与线上零售业务", "intro": "沃尔玛1962年创立于美国阿肯色州，1996年在深圳开设中国首家购物广场和山姆会员商店，在华经营沃尔玛大卖场、山姆及到家配送业务。", "founded": 1962}
+{"name": "山姆会员商店", "industries": ["retail", "ecommerce"], "business": "付费会员制仓储商店与线上配送", "intro": "山姆会员商店是沃尔玛旗下的会员制仓储零售品牌，得名于创始人山姆·沃尔顿，1996年在深圳开设中国首店，自有品牌为Member's Mark。", "founded": 1983}
+{"name": "开市客中国", "industries": ["retail"], "business": "付费会员制仓储批发卖场的经营", "intro": "开市客（Costco）总部位于美国华盛顿州，采用会员制仓储批发模式，2019年在上海闵行开设中国内地首店，自有品牌为Kirkland Signature。", "founded": 1976}
+{"name": "麦德龙中国", "industries": ["retail"], "business": "面向专业客户与会员的仓储式商品批发零售", "intro": "麦德龙源自德国，1996年在上海开设中国首家商场，以现购自运方式服务餐饮企业和机构，2020年起由物美集团控股。", "founded": 1964, "ownership": "private"}
+{"name": "永旺中国", "industries": ["retail", "property_services"], "business": "综合超市、购物中心的经营", "intro": "永旺（AEON）是日本零售集团，在北京、广东、湖北等地经营永旺综合超市，并通过永旺梦乐城开发和运营购物中心。"}
+{"name": "家乐福中国", "industries": ["retail"], "business": "大型超市与社区零售业务", "intro": "家乐福源自法国，1995年进入中国，是较早在华经营大卖场的外资零售企业，2019年中国业务由苏宁易购收购控股权。", "founded": 1959, "ownership": "private"}
+{"name": "屈臣氏中国", "industries": ["retail", "beauty"], "business": "个人护理用品、美妆与保健品的连锁零售", "intro": "屈臣氏是长江和记实业旗下的零售集团，历史可追溯至1841年的香港大药房，在中国内地以“屈臣氏”门店销售护肤、彩妆、个护和健康产品。", "founded": 1841}
+{"name": "7-Eleven中国", "industries": ["retail"], "business": "连锁便利店的经营与特许加盟", "intro": "7-Eleven起源于1927年的美国得克萨斯州，现由日本7&i集团控股，在中国按区域授权经营，北京、天津等地由日方投资企业运营，广东由DFI零售集团经营。", "founded": 1927}
+{"name": "罗森中国", "industries": ["retail"], "business": "连锁便利店的经营与特许加盟", "intro": "罗森起源于美国俄亥俄州的牛奶店，后在日本发展为连锁便利店，1996年在上海开出中国首店，采用直营、加盟和区域授权相结合的方式。", "founded": 1939}
+{"name": "全家便利店中国", "industries": ["retail"], "business": "“全家”便利店的经营与特许加盟", "intro": "福满家经营中国内地的“全家FamilyMart”便利店，由顶新集团方面投资，2004年在上海开出首店，销售盒饭、包子等鲜食以及湃客咖啡。"}
+{"name": "优衣库中国", "industries": ["fashion", "retail"], "business": "休闲服装的设计与零售", "intro": "优衣库是日本迅销集团旗下的服装品牌，首店于1984年在广岛开业，2002年进入中国，产品包括HEATTECH保暖内衣、AIRism和摇粒绒服装。", "founded": 1984}
+{"name": "Inditex中国（ZARA）", "industries": ["fashion", "retail"], "business": "快时尚服装、鞋履与配饰的零售", "intro": "Inditex是西班牙服装零售集团，由阿曼西奥·奥尔特加创办，旗下有ZARA、Massimo Dutti、OYSHO等品牌，ZARA于2006年进入中国内地。"}
+{"name": "H&M中国", "industries": ["fashion", "retail"], "business": "时装、配饰与童装的零售", "intro": "H&M由埃林·佩尔森1947年在瑞典创立，2007年在上海开设中国内地首店，集团旗下另有COS、& Other Stories、ARKET等品牌。", "founded": 1947}
+{"name": "迪卡侬中国", "industries": ["sports", "retail"], "business": "运动服饰与体育用品的设计、制造和零售", "intro": "迪卡侬1976年创立于法国里尔附近，自行设计并销售多个运动项目的服装与装备，2003年在上海开设中国首家商场，并在华开展采购与生产。", "founded": 1976}
+{"name": "耐克中国", "industries": ["sports", "fashion"], "business": "运动鞋、服装与运动装备的设计和销售", "intro": "耐克总部位于美国俄勒冈州比弗顿，前身为1964年成立的蓝带体育公司，旗下有Nike、Jordan和匡威品牌，大中华区总部设在上海。", "founded": 1964}
+{"name": "阿迪达斯中国", "industries": ["sports", "fashion"], "business": "运动鞋、运动服装与配件的设计和销售", "intro": "阿迪达斯1949年由阿迪·达斯勒在德国黑措根奥拉赫创立，以三条纹标志著称，产品线包括运动表现系列和三叶草经典系列，大中华区总部设在上海。", "founded": 1949}
+{"name": "彪马中国", "industries": ["sports", "fashion"], "business": "运动鞋、运动服装与配件的设计和销售", "intro": "彪马1948年由鲁道夫·达斯勒在德国黑措根奥拉赫创立，产品涉及足球、跑步、篮球和赛车等领域，以跃起的美洲狮为标志。", "founded": 1948}
+{"name": "新百伦中国", "industries": ["sports", "fashion"], "business": "跑步鞋、休闲运动鞋与运动服装的销售", "intro": "新百伦（New Balance）1906年创立于美国波士顿，早期生产足弓支撑垫，以跑鞋和990、574等复古鞋款著称，为私人持有企业。", "founded": 1906}
+{"name": "亚瑟士中国", "industries": ["sports", "fashion"], "business": "跑步鞋、运动服装与装备的设计和销售", "intro": "亚瑟士由鬼冢喜八郎1949年在日本神户创立，前身为鬼冢商会，以GEL-KAYANO等跑鞋著称，旗下另有时尚品牌鬼冢虎。", "founded": 1949}
+{"name": "美津浓中国", "industries": ["sports", "fashion"], "business": "运动鞋服、球类与体育器材的销售", "intro": "美津浓1906年创立于日本大阪，产品涵盖跑步、排球、棒球、高尔夫和游泳等项目的鞋服与器材。", "founded": 1906}
+{"name": "VF威富集团中国", "industries": ["fashion", "sports"], "business": "户外、运动与休闲服饰品牌的经营", "intro": "威富是美国服饰集团，历史可追溯至1899年，旗下有The North Face（北面）、Vans、Timberland等品牌，亚太业务在上海设有机构。", "founded": 1899}
+{"name": "Levi's中国", "industries": ["fashion"], "business": "牛仔裤、休闲服装与配饰的销售", "intro": "李维斯1853年创立于旧金山，1873年取得铆钉牛仔裤专利，以501系列牛仔裤著称，在中国通过门店和电商渠道销售。", "founded": 1853}
+{"name": "GAP中国", "industries": ["fashion", "retail"], "business": "休闲服装与童装的零售", "intro": "Gap 1969年创立于旧金山，2010年进入中国内地，销售成人、儿童和婴幼儿休闲服装，中国业务于2023年由宝尊电商收购并运营。", "founded": 1969, "ownership": "private"}
+{"name": "无印良品中国", "industries": ["retail", "furniture", "fashion"], "business": "生活用品、服装、家具与食品的零售", "intro": "无印良品1980年作为日本西友百货的自有品牌推出，现由良品计画经营，以简约设计和不强调品牌为特点，2005年在上海开设中国内地首店。", "founded": 1980}
+{"name": "乐高中国", "industries": ["retail", "entertainment"], "business": "积木玩具的设计、生产与零售", "intro": "乐高1932年由奥勒·柯克·克里斯蒂安森在丹麦比隆创立，以拼插积木著称，在浙江嘉兴设有工厂，在中国通过品牌门店和电商渠道销售。", "founded": 1932}
+{"name": "美泰中国", "industries": ["retail", "entertainment"], "business": "玩具与玩具衍生内容的开发和销售", "intro": "美泰1945年创立于美国加利福尼亚州，旗下有芭比娃娃、风火轮、费雪、托马斯和朋友、UNO等玩具及游戏品牌。", "founded": 1945}
+{"name": "孩之宝中国", "industries": ["retail", "entertainment"], "business": "玩具、桌面游戏与衍生产品的开发和销售", "intro": "孩之宝1923年创立于美国罗得岛州，旗下有变形金刚、培乐多、小马宝莉、地产大亨和万智牌等玩具与游戏品牌。", "founded": 1923}
+{"name": "LVMH中国", "industries": ["fashion", "beauty", "food"], "business": "时装皮具、珠宝腕表、美妆与酒类品牌经营", "intro": "LVMH是总部位于巴黎的奢侈品集团，1987年由路易威登与酩悦·轩尼诗合并而成，旗下有路易威登、迪奥、蒂芙尼、宝格丽、丝芙兰等品牌。", "founded": 1987}
+{"name": "路易威登中国", "industries": ["fashion", "retail"], "business": "皮具、箱包、成衣与配饰的零售", "intro": "路易威登1854年在巴黎创立，以旅行箱和Monogram印花皮具著称，1992年在北京开设中国内地首家门店，是LVMH集团的核心品牌。", "founded": 1854}
+{"name": "迪奥中国", "industries": ["fashion", "beauty", "retail"], "business": "高级时装、皮具、珠宝与香水化妆品的经营", "intro": "迪奥1946年由克里斯汀·迪奥在巴黎创立，次年推出“新风貌”系列，产品包括高级定制、成衣、手袋、珠宝和香水化妆品，隶属LVMH集团。", "founded": 1946}
+{"name": "开云集团中国", "industries": ["fashion"], "business": "时装、皮具、珠宝与眼镜品牌的经营", "intro": "开云集团总部位于巴黎，由弗朗索瓦·皮诺创办的企业转型而来，旗下有古驰、圣罗兰、葆蝶家、巴黎世家和宝诗龙等品牌。", "founded": 1963}
+{"name": "历峰集团中国", "industries": ["fashion"], "business": "珠宝、腕表与书写工具品牌的经营", "intro": "历峰集团1988年在瑞士成立，旗下有卡地亚、梵克雅宝两大珠宝品牌，以及积家、万国、江诗丹顿、朗格腕表和万宝龙。", "founded": 1988}
+{"name": "爱马仕中国", "industries": ["fashion", "retail"], "business": "皮具、丝巾、成衣与腕表的零售", "intro": "爱马仕1837年以马具制作在巴黎起家，由爱马仕家族控制，以铂金包、凯莉包和丝巾著称，1997年在北京开设中国内地首家专卖店。", "founded": 1837}
+{"name": "香奈儿中国", "industries": ["fashion", "beauty", "retail"], "business": "时装、手袋、腕表珠宝与香水美妆的经营", "intro": "香奈儿由嘉柏丽尔·香奈儿1910年在巴黎创立，代表产品有N°5香水、2.55手袋和斜纹软呢套装，为韦特海默家族持有的私人企业。", "founded": 1910}
+{"name": "古驰中国", "industries": ["fashion", "retail"], "business": "皮具、成衣、鞋履与配饰的零售", "intro": "古驰1921年由古驰奥·古驰在佛罗伦萨创立，以马衔扣、竹节包和双G标志著称，是开云集团旗下的主要品牌。", "founded": 1921}
+{"name": "卡地亚中国", "industries": ["fashion", "retail"], "business": "珠宝、腕表与配饰的零售", "intro": "卡地亚1847年在巴黎创立，代表作品有LOVE手镯、Trinity三色金戒指、猎豹系列珠宝和Tank、Santos腕表，隶属历峰集团。", "founded": 1847}
+{"name": "蒂芙尼中国", "industries": ["fashion", "retail"], "business": "珠宝、钻石首饰与腕表的零售", "intro": "蒂芙尼1837年在纽约创立，以六爪镶嵌订婚钻戒和“蒂芙尼蓝”包装著称，2021年起隶属LVMH集团。", "founded": 1837}
+{"name": "施华洛世奇中国", "industries": ["fashion", "retail"], "business": "人造水晶首饰、配饰与摆件的零售", "intro": "施华洛世奇1895年由丹尼尔·施华洛世奇在奥地利瓦腾斯创立，以切割水晶工艺著称，为家族企业，在中国通过专卖店和电商渠道销售。", "founded": 1895}
+{"name": "斯沃琪集团中国", "industries": ["fashion", "retail"], "business": "腕表的品牌经营、销售与售后服务", "intro": "斯沃琪集团总部位于瑞士比尔，旗下有宝玑、宝珀、欧米茄、浪琴、天梭、美度、斯沃琪等腕表品牌，并拥有机芯制造企业ETA。", "founded": 1983}
+{"name": "拉夫劳伦中国", "industries": ["fashion", "retail"], "business": "服装、配饰与家居用品的零售", "intro": "拉夫劳伦由设计师拉夫·劳伦1967年在纽约以领带业务创立，以Polo衫和马球标志著称，品牌线包括Polo Ralph Lauren和Purple Label等。", "founded": 1967}
+{"name": "蔻驰中国", "industries": ["fashion", "retail"], "business": "皮具手袋、鞋履与配饰的零售", "intro": "蔻驰1941年在纽约以家庭皮具作坊起步，以手套皮手袋和马车标志著称，隶属美国Tapestry集团，中国是其主要海外市场之一。", "founded": 1941}
+{"name": "卡普里控股中国", "industries": ["fashion", "retail"], "business": "手袋、成衣与鞋履品牌的经营", "intro": "卡普里控股由迈克高仕（Michael Kors）公司更名而来，经营Michael Kors和以高跟鞋著称的Jimmy Choo等品牌。"}
+{"name": "PVH中国", "industries": ["fashion"], "business": "服装与内衣品牌的经营和批发零售", "intro": "PVH是总部位于纽约的服装集团，历史可追溯至1881年，核心品牌为卡尔文·克莱恩（Calvin Klein）和汤米·希尔费格（Tommy Hilfiger）。", "founded": 1881}
+{"name": "百胜中国", "industries": ["catering"], "business": "肯德基、必胜客等连锁餐厅的经营", "intro": "百胜中国2016年从美国百胜餐饮集团分拆独立，在中国内地拥有肯德基、必胜客、塔可贝尔的独家经营权，并拥有小肥羊、黄记煌和合资的Lavazza咖啡。", "founded": 1987}
+{"name": "麦当劳中国", "industries": ["catering"], "business": "汉堡、炸鸡、咖啡等快餐的连锁经营", "intro": "麦当劳1990年在深圳开设中国内地首家餐厅，2017年起由中信系资本与麦当劳等股东共同持有内地和香港业务，旗下有麦咖啡和麦乐送服务。"}
+{"name": "星巴克中国", "industries": ["catering"], "business": "咖啡饮品、烘焙食品的连锁门店经营", "intro": "星巴克1971年创立于美国西雅图，1999年在北京开设中国内地首店，在上海设有臻选烘焙工坊，在江苏昆山建有咖啡创新产业园。", "founded": 1971}
+{"name": "汉堡王中国", "industries": ["catering"], "business": "汉堡、小食等快餐的连锁经营", "intro": "汉堡王是源自美国的快餐品牌，以火烤牛肉“皇堡”为代表产品，隶属餐饮品牌国际集团（RBI），2005年在上海开设中国内地首店。"}
+{"name": "达美乐中国", "industries": ["catering"], "business": "比萨的连锁经营与外送服务", "intro": "达美乐1960年创立于美国密歇根州，以比萨外送著称，在中国内地、香港和澳门由总特许经营商达势股份运营，承诺30分钟外送。", "founded": 1960}
+{"name": "赛百味中国", "industries": ["catering"], "business": "现制潜艇堡三明治的连锁经营", "intro": "赛百味1965年创立于美国康涅狄格州，以顾客自选配料的潜艇三明治为主要产品，采用特许经营模式，1995年进入中国。", "founded": 1965}
+{"name": "必胜客中国", "industries": ["catering"], "business": "比萨、意面与西式休闲餐的连锁经营", "intro": "必胜客1958年创立于美国堪萨斯州威奇托，1990年在北京开设中国首店，在中国内地由百胜中国独家经营，提供堂食和外送。", "founded": 1958}
+{"name": "Tims天好咖啡", "industries": ["catering"], "business": "咖啡、贝果与暖食的连锁门店经营", "intro": "Tims天好咖啡源自加拿大的Tim Hortons，2019年在上海开设中国首店，以“咖啡+暖食”为经营特色，由笛卡尔资本等股东投资。", "founded": 1964}
+{"name": "COSTA咖啡中国", "industries": ["catering", "food"], "business": "连锁咖啡店与即饮咖啡产品的经营", "intro": "COSTA 1971年由科斯塔兄弟在伦敦创立，2006年进入中国，现隶属可口可乐公司，除门店外还供应瓶装即饮咖啡和自助咖啡机。", "founded": 1971}
+{"name": "万豪国际中国", "industries": ["travel"], "business": "酒店品牌的管理与特许经营", "intro": "万豪总部位于美国马里兰州，2016年收购喜达屋，旗下有丽思卡尔顿、瑞吉、JW万豪、喜来登、威斯汀、万怡等品牌，会员计划为万豪旅享家。", "founded": 1927}
+{"name": "希尔顿大中华区", "industries": ["travel"], "business": "酒店品牌的管理与特许经营", "intro": "希尔顿1919年由康拉德·希尔顿在美国创立，1988年在上海开业其中国内地首家酒店，旗下有华尔道夫、康莱德、希尔顿、希尔顿欢朋等品牌。", "founded": 1919}
+{"name": "洲际酒店集团大中华区", "industries": ["travel"], "business": "酒店品牌的管理与特许经营", "intro": "洲际酒店集团（IHG）总部位于英国，1984年以北京丽都假日饭店进入中国，旗下有洲际、华邑、皇冠假日、假日酒店和智选假日等品牌。"}
+{"name": "雅高集团大中华区", "industries": ["travel"], "business": "酒店品牌的管理与特许经营", "intro": "雅高总部位于法国，旗下有莱佛士、费尔蒙、索菲特、诺富特、美居、宜必思等品牌，在中国与华住集团合作发展部分中端和经济型酒店。", "founded": 1967}
+{"name": "凯悦酒店集团大中华区", "industries": ["travel"], "business": "酒店品牌的管理与特许经营", "intro": "凯悦总部位于美国芝加哥，由普利兹克家族创办，旗下有柏悦、君悦、凯悦、安达仕、凯悦嘉轩等品牌，在上海、北京等城市管理多家高端酒店。", "founded": 1957}

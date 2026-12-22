@@ -1,0 +1,60 @@
+{"name": "山东海化集团", "industries": ["chemicals"], "business": "纯碱、原盐、氯化钙、溴素等海洋化工产品", "intro": "位于潍坊滨海地区的盐化工企业，以当地卤水资源为基础生产纯碱、溴素和各类无机盐，核心上市公司为山东海化。"}
+{"name": "济南城市投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设、片区开发与城市运营", "intro": "济南市属国有城市建设企业，承担城市道路、公共设施和重点片区的投资、开发与运营。"}
+{"name": "济南金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、融资担保与基金管理", "intro": "济南市属国有金融控股企业，持有地方金融机构股权，并为当地企业提供担保、基金等融资服务。"}
+{"name": "济南产业发展投资集团", "industries": ["private_equity", "conglomerate"], "business": "产业投资、股权管理与产业园区运营", "intro": "济南市属国有产业投资企业，围绕当地重点产业开展股权投资和产业载体运营。"}
+{"name": "济南公交集团", "industries": ["transport"], "business": "城市公共汽车、无轨电车客运与场站运营", "intro": "济南市地面公共交通的主要运营企业，经营市区常规公交、快速公交和无轨电车线路。"}
+{"name": "济南水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与供排水工程", "intro": "济南市属国有水务企业，负责城区的原水调配、自来水供应和污水处理。"}
+{"name": "济南热力集团", "industries": ["utilities"], "business": "城市集中供热的生产、输配与服务", "intro": "济南市的国有供热企业，为城区居民和公共建筑提供冬季集中供暖，并负责热源和热网的建设维护。"}
+{"name": "济南历下控股集团", "industries": ["conglomerate", "real_estate"], "business": "区属国有资产经营、产业投资与楼宇运营", "intro": "济南市历下区的国有控股集团，从事区内国有资产经营、城市开发和产业投资。"}
+{"name": "青岛华通国有资本运营(集团)", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "青岛市属国有资本运营公司，由当地原机械等工业系统的国有资产重组形成，持有海信集团控股公司等企业股权，并从事产业投资。"}
+{"name": "海信集团", "industries": ["appliances", "electronics", "components"], "business": "电视、冰箱、空调、激光显示与智能交通产品", "intro": "创立于青岛的家电与电子企业，拥有海信、容声、科龙、gorenje、ASKO等品牌，旗下上市公司包括海信视像和海信家电；经混合所有制改革后不再由青岛市国资委实际控制。", "founded": 1969, "ownership": "private"}
+{"name": "青岛能源集团", "industries": ["utilities"], "business": "城市燃气供应与集中供热", "intro": "青岛市属国有能源企业，由当地燃气、供热企业整合而成，负责市区天然气供应和冬季供暖。"}
+{"name": "烟台市城市发展集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设、片区开发与资产运营", "intro": "烟台市属国有城市建设企业，承担当地城市基础设施和重点片区的投资建设。"}
+{"name": "潍坊市投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "潍坊市属国有投资集团，从事产业投资、国有资产经营和金融股权管理。"}
+{"name": "潍柴控股集团", "industries": ["machinery", "auto_parts", "auto"], "business": "发动机、变速箱、车桥与动力总成系统", "intro": "山东重工集团旗下的动力装备企业，以柴油发动机起家，形成发动机、变速箱、车桥配套的重型动力总成业务，核心上市公司为潍柴动力。", "founded": 1946}
+{"name": "潍坊城市建设发展投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "潍坊市属国有城市建设企业，承担当地基础设施和城市开发项目的投融资与建设。"}
+{"name": "淄博市城市资产运营集团", "industries": ["construction", "property_services", "real_estate"], "business": "城市基础设施建设与城市资产运营", "intro": "淄博市属国有城市运营企业，负责当地城市基础设施建设和公共资产的经营管理。"}
+{"name": "济宁城投控股集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与产业投资", "intro": "济宁市属国有城市建设企业，承担当地城市基础设施和公共项目的投资建设，并开展产业投资。"}
+{"name": "济宁能源发展集团", "industries": ["coal", "shipping", "power"], "business": "煤炭开采、内河港航物流与电力生产", "intro": "济宁市属国有能源企业，以煤炭生产为基础，依托京杭大运河发展内河港口、航运和大宗物资物流。"}
+{"name": "临沂城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "临沂市属国有城市建设企业，承担当地市政设施、公共建筑和片区开发项目。"}
+{"name": "临沂文旅集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文旅项目投资", "intro": "临沂市属国有文化旅游企业，从事沂蒙地区文旅资源的投资、开发和经营。"}
+{"name": "泰安市国有资本运营集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "泰安市的国有资本运营平台，从事市属国有股权管理和产业投资。"}
+{"name": "威海市文化旅游集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文旅项目投资", "intro": "威海市属国有文化旅游企业，从事当地滨海旅游资源的开发、景区和酒店经营。"}
+{"name": "威海城市发展集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设、房地产开发与城市服务", "intro": "威海市属国有城市建设企业，承担当地基础设施建设和城市综合开发。"}
+{"name": "东营市国有资本投资控股集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "东营市的国有资本投资平台，从事市属国有资本投资和股权管理。"}
+{"name": "日照市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "日照国控投资集团旗下的城市建设企业，承担日照市基础设施和城市开发项目。"}
+{"name": "德州市国有资本投资运营集团", "industries": ["conglomerate"], "business": "国有资本投资运营、产业投资与资产管理", "intro": "德州市的国有资本投资运营平台，从事市属国有股权管理和产业投资。"}
+{"name": "聊城市国有资本投资控股集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "聊城市的国有资本投资平台，从事市属国有资本投资和企业股权管理。"}
+{"name": "滨州市国有资本投资运营集团", "industries": ["conglomerate"], "business": "国有资本投资运营、产业投资与资产管理", "intro": "滨州市的国有资本投资运营平台，从事市属国有股权管理和产业投资。"}
+{"name": "枣庄市国有资本运营集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "枣庄市的国有资本运营平台，从事市属国有资产经营和产业投资。"}
+{"name": "菏泽投资发展集团", "industries": ["conglomerate", "construction"], "business": "国有资本投资、基础设施建设与产业投资", "intro": "菏泽市的国有投资企业，从事当地基础设施、公共项目和产业项目的投资。"}
+{"name": "上海交运集团", "industries": ["logistics", "transport", "auto_parts"], "business": "道路客运、货运物流、汽车零部件与汽车销售服务", "intro": "上海市的国有交通运输企业集团，旗下上市公司为交运股份，业务由传统道路运输延伸至汽车零部件制造和汽车后市场服务。"}
+{"name": "上海华虹(集团)有限公司", "industries": ["semiconductor"], "business": "集成电路晶圆制造、芯片设计与智能卡应用", "intro": "因国家“909”工程而设立的集成电路制造企业集团，旗下有华虹半导体、上海华力等晶圆代工企业，提供从特色工艺到先进逻辑工艺的制造服务。", "founded": 1996}
+{"name": "上海爱建集团", "industries": ["other_finance", "asset_management", "private_equity"], "business": "信托、融资租赁、资产管理与私募股权投资", "intro": "由上海工商界人士集资创建的爱国建设公司发展而来，旗下有爱建信托、爱建租赁等企业，控股股东为民营企业均瑶集团。", "founded": 1979, "ownership": "private"}
+{"name": "上海张江(集团)有限公司", "industries": ["real_estate", "property_services", "private_equity"], "business": "科技园区开发、产业载体运营与科技投资", "intro": "上海张江高科技园区的开发建设主体，负责张江科学城的产业空间开发和创新服务，旗下上市公司为张江高科。", "founded": 1992}
+{"name": "上海国有资本投资有限公司", "industries": ["private_equity", "asset_management"], "business": "国有资本投资、产业母基金与科创投资", "intro": "上海市属国有资本投资平台，与上海科技创业投资（集团）重组后，以母基金和直接投资方式投向集成电路、生物医药和人工智能等产业。", "founded": 2010}
+{"name": "上海交通投资(集团)有限公司", "industries": ["transport", "construction"], "business": "公路、交通枢纽等设施的投资、建设与管理", "intro": "上海市的国有交通投资企业，承担公路和交通枢纽等基础设施的投资、建设管理与养护。"}
+{"name": "上海申迪(集团)有限公司", "industries": ["travel", "real_estate"], "business": "国际旅游度假区开发、投资与配套运营", "intro": "上海国际旅游度假区的国有开发主体，与华特迪士尼公司合资建设上海迪士尼度假区，并负责度假区周边土地和配套设施开发。", "founded": 2010}
+{"name": "上海燃气(集团)有限公司", "industries": ["utilities"], "business": "天然气采购、管网输配与销售服务", "intro": "上海市的城市燃气供应企业，隶属申能（集团），负责全市天然气的统筹采购、管网输配和终端供应。"}
+{"name": "上海联和投资有限公司", "industries": ["private_equity", "semiconductor"], "business": "高新技术产业、金融与现代服务业的股权投资", "intro": "上海市属国有投资公司，长期投资集成电路、显示、医疗设备等产业，参与发起或投资了兆芯、和辉光电、联影医疗等企业。", "founded": 1994}
+{"name": "上海市城市建设设计研究总院", "industries": ["engineering"], "business": "道路桥梁、轨道交通、给排水与水利工程设计", "intro": "上海城投（集团）旗下的市政工程设计机构，承担城市道路、桥梁隧道、轨道交通、水务和景观等工程的规划、勘察与设计。", "founded": 1963}
+{"name": "上海国际信托", "industries": ["other_finance", "asset_management"], "business": "资产管理信托、财富管理与家族信托", "intro": "国内较早设立的信托公司之一，由上海国际集团的信托业务发展而来，后成为上海浦东发展银行的控股子公司，并曾参与发起上投摩根基金。", "founded": 1981}
+{"name": "上海贝岭", "industries": ["semiconductor"], "business": "电源管理、信号链等模拟与数模混合集成电路", "intro": "国内较早上市的集成电路企业，产品包括电源管理芯片、计量芯片、存储器和功率器件，控股股东为中国电子旗下的华大半导体。", "founded": 1988}
+{"name": "光明肉业", "industries": ["food", "agriculture"], "business": "猪肉、牛羊肉、罐头与休闲食品的生产销售", "intro": "光明食品（集团）旗下的肉类与食品上市公司，原名上海梅林，拥有“梅林”罐头、“大白兔”奶糖、“冠生园”蜂制品等品牌，并持股新西兰银蕨农场牛肉业务。"}
+{"name": "上海良友(集团)", "industries": ["food", "retail", "agriculture"], "business": "粮食收储、大米与食用油加工、销售", "intro": "上海市的国有粮油企业，后并入光明食品（集团），承担地方粮食储备与市场供应，拥有“海狮”食用油、“乐惠”大米等品牌。"}
+{"name": "深圳市投资控股", "industries": ["conglomerate", "securities", "real_estate"], "business": "科技金融、科技园区与产业股权投资", "intro": "深圳市属国有资本投资公司，由三家市级资产经营公司合并组建，控股国信证券、国任保险、怡亚通等企业，并开发运营深圳湾科技园区。", "founded": 2004, "standing": ["global500"]}
+{"name": "深圳地铁集团", "industries": ["transport", "real_estate"], "business": "地铁建设运营、轨道上盖物业与工程管理", "intro": "深圳市属国有轨道交通企业，负责全市大部分地铁线路的建设和运营，以“轨道加物业”模式开发沿线地产，也是万科企业的第一大股东。", "founded": 1998}
+{"name": "深圳能源", "industries": ["power", "utilities", "environment"], "business": "火电、燃气发电、新能源发电与垃圾焚烧处理", "intro": "深圳市国资控股的能源上市公司，业务包括燃煤与燃气发电、风电光伏、城市燃气和固体废物处理，发电项目分布于国内多个省区及境外。", "founded": 1991}
+{"name": "深圳市特区建设发展集团", "industries": ["construction", "real_estate"], "business": "重大基础设施、新城片区与产业空间开发", "intro": "深圳市属国有建设开发企业，承担市内重点片区、海洋与地下空间等基础设施项目的投资、建设和运营。"}
+{"name": "深圳市燃气集团", "industries": ["utilities", "power"], "business": "城市管道天然气、天然气贸易与综合能源", "intro": "深圳市国资控股的城市燃气企业，供气范围由深圳扩展至国内多个城市，并经营液化天然气接收储运、燃气发电和光伏相关业务。", "founded": 1982}
+{"name": "深圳市创新投资集团", "industries": ["private_equity"], "business": "创业投资、私募股权与政府引导基金管理", "intro": "深圳市政府发起设立的创业投资机构，简称“深创投”，投资方向以信息技术、智能制造、生物医药、新能源等领域的中小科技企业为主。", "founded": 1999}
+{"name": "深圳市人才安居集团", "industries": ["real_estate", "property_services"], "business": "人才住房、保障性住房的建设与租赁运营", "intro": "深圳市属国有独资企业，承担全市人才住房和保障性住房的投资、建设、收购与运营，简称“深安居”。", "founded": 2016}
+{"name": "深圳市机场集团", "industries": ["aviation"], "business": "机场运营、航空地面服务与临空经济开发", "intro": "深圳宝安国际机场的建设和运营管理主体，旗下上市公司为深圳机场，业务涵盖航空保障、物流、商业广告和临空区域开发。"}
+{"name": "深圳巴士集团", "industries": ["transport"], "business": "城市公共汽车客运、出租车与充电运营", "intro": "深圳市的国有控股公交企业，2004年引入香港九巴等战略投资者，除常规公交外还经营旅游包车、出租车、场站和新能源充电业务。", "founded": 1975}
+{"name": "深圳地铁置业", "industries": ["real_estate"], "business": "轨道上盖物业与城市综合体开发", "intro": "深圳地铁集团旗下的房地产企业，主要在地铁车辆段和站点上盖开发住宅、商业与办公项目。"}
+{"name": "深圳市环境水务集团", "industries": ["utilities", "environment"], "business": "供水、污水处理与固体废物处理", "intro": "深圳市属国有环境水务企业，以深圳水务集团为主要成员，负责全市大部分供排水业务，并从事水环境治理和固废处理。"}
+{"name": "深圳高速公路集团", "industries": ["transport", "environment", "power"], "business": "收费公路投资运营、固废处理与清洁能源", "intro": "深圳国际控股旗下的公路上市公司，主要投资经营深圳及广东等地的高速公路，并投资餐厨垃圾处理和风力发电项目。", "founded": 1996}
+{"name": "深圳市天健集团", "industries": ["construction", "real_estate", "property_services"], "business": "市政工程施工、房地产开发与城市服务", "intro": "由南下深圳的基建工程兵部队转业组建的企业发展而来，从事市政道路、房建施工、房地产开发和道路养护等城市服务，现属深圳市特区建工集团。", "founded": 1983}
+{"name": "深圳市前海开发投资控股", "industries": ["real_estate", "construction"], "business": "前海片区土地开发、基础设施与产业载体建设", "intro": "深圳前海合作区的国有开发主体，负责区内基础设施建设、楼宇载体开发运营和相关产业投资。", "founded": 2011}
+{"name": "深圳市资本运营集团", "industries": ["private_equity", "asset_management"], "business": "国有资本运营、战略并购与股权投资", "intro": "深圳市属国有资本运营平台，前身为深圳市远致投资有限公司，从事战略性并购、私募股权投资和市值管理业务。", "founded": 2007}
+{"name": "深圳市高新投集团", "industries": ["other_finance", "private_equity"], "business": "融资担保、保证担保与科技企业创业投资", "intro": "深圳市为解决中小科技企业融资难题而设立的国有金融服务机构，业务包括融资担保、工程保函、小额贷款和创业投资。", "founded": 1994}

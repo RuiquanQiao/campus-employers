@@ -1,0 +1,60 @@
+{"name": "北京首钢股份", "industries": ["steel", "materials"], "business": "汽车板、电工钢、镀锡板等板材的生产与销售", "intro": "首钢股份是首钢集团的钢铁业务上市公司，主要生产基地为河北迁安的迁钢公司和曹妃甸的京唐公司，产品用于汽车、变压器、家电和食品包装。", "founded": 1999}
+{"name": "北京城建设计发展集团", "industries": ["engineering", "construction"], "business": "城市轨道交通勘察、设计、咨询与工程总承包", "intro": "北京城建设计发展集团的前身是为修建北京地铁而组建的设计机构，参与了北京地铁1号线设计，业务遍及多个城市的地铁和有轨电车项目，隶属北京城建集团。", "founded": 1958}
+{"name": "北京京能电力", "industries": ["power"], "business": "火力发电、供热与新能源发电", "intro": "京能电力是北京能源集团控股的发电企业，电厂主要分布在内蒙古、山西等地，部分机组向京津唐电网送电，并发展风电和光伏项目。"}
+{"name": "北京首创生态环保集团", "industries": ["environment", "utilities"], "business": "供水、污水处理、固废处理与水环境治理", "intro": "首创环保集团原名首创股份，是首创集团控股的环保企业，在全国多个城市以特许经营等方式投资运营水务和垃圾处理项目。", "founded": 1999}
+{"name": "天津渤海国有资产经营管理有限公司", "industries": ["other_finance"], "business": "国有资产经营管理与股权投资", "intro": "天津渤海国有资产经营管理有限公司是天津市属国有资本运营企业，持有并管理多家市属企业股权。"}
+{"name": "天津泰达投资控股", "industries": ["real_estate", "other_finance", "utilities", "environment"], "business": "区域开发、金融投资、公用事业与环保", "intro": "泰达控股因建设天津经济技术开发区而设立，旗下有渤海银行、泰达股份、滨海投资、津滨发展等企业，并在埃及开发中埃·泰达苏伊士经贸合作区。", "founded": 1984}
+{"name": "天津津联控股", "industries": ["conglomerate", "pharma", "food"], "business": "医药、公用事业、机电、酒类等领域的投资与管理", "intro": "津联控股是天津市属国有投资企业，隶属泰达控股，旗下有在香港上市的天津发展、王朝酒业等公司。"}
+{"name": "天津城市基础设施建设投资集团", "industries": ["transport", "construction", "real_estate", "utilities"], "business": "公路、轨道交通、水务等城市基础设施投资建设", "intro": "天津城投集团承担天津市重大基础设施的投融资、建设和运营，涉及海河两岸综合开发、高速公路、地铁和水务，旗下有创业环保等上市公司。", "founded": 2004}
+{"name": "天津港(集团)", "industries": ["shipping", "logistics"], "business": "集装箱、散杂货装卸与港口物流服务", "intro": "天津港集团经营天津港的码头、物流和港口服务业务，天津港为北方综合性人工深水港，服务京津冀和“三北”地区，旗下有天津港股份、天津港发展。"}
+{"name": "天津食品集团", "industries": ["food", "agriculture"], "business": "乳制品、粮油、肉类、种业与食品加工", "intro": "天津食品集团由天津农垦、二商、粮油、立达等市属企业联合重组而成，旗下品牌有海河乳品、利达面粉、迎宾肉制品等。", "founded": 2015}
+{"name": "天津渤海化工集团", "industries": ["chemicals"], "business": "氯碱、聚氯乙烯、丙烯、纯碱等化工产品生产", "intro": "渤化集团由天津市化工系统企业组建，历史渊源可追溯至范旭东创办的永利碱厂和天津化工厂，在天津南港工业区建有化工基地，旗下有上市公司渤海化学。"}
+{"name": "天津物产集团", "industries": ["trading", "logistics"], "business": "金属、矿产品、能源等大宗商品贸易与物流", "intro": "天津物产集团由原天津市物资系统改组而成，主要从事钢材、矿石、化工品等大宗商品贸易，后因债务问题进入重整。"}
+{"name": "天津轨道交通集团", "industries": ["transport"], "business": "城市轨道交通建设、运营与沿线资源开发", "intro": "天津轨道交通集团负责天津地铁线路的投融资、建设和运营管理，并开展地铁沿线商业、广告及上盖物业开发。"}
+{"name": "天津市政建设集团", "industries": ["construction"], "business": "道路、桥梁、管网等市政工程施工", "intro": "天津市政建设集团由天津市属市政工程施工企业组建，承担城市道路、桥梁、轨道交通和排水等工程的施工与建设。"}
+{"name": "天津建工集团", "industries": ["construction"], "business": "房屋建筑工程施工总承包与安装工程", "intro": "天津建工集团由天津市建筑工程局系统企业改制而来，从事住宅、公共建筑和工业建筑的施工总承包及相关安装、装饰业务。"}
+{"name": "天津医药集团", "industries": ["pharma", "medical_devices", "retail"], "business": "中成药、化学药的研发、生产与流通", "intro": "天津医药集团由天津市医药工商企业组建，旗下有生产速效救心丸的达仁堂（原中新药业）、津药药业、力生制药等企业。"}
+{"name": "天津农垦集团", "industries": ["agriculture", "food"], "business": "农牧业生产、乳品与食品加工", "intro": "天津农垦集团由天津市国有农场系统发展而来，经营奶牛养殖、种植和食品加工，2015年并入新组建的天津食品集团。"}
+{"name": "天津市建设投资集团", "industries": ["other_finance", "construction"], "business": "建设项目投资与管理"}
+{"name": "天津国有资本投资运营有限公司", "industries": ["other_finance", "private_equity"], "business": "国有股权持有、资本运作与投资管理", "intro": "天津国有资本投资运营有限公司是天津市属国有资本投资运营平台，承担市属企业股权管理、资本运作和产业投资职能。", "founded": 2017}
+{"name": "天津津投", "industries": ["other_finance"], "business": "国有资本投资与管理"}
+{"name": "天津港股份", "industries": ["shipping", "logistics"], "business": "散杂货与集装箱装卸、港口物流及配套服务", "intro": "天津港股份是天津港集团体系内在上海上市的港口经营企业，在天津港区经营煤炭、矿石、钢材、汽车和集装箱等货类码头。"}
+{"name": "天津创业环保集团", "industries": ["environment", "utilities"], "business": "污水处理、再生水、自来水与供热供冷服务", "intro": "创业环保是天津城投集团控股的水务环保企业，运营天津津沽、咸阳路等污水处理厂，并在贵阳、西安、杭州等地投资运营水务项目。"}
+{"name": "天津滨海新区建设投资集团", "industries": ["construction", "real_estate"], "business": "滨海新区基础设施投资、建设与土地开发", "intro": "天津滨海新区建设投资集团是滨海新区区属国有企业，承担区内道路、交通枢纽等基础设施的投融资和建设，并开展土地整理与区域开发。"}
+{"name": "天津保税区投资控股集团", "industries": ["real_estate", "property_services", "other_finance"], "business": "天津港保税区及空港区域开发、公用事业与投资", "intro": "天津保税区投资控股集团是天津港保税区的国有投资平台，从事园区开发建设、公用设施服务和产业投资。"}
+{"name": "天津机电工业控股", "industries": ["machinery", "power_equipment", "auto_parts"], "business": "动力机械、电工电气、重型装备与汽车零部件制造", "intro": "天津机电工业控股是天津市属装备制造集团，由市机械、电工系统企业组建，旗下有从事输配电设备的百利电气、天锻压力机等企业。"}
+{"name": "河钢集团", "industries": ["steel", "metals", "trading"], "business": "钢铁冶炼与加工、钒钛产品、矿山及海外钢贸", "intro": "河钢集团由唐钢集团与邯钢集团联合组建，主要子公司有唐钢、邯钢、宣钢、承钢等，并在塞尔维亚经营斯梅代雷沃钢厂，控股瑞士德高公司。", "founded": 2008, "standing": ["global500"]}
+{"name": "冀中能源集团", "industries": ["coal", "pharma", "chemicals"], "business": "煤炭开采洗选、制药、煤化工与装备制造", "intro": "冀中能源集团由金能集团与峰峰集团重组而成，生产炼焦煤和动力煤，并控股华北制药集团，旗下有冀中能源股份、华北制药等上市公司。", "founded": 2008}
+{"name": "河北建设投资集团", "industries": ["power", "utilities", "transport"], "business": "火电、风电、光伏、天然气与基础设施投资", "intro": "河北建投集团是河北省属投资企业，以能源为主业，旗下有建投能源和新天绿色能源两家上市公司，并参与省内铁路、港口、水务等项目投资。"}
+{"name": "河北交通投资集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设、运营与交通物流", "intro": "河北交投集团是河北省属交通基础设施投资企业，承担省内高速公路的投融资、建设、收费运营和沿线服务区经营。"}
+{"name": "河北港口集团", "industries": ["shipping", "logistics"], "business": "煤炭、矿石、集装箱等港口装卸与物流", "intro": "河北港口集团由秦皇岛港务集团发展而来，后整合省内港口资源，经营秦皇岛港、唐山港、黄骅港部分码头，旗下有秦港股份。", "founded": 2009}
+{"name": "河北省国有资产控股运营有限公司", "industries": ["other_finance", "trading"], "business": "国有资产运营、股权管理与大宗商品贸易", "intro": "河北省国有资产控股运营有限公司是河北省属国有资本运营平台，承接和管理省属企业股权及改制资产，并开展投资和贸易业务。"}
+{"name": "河北建工集团", "industries": ["construction", "engineering"], "business": "房屋建筑、安装与市政工程施工总承包", "intro": "河北建工集团是河北省属建筑施工企业，承担公共建筑、住宅、工业厂房及市政基础设施的施工总承包，并开展设备安装和装饰业务。"}
+{"name": "河北省文化旅游投资集团", "industries": ["travel", "culture"], "business": "文化旅游项目投资、景区开发与酒店经营", "intro": "河北旅投集团是河北省属文化旅游投资平台，从事景区、酒店、旅游交通和康养项目的投资与运营，并承办省内旅游产业活动。"}
+{"name": "河北机场管理集团", "industries": ["aviation"], "business": "机场运营管理与航空地面服务", "intro": "河北机场管理集团是河北省属航空运输保障企业，管理石家庄正定国际机场和秦皇岛北戴河机场等，业务纳入首都机场集团协同管理。", "founded": 2003}
+{"name": "唐山港集团", "industries": ["shipping", "logistics"], "business": "铁矿石、煤炭、钢材等散杂货港口装卸与物流", "intro": "唐山港集团主要经营唐山港京唐港区的码头，货种以铁矿石、煤炭和钢材为主，服务唐山及周边钢铁企业，属河北港口集团体系。"}
+{"name": "石家庄国控集团", "industries": ["other_finance", "construction", "property_services"], "business": "城市国有资本投资、运营与基础设施建设", "intro": "石家庄国控集团是石家庄市属国有资本投资运营企业，承担市级产业投资、城市建设和国有资产经营职能。"}
+{"name": "河钢股份", "industries": ["steel", "metals"], "business": "热轧、冷轧板材、棒线材与钒钛产品生产", "intro": "河钢股份由唐钢股份吸收合并邯郸钢铁和承德钒钛而成，是河钢集团的钢铁主业上市公司，产品包括汽车板、家电板、建筑用钢及钒制品。"}
+{"name": "冀东水泥", "industries": ["building_materials", "environment"], "business": "水泥、熟料、砂石骨料与水泥窑协同处置", "intro": "冀东水泥发源于唐山，由金隅集团控股，主要市场在京津冀及北方地区，使用“盾石”等品牌，利用水泥窑处置危险废物和生活垃圾。", "founded": 1994}
+{"name": "邯郸钢铁集团", "industries": ["steel"], "business": "汽车板、家电板、中厚板、重轨等钢材生产", "intro": "邯钢以上世纪九十年代“模拟市场核算、实行成本否决”的管理经验闻名全国，2008年与唐钢集团联合组建河北钢铁集团，现为河钢集团的骨干子公司。", "founded": 1958}
+{"name": "承德钒钛", "industries": ["steel", "metals", "materials"], "business": "含钒钢材、五氧化二钒、钒铁与钛产品生产", "intro": "承钢依托承德地区的钒钛磁铁矿资源，是中国钒钛产业的发源地之一，主要产品有含钒高强度钢筋、钒铁、钒氮合金，隶属河钢集团。", "founded": 1954}
+{"name": "河北雄安新区投资", "industries": ["construction", "real_estate", "other_finance"], "business": "雄安新区基础设施、住房建设与城市运营", "intro": "中国雄安集团由河北省设立，是雄安新区开发建设的主要载体，承担容东片区等安置住房、道路、生态和智能城市项目的投融资与建设。", "founded": 2017}
+{"name": "上海国际港务(集团)", "industries": ["shipping", "logistics"], "business": "集装箱与散杂货装卸、港口物流及服务", "intro": "上港集团是上海港公共码头的运营商，经营外高桥、洋山深水港等集装箱码头，其中洋山四期为自动化码头，并投资以色列海法新港。"}
+{"name": "上海电气", "industries": ["power_equipment", "machinery", "nuclear", "wind"], "business": "火电、核电、风电设备与电梯、机床等装备制造", "intro": "上海电气由上海市机电工业系统发展而来，生产汽轮机、发电机、核电主设备和风电机组，并通过上海三菱电梯生产电梯，另有工程总承包业务。"}
+{"name": "光明食品(集团)", "industries": ["food", "agriculture", "retail"], "business": "乳制品、糖酒、肉类、罐头等食品制造与分销零售", "intro": "光明食品集团由上海益民、农工商、锦江等企业的食品资产整合组建，旗下有光明乳业、梅林、大白兔、冠生园、石库门等品牌及良友便利店。", "founded": 2006}
+{"name": "上海建工集团", "industries": ["construction", "engineering", "real_estate", "building_materials"], "business": "建筑施工、设计咨询、建材工业与房产开发", "intro": "上海建工由上海市建筑工程管理局改制而来，承建过东方明珠、金茂大厦、上海中心大厦、国家会展中心等工程，并从事市政、园林和混凝土业务。", "founded": 1953, "standing": ["global500"]}
+{"name": "上海隧道工程", "industries": ["construction", "engineering", "machinery"], "business": "隧道、轨道交通、道路桥梁工程与盾构机制造", "intro": "隧道股份由上海市隧道工程公司发展而来，承建过打浦路隧道、上海长江隧道等越江工程，以软土地区盾构施工见长，并自制盾构掘进机。", "founded": 1965}
+{"name": "上海国际集团", "industries": ["other_finance", "private_equity"], "business": "金融机构股权管理、国有资本运营与产业基金", "intro": "上海国际集团是上海市属国有资本运营平台，持有浦发银行、国泰海通证券、上海农商银行等金融机构股权，并发起管理多支产业投资基金。", "founded": 2000}
+{"name": "锦江国际(集团)", "industries": ["travel", "transport", "catering"], "business": "酒店、旅行社、汽车客运与餐饮", "intro": "锦江国际起源于董竹君创办的锦江川菜馆，旗下有锦江、维也纳、7天等酒店品牌，并收购法国卢浮酒店集团和丽笙酒店集团，还经营锦江出租车。"}
+{"name": "东方国际(集团)", "industries": ["trading", "textiles", "logistics", "fashion"], "business": "纺织服装进出口贸易、时尚产业与国际物流", "intro": "东方国际集团由上海市属外贸企业组建，后与上海纺织集团联合重组，业务涵盖纺织制造、服装品牌和国际货运，旗下有东方创业、申达股份。", "founded": 1994}
+{"name": "上海华谊控股集团", "industries": ["chemicals", "auto_parts", "materials"], "business": "甲醇、醋酸、丙烯酸等化工品与轮胎制造", "intro": "上海华谊由上海市化工局系统改制而来，旗下华谊集团股份生产煤化工、丙烯酸及酯等产品，并经营双钱轮胎；含氟材料由三爱富等企业承担。"}
+{"name": "上海实业(集团)", "industries": ["conglomerate", "pharma", "real_estate", "transport"], "business": "医药、基础设施、房地产与消费品投资", "intro": "上海实业集团由上海市政府在香港设立，是上海市的境外窗口企业，旗下有上海医药、上海实业控股、上实发展等公司，并持有南洋兄弟烟草。", "founded": 1981}
+{"name": "上海城投(集团)", "industries": ["construction", "environment", "utilities", "real_estate"], "business": "道路、水务、环境设施投资建设与房产开发", "intro": "上海城投集团承担上海市重大基础设施的投资、建设和运营，业务包括路桥、供排水、垃圾处理和保障住房，旗下有城投控股、上海环境等，并参与投资上海中心大厦。", "founded": 1992}
+{"name": "上海久事(集团)", "industries": ["transport", "sports", "real_estate"], "business": "公共交通投资运营、体育赛事与房产物业", "intro": "久事集团是上海市属公共服务企业，旗下有久事公交、久事体育等，承办F1中国大奖赛、上海网球大师赛等赛事，并持有申通地铁集团股权。", "founded": 1987}
+{"name": "上海国盛(集团)", "industries": ["private_equity", "other_finance"], "business": "国有股权运营、产业投资与科技园区", "intro": "上海国盛集团是上海市属国有资本运营平台，持有上海多家上市公司的国有股权，发起设立产业转型升级等投资基金，并参与国产大飞机项目出资。", "founded": 2007}
+{"name": "上海地产(集团)", "industries": ["real_estate", "property_services"], "business": "旧区改造、保障住房、租赁住房与区域开发", "intro": "上海地产集团是上海市属城市更新平台，承担旧区改造、滩涂造地和保障房建设，参与世博地区和虹桥商务区开发，旗下有中华企业及租赁品牌“城方”。", "founded": 2002}
+{"name": "上海临港经济发展(集团)", "industries": ["property_services", "real_estate", "private_equity"], "business": "产业园区开发、运营与产业投资", "intro": "临港集团从事上海漕河泾开发区、临港新片区等园区的开发和运营，旗下有上市公司上海临港。"}
+{"name": "上海外高桥集团", "industries": ["property_services", "real_estate", "trading"], "business": "保税区园区开发、物业租赁与进出口贸易服务", "intro": "外高桥集团负责上海外高桥保税区及周边区域的开发，经营厂房、仓库、办公楼租赁，并提供进出口代理和物流服务，旗下有上市公司外高桥。"}
+{"name": "上海仪电(集团)", "industries": ["electronics", "software", "components", "cloud"], "business": "智慧城市、电子制造、智能算力与园区物业", "intro": "上海仪电由原上海市仪表电讯工业局改制而来，旗下有云赛智联、飞乐音响、华鑫股份等上市公司，历史上拥有上海牌电视机、飞乐音响等产品品牌。"}
+{"name": "东浩兰生(集团)", "industries": ["hr", "business_services", "trading"], "business": "人力资源服务、会展赛事与国际贸易", "intro": "东浩兰生集团由东浩集团与兰生集团重组而成，旗下上海外服从事人事管理和业务外包，兰生股份承办中国国际工业博览会等展会及上海马拉松。"}
+{"name": "上海机场(集团)", "industries": ["aviation"], "business": "机场运营管理、航空服务与机场商业", "intro": "上海机场集团统一经营管理浦东和虹桥两大国际机场，业务包括航空地面保障、机场商业和货运设施，旗下有上市公司上海机场。", "founded": 1998}

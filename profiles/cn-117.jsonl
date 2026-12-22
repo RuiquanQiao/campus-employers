@@ -1,0 +1,60 @@
+{"name": "中国商飞上海飞机设计研究院", "industries": ["aerospace", "engineering", "research"], "business": "民用飞机的总体设计、试验与适航验证", "intro": "上海飞机设计研究院隶属中国商飞，承担运-10、C909（原ARJ21）支线客机和C919干线客机的设计研发。", "founded": 1970}
+{"name": "中国商飞北京民用飞机技术研究中心", "industries": ["aerospace", "research"], "business": "民用飞机前沿技术与预先研究", "intro": "中国商飞设在北京的研发机构，从事民用飞机总体方案、材料结构、新能源飞行器等关键技术的预先研究。"}
+{"name": "中国核动力研究设计院", "industries": ["nuclear", "engineering", "research"], "business": "核反应堆工程研究、设计、试验与运行", "intro": "中国核动力研究设计院隶属中核集团，前身为909基地，承担核潜艇动力和“华龙一号”反应堆系统的研究设计。", "founded": 1965}
+{"name": "中国核电工程有限公司", "industries": ["nuclear", "engineering", "construction"], "business": "核电站、核化工工程的设计与总承包", "intro": "中国核电工程有限公司隶属中核集团，从事核电与核燃料循环工程的研发设计、采购和建设管理，是“华龙一号”设计单位之一。"}
+{"name": "中国兵器工业新技术推广研究所", "industries": ["defense", "machinery", "research"], "business": "兵器工业新技术推广与应用研究", "intro": "中国兵器工业集团所属研究所，从事兵器工业新技术的推广与应用，位于北京。"}
+{"name": "用友网络", "industries": ["software", "cloud"], "business": "企业资源计划、财务与人力资源管理软件", "intro": "用友由王文京等人创办，早期以财务软件起家，现有产品包括面向大型企业的用友BIP、U9和面向小微企业的畅捷通。", "founded": 1988}
+{"name": "金蝶国际", "industries": ["software", "cloud"], "business": "企业资源计划、财务管理软件与云服务", "intro": "金蝶由徐少春创办，以财务软件起步，主要产品包括面向大型企业的苍穹、星瀚，以及面向成长型企业的云星空、精斗云。", "founded": 1993}
+{"name": "浪潮软件", "industries": ["software"], "business": "电子政务、烟草行业信息化软件与系统集成", "intro": "浪潮软件是浪潮集团旗下的软件上市公司，主要为政府部门提供政务服务平台，为烟草行业提供营销与物流信息系统。"}
+{"name": "鼎捷数智", "industries": ["software", "iot"], "business": "制造与流通企业的ERP、MES、PLM软件", "intro": "鼎捷数智源自台湾鼎新电脑，以制造业管理软件见长，客户分布于大陆、台湾和东南亚，业务延伸至工业互联网平台。"}
+{"name": "久其软件", "industries": ["software", "advertising"], "business": "报表、集团财务管控软件与数字营销服务", "intro": "久其软件以报表管理和集团管控软件起家，为政府部门、中央企业提供决算、资产管理等系统，另设数字传播业务。", "founded": 1997}
+{"name": "汉得信息", "industries": ["software", "consulting"], "business": "SAP、Oracle等企业软件实施与自研数字化产品", "intro": "汉得信息以国外企业管理软件的咨询实施起家，后开发汉得融合中台等自有产品，为制造、消费等行业客户提供系统建设。", "founded": 1996}
+{"name": "泛微网络", "industries": ["software"], "business": "协同办公、流程管理与移动办公软件", "intro": "泛微网络由韦利东创办，产品包括面向大型组织的e-cology、面向中型企业的e-office和云端办公平台eteams。", "founded": 2001}
+{"name": "致远互联", "industries": ["software"], "business": "协同办公、业务流程与政务协同软件", "intro": "致远互联主营协同管理软件，产品有面向中小企业的A6、面向集团企业的A8和面向政府机构的G6，在科创板上市。", "founded": 2002}
+{"name": "蓝凌软件", "industries": ["software"], "business": "协同办公、知识管理与流程管理软件", "intro": "蓝凌软件以知识管理咨询和软件起家，产品包括EKP协同办公平台、企业门户和面向中小组织的移动办公产品。", "founded": 2001}
+{"name": "通达信息", "industries": ["software"], "business": "办公自动化与协同办公软件", "intro": "通达信科以“通达OA”办公自动化软件为主要产品，向政府机关、企事业单位提供公文、流程和日程管理功能。"}
+{"name": "管家婆", "industries": ["software"], "business": "中小企业进销存、财务与客户管理软件", "intro": "“管家婆”是任我行软件旗下的中小企业管理软件品牌，产品以进销存与财务一体化管理为主，另有客户关系管理软件。"}
+{"name": "远光软件", "industries": ["software", "power"], "business": "电力企业集团财务、资产与能源管理软件", "intro": "远光软件主要为电网、发电等能源企业提供集团财务和经营管理软件，由国家电网下属企业控股。", "ownership": "state"}
+{"name": "朗新科技", "industries": ["software", "power", "internet"], "business": "电力营销系统、充电聚合与能源互联网平台", "intro": "朗新科技为电网企业建设用电营销系统，并运营“新电途”充电聚合平台，与支付宝合作提供生活缴费服务。"}
+{"name": "博思软件", "industries": ["software", "fintech"], "business": "财政票据、非税收入与公共采购软件", "intro": "博思软件以财政电子票据和非税收入管理系统起家，主要客户为各级财政部门、医院和学校，并建设政府采购平台。", "founded": 2001}
+{"name": "税友股份", "industries": ["software", "accounting"], "business": "税务系统开发与企业财税云服务", "intro": "税友股份为税务机关开发征管系统，并以“亿企赢”等品牌向企业和代账机构提供申报、合规与财税咨询服务。"}
+{"name": "百望云", "industries": ["software", "cloud", "accounting"], "business": "电子发票、税务管理与供应链协同服务", "intro": "百望云是百望股份的电子发票与票据数字化品牌，为集团企业提供开票、收票、税务风险管理和数据分析服务。", "founded": 2015}
+{"name": "航天信息", "industries": ["software", "cybersecurity", "iot"], "business": "增值税防伪税控、财税与政企信息化产品", "intro": "航天信息隶属中国航天科工集团，曾承担增值税防伪税控系统建设，旗下有“诺诺”“爱信诺”等财税服务品牌。", "founded": 2000}
+{"name": "中望软件", "industries": ["software"], "business": "CAD、CAM、CAE等研发设计类工业软件", "intro": "中望软件主要产品为二维设计软件中望CAD和三维设计制造软件中望3D，用户涉及机械、建筑和职业教育等领域。", "founded": 1998}
+{"name": "安世亚太", "industries": ["software", "engineering"], "business": "工程仿真软件、仿真平台与增材制造服务", "intro": "安世亚太早期从事ANSYS仿真软件在中国的推广与服务，后开发自主仿真软件和综合仿真平台，客户以制造和国防企业为主。"}
+{"name": "数码大方", "industries": ["software"], "business": "CAD、CAM、PLM与制造执行软件", "intro": "数码大方以“CAXA”为品牌，提供电子图板、三维实体设计、数控编程和产品数据管理软件，用于制造企业和工科院校。"}
+{"name": "浩辰软件", "industries": ["software", "internet"], "business": "二维与三维CAD软件及移动看图应用", "intro": "浩辰软件的主要产品为浩辰CAD和移动端应用浩辰CAD看图王，服务机械、建筑等工程设计用户，在科创板上市。"}
+{"name": "概伦电子", "industries": ["software", "semiconductor"], "business": "EDA软件、半导体器件建模与特性测试仪器", "intro": "概伦电子由刘志宏等人创办，以器件建模工具BSIMProPlus和电路仿真工具NanoSpice为代表产品，客户为晶圆厂和芯片设计公司。", "founded": 2010}
+{"name": "广立微", "industries": ["software", "semiconductor", "instruments"], "business": "成品率提升EDA软件与晶圆级电性测试设备", "intro": "广立微电子由浙江大学背景团队发展而来，为晶圆厂提供测试芯片设计软件、WAT测试机和半导体数据分析系统。", "founded": 2003}
+{"name": "索辰科技", "industries": ["software"], "business": "多学科CAE仿真软件与仿真产品开发", "intro": "索辰科技由陈灏创办，自主开发流体、结构、电磁、声学等仿真软件，客户以航空航天、船舶等领域的科研院所为主。", "founded": 2006}
+{"name": "能科科技", "industries": ["software", "robotics", "ai"], "business": "制造业产品生命周期管理与智能制造系统", "intro": "能科科技以PLM与数字孪生系统实施见长，自研“乐仓”生产力中台，服务装备制造、汽车和电子等行业。", "founded": 2006}
+{"name": "青云科技", "industries": ["cloud", "software"], "business": "公有云、私有云、超融合与算力调度平台", "intro": "青云科技由黄允松等人创办，提供“QingCloud”公有云与私有云产品，并主导开源容器平台KubeSphere。", "founded": 2012}
+{"name": "优刻得", "industries": ["cloud", "ai"], "business": "公有云、私有部署、算力与数据中心服务", "intro": "优刻得即UCloud，由季昕华等人创办，是不隶属于大型互联网集团的云计算服务商，在乌兰察布等地建有数据中心。", "founded": 2012}
+{"name": "七牛云", "industries": ["cloud", "internet"], "business": "对象存储、CDN、音视频云与AI推理服务", "intro": "七牛云由许式伟创办，以对象存储服务起步，后扩展到点播、直播和实时音视频，主要服务互联网开发者。", "founded": 2011}
+{"name": "又拍云", "industries": ["cloud", "internet"], "business": "CDN加速、云存储与音视频处理服务", "intro": "又拍云源自图片分享网站“又拍网”的存储与加速技术，向互联网企业提供内容分发、云存储和安全服务。"}
+{"name": "易捷行云", "industries": ["cloud", "software"], "business": "私有云、超融合与云原生平台软件", "intro": "易捷行云即EasyStack，以开源OpenStack和Kubernetes技术为基础开发私有云产品，客户涉及政府、金融与能源行业。", "founded": 2014}
+{"name": "云轴科技", "industries": ["cloud", "software"], "business": "私有云、虚拟化与AI基础设施软件", "intro": "云轴科技以自主开发的“ZStack”云平台为核心产品，提供虚拟化、超融合和混合云软件，用于企业数据中心。", "founded": 2015}
+{"name": "灵雀云", "industries": ["cloud", "software"], "business": "容器平台、DevOps与微服务治理软件", "intro": "灵雀云即Alauda，基于Kubernetes开发企业级容器平台，客户涉及金融、制造和能源等行业。", "founded": 2014}
+{"name": "博云", "industries": ["cloud", "software"], "business": "容器云、DevOps与算力管理软件", "intro": "博云即BoCloud，开发容器云平台、云资源管理系统和人工智能基础设施软件，客户以金融与大型国有企业为主。", "founded": 2012}
+{"name": "网宿科技", "industries": ["cloud", "cybersecurity", "internet"], "business": "CDN、边缘计算与云安全服务", "intro": "网宿科技是中国较早从事内容分发网络业务的企业，为互联网和传媒客户提供加速服务，以“网宿安全”品牌提供防护产品。", "founded": 2000}
+{"name": "世纪互联", "industries": ["cloud", "telecom"], "business": "数据中心托管、互联网接入与混合云服务", "intro": "世纪互联由陈升创办，是中国较早的互联网数据中心运营商，并在中国运营微软Azure和Microsoft 365云服务。", "founded": 1996}
+{"name": "万国数据", "industries": ["cloud"], "business": "高性能数据中心的开发、运营与托管", "intro": "万国数据由黄伟创办，数据中心集中在北京、上海、深圳等城市及周边，客户以云服务商和大型互联网公司为主。", "founded": 2001}
+{"name": "光环新网", "industries": ["cloud", "telecom"], "business": "数据中心、云计算与宽带接入服务", "intro": "光环新网在北京及周边运营数据中心，负责亚马逊云科技中国（北京）区域的运营，旗下有无双科技。", "founded": 1999}
+{"name": "数据港", "industries": ["cloud"], "business": "批发型数据中心的建设与运营服务", "intro": "数据港主要为大型互联网公司定制建设并运营数据中心，阿里巴巴是其主要客户，控股股东为上海市静安区国有企业。", "founded": 2009, "ownership": "state"}
+{"name": "奥飞数据", "industries": ["cloud", "telecom"], "business": "数据中心、带宽租用与算力服务", "intro": "奥飞数据在广州、北京等地自建和运营数据中心，向互联网、游戏与音视频企业提供服务器托管及国际网络服务。", "founded": 2004}
+{"name": "星环科技", "industries": ["software", "ai", "cloud"], "business": "大数据平台、分布式数据库与AI工具软件", "intro": "星环科技由孙元浩创办，主要产品有大数据平台TDH、数据云平台TDC和分析型数据库ArgoDB，客户以金融和政府为主。", "founded": 2013}
+{"name": "袋鼠云", "industries": ["software"], "business": "数据中台、离线与实时数据开发平台", "intro": "袋鼠云以“数栈”大数据开发平台为核心产品，提供数据中台建设和数据可视化服务，参与开源项目ChunJun。", "founded": 2015}
+{"name": "观远数据", "industries": ["software", "ai"], "business": "商业智能与数据分析软件", "intro": "观远数据开发面向零售、消费和金融等行业的商业智能平台，提供数据接入、看板分析、移动端报表等功能。", "founded": 2016}
+{"name": "帆软", "industries": ["software"], "business": "报表工具、商业智能与数据集成软件", "intro": "帆软以企业报表工具FineReport和商业智能工具FineBI为主要产品，另有数据集成工具FineDataLink和零代码平台简道云。", "founded": 2006}
+{"name": "思迈特软件", "industries": ["software", "ai"], "business": "商业智能、报表与智能问数软件", "intro": "思迈特软件以“Smartbi”商业智能平台为主要产品，提供报表、自助分析和对话式数据分析，客户以银行等金融机构居多。", "founded": 2011}
+{"name": "神策数据", "industries": ["software", "advertising"], "business": "用户行为分析与营销自动化软件", "intro": "神策数据由曾在百度从事大数据工作的桑文锋等人创办，主要产品为用户行为分析平台“神策分析”和营销自动化工具。", "founded": 2015}
+{"name": "达梦数据", "industries": ["software"], "business": "关系型数据库、集群与数据工具软件", "intro": "达梦数据源自华中科技大学冯裕才团队的数据库研究，主要产品为DM8数据库管理系统，用于金融、能源、党政等领域。", "founded": 2000}
+{"name": "OceanBase", "industries": ["software", "cloud"], "business": "分布式关系型数据库与云数据库", "intro": "OceanBase由阳振坤团队在阿里巴巴启动研发，曾支撑支付宝核心系统，在TPC-C基准测试中取得过纪录，现以开源和商业版提供。", "founded": 2010}
+{"name": "PingCAP", "industries": ["software", "cloud"], "business": "开源分布式SQL数据库与云数据库服务", "intro": "PingCAP由刘奇、黄东旭、崔秋创办，开发开源数据库TiDB和分布式键值存储TiKV，并提供TiDB Cloud云服务。", "founded": 2015}
+{"name": "人大金仓", "industries": ["software"], "business": "关系型数据库管理系统与数据库工具", "intro": "人大金仓由中国人民大学数据库研究团队创办，主要产品为KingbaseES数据库，现属中国电子科技集团体系。", "founded": 1999, "ownership": "state"}
+{"name": "南大通用", "industries": ["software"], "business": "分析型、交易型与分布式数据库软件", "intro": "南大通用以“GBase”为品牌，产品包括分析型数据库GBase 8a、交易型数据库GBase 8s和分布式数据库GBase 8c。", "founded": 2004}
+{"name": "神舟通用", "industries": ["software", "aerospace"], "business": "关系型数据库与海量数据管理软件", "intro": "神舟通用隶属中国航天科技集团，主要产品为神通数据库，用于航天、政府、电信等领域的信息系统。"}
+{"name": "巨杉数据库", "industries": ["software"], "business": "分布式文档与多模数据库软件", "intro": "巨杉数据库即SequoiaDB，自主开发分布式数据库引擎，主要用于银行影像内容管理和历史数据存储。"}
+{"name": "涛思数据", "industries": ["software", "iot"], "business": "时序数据库与工业数据管理平台", "intro": "涛思数据由陶建辉创办，开发开源时序数据库TDengine，用于电力、制造、车联网等场景的设备数据存储与分析。", "founded": 2017}
+{"name": "瀚高软件", "industries": ["software"], "business": "基于PostgreSQL的关系型数据库软件", "intro": "瀚高软件位于济南，开发瀚高数据库，并参与PostgreSQL中国社区建设及兼容Oracle的开源项目IvorySQL。", "founded": 2005}
+{"name": "云和恩墨", "industries": ["software"], "business": "数据库运维服务、管理平台与数据库软件", "intro": "云和恩墨由盖国强等数据库技术专家创办，以Oracle数据库服务起家，产品包括zCloud管理平台和基于openGauss的MogDB。", "founded": 2011}

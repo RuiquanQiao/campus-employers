@@ -1,0 +1,60 @@
+{"name": "亿航智能", "industries": ["aerospace", "robotics"], "business": "载人与载物无人驾驶电动垂直起降航空器", "intro": "亿航智能由胡华智创立，其 EH216-S 载人无人驾驶航空器是全球首个取得型号合格证的同类产品，用于低空游览和城市空中交通。", "founded": 2014}
+{"name": "纵横股份", "industries": ["aerospace", "robotics"], "business": "垂直起降固定翼工业无人机与航测巡检系统", "intro": "纵横股份由任斌创立，以复合翼垂直起降固定翼无人机“大鹏”（CW）系列为代表产品，用于测绘、管线巡检、应急和安防。", "founded": 2010}
+{"name": "道通智能", "industries": ["robotics", "aerospace", "electronics"], "business": "EVO 系列航拍无人机与行业级多旋翼无人机", "intro": "道通智能（Autel Robotics）与汽车诊断企业道通科技同由李红京创办，产品包括 EVO 系列折叠航拍无人机及用于巡检、安防的行业无人机。", "founded": 2014}
+{"name": "飞马机器人", "industries": ["aerospace", "robotics", "instruments"], "business": "测绘航测无人机、机载激光雷达与数据处理软件", "intro": "飞马机器人面向测绘地理信息行业提供无人机系统，将飞行平台、航测相机、激光雷达与内业处理软件配套供应。", "founded": 2015}
+{"name": "峰飞航空", "industries": ["aerospace"], "business": "吨级电动垂直起降航空器，用于载物与载人飞行", "intro": "峰飞航空（AutoFlight）由田瑜创立，研制复合翼构型的 eVTOL，货运型“凯瑞鸥”（V2000CG）已取得型号合格证，载人型为“盛世龙”，宁德时代为其战略投资方。"}
+{"name": "上海发那科机器人", "industries": ["robotics", "machinery"], "business": "发那科工业机器人的销售、系统集成与技术服务", "intro": "上海发那科由上海电气集团与日本发那科合资设立，在中国提供发那科工业机器人及自动化系统，用于汽车、电子、金属加工等行业的焊接与搬运。", "founded": 1997}
+{"name": "ABB 机器人", "industries": ["robotics"], "business": "工业机器人、协作机器人与自动化单元", "intro": "ABB 机器人业务源自瑞士 ABB 集团，在上海设有研发与生产基地，产品包括 IRB 系列工业机器人和 GoFa、YuMi 协作机器人。"}
+{"name": "元象信息", "industries": ["ai", "software", "games"], "business": "XVERSE 系列大模型与 3D 内容生成技术", "intro": "元象由原腾讯副总裁、腾讯 AI Lab 创始人姚星创立，曾开源 XVERSE 系列大语言模型，并以人工智能和 3D 技术服务游戏、文旅等内容制作。", "founded": 2021}
+{"name": "智象未来", "industries": ["ai", "software"], "business": "图像与视频生成多模态大模型及创作平台", "intro": "智象未来（HiDream.ai）由原京东副总裁梅涛创立，自研视觉生成大模型，产品用于图片和视频创作，并开源图像模型 HiDream-I1。", "founded": 2023}
+{"name": "生数科技", "industries": ["ai"], "business": "视频生成大模型 Vidu 及其开放平台", "intro": "生数科技的核心团队来自清华大学人工智能研究院，由朱军教授等人发起，以采用 U-ViT 架构的视频生成模型 Vidu 为代表产品。", "founded": 2023}
+{"name": "爱诗科技", "industries": ["ai", "internet"], "business": "视频生成大模型与 PixVerse（拍我 AI）应用", "intro": "爱诗科技由曾任字节跳动视觉技术负责人的王长虎创立，其视频生成产品 PixVerse 面向全球创作者，国内版本名为“拍我 AI”。", "founded": 2023}
+{"name": "彩云科技", "industries": ["ai", "internet"], "business": "天气预报、机器翻译与智能写作应用", "intro": "彩云科技由袁行远创立，产品包括提供分钟级降水预报的彩云天气、翻译工具彩云小译和故事续写应用彩云小梦。"}
+{"name": "小冰公司", "industries": ["ai", "software"], "business": "人工智能虚拟人、对话系统与内容生成技术", "intro": "小冰公司由微软的人工智能小冰团队于 2020 年分拆独立而成，以对话机器人“小冰”为人所知，业务包括数字人、AI 歌唱和内容生成。"}
+{"name": "中科闻歌", "industries": ["ai", "software"], "business": "大数据分析、决策智能与“雅意”大模型产品", "intro": "中科闻歌由中国科学院自动化研究所的研究团队孵化，向媒体、金融和政府机构提供舆情分析、智能投研与决策支持产品。", "founded": 2017}
+{"name": "中科视拓", "industries": ["ai", "software"], "business": "人脸识别等视觉算法、算法训练平台与行业方案", "intro": "中科视拓由中国科学院计算技术研究所山世光团队创立，曾开源人脸识别引擎 SeetaFace，提供视觉算法开发平台和行业智能识别方案。", "founded": 2016}
+{"name": "海致科技", "industries": ["ai", "software"], "business": "图数据库、知识图谱与图模融合智能体", "intro": "海致科技由任旭阳创立，以高性能图计算和知识图谱为技术基础，旗下海致星图面向金融业，产品用于风险控制、公共安全和能源等领域。", "founded": 2013}
+{"name": "华院计算", "industries": ["ai", "software"], "business": "认知智能算法与零售、法律、工业等行业应用", "intro": "华院计算由数学学者宣晓华创立，以算法研究见长，早期从事数据挖掘与客户分析，后将认知智能用于工业、司法和金融等行业。", "founded": 2002}
+{"name": "云测数据", "industries": ["ai"], "business": "智能驾驶等领域的训练数据采集、标注与数据平台", "intro": "云测数据是 Testin 云测旗下的人工智能数据服务品牌，为智能驾驶、智能家居、金融等领域的算法研发提供数据采集、标注和工具平台。"}
+{"name": "循环智能", "industries": ["ai", "software"], "business": "销售沟通分析、会话智能与大模型销售助手", "intro": "循环智能（Recurrent AI）的联合创始人包括后来创办月之暗面的杨植麟，其软件分析电话与在线沟通内容，用于金融、地产等行业的销售管理。", "founded": 2016}
+{"name": "福瑞泰克", "industries": ["smart_driving", "auto_parts"], "business": "前视一体机、毫米波雷达与智能驾驶域控制器", "intro": "福瑞泰克（Freetech）由张林创立，是吉利等整车企业的辅助驾驶系统供应商，产品覆盖 L2 级辅助驾驶到高阶领航辅助。", "founded": 2016}
+{"name": "纵目科技", "industries": ["smart_driving", "auto_parts"], "business": "环视与自动泊车系统、超声波及毫米波雷达", "intro": "纵目科技由唐锐创立，以车载环视和自动泊车系统为主要产品，曾为多家国内整车企业供货，并研发移动充电机器人。", "founded": 2013}
+{"name": "知行科技", "industries": ["smart_driving", "auto_parts"], "business": "智能驾驶域控制器与前视一体机", "intro": "知行科技（iMotion）由宋阳创立，为极氪等品牌供应 SuperVision 辅助驾驶域控制器，并自研 iDC 系列域控制器产品。", "founded": 2016}
+{"name": "魔视智能", "industries": ["smart_driving", "ai"], "business": "行车与泊车辅助驾驶算法、控制器及软件", "intro": "魔视智能（MotoVis）由虞正华创立，以嵌入式深度学习视觉算法为基础，向乘用车和商用车企业提供行泊一体等辅助驾驶产品。", "founded": 2015}
+{"name": "慧拓智能", "industries": ["smart_driving", "metals", "coal"], "business": "露天矿无人驾驶运输与智慧矿山系统", "intro": "慧拓智能由中国科学院自动化研究所的平行驾驶研究团队发展而来，推出“愚公”无人矿山系统，用于煤矿、金属矿的无人运输。"}
+{"name": "踏歌智行", "industries": ["smart_driving", "coal", "metals"], "business": "露天矿区无人驾驶运输系统与运营", "intro": "踏歌智行由北京航空航天大学余贵珍教授创立，其“旷谷”系统可使矿用卡车在露天矿实现无人驾驶装载、运输与卸载。", "founded": 2016}
+{"name": "易控智驾", "industries": ["smart_driving", "coal"], "business": "露天煤矿无人驾驶矿卡系统与运输服务", "intro": "易控智驾主要面向大型露天煤矿，以自动驾驶系统配合宽体自卸车承担矿区土石方和煤炭运输，项目集中在新疆、内蒙古等地。", "founded": 2018}
+{"name": "图达通", "industries": ["auto_parts", "smart_driving"], "business": "猎鹰、灵雀系列车载及智能交通激光雷达", "intro": "图达通（Seyond，原名 Innovusion）由鲍君威、李义民创立，其“猎鹰”超远距离激光雷达搭载于蔚来多款车型。", "founded": 2016}
+{"name": "乐聚机器人", "industries": ["robotics", "education"], "business": "“夸父”人形机器人与机器人教育产品", "intro": "乐聚机器人由冷晓琨等哈尔滨工业大学校友创立，早期生产 Aelos 等小型教育机器人，后推出全尺寸人形机器人“夸父”。", "founded": 2016}
+{"name": "开普勒机器人", "industries": ["robotics"], "business": "“先行者”系列工业人形机器人", "intro": "开普勒机器人研制蓝领场景的通用人形机器人，“先行者”系列采用自研行星滚柱丝杠执行器，用于制造、物流等作业。", "founded": 2023}
+{"name": "智平方", "industries": ["robotics", "ai"], "business": "轮式通用机器人 AlphaBot 与具身智能大模型", "intro": "智平方由郭彦东创立，自研 VLA 具身大模型，其“爱宝”（AlphaBot）系列机器人用于汽车、半导体等制造场景及公共服务。", "founded": 2023}
+{"name": "千寻智能", "industries": ["robotics", "ai"], "business": "具身智能模型与 Moz 系列人形机器人", "intro": "千寻智能（Spirit AI）由曾任珞石机器人技术负责人的韩峰涛与学者高阳等人创立，研发 VLA 模型和力控人形机器人 Moz1。", "founded": 2024}
+{"name": "自变量机器人", "industries": ["ai", "robotics"], "business": "具身智能端到端大模型 WALL 系列与通用机器人", "intro": "自变量机器人（X Square Robot）由王潜创立，自研端到端具身大模型 WALL-A 并开源 WALL-OSS，同时研制轮式双臂机器人。", "founded": 2023}
+{"name": "星海图", "industries": ["robotics", "ai"], "business": "具身智能机器人本体 R1 系列与 VLA 模型", "intro": "星海图（Galaxea）的创始团队包括高继扬以及清华大学学者许华哲、赵行，R1 系列轮式双臂机器人为高校和研究机构所用，并开源具身数据与模型。", "founded": 2023}
+{"name": "灵初智能", "industries": ["robotics", "ai"], "business": "灵巧操作具身智能模型与机器人方案", "intro": "灵初智能（PsiBot）由王启斌等人创立，以强化学习和灵巧手操作为研究重点，将具身模型用于物流、零售等场景的物品分拣与打包。", "founded": 2024}
+{"name": "睿尔曼智能", "industries": ["robotics"], "business": "超轻量仿人机械臂、关节模组与双臂机器人", "intro": "睿尔曼智能以控制器内置的超轻量机械臂为主要产品，机械臂常被人形机器人和移动机器人厂商选作手臂部件，也用于科研教学。", "founded": 2018}
+{"name": "配天机器人", "industries": ["robotics", "machinery"], "business": "六轴工业机器人、控制器与自动化集成系统", "intro": "配天机器人为孙尚传旗下配天集团的机器人业务，自研控制器与伺服驱动，产品用于弧焊、打磨、搬运和机床上下料。"}
+{"name": "华数机器人", "industries": ["robotics", "machinery"], "business": "多关节工业机器人、控制系统与自动化产线", "intro": "华数机器人是华中数控的工业机器人业务平台，依托其数控技术自研控制器和伺服系统，产品用于家电、3C 和金属加工行业。"}
+{"name": "伯朗特机器人", "industries": ["robotics", "machinery"], "business": "六轴工业机器人、注塑机械手与冲压机器人", "intro": "伯朗特由尹荣造创立，以注塑机械手起家，后扩展至多关节工业机器人，主要供珠江三角洲等地的制造企业用于上下料和搬运。", "founded": 2008}
+{"name": "新时达", "industries": ["robotics", "machinery", "power_equipment"], "business": "电梯控制系统、工业机器人与伺服运动控制产品", "intro": "新时达以电梯控制系统和变频器起家，通过收购众为兴等企业进入运动控制与工业机器人领域，机器人用于焊接和 3C 制造，现由海尔集团控股。", "founded": 1995}
+{"name": "博实股份", "industries": ["machinery", "robotics", "environment"], "business": "固体物料称重包装码垛设备与电石炉高温机器人", "intro": "博实股份由哈尔滨工业大学的科研人员创办，自动称重包装码垛成套设备用于石化化工行业，并研制电石出炉等高温特种作业机器人。", "founded": 1997}
+{"name": "亿嘉和", "industries": ["robotics", "power_equipment"], "business": "电力巡检、带电作业与消防机器人", "intro": "亿嘉和由朱付云创立，以变电站和配电房巡检机器人起步，后推出配网带电作业机器人，主要客户为国家电网系统企业。"}
+{"name": "申昊科技", "industries": ["robotics", "power_equipment"], "business": "变电站与轨道交通巡检机器人及监测设备", "intro": "申昊科技由陈如申创立，以电力设备在线监测和变电站巡检机器人为主业，并研制轨道交通列车车底检测机器人。", "founded": 2002}
+{"name": "科大智能", "industries": ["robotics", "power_equipment", "machinery"], "business": "配电自动化设备、智能产线与移动机器人", "intro": "科大智能由配电自动化业务起家，创始团队具有中国科学技术大学背景，通过并购进入工业机器人应用与智能物流领域，并发展储能业务。"}
+{"name": "后摩智能", "industries": ["semiconductor", "ai"], "business": "存算一体架构的端边侧大模型推理芯片", "intro": "后摩智能由吴强创立，采用存算一体技术设计 AI 芯片，曾推出面向智能驾驶的鸿途 H30，后推出用于电脑和终端大模型推理的漫界系列。", "founded": 2020}
+{"name": "登临科技", "industries": ["semiconductor", "ai"], "business": "GPGPU 架构人工智能推理芯片与加速卡", "intro": "登临科技研发兼容 CUDA 编程模型的通用 GPU，“高凛”（Goldwasser）系列产品用于边缘与云端的人工智能推理。", "founded": 2017}
+{"name": "瀚博半导体", "industries": ["semiconductor", "ai"], "business": "云端 AI 推理、视频处理与图形渲染芯片及板卡", "intro": "瀚博半导体由曾任职于 AMD 的钱军、张磊创立，SV100 系列芯片用于 AI 推理与视频编解码，另有图形渲染 GPU 产品。", "founded": 2018}
+{"name": "算能", "industries": ["semiconductor", "ai"], "business": "TPU 智算芯片与 RISC-V 处理器", "intro": "算能（SOPHGO）承接了比特大陆的人工智能芯片业务，产品包括 BM1684 系列 TPU、面向摄像机的视觉芯片和 64 核 RISC-V 服务器处理器 SG2042。"}
+{"name": "清微智能", "industries": ["semiconductor", "ai"], "business": "可重构计算架构的语音、视觉与云端 AI 芯片", "intro": "清微智能由清华大学可重构计算研究团队的王博等人创立，TX5 系列芯片用于低功耗语音和视觉识别，TX81 面向云端算力。", "founded": 2018}
+{"name": "沃飞长空", "industries": ["aerospace"], "business": "载人电动垂直起降航空器 AE200 与工业无人机", "intro": "沃飞长空是吉利控股集团旗下的低空出行企业，自研倾转旋翼载人 eVTOL AE200，同时从事行业无人机业务。"}
+{"name": "希迪智驾", "industries": ["smart_driving", "iot", "metals"], "business": "无人驾驶矿卡、车路协同与列车感知系统", "intro": "希迪智驾（CiDi）由香港科技大学李泽湘教授等人创立，从事矿区自动驾驶卡车、V2X 车路协同设备和商用车安全产品的研发。", "founded": 2017}
+{"name": "中国一汽", "industries": ["auto", "auto_parts"], "business": "乘用车、卡车与客车的研发、制造和销售", "intro": "中国一汽前身为第一汽车制造厂，是新中国第一家汽车制造企业，旗下有红旗、解放、奔腾等自主品牌，并与大众、丰田设有合资公司。", "founded": 1953, "standing": ["global500"]}
+{"name": "一汽-大众", "industries": ["auto"], "business": "大众、奥迪、捷达品牌乘用车的生产与销售", "intro": "一汽-大众由中国一汽与德国大众汽车集团合资组建，生产速腾、迈腾、探岳及奥迪 A4L、A6L 等车型，在长春、佛山、青岛等地设有生产基地。", "founded": 1991}
+{"name": "一汽丰田", "industries": ["auto"], "business": "卡罗拉、RAV4 荣放、亚洲龙等丰田品牌乘用车", "intro": "一汽丰田是中国一汽与日本丰田汽车的合资企业，生产卡罗拉、RAV4 荣放、亚洲龙、皇冠陆放及 bZ 系列纯电动车型，主要工厂位于天津、长春和成都。", "founded": 2000}
+{"name": "一汽解放", "industries": ["auto", "auto_parts"], "business": "重、中、轻型卡车与客车及发动机、变速箱", "intro": "一汽解放是中国一汽旗下的商用车企业，承续 1956 年下线的解放牌卡车，重型卡车产品包括 J6、J7 和鹰途，并自产发动机与变速箱。"}
+{"name": "红旗", "industries": ["auto"], "business": "红旗品牌轿车、SUV 与新能源乘用车", "intro": "红旗是中国一汽旗下的自主高端乘用车品牌，以国家礼宾用车和检阅车为人所知，量产车型包括 H5、H9、HS5 和天工系列电动车。", "founded": 1958}
+{"name": "一汽奥迪", "industries": ["auto", "retail"], "business": "奥迪品牌国产与进口汽车的销售及经销商管理", "intro": "一汽奥迪销售公司隶属一汽-大众体系，负责其国产奥迪车型和进口奥迪汽车在中国市场的营销、经销网络与售后服务。"}
+{"name": "东风汽车集团", "industries": ["auto", "auto_parts"], "business": "商用车、乘用车及零部件的研发、制造和销售", "intro": "东风汽车集团前身为第二汽车制造厂，创建于湖北十堰，自主品牌有东风风神、岚图、猛士和东风商用车，与日产、本田设有合资企业。", "founded": 1969, "standing": ["global500"]}
+{"name": "东风日产", "industries": ["auto"], "business": "日产、启辰品牌乘用车的生产与销售", "intro": "东风日产是东风汽车与日产汽车合资的东风汽车有限公司旗下乘用车板块，生产轩逸、天籁、奇骏等车型及 N7 纯电动轿车，总部设在广州花都。", "founded": 2003}
+{"name": "东风本田", "industries": ["auto"], "business": "CR-V、思域等本田品牌乘用车的生产与销售", "intro": "东风本田由东风汽车集团与本田技研工业合资设立，在武汉建有整车工厂，车型包括 CR-V、思域、XR-V、英仕派和 e:N 系列电动车。", "founded": 2003}
+{"name": "东风悦达起亚", "industries": ["auto"], "business": "起亚品牌乘用车的生产、销售与出口", "intro": "东风悦达起亚由东风、江苏悦达集团与韩国起亚合资设立，东风退出后由悦达与起亚合营，在盐城生产赛图斯、狮铂拓界、EV5 等车型。", "founded": 2002}

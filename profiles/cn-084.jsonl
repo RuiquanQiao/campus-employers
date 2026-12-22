@@ -1,0 +1,60 @@
+{"name": "湖北宏泰集团", "industries": ["other_finance", "private_equity", "trading"], "business": "金融服务、要素交易市场与国有资本运营", "intro": "湖北省属国有金融与资本运营企业，从事产业基金、不良资产管理和要素市场等业务，为省内企业提供投融资服务。", "founded": 2006}
+{"name": "湖北文化旅游集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文化旅游项目投资", "intro": "前身为湖北省鄂西生态文化旅游圈投资公司，经营恩施大峡谷等景区，并从事酒店、旅行社和商品贸易业务。", "founded": 2009}
+{"name": "湖北能源集团", "industries": ["power", "oil_gas", "coal"], "business": "水电、火电、新能源发电与天然气输销", "intro": "由清江水电开发起步的能源上市公司，拥有水布垭、隔河岩等水电站，并经营火电、风电光伏和省内天然气管网，控股股东为中国长江三峡集团。", "founded": 2005}
+{"name": "湖北省港口集团", "industries": ["shipping", "logistics"], "business": "长江与汉江港口装卸、航运与综合物流", "intro": "由湖北省内沿江港口资源整合而成的省属港口企业，经营武汉阳逻港等集装箱和散货港区，并开展多式联运与供应链业务。", "founded": 2021}
+{"name": "湖北省铁路发展投资集团", "industries": ["transport", "construction"], "business": "铁路项目的投融资、建设管理与沿线开发", "intro": "代表湖北省出资参与铁路建设的国有企业，负责省内高速铁路和城际铁路项目的投资与沿线资源开发。"}
+{"name": "湖北省建设投资集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政与基础设施工程投资建设", "intro": "湖北省属国有建设企业，从事工程施工、设计咨询和建设项目投资。"}
+{"name": "湖北省科技投资集团", "industries": ["private_equity", "real_estate"], "business": "园区开发、产业投资与科技金融", "intro": "武汉东湖新技术开发区（中国光谷）的国有开发投资主体，负责区内基础设施和产业园区建设，并投资光电子、集成电路与生物医药等产业。", "founded": 2005}
+{"name": "湖北省机场集团", "industries": ["aviation"], "business": "机场建设运营、航空地面服务与临空业务", "intro": "湖北省的机场运营企业，管理武汉天河国际机场和省内多个支线机场，从事航空保障、货运与机场商业服务。"}
+{"name": "湖北省担保集团", "industries": ["other_finance"], "business": "融资担保、工程保函与债券增信", "intro": "湖北省属国有融资担保机构，为省内企业的贷款、债券发行和工程履约提供担保与增信服务。"}
+{"name": "武汉金融控股集团", "industries": ["other_finance", "banking", "logistics"], "business": "信托、银行、担保等金融投资与实业经营", "intro": "武汉市属国有金融控股企业，前身为武汉经济发展投资（集团），控股国通信托，并持有汉口银行等金融机构股权。", "founded": 2005}
+{"name": "武汉城市建设投资开发集团", "industries": ["construction", "utilities", "real_estate"], "business": "城市道路桥梁、供水与燃气热力投资建设", "intro": "武汉市属国有城市建设投资企业，承担城市桥梁、道路等基础设施的投融资，成员企业涉及水务、燃气和热力等公用事业。"}
+{"name": "武汉地铁集团", "industries": ["transport", "construction", "real_estate"], "business": "地铁的投资、建设、运营与沿线物业开发", "intro": "武汉市属国有轨道交通企业，负责全市地铁线路的建设与运营，其中2号线为国内首条穿越长江的地铁线路。"}
+{"name": "武汉经济发展投资集团", "industries": ["other_finance", "conglomerate"], "business": "金融与实业领域的国有资本投资", "intro": "武汉市属国有投资企业，后更名为武汉金融控股（集团）有限公司，业务以金融股权投资为主。", "founded": 2005}
+{"name": "武汉商贸集团", "industries": ["retail", "logistics", "trading"], "business": "商品流通、冷链物流与国有商业资产经营", "intro": "武汉市属国有商贸流通企业，由当地国有商业资产整合而成，从事零售、农产品与食品冷链、供应链等业务。"}
+{"name": "武汉市水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与供排水工程", "intro": "武汉市的国有水务企业，负责主城区供水和污水处理，旗下上市公司为武汉控股。"}
+{"name": "武汉产业投资发展集团", "industries": ["private_equity", "conglomerate"], "business": "产业投资、基金管理与产业园区建设", "intro": "武汉市属国有产业投资企业，围绕当地重点产业开展股权投资、基金管理和产业载体建设。"}
+{"name": "武汉光谷金融控股集团", "industries": ["other_finance", "private_equity"], "business": "产业基金、融资租赁、担保等科技金融服务", "intro": "武汉东湖新技术开发区的国有金融控股企业，为光谷区域内的科技企业提供股权投资、担保和租赁等服务。"}
+{"name": "武汉公交集团", "industries": ["transport"], "business": "城市公共汽车、无轨电车与轮渡客运", "intro": "武汉市地面公共交通的主要运营企业，经营市区公共汽车和无轨电车线路及配套场站。"}
+{"name": "武汉建工集团", "industries": ["construction"], "business": "房屋建筑、市政工程施工与装配式建筑", "intro": "武汉市的国有建筑施工企业，承建当地住宅、公共建筑和市政工程，并从事建筑构件生产与安装。"}
+{"name": "武汉城市建设集团", "industries": ["real_estate", "construction"], "business": "城市综合开发、住宅与保障房建设", "intro": "由武汉多家市属地产、建设企业重组形成的国有城市建设集团，从事片区开发、住宅与保障性住房建设和工程施工。"}
+{"name": "湖南钢铁集团", "industries": ["steel", "metals"], "business": "宽厚板、薄板、线棒材与无缝钢管", "intro": "湖南省属钢铁企业集团，原名华菱集团，由湘钢、涟钢、衡钢联合组建，核心上市公司为华菱钢铁，产品用于造船、工程机械、汽车和油气等行业。", "founded": 1997, "standing": ["global500"]}
+{"name": "华菱钢铁", "industries": ["steel"], "business": "宽厚板、冷热轧薄板、线棒材与无缝钢管", "intro": "湖南钢铁集团的核心上市公司，主要生产企业为华菱湘钢、华菱涟钢和华菱衡钢，并与安赛乐米塔尔合资生产汽车板。", "founded": 1999}
+{"name": "湖南建设投资集团", "industries": ["construction", "engineering"], "business": "房屋建筑、路桥、水利工程施工与设计", "intro": "由湖南建工集团与湖南省交通水利建设集团合并组建的省属建筑企业，业务覆盖房建、公路桥梁、水利水电及境外工程。", "founded": 2022}
+{"name": "湖南高速集团", "industries": ["transport"], "business": "高速公路的投资、建设、收费与养护运营", "intro": "湖南省属国有高速公路企业，负责省内大部分高速公路的建设和运营管理，旗下上市公司为现代投资。"}
+{"name": "湖南兴湘集团", "industries": ["private_equity", "asset_management"], "business": "国有资本运营、股权投资与资产管理", "intro": "湖南省级国有资本运营平台，从事国有股权持有与运作、产业基金投资和存量资产处置。", "founded": 2005}
+{"name": "湖南财信金融控股集团", "industries": ["other_finance", "securities", "insurance"], "business": "证券、信托、保险与资产管理", "intro": "湖南省属国有金融控股集团，旗下有财信证券、财信信托、财信人寿和湖南省资产管理公司等持牌机构。"}
+{"name": "湖南能源集团", "industries": ["power", "coal"], "business": "火电、水电、新能源发电与煤炭生产供应", "intro": "由湘投控股、湘煤集团等湖南省属能源企业整合而成的能源集团，承担省内电力、煤炭供应保障和新能源项目开发。"}
+{"name": "湖南有色金属控股集团", "industries": ["metals", "materials"], "business": "铅锌、钨、锑等有色金属的采选、冶炼与加工", "intro": "由湖南省多家有色金属企业整合组建，后由中国五矿集团控股，相关企业包括株冶集团、水口山和柿竹园等。", "founded": 2004}
+{"name": "湖南盐业集团", "industries": ["food", "chemicals"], "business": "食用盐、工业盐与盐化工产品的生产销售", "intro": "湖南省的国有制盐企业，拥有食盐品牌“雪天”，核心上市公司为雪天盐业，同时生产纯碱、氯碱等盐化工产品。", "founded": 2002}
+{"name": "湖南湘江新区发展集团", "industries": ["real_estate", "construction"], "business": "湘江新区基础设施建设与片区综合开发", "intro": "湖南湘江新区的国有开发建设主体，负责区内基础设施、产业载体、文旅设施的投资建设和产业投资。"}
+{"name": "湖南黄金集团", "industries": ["metals"], "business": "黄金、锑、钨的采选、冶炼与销售", "intro": "湖南省属国有矿业企业，以金、锑、钨三种金属为主要产品，核心上市公司湖南黄金原名辰州矿业。"}
+{"name": "长沙城市发展集团", "industries": ["construction", "real_estate"], "business": "城市基础设施建设、片区开发与资产运营", "intro": "长沙市属国有城市建设企业，承担城市基础设施、重点片区和公共项目的投资建设与运营。"}
+{"name": "长沙市轨道交通集团", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与沿线开发", "intro": "长沙市属国有轨道交通企业，负责全市地铁线路的建设和运营，并开展站点商业、广告和上盖物业开发。"}
+{"name": "长沙水业集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与供排水工程", "intro": "长沙市的国有水务企业，负责城区自来水供应、污水处理和相关工程建设。"}
+{"name": "江西省投资集团", "industries": ["power", "coal", "private_equity"], "business": "电力、煤炭、天然气与产业投资", "intro": "江西省属国有能源与投资企业，控股发电上市公司赣能股份，并整合了江西省能源集团的煤炭资产，从事省内能源项目投资运营。"}
+{"name": "江西铜业", "industries": ["metals"], "business": "铜的采选、冶炼与加工，兼营黄金和稀散金属", "intro": "江西铜业集团的核心上市公司，在上海和香港两地上市，拥有德兴铜矿、贵溪冶炼厂等矿山与冶炼企业，产品有阴极铜、铜杆线和铜箔等。"}
+{"name": "江西省交通投资集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设、运营与工程施工", "intro": "江西省属国有交通企业，负责省内大部分高速公路的投融资、建设和运营，旗下上市公司为赣粤高速。"}
+{"name": "江西省能源集团", "industries": ["coal", "power"], "business": "煤炭开采、洗选加工与能源投资", "intro": "江西省属国有煤炭企业，由萍乡、丰城等地煤矿整合而来，后并入江西省投资集团，曾控股上市公司安源煤业。"}
+{"name": "江西省水利投资集团", "industries": ["utilities", "construction"], "business": "供水、水力发电与水利工程投资建设", "intro": "江西省属国有水利企业，承担省内重点水利工程的投融资，并在多个县市经营城乡供水和水电业务。"}
+{"name": "江西省铁路航空投资集团", "industries": ["transport", "aviation"], "business": "铁路与民航项目的投资、建设管理与运营", "intro": "代表江西省出资参与铁路和航空项目建设的国有企业，从事省内铁路投资、沿线资源开发和航空产业投资。"}
+{"name": "江西省旅游集团", "industries": ["travel", "culture"], "business": "景区、酒店、旅行社与文旅项目投资", "intro": "江西省属国有旅游企业，从事省内景区、酒店等旅游资源的投资、开发和经营。"}
+{"name": "江西省建工集团", "industries": ["construction"], "business": "房屋建筑、市政与公路工程施工", "intro": "江西省的国有建筑企业集团，从事房屋建筑、市政公用设施和公路工程承包，并开展工程设计与境外承包。"}
+{"name": "南昌轨道交通集团", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与资源开发", "intro": "南昌市属国有企业，负责全市地铁线路的投资、建设和运营，并开展沿线土地与商业资源经营。", "founded": 2008}
+{"name": "南昌市政公用集团", "industries": ["utilities", "construction", "environment"], "business": "供水、燃气、公交、市政工程与房地产", "intro": "南昌市属国有公用事业集团，经营城市供水、污水处理、燃气和公共交通等业务，旗下上市公司为洪城环境。", "founded": 2002}
+{"name": "赣州发展投资控股集团", "industries": ["conglomerate", "construction"], "business": "国有资本投资、基础设施与产业投资", "intro": "赣州市属国有投资企业，从事当地基础设施建设、产业投资和金融服务。"}
+{"name": "河南能源", "industries": ["coal", "chemicals"], "business": "煤炭开采、煤化工与有色金属", "intro": "由永煤、焦煤、鹤煤、义煤等河南煤炭企业重组形成的省属能源集团，生产无烟煤、焦煤和甲醇等煤化工产品，旗下有上市公司大有能源。"}
+{"name": "河南投资集团", "industries": ["conglomerate", "power", "securities"], "business": "电力、水泥、环保与金融领域投资", "intro": "河南省属国有资本投资公司，控股豫能控股、城发环境、安彩高科等上市公司，也是中原证券的控股股东。"}
+{"name": "中原豫资投资控股集团", "industries": ["private_equity", "real_estate", "construction"], "business": "新型城镇化项目、保障房与产业投资", "intro": "河南省属国有投资企业，早期主要为省内城镇化和保障性住房建设融资，后扩展至产业基金和股权投资，控股上市公司棕榈股份。", "founded": 2011}
+{"name": "河南交通投资集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设、运营与交通服务", "intro": "由河南省内多家交通投融资企业整合而成的省属集团，负责省内高速公路的投资、建设和运营，旗下上市公司为中原高速。"}
+{"name": "河南省水利投资集团", "industries": ["utilities", "construction"], "business": "水利工程投资建设、城乡供水与水务运营", "intro": "河南省属国有水利投资企业，承担省内水库、引水等水利工程的投融资，并经营供水和水环境项目。"}
+{"name": "河南豫能控股", "industries": ["power"], "business": "火力发电、新能源、抽水蓄能与煤炭物流", "intro": "河南投资集团控股的电力上市公司，在省内拥有多家燃煤电厂，兼营煤炭贸易物流，并开发光伏和抽水蓄能项目。", "founded": 1997}
+{"name": "河南省文化旅游投资集团", "industries": ["travel", "culture"], "business": "文旅项目投资、景区与酒店经营", "intro": "河南省属国有文化旅游投资企业，从事省内文化旅游资源的开发、投资与运营。"}
+{"name": "河南铁路投资集团", "industries": ["transport", "construction"], "business": "铁路项目投融资、建设管理与城际铁路运营", "intro": "代表河南省出资参与铁路建设的国有企业，参与省内米字形高速铁路网和城际铁路的投资，并从事沿线土地开发。"}
+{"name": "郑州地铁集团", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与资源开发", "intro": "负责郑州市地铁建设和运营的国有企业，现以郑州交通发展投资集团的名称开展业务，兼营地铁商业与沿线物业。", "founded": 2008}
+{"name": "郑州发展投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "郑州市属国有投资企业，从事国有资本投资和城市建设相关项目。"}
+{"name": "郑州城市发展集团", "industries": ["construction", "real_estate"], "business": "城市更新、住房建设与片区开发", "intro": "郑州市属国有城市建设企业，承担城市更新、安置房与保障性租赁住房项目的投资和运营。"}
+{"name": "郑州水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水务工程", "intro": "郑州市属国有水务企业，负责城区供水、排水与污水处理设施的投资、建设和运营。"}
+{"name": "平煤神马集团", "industries": ["coal", "chemicals", "materials"], "business": "炼焦煤、尼龙化工、焦化与新能源材料", "intro": "由平煤集团与神马集团合并组建的河南省属企业，以炼焦煤和尼龙66产业链为主业，旗下上市公司有平煤股份、神马股份和易成新能。", "founded": 2008}
+{"name": "河南钢铁集团", "industries": ["steel"], "business": "板材、建筑用钢等钢铁产品的生产与销售", "intro": "以安阳钢铁集团为基础组建的河南省属钢铁企业，负责省内钢铁产业的整合，旗下上市公司为安阳钢铁。"}
+{"name": "郑煤机", "industries": ["machinery", "auto_parts"], "business": "煤矿液压支架、刮板输送机与汽车零部件", "intro": "原国家重点煤机企业，以煤矿综采液压支架为主要产品，后收购亚新科和德国博世的起动机与发电机业务（SEG），形成煤机、汽车零部件两大主业，现名中创智领。", "founded": 1958, "standing": ["single_champion"]}

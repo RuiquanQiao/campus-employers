@@ -1,0 +1,60 @@
+{"name": "冰山冷热", "industries": ["machinery"], "business": "制冷压缩机、工业冷冻机组与冷库工程", "intro": "冰山冷热位于大连，前身为大连冷冻机厂，是大连冰山集团的核心上市公司，产品用于食品冷冻、化工和商用冷链，并与松下等日本企业长期合资合作。", "founded": 1930}
+{"name": "雪人股份", "industries": ["machinery", "oil_gas"], "business": "制冰机、螺杆压缩机与氢燃料电池空压机", "intro": "雪人股份位于福州长乐，以工业制冰设备起家，后收购瑞典SRM和意大利莱富康的压缩机业务，业务扩展到冷链、热泵和氢能装备。", "founded": 2000}
+{"name": "中集集团", "industries": ["machinery", "logistics", "shipbuilding", "auto"], "business": "集装箱、半挂车、能源化工装备和海洋工程装备", "intro": "中集集团由招商局与丹麦宝隆洋行合资的集装箱厂发展而来，总部位于深圳蛇口，以集装箱制造闻名，旗下有中集车辆、中集安瑞科等上市公司。", "founded": 1980}
+{"name": "中集安瑞科", "industries": ["machinery", "oil_gas"], "business": "液化天然气储运设备、化工罐箱与啤酒酿造装备", "intro": "中集安瑞科是中集集团控股的香港上市公司，业务分为清洁能源、化工环境和液态食品三个板块，产品包括低温储罐、罐式集装箱和LNG船舶，并涉足氢能装备。"}
+{"name": "杭氧股份", "industries": ["machinery", "chemicals"], "business": "大型空分设备、低温装备与工业气体供应", "intro": "杭氧股份是杭州市属国有控股上市公司，由杭州制氧机厂发展而来，主要产品为大型和特大型空气分离设备，并在各地投资运营工业气体项目。"}
+{"name": "瓦轴集团", "industries": ["machinery"], "business": "重大装备轴承、铁路轴承、汽车轴承和风电轴承", "intro": "瓦轴集团位于大连瓦房店，被称为中国轴承工业的发源地之一，产品以“ZWZ”为商标，旗下设有B股上市公司瓦轴B。", "founded": 1938}
+{"name": "人本集团", "industries": ["machinery", "auto_parts"], "business": "深沟球轴承、滚子轴承、汽车轮毂轴承等", "intro": "人本集团发源于温州，以“C&U”为轴承品牌，产品用于家电、汽车、工业电机和工程机械，并曾投资十足便利店等商贸业务。", "founded": 1991}
+{"name": "新强联", "industries": ["machinery", "wind"], "business": "风电主轴轴承、偏航变桨轴承与盾构机轴承", "intro": "新强联位于洛阳，专注于大型回转支承与滚动轴承，主要产品用于风力发电机组，并为盾构机、海工装备和港口机械配套。", "founded": 2005}
+{"name": "力星股份", "industries": ["machinery", "auto_parts"], "business": "精密轴承钢球与滚子", "intro": "力星股份位于江苏如皋，主要产品为高精度轴承钢球，供应斯凯孚、舍弗勒等国际轴承企业，用于汽车、风电和机床等领域。", "founded": 1989}
+{"name": "恒润股份", "industries": ["machinery", "wind", "cloud"], "business": "风电塔筒法兰、锻制环件与算力服务器业务", "intro": "恒润股份位于江苏江阴，以辗制环形锻件和风电塔筒法兰为主要产品，用于陆上和海上风电，并向风电轴承、算力服务延伸。", "founded": 2003}
+{"name": "泰尔股份", "industries": ["machinery", "steel"], "business": "万向轴、剪刃、滑板等冶金备件与再制造服务", "intro": "泰尔股份位于安徽马鞍山，由泰尔重工发展而来，主要为钢铁企业提供轧机传动用万向轴、联轴器、卷取轴及设备修复和运维服务。", "founded": 2001}
+{"name": "广船国际", "industries": ["shipbuilding"], "business": "成品油轮、滚装船、客滚船与军辅船的建造", "intro": "广船国际位于广州南沙，隶属中国船舶集团，由广州造船厂发展而来，以灵便型液货船、汽车运输船、豪华客滚船和半潜船为代表产品。", "founded": 1914}
+{"name": "中国动力", "industries": ["power_equipment", "shipbuilding", "battery", "machinery"], "business": "船用柴油机、蓄电池、燃气轮机与综合电力系统", "intro": "中国动力是中国船舶集团旗下的动力业务上市平台，由风帆股份重组而来，生产船用低速柴油机和“风帆”牌汽车蓄电池等产品。"}
+{"name": "沪东中华", "industries": ["shipbuilding", "defense"], "business": "LNG运输船、集装箱船与军用舰艇的建造", "intro": "沪东中华位于上海浦东，隶属中国船舶集团，建造了中国首艘大型LNG运输船，产品还包括超大型集装箱船、护卫舰和两栖舰船。"}
+{"name": "黄埔文冲", "industries": ["shipbuilding", "defense"], "business": "军用舰艇、公务船、支线集装箱船与疏浚船", "intro": "黄埔文冲由广州黄埔造船厂与文冲船厂整合而成，是中船防务的子公司，隶属中国船舶集团，建造护卫舰艇、海警船、支线集装箱船和自升式平台。"}
+{"name": "中船防务", "industries": ["shipbuilding", "defense"], "business": "军用舰船、集装箱船、海工装备与钢结构", "intro": "中船防务前身为广州广船国际股份有限公司，隶属中国船舶集团，控股黄埔文冲，业务以军用舰船、支线集装箱船和海洋工程装备建造为主。"}
+{"name": "洪都航空", "industries": ["aerospace", "defense"], "business": "初级、高级教练机与通用飞机的研制", "intro": "洪都航空是航空工业洪都的上市公司，位于南昌，主要产品有K8基础教练机、L15高级教练机和CJ6初级教练机，并承担航空零部件生产。", "founded": 1951}
+{"name": "北摩高科", "industries": ["aerospace", "defense", "rail_equipment"], "business": "飞机刹车盘、机轮、刹车控制系统与起落架", "intro": "北摩高科位于北京，以摩擦材料和刹车盘起步，产品包括军用飞机刹车系统和起落架着陆系统，也用于坦克装甲车辆和高速列车。", "founded": 2003}
+{"name": "和利时", "industries": ["robotics", "rail_equipment", "nuclear", "software"], "business": "集散控制系统DCS、轨道交通信号与核电仪控", "intro": "和利时以DCS控制系统起家，业务覆盖工业自动化、轨道交通自动化和医疗自动化，产品用于火电、化工、高铁和核电站。", "founded": 1993}
+{"name": "川仪股份", "industries": ["instruments", "robotics"], "business": "流量计、调节阀、变送器等自动化仪表与控制装置", "intro": "川仪股份位于重庆北碚，源自三线建设时期的四川仪表总厂，是综合性工业自动化仪表企业，产品用于石化、冶金、电力等流程行业。", "founded": 1965}
+{"name": "思维列控", "industries": ["rail_equipment", "software"], "business": "列车运行监控装置LKJ与铁路安全防护系统", "intro": "思维列控位于郑州，主要产品为机车车载列车运行监控装置，旗下蓝信科技从事高速铁路列车运行监测与信息管理系统业务。", "founded": 1992}
+{"name": "交控科技", "industries": ["rail_equipment", "software"], "business": "基于通信的列车控制系统CBTC与全自动运行系统", "intro": "交控科技源自北京交通大学的科研成果，是国内较早掌握自主CBTC技术的企业，产品应用于北京、成都、深圳等城市的地铁线路。", "founded": 2009}
+{"name": "今创集团", "industries": ["rail_equipment"], "business": "动车组、地铁车辆内装、座椅、照明与电气箱体", "intro": "今创集团位于江苏常州，为中国中车及庞巴迪、阿尔斯通等车辆制造商配套，主要产品包括车厢内装、设备件和屏蔽门。", "founded": 2003}
+{"name": "时代新材", "industries": ["rail_equipment", "wind", "auto_parts", "materials"], "business": "减振降噪制品、风电叶片与汽车橡胶金属件", "intro": "时代新材是中国中车旗下的上市公司，源自株洲电力机车研究所，以弹性元件为基础，生产风电叶片，并收购采埃孚旗下橡胶与塑料业务博戈。"}
+{"name": "中车株机", "industries": ["rail_equipment"], "business": "电力机车、城轨车辆、动车组与磁浮车辆", "intro": "中车株机位于湖南株洲，隶属中国中车，被称为“中国电力机车摇篮”，生产韶山型、和谐型电力机车及地铁、中低速磁浮列车，产品出口多国。", "founded": 1936}
+{"name": "中车长客", "industries": ["rail_equipment"], "business": "高速动车组、城市轨道客车和铁路客车", "intro": "中车长客位于长春，隶属中国中车，前身为长春客车厂，参与研制“复兴号”动车组，并为国内外城市供应地铁车辆。", "founded": 1954}
+{"name": "鼎汉技术", "industries": ["rail_equipment", "power_equipment"], "business": "轨道交通信号电源、车辆辅助电源与车载空调", "intro": "鼎汉技术总部位于北京丰台，以轨道交通信号智能电源起步，产品延伸到车辆空调、特种电缆和安检、检测设备。", "founded": 2002}
+{"name": "东方电热", "industries": ["appliances", "machinery", "auto_parts"], "business": "空调用PTC电加热器、工业电加热器与电池钢壳材料", "intro": "东方电热位于江苏镇江，以空调辅助电加热器为基础产品，并生产多晶硅还原炉、新能源汽车加热器和锂电池用预镀镍钢带。"}
+{"name": "科达制造", "industries": ["machinery", "building_materials", "battery"], "business": "陶瓷机械、海外建筑陶瓷与锂电材料", "intro": "科达制造位于佛山顺德，以陶瓷压机、窑炉等成套设备为主业，与森大集团在非洲多国合资生产瓷砖，并参股盐湖提锂企业蓝科锂业。", "founded": 1992}
+{"name": "博深股份", "industries": ["machinery", "rail_equipment", "materials"], "business": "金刚石锯片、砂纸砂布与高铁制动闸片", "intro": "博深股份位于石家庄，以金刚石工具起步，收购常州金牛研磨进入涂附磨具领域，并生产动车组粉末冶金闸片和制动盘。", "founded": 1994}
+{"name": "弘亚数控", "industries": ["machinery"], "business": "数控封边机、裁板锯、多排钻和加工中心", "intro": "弘亚数控位于广州，以“KDT极东”为品牌生产板式家具机械，产品供应定制家居和板材加工企业，并收购意大利Masterwood公司。", "founded": 2006}
+{"name": "南兴股份", "industries": ["machinery", "cloud"], "business": "数控裁板锯、封边机、钻孔中心与IDC云服务", "intro": "南兴股份位于东莞厚街，以板式家具生产线专用设备为主业，旗下唯一网络从事IDC与云计算服务。", "founded": 1996}
+{"name": "维宏股份", "industries": ["robotics", "software"], "business": "雕刻、切割等设备用运动控制卡与数控系统", "intro": "维宏股份位于上海，以雕刻机运动控制软件起步，产品包括切割控制系统、水刀和激光加工控制系统及伺服驱动器。", "founded": 2007}
+{"name": "昊志机电", "industries": ["machinery", "robotics"], "business": "PCB钻孔机主轴、数控机床主轴与谐波减速器", "intro": "昊志机电位于广州黄埔，以高速电主轴为主要产品，业务延伸到转台、直线电机和机器人关节部件，并收购瑞士Infranor集团。", "founded": 2006}
+{"name": "鼎泰高科", "industries": ["machinery", "components", "materials"], "business": "PCB用微型钻针、铣刀、研磨抛光材料与功能膜", "intro": "鼎泰高科位于东莞厚街，主要产品为印制电路板加工用微型钻针和铣刀，并生产数控刀具、刷磨轮和手机防窥等功能性膜产品。"}
+{"name": "中钨高新", "industries": ["metals", "machinery", "materials"], "business": "钨矿采选、硬质合金、切削刀具与PCB微钻", "intro": "中钨高新是中国五矿旗下的钨产业上市公司，下属株洲硬质合金集团、自贡硬质合金、株洲钻石和金洲精工，业务从钨矿开采延伸到硬质合金刀具。"}
+{"name": "沃尔德", "industries": ["machinery", "materials"], "business": "金刚石、立方氮化硼超硬刀具与CVD金刚石材料", "intro": "沃尔德起步于北京，以切割液晶面板和触摸屏玻璃的钻石刀轮为代表产品，并生产汽车加工用超硬刀具，后收购鑫金泉精密刀具公司。", "founded": 2006}
+{"name": "章源钨业", "industries": ["metals", "machinery", "materials"], "business": "钨精矿、仲钨酸铵、钨粉、碳化钨粉与硬质合金", "intro": "章源钨业位于江西崇义，拥有多座钨矿，形成从采选、冶炼、制粉到硬质合金的产业链，旗下赣州澳克泰从事涂层刀片和棒材生产。", "founded": 2000}
+{"name": "武汉重型机床", "industries": ["machinery"], "business": "重型立式车铣床、龙门镗铣床和落地铣镗床", "intro": "武汉重型机床是“一五”时期建设的重型机床企业，产品用于能源、船舶、航空航天和轨道交通装备制造。"}
+{"name": "昆明机床", "industries": ["machinery"], "business": "卧式镗铣床、坐标镗床与精密加工中心", "intro": "昆明机床由中央机器厂发展而来，以精密镗床闻名，曾在上海和香港两地上市，后经重整成为通用技术集团旗下企业。", "founded": 1936}
+{"name": "宁夏小巨人", "industries": ["machinery"], "business": "数控车床、立式和卧式加工中心的制造", "intro": "宁夏小巨人位于银川，由日本山崎马扎克与宁夏企业合资设立，后成为马扎克在华生产基地，以“小巨人”品牌销售数控机床。", "founded": 2000, "ownership": "foreign"}
+{"name": "杭州机床", "industries": ["machinery"], "business": "平面磨床、成形磨床与龙门导轨磨床", "intro": "杭州机床以平面磨床为主要产品，经营主体为浙江杭机股份有限公司，参与制定多项平面磨床的国家和行业标准，曾收购德国磨床企业aba z&b。"}
+{"name": "上海机床厂", "industries": ["machinery"], "business": "外圆磨床、轧辊磨床与专用精密磨床", "intro": "上海机床厂隶属上海电气集团，是精密磨床制造企业，产品包括万能外圆磨床、数控曲轴磨床和大型轧辊磨床。", "founded": 1946}
+{"name": "天水星火机床", "industries": ["machinery"], "business": "重型卧式数控车床、轧辊车床与车铣复合中心", "intro": "天水星火机床位于甘肃天水，是三线建设时期设立的机床企业，以大型卧式车床和数控轧辊机床为主要产品。", "founded": 1967}
+{"name": "宁德时代", "industries": ["battery"], "business": "动力电池、储能电池的研发、生产与销售", "intro": "宁德时代由曾毓群创办，源自消费电池企业ATL的动力电池业务，总部位于福建宁德，推出麒麟电池、神行电池等产品，客户包括特斯拉、宝马等车企。", "founded": 2011, "standing": ["global500"]}
+{"name": "中创新航", "industries": ["battery"], "business": "动力电池电芯、模组、电池包与储能系统", "intro": "中创新航前身为洛阳的中航锂电，后总部迁至江苏常州，由地方国资主导，主要产品为磷酸铁锂和三元动力电池，客户包括广汽、小鹏等车企。", "ownership": "state"}
+{"name": "国轩高科", "industries": ["battery", "power_equipment"], "business": "磷酸铁锂与三元动力电池、储能电池和输配电设备", "intro": "国轩高科总部位于合肥，由李缜创办，以磷酸铁锂电池为主要产品，大众汽车集团为其主要股东，旗下东源电器从事输配电设备业务。", "founded": 2006}
+{"name": "亿纬锂能", "industries": ["battery"], "business": "锂原电池、圆柱电池、动力电池与储能电池", "intro": "亿纬锂能位于惠州，由刘金成创办，以智能表计用锂亚硫酰氯电池起步，业务扩展到消费、动力和储能电池，并参股电子烟企业思摩尔国际。", "founded": 2001}
+{"name": "欣旺达", "industries": ["battery", "electronics"], "business": "手机、笔记本电脑电池模组与动力、储能电池", "intro": "欣旺达总部位于深圳，以消费电子锂电池模组起家，为多家手机品牌供货，旗下东莞锂威生产电芯，欣旺达动力从事汽车动力电池业务。", "founded": 1997}
+{"name": "蜂巢能源", "industries": ["battery"], "business": "叠片工艺动力电池、电池包与储能系统", "intro": "蜂巢能源由长城汽车动力电池事业部独立而来，总部位于江苏常州金坛，以方形叠片“短刀”电池为代表产品，供应乘用车和储能市场。", "founded": 2018}
+{"name": "瑞浦兰钧", "industries": ["battery"], "business": "磷酸铁锂动力电池与储能电芯、系统", "intro": "瑞浦兰钧是青山控股集团在新能源领域投资的电池企业，已在香港上市，推出“问顶”系列电池，产品用于商用车、乘用车和储能项目。", "founded": 2017}
+{"name": "远景动力", "industries": ["battery"], "business": "动力电池、储能电池的研发与制造", "intro": "远景动力是远景科技集团旗下的电池企业，由收购日产汽车的电池公司AESC而来，在中国、日本、英国、美国等地设有工厂，国际品牌为AESC。"}
+{"name": "海辰储能", "industries": ["battery"], "business": "储能专用磷酸铁锂电芯与储能系统", "intro": "海辰储能总部位于厦门，专注于储能电池，主要产品为大容量磷酸铁锂电芯和集装箱式储能系统，在厦门、重庆等地设有生产基地。", "founded": 2019}
+{"name": "珠海冠宇", "industries": ["battery", "electronics"], "business": "笔记本电脑、手机用锂离子电池与启停电池", "intro": "珠海冠宇以软包聚合物锂离子电池为主要产品，供应惠普、联想、苹果等消费电子企业，并经营无人机、汽车低压启停和储能电池。", "founded": 2007}
+{"name": "鹏辉能源", "industries": ["battery"], "business": "储能电池、消费类锂电池与钠离子电池", "intro": "鹏辉能源位于广州番禺，由夏信德创办，早期生产数码与小型动力电池，后以储能电芯为重点，产品还包括一次电池。", "founded": 2001}
+{"name": "孚能科技", "industries": ["battery"], "business": "三元软包动力电池与电池系统", "intro": "孚能科技起步于江西赣州，以三元软包动力电池为技术路线，曾为北汽、广汽和梅赛德斯-奔驰等车企供货，并发展“SPS”大软包平台。", "founded": 2009}
+{"name": "万向一二三", "industries": ["battery", "auto_parts"], "business": "磷酸铁锂动力电池、48V启停电池与储能产品", "intro": "万向一二三是万向集团的电池企业，由收购美国A123系统公司的汽车业务发展而来，生产磷酸铁锂与三元电池，客户以欧美车企为主。"}
+{"name": "天能动力", "industries": ["battery"], "business": "电动两轮车用铅蓄电池、锂电池与再生铅", "intro": "天能动力位于浙江长兴，以“天能”牌电动自行车电池为主要产品，旗下天能股份在上交所科创板上市，并从事废旧电池回收。", "founded": 1986}
+{"name": "超威集团", "industries": ["battery"], "business": "电动自行车用铅酸动力电池与锂电池", "intro": "超威集团位于浙江长兴，由周明明创办，以“超威”牌铅酸动力电池为主要产品，主体公司超威动力在香港上市，业务还包括启动电池和储能电池。", "founded": 1998}
+{"name": "南都电源", "industries": ["battery"], "business": "工业储能、数据中心备用电池与电力储能系统", "intro": "南都电源位于杭州，以通信基站后备用阀控铅蓄电池起家，后以锂电储能和数据中心备电为重点，并从事铅、锂电池回收。", "founded": 1994}

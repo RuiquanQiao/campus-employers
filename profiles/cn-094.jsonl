@@ -1,0 +1,60 @@
+{"name": "西王集团", "industries": ["food", "steel"], "business": "玉米油、玉米淀粉糖等食品与特种钢材的生产", "intro": "西王集团位于山东邹平西王村，由玉米深加工起步，以“西王”玉米油为消费者所知，旗下曾有西王食品、西王特钢等上市公司，后经历债务重整。", "founded": 1986}
+{"name": "东岳集团", "industries": ["chemicals", "materials"], "business": "含氟高分子材料、制冷剂、有机硅和离子膜", "intro": "东岳集团位于山东淄博桓台，以制冷剂起步，发展为氟硅材料企业，产品包括聚四氟乙烯、聚偏氟乙烯和有机硅，并自主研制氯碱用全氟离子膜。", "founded": 1987}
+{"name": "三友化工", "industries": ["chemicals", "textiles"], "business": "纯碱、粘胶短纤维、聚氯乙烯、烧碱与有机硅", "intro": "三友化工位于唐山曹妃甸，是河北的国有化工企业，以纯碱和粘胶短纤维为两大主要产品，并形成氯碱、有机硅配套的循环生产体系。", "ownership": "state"}
+{"name": "徐工机械", "industries": ["machinery"], "business": "起重机、挖掘机、装载机、路面机械和矿业机械", "intro": "徐工机械是徐工集团的核心上市公司，总部位于江苏徐州，以汽车起重机、压路机等产品起家，产品覆盖土方、起重、路面、桩工和矿山设备。", "founded": 1943}
+{"name": "中联重科", "industries": ["machinery", "agriculture"], "business": "混凝土机械、起重机械、高空作业平台与农业机械", "intro": "中联重科源自原建设部长沙建设机械研究院，总部位于长沙，以混凝土泵车和塔式起重机为代表产品，并经营土方机械、矿山机械和收获机、拖拉机等农机。", "founded": 1992}
+{"name": "临工重机", "industries": ["machinery"], "business": "高空作业平台、宽体矿用车和叉车等物料搬运设备", "intro": "临工重机位于济南，以剪叉式、臂式高空作业平台和非公路宽体自卸车为主要产品，并发展矿用挖掘机与越野叉车，与山东临工工程机械有限公司是不同的企业。", "founded": 2012, "ownership": "private"}
+{"name": "山推股份", "industries": ["machinery"], "business": "推土机、装载机、挖掘机及履带底盘、传动部件", "intro": "山推股份位于山东济宁，是山东重工集团旗下的上市公司，以推土机为主要产品，并向其他工程机械主机厂供应履带底盘、变矩器等零部件。", "founded": 1980}
+{"name": "厦工股份", "industries": ["machinery"], "business": "装载机、挖掘机、叉车等工程机械", "intro": "厦工股份位于厦门，前身为厦门工程机械厂，以“厦工”牌轮式装载机为人所知，为厦门市属国有控股企业，产品还包括挖掘机和隧道掘进装备。", "founded": 1951}
+{"name": "安徽合力", "industries": ["machinery", "logistics"], "business": "内燃叉车、电动叉车、仓储车辆及智能物流系统", "intro": "安徽合力位于合肥，是安徽叉车集团旗下的上市公司，以“合力”牌叉车为主要产品，并生产转向桥、铸件等零部件和无人搬运车。", "founded": 1958}
+{"name": "龙工控股", "industries": ["machinery"], "business": "轮式装载机、挖掘机、叉车和压路机", "intro": "龙工控股由李新炎创办，起步于福建龙岩，后在上海和江西建立基地，以“龙工”牌轮式装载机为主要产品，并自产变速箱、驱动桥等零部件。", "founded": 1993}
+{"name": "沈阳机床", "industries": ["machinery"], "business": "数控车床、立卧式加工中心与行业成套解决方案", "intro": "沈阳机床由沈阳第一机床厂、中捷友谊厂和沈阳第三机床厂发起设立，司法重整后成为通用技术集团旗下企业，产品以车床、钻镗床和加工中心为主。", "founded": 1993}
+{"name": "秦川机床", "industries": ["machinery", "robotics", "auto_parts"], "business": "磨齿机、数控车床、刀具、丝杠导轨和机器人减速器", "intro": "秦川机床位于陕西宝鸡，以精密磨齿机为代表产品，旗下有宝鸡机床、汉江工具、汉江机床等企业，业务覆盖机床主机和滚动功能部件。", "founded": 1965}
+{"name": "华中数控", "industries": ["robotics", "machinery"], "business": "数控系统、伺服驱动、工业机器人与智能产线", "intro": "华中数控源自华中科技大学的数控技术成果，位于武汉，主要产品为“华中8型”等数控系统，旗下重庆华数机器人从事工业机器人业务。", "founded": 1994, "ownership": "private"}
+{"name": "广州数控", "industries": ["robotics", "machinery"], "business": "机床数控系统、伺服驱动与电机、工业机器人", "intro": "广州数控以“GSK”为品牌，是国内主要的机床数控系统生产企业之一，产品用于车床、铣床和加工中心，并生产工业机器人和全电动注塑机。", "founded": 1991}
+{"name": "杰瑞股份", "industries": ["machinery", "oil_gas", "power_equipment"], "business": "压裂、固井、天然气压缩设备与油气工程技术服务", "intro": "杰瑞股份位于烟台，由矿山设备配件贸易起步，发展为油气装备企业，产品包括电驱压裂设备和燃气轮机发电机组，业务遍及中东、北美等市场。", "founded": 1999}
+{"name": "天奇股份", "industries": ["machinery", "robotics", "battery"], "business": "汽车总装自动化输送线与废旧锂电池回收利用", "intro": "天奇股份位于无锡，以汽车制造用物流输送装备起家，业务延伸到风电铸件、报废汽车拆解装备和锂电池回收，并布局人形机器人应用。"}
+{"name": "音飞储存", "industries": ["machinery", "logistics", "robotics"], "business": "自动化立体仓库、高精密货架与穿梭车系统", "intro": "音飞储存位于南京，由货架制造商发展为智能仓储系统集成商，产品包括立体库货架、四向穿梭车和堆垛机，用于电商、制造和冷链等行业。", "founded": 2002, "ownership": "state"}
+{"name": "东杰智能", "industries": ["machinery", "logistics", "robotics"], "business": "智能物流输送、立体仓储与机械式停车设备", "intro": "东杰智能起步于太原，主要为汽车、工程机械等行业提供自动化输送和涂装生产线，旗下常州海登从事涂装系统业务。", "founded": 1995}
+{"name": "易事特", "industries": ["power_equipment", "battery", "solar"], "business": "UPS电源、光伏逆变器、储能系统和充电桩", "intro": "易事特位于东莞松山湖，以不间断电源起家，业务扩展到数据中心配套、光伏逆变器、储能和充电设施，产品以“EAST”为品牌。", "founded": 1989, "ownership": "state"}
+{"name": "济南二机床", "industries": ["machinery"], "business": "大型机械压力机、自动化冲压线和数控龙门铣床", "intro": "济南二机床是大型冲压设备制造商，为汽车厂提供伺服冲压线和高速冲压线，曾为福特汽车的美国工厂供货，并生产重型数控龙门镗铣床。", "founded": 1937}
+{"name": "合锻智能", "industries": ["machinery", "nuclear"], "business": "液压机、机械压力机、色选机与聚变装置部件", "intro": "合锻智能位于合肥，由合肥锻压机床厂发展而来，产品用于汽车冲压、复合材料成型等，旗下中科光电生产色选机，并参与聚变堆真空室制造。"}
+{"name": "亚威股份", "industries": ["machinery"], "business": "数控折弯机、转塔冲床、激光切割机和卷板加工线", "intro": "亚威股份位于扬州江都，主要生产金属板材加工设备，产品包括数控折弯机、数控转塔冲床、平板及管材激光切割机和自动化生产线。", "founded": 1956}
+{"name": "邦德激光", "industries": ["machinery"], "business": "光纤激光切割机与激光切割自动化设备", "intro": "邦德激光总部位于济南，以“Bodor”为品牌，专注于金属板材和管材的光纤激光切割设备，产品销往全球多个国家和地区。", "founded": 2008}
+{"name": "兰石重装", "industries": ["machinery", "nuclear"], "business": "炼化加氢反应器、煤化工气化炉和核氢能源容器", "intro": "兰石重装是兰州兰石集团旗下的上市公司，主要制造大型压力容器，用于炼油、煤化工、核能和氢能，并生产快锻液压机组与板式换热器。", "founded": 1953}
+{"name": "一拖股份", "industries": ["machinery", "agriculture"], "business": "大中型拖拉机、柴油机及农机零部件", "intro": "一拖股份位于洛阳，前身是“一五”时期建设的第一拖拉机制造厂，以“东方红”拖拉机为代表产品，隶属中国机械工业集团。", "founded": 1955}
+{"name": "常柴股份", "industries": ["machinery", "agriculture"], "business": "单缸、多缸柴油机与小型汽油机", "intro": "常柴股份位于江苏常州，以“常柴”牌中小功率柴油机为主要产品，为拖拉机、收获机和工程机械配套，旗下常柴罗宾生产通用汽油机。", "founded": 1913}
+{"name": "北京第一机床厂", "industries": ["machinery"], "business": "龙门加工中心、铣床和重型数控机床", "intro": "北京第一机床厂以铣床产品闻名，现以北京北一机床有限责任公司的名义经营，隶属通用技术集团，曾收购德国重型机床企业阿道夫·瓦德里希科堡。", "founded": 1949}
+{"name": "齐重数控", "industries": ["machinery"], "business": "重型立式车床、卧式车床与重型数控机床", "intro": "齐重数控前身为齐齐哈尔第一机床厂，位于黑龙江齐齐哈尔，以重型立车、卧车为主要产品，用于发电设备、船舶和航空航天等行业。", "founded": 1950}
+{"name": "平高电气", "industries": ["power_equipment"], "business": "气体绝缘封闭组合电器、断路器和隔离开关", "intro": "平高电气是平高集团控股的上市公司，隶属中国电气装备集团，主要产品为高压、超高压和特高压GIS等开关设备，供应国家电网等客户。", "founded": 1970}
+{"name": "许继电气", "industries": ["power_equipment", "software"], "business": "直流换流阀、继电保护、智能电表和充电设备", "intro": "许继电气是许继集团控股的上市公司，隶属中国电气装备集团，以继电保护起家，产品包括特高压直流换流阀、控制保护系统和电动汽车充电桩。", "founded": 1970}
+{"name": "富通集团", "industries": ["telecom_equipment", "power_equipment"], "business": "光纤预制棒、光纤光缆与电力电缆", "intro": "富通集团位于杭州富阳，由王建沂创办，以光纤通信产品为主业，曾与日本住友电工合作，业务还包括电力电缆和超导材料。", "founded": 1987}
+{"name": "上上电缆", "industries": ["power_equipment"], "business": "电力电缆、核电缆、特种电缆与导线", "intro": "上上电缆位于江苏溧阳，以“上上”为品牌，产品覆盖从低压到超高压电力电缆及核电、矿用、船用等特种电缆，曾为国内核电站供应电缆。", "founded": 1967}
+{"name": "卧龙电驱", "industries": ["power_equipment", "robotics", "aerospace"], "business": "工业电机、家用电机、新能源汽车电机与驱动控制", "intro": "卧龙电驱位于绍兴上虞，是卧龙控股集团的核心企业，先后收购奥地利ATB、南阳防爆等公司，产品还包括电动航空与机器人用电机。", "founded": 1984}
+{"name": "湘电集团", "industries": ["power_equipment", "machinery", "defense"], "business": "大中型电机、水泵、电控设备与电磁能装备", "intro": "湘电集团是湖南省属国有企业，前身是中央电工器材厂，旗下上市公司为湘电股份，产品包括电机、发电机、矿用车辆和舰船推进装备。", "founded": 1936}
+{"name": "南高齿", "industries": ["machinery", "wind"], "business": "风电主齿轮箱、偏航变桨齿轮箱与工业齿轮箱", "intro": "南高齿以“NGC”为品牌，是主要的风电齿轮箱制造商，客户包括国内外风电整机企业，隶属香港上市公司中国高速传动设备集团。", "founded": 1969}
+{"name": "宝胜股份", "industries": ["power_equipment"], "business": "电力电缆、装备用电缆、铜导体和海底电缆", "intro": "宝胜股份位于江苏宝应，是中国航空工业集团旗下的电缆企业，产品用于电力、建筑、轨道交通和航空航天，并在扬州建有海缆基地。", "founded": 1985}
+{"name": "通达股份", "industries": ["power_equipment", "aerospace", "metals"], "business": "架空导线、电力电缆、航空零部件与铝板带", "intro": "通达股份位于河南偃师，以钢芯铝绞线等架空导线为主要产品，供应电网与铁路工程，旗下成都航飞从事航空结构件加工。"}
+{"name": "金龙羽", "industries": ["power_equipment"], "business": "电线、普通电缆和特种电缆的生产与销售", "intro": "金龙羽总部位于深圳龙岗，以“金龙羽”牌电线电缆服务广东地区的建筑、电网和家装市场，并投资固态电池及其材料的研发。", "founded": 1996}
+{"name": "露笑科技", "industries": ["power_equipment", "semiconductor", "solar"], "business": "漆包线、碳化硅衬底、高空作业平台与光伏发电", "intro": "露笑科技位于浙江诸暨，由露笑集团控股，以铜、铝漆包线起家，后进入光伏电站运营、登高机租赁和碳化硅衬底等业务。", "founded": 1989}
+{"name": "万控智造", "industries": ["power_equipment"], "business": "中低压开关柜柜体、环网柜与配电数字化产品", "intro": "万控智造发源于浙江乐清柳市，主要为成套电气厂家供应标准化的高低压开关柜柜体，产品用于配电网、工业和建筑配电。"}
+{"name": "中电电机", "industries": ["power_equipment"], "business": "大中型直流电动机、高压交流电动机和发电机", "intro": "中电电机位于无锡，产品包括轧钢用直流电机、高压交流电机和风力发电机，用于冶金、水泥、矿山和电力等行业。", "founded": 2003}
+{"name": "大连电瓷", "industries": ["power_equipment"], "business": "输电线路悬式瓷绝缘子、电站绝缘子与复合绝缘子", "intro": "大连电瓷由历史悠久的电瓷厂改制而来，以特高压和超高压线路用瓷绝缘子为主要产品，供应国内外电网工程。", "founded": 1915}
+{"name": "北京双杰", "industries": ["power_equipment", "battery", "solar"], "business": "环网柜、箱式变电站与新能源电站建设", "intro": "双杰电气总部位于北京，以固体绝缘环网柜等配电设备起步，业务扩展到变压器、储能、充换电设施和风光电站工程。", "founded": 2002}
+{"name": "江苏华辰", "industries": ["power_equipment"], "business": "干式变压器、油浸式变压器与箱式变电站", "intro": "江苏华辰位于徐州铜山，主要生产节能型配电变压器及成套设备，产品用于电网、新能源发电、轨道交通和工业企业。", "founded": 2007}
+{"name": "科陆电子", "industries": ["power_equipment", "battery", "instruments"], "business": "智能电表、标准仪器仪表与电化学储能系统", "intro": "科陆电子位于深圳，以电能计量标准仪器和智能电表起家，后以储能系统为重点业务，控股股东已变更为美的集团。", "founded": 1996, "ownership": "private"}
+{"name": "天能重工", "industries": ["wind", "machinery", "power"], "business": "陆上及海上风电塔筒、单桩与风电场运营", "intro": "天能重工位于青岛胶州，以风机塔架制造为主业，在全国多地设有生产基地，并投资运营风电、光伏电站，由珠海港集团控股。", "founded": 2006, "ownership": "state"}
+{"name": "杭汽轮", "industries": ["machinery", "power_equipment"], "business": "工业汽轮机、燃气轮机及配套服务", "intro": "杭汽轮是杭州市属国有控股企业，以工业驱动汽轮机为主要产品，用于石化、化工和发电等领域，并自主研制中小功率燃气轮机。", "founded": 1958}
+{"name": "哈电集团", "industries": ["power_equipment", "nuclear", "machinery"], "business": "水电、火电、核电机组及舰船动力装置", "intro": "哈电集团是中央直接管理的发电设备制造企业，由“一五”时期的重点工程发展而来，旗下有电机厂、锅炉厂、汽轮机厂，为三峡、白鹤滩等水电站制造机组。", "founded": 1951}
+{"name": "东方锅炉", "industries": ["power_equipment", "nuclear", "environment"], "business": "电站锅炉、核岛设备与脱硫脱硝装置", "intro": "东方锅炉位于四川自贡，是东方电气集团的核心制造企业，主要产品为大型煤粉锅炉和循环流化床锅炉，并生产核反应堆压力容器等设备。", "founded": 1966}
+{"name": "上海锅炉厂", "industries": ["power_equipment", "machinery"], "business": "电站锅炉、煤气化设备与储能换热设备", "intro": "上海锅炉厂位于上海闵行，隶属上海电气集团，主要产品为超临界、超超临界电站锅炉，并发展气化炉、熔盐储能和生物质利用装备。", "founded": 1953}
+{"name": "上海汽轮机厂", "industries": ["power_equipment", "nuclear"], "business": "火电、核电汽轮机与重型燃气轮机", "intro": "上海汽轮机厂位于上海闵行，隶属上海电气集团，曾制造新中国首台6000千瓦汽轮机，并与西门子长期开展汽轮机合资与技术合作。", "founded": 1953}
+{"name": "哈尔滨锅炉厂", "industries": ["power_equipment", "nuclear"], "business": "电站锅炉、核电压力容器与石化容器", "intro": "哈尔滨锅炉厂是哈电集团的成员企业，“一五”计划重点工程之一，主要产品为大型煤粉锅炉、循环流化床锅炉和核电、石化用容器。", "founded": 1954}
+{"name": "哈尔滨汽轮机厂", "industries": ["power_equipment", "nuclear", "shipbuilding"], "business": "火电、核电汽轮机，燃气轮机与舰船动力设备", "intro": "哈尔滨汽轮机厂是哈电集团的成员企业，“一五”计划重点工程之一，主要生产电站汽轮机，并制造重型燃气轮机部件和船用主汽轮机。", "founded": 1956}
+{"name": "华光环能", "industries": ["power_equipment", "environment", "utilities"], "business": "余热锅炉、垃圾焚烧锅炉、固废处置与热电联产", "intro": "华光环能是无锡国联集团控股的上市公司，由无锡锅炉厂发展而来，业务涵盖特种锅炉制造、环保工程、热电供应和电解水制氢设备。", "founded": 1958}
+{"name": "西子洁能", "industries": ["power_equipment", "nuclear"], "business": "余热锅炉、熔盐储能装置与核电设备", "intro": "西子洁能原名杭锅股份，隶属西子联合控股，以燃气轮机余热锅炉为主要产品，并参与光热发电与熔盐储能项目。", "founded": 1955}
+{"name": "金通灵", "industries": ["machinery"], "business": "工业鼓风机、离心空气压缩机与小型汽轮机", "intro": "金通灵位于江苏南通，以大型工业离心鼓风机起步，产品延伸到空气压缩机、高效汽轮机和锅炉，用于钢铁、电力、污水处理等行业。", "founded": 1993, "ownership": "state"}
+{"name": "蓝科高新", "industries": ["machinery"], "business": "石化用换热器、空冷器、分离器和球形储罐", "intro": "蓝科高新源自兰州石油机械研究所，隶属中国机械工业集团，从事石油石化专用设备的研发、制造与检测，在兰州和上海设有基地。", "founded": 1960}
+{"name": "青岛捷能", "industries": ["power_equipment", "machinery"], "business": "中小型工业汽轮机与发电机组", "intro": "青岛捷能由青岛汽轮机厂发展而来，主要生产中小功率汽轮机，用于热电联产、余热发电、垃圾焚烧和工业驱动。", "founded": 1950}
+{"name": "盾安环境", "industries": ["appliances", "auto_parts", "machinery"], "business": "截止阀、电子膨胀阀与制冷空调设备", "intro": "盾安环境以空调用截止阀、四通阀等制冷配件为主要产品，并为新能源汽车热管理供应电子膨胀阀，格力电器为其控股股东。", "founded": 1987}
+{"name": "鑫磊股份", "industries": ["machinery"], "business": "空气压缩机、离心鼓风机与热泵机组", "intro": "鑫磊股份位于浙江温岭，以螺杆式空气压缩机为主要产品，并发展磁悬浮、气悬浮离心鼓风机和冷水机组。"}

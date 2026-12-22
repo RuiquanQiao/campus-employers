@@ -1,0 +1,60 @@
+{"name": "贵阳轨道交通集团", "industries": ["transport"], "business": "贵阳轨道交通线路的投资、建设与运营", "intro": "贵阳市国有轨道交通企业，负责贵阳地铁线路的建设、运营管理和沿线资源开发，线路穿越喀斯特山地地形。"}
+{"name": "贵安发展集团", "industries": ["real_estate", "construction", "private_equity"], "business": "贵安新区基础设施建设与产业开发投资", "intro": "贵安新区的国有开发投资平台，承担新区内基础设施、产业园区和配套项目的投融资、建设与运营，新区以数据中心产业集聚著称。"}
+{"name": "盘江股份", "industries": ["coal", "power"], "business": "煤炭开采、洗选加工与电力生产", "intro": "贵州能源集团旗下的煤炭上市公司，矿区位于六盘水盘州一带，主要生产炼焦精煤和动力煤，并投资火电与新能源发电。"}
+{"name": "贵广网络", "industries": ["telecom", "media"], "business": "有线电视、宽带、数据业务与广电5G", "intro": "贵州省国有控股的广播电视网络上市公司，经营全省有线电视网络，向城乡用户提供电视、宽带服务，并承接政企信息化项目。"}
+{"name": "遵义道桥建设集团", "industries": ["construction", "real_estate"], "business": "城市道路、桥梁等基础设施建设", "intro": "遵义市国有基础设施建设企业，承担市内道路、桥梁和片区开发等项目的投融资与建设。"}
+{"name": "陕西文化产业投资集团", "industries": ["entertainment", "culture", "travel"], "business": "影视制作、文化旅游项目与文化产业投资", "intro": "陕西省属国有文化企业，简称陕文投，从事影视投资制作、文化旅游景区开发、艺术品经营和文化金融业务。", "founded": 2009}
+{"name": "陕西航空产业发展集团", "industries": ["aerospace", "private_equity"], "business": "航空产业项目投资与通用航空业务", "intro": "陕西省国有航空产业投资企业，依托西安等地的航空工业基础，从事航空制造相关项目投资与通用航空业务。"}
+{"name": "陕西氢能产业发展", "industries": ["utilities", "private_equity"], "business": "氢能制取、储运加注与产业项目投资", "intro": "陕西省国有氢能产业平台，从事省内氢气制备、储运、加氢设施及氢能应用项目的投资与运营。"}
+{"name": "陕西广电网络集团", "industries": ["telecom", "media"], "business": "有线电视网络、宽带与广电信息服务", "intro": "陕西省国有广播电视网络企业，经营全省有线电视传输网络，提供数字电视、宽带接入和政企信息化服务。"}
+{"name": "陕西西咸新区发展集团", "industries": ["real_estate", "construction"], "business": "西咸新区基础设施建设与城市开发", "intro": "陕西省西咸新区的国有开发建设平台，承担新区基础设施、产业园区、房地产和文化旅游项目的投资、建设与运营。"}
+{"name": "陕西汽车控股集团", "industries": ["auto", "auto_parts"], "business": "重型卡车、专用汽车及汽车零部件", "intro": "陕西省国有控股的商用车企业，简称陕汽，以“德龙”系列重型卡车为代表产品，也生产重型军用越野车，与潍柴动力合资设有陕西重汽。", "founded": 1968}
+{"name": "秦川机床工具集团", "industries": ["machinery", "robotics"], "business": "磨齿机、加工中心、数控车床与机器人减速器", "intro": "总部位于宝鸡的机床上市公司，由上海内迁建厂发展而来，以精密磨齿机闻名，旗下有宝鸡机床、汉江机床等企业，并生产机器人关节减速器。", "founded": 1965}
+{"name": "陕西燃气集团", "industries": ["utilities", "oil_gas"], "business": "天然气长输管网、城市燃气与液化天然气", "intro": "延长石油集团所属的燃气企业，负责陕西省内天然气管网建设、输气与城市燃气供应，旗下有上市公司陕天然气。"}
+{"name": "陕西环保集团", "industries": ["environment"], "business": "水、土壤、固体废物治理与环保技术服务", "intro": "陕西省属国有环保企业，从事省内水污染治理、固体废物处置、土壤修复以及环境监测与咨询等业务。"}
+{"name": "榆林能源集团", "industries": ["coal", "power", "chemicals"], "business": "煤炭、电力、煤化工与新能源项目投资", "intro": "榆林市属国有能源企业，依托陕北煤炭资源，从事煤矿、电厂、煤化工及新能源项目的投资与运营。"}
+{"name": "宝钛集团", "industries": ["metals", "materials", "aerospace"], "business": "钛及钛合金板材、棒材、管材与铸锻件", "intro": "陕西有色金属控股集团所属的钛材企业，为国家“三线”建设时期在宝鸡布局的稀有金属加工基地，产品用于航空航天、舰船和化工，旗下有宝钛股份。", "founded": 1965}
+{"name": "西安建工集团", "industries": ["construction"], "business": "房屋建筑与市政工程施工", "intro": "总部位于西安的建筑企业，从事房屋建筑、市政公用等工程的总承包施工。"}
+{"name": "西安饮食股份", "industries": ["catering", "food"], "business": "陕菜餐饮门店经营与方便食品加工", "intro": "西安的国有控股餐饮上市公司，旗下拥有西安饭庄、老孙家、德发长、同盛祥等老字号，经营陕菜、饺子宴与牛羊肉泡馍，并生产包装食品。"}
+{"name": "西安民生集团", "industries": ["retail"], "business": "百货商场与超市连锁经营", "intro": "源于西安民生百货大楼的零售企业，在西安、宝鸡等地经营百货商场，其上市主体后更名为供销大集。"}
+{"name": "甘肃省公路交通建设集团", "industries": ["construction", "transport"], "business": "公路、桥梁工程投资、施工与养护", "intro": "甘肃省属国有交通建设企业，从事省内公路、桥梁和隧道的投资、施工、养护与勘察设计。"}
+{"name": "甘肃农垦集团", "industries": ["agriculture", "food"], "business": "牧草、玉米种子、酿酒葡萄与马铃薯种植加工", "intro": "由甘肃垦区发展而来的省属国有农业企业，在河西走廊等地拥有农场，旗下有上市公司亚盛集团和莫高股份，后者生产莫高葡萄酒。"}
+{"name": "甘肃省建设投资控股集团", "industries": ["construction", "engineering", "building_materials"], "business": "房屋建筑、基础设施施工与建筑工业化", "intro": "甘肃省属国有建筑企业，从事房屋建筑、路桥、市政等工程总承包，并延伸至勘察设计、装备制造与建材生产，在非洲等地承建工程。"}
+{"name": "甘肃能化", "industries": ["coal", "power", "chemicals"], "business": "煤炭开采、火力发电与煤化工", "intro": "甘肃能源化工投资集团控股的煤炭上市公司，由靖远煤电更名而来，经营靖远、窑街等矿区的煤矿，并从事发电、供热和煤基化工。"}
+{"name": "青稞酒", "industries": ["food"], "business": "青稞酒的酿造与销售", "intro": "位于青海互助的民营白酒上市公司，以青稞为主要原料生产清香型白酒，旗下品牌有天佑德、互助、八大作坊、永庆和等。", "ownership": "private"}
+{"name": "宁夏农垦集团", "industries": ["agriculture", "food"], "business": "酿酒葡萄、奶牛养殖、粮食种植与农产品加工", "intro": "由宁夏垦区改制而来的自治区属国有农业企业，在贺兰山东麓、黄河灌区经营农场，业务包括奶业、葡萄酒和粮食种植，旗下有“西夏王”葡萄酒。"}
+{"name": "宁夏建材集团", "industries": ["building_materials"], "business": "水泥、商品混凝土与骨料", "intro": "中国建材集团体系内的水泥企业，是宁夏主要的水泥生产商，使用“赛马”等品牌，并经营混凝土、骨料及数字物流业务。"}
+{"name": "银川通联资本投资运营", "industries": ["private_equity", "asset_management"], "business": "国有资本投资、资产管理与股权运营", "intro": "银川市国有资本投资运营平台，从事国有股权管理、产业投资和资产经营。"}
+{"name": "新疆天业", "industries": ["chemicals"], "business": "聚氯乙烯、烧碱、电石与水泥", "intro": "新疆生产建设兵团第八师所属的氯碱化工上市公司，位于石河子，以电石法聚氯乙烯为主要产品，形成电石、发电、水泥配套的循环产业链。"}
+{"name": "新疆国际实业", "industries": ["trading", "oil_gas", "machinery"], "business": "成品油与化工品贸易、仓储及金属结构制造", "intro": "总部位于乌鲁木齐的上市公司，经营油品和化工产品的批发、仓储与铁路专用线运输，并通过下属企业生产输电铁塔等金属结构产品。", "ownership": "private"}
+{"name": "卓郎智能", "industries": ["machinery", "textiles"], "business": "棉纺成套设备、转杯纺纱机与加捻设备", "intro": "民营的纺织机械上市公司，业务源于欧瑞康集团出售的天然纤维与纺织专件业务，拥有赐来福、青泽、福克曼等欧洲纺机品牌。", "ownership": "private"}
+{"name": "新疆金融投资", "industries": ["other_finance", "private_equity"], "business": "金融机构股权投资与资产管理", "intro": "新疆维吾尔自治区国有金融投资平台，从事金融机构股权投资、担保、基金及资产管理等业务。"}
+{"name": "新疆天富能源", "industries": ["power", "utilities"], "business": "发电、供电、供热与城市天然气", "intro": "新疆生产建设兵团第八师所属的能源上市公司，在石河子拥有独立电网，经营火电、水电、集中供热、供水和天然气业务。"}
+{"name": "新疆新能源集团", "industries": ["power", "environment"], "business": "风电、光伏等新能源与节能环保项目", "intro": "新疆维吾尔自治区属国有企业，从事风电、光伏等新能源项目投资开发，以及节能环保和相关技术服务。"}
+{"name": "新疆投资发展集团", "industries": ["private_equity"], "business": "自治区基础设施与产业项目投资", "intro": "新疆维吾尔自治区属国有投资企业，从事区内基础设施、能源和产业项目的投资与股权管理。"}
+{"name": "三一集团", "industries": ["machinery", "wind"], "business": "混凝土机械、挖掘机、起重机与风电设备", "intro": "由梁稳根等人创办的民营装备制造集团，以“三一”品牌工程机械闻名，旗下有三一重工、三一重能和香港上市公司三一国际。", "founded": 1989}
+{"name": "三一重工", "industries": ["machinery"], "business": "混凝土机械、挖掘机、起重机与路面机械", "intro": "三一集团旗下的工程机械上市公司，主要产品有混凝土泵车、液压挖掘机、汽车起重机和旋挖钻机，2012年收购德国混凝土机械企业普茨迈斯特。", "founded": 1994}
+{"name": "恒立液压", "industries": ["machinery"], "business": "挖掘机油缸、柱塞泵、液压阀与液压马达", "intro": "总部位于常州的液压件制造商，以挖掘机专用高压油缸起家，产品扩展至泵、阀、马达及线性驱动器，为国内外工程机械主机厂配套。", "founded": 1990}
+{"name": "先导智能", "industries": ["machinery", "battery", "solar"], "business": "锂电池、光伏与3C产品的自动化生产设备", "intro": "总部位于无锡的装备制造企业，由王燕清创办，以锂电池卷绕机为代表产品，为动力电池厂商提供电芯制造整线设备，并生产光伏及智能物流装备。"}
+{"name": "迈为股份", "industries": ["machinery", "solar", "semiconductor"], "business": "太阳能电池丝网印刷线、异质结与面板激光设备", "intro": "位于苏州的光伏设备企业，以太阳能电池丝网印刷生产线起家，后开发异质结电池整线设备，并进入显示面板与半导体封装设备领域。", "founded": 2010}
+{"name": "埃斯顿", "industries": ["robotics", "machinery"], "business": "工业机器人、伺服系统与运动控制器", "intro": "总部位于南京的自动化企业，由金属成形机床数控系统起步，自主生产伺服与机器人，并先后收购英国运动控制商Trio和德国焊接机器人商Cloos。", "founded": 1993}
+{"name": "汇川技术", "industries": ["robotics", "auto_parts", "power_equipment"], "business": "变频器、伺服系统、工业机器人与电驱系统", "intro": "总部位于深圳的工业自动化企业，由变频器和电梯一体化控制器起步，产品覆盖伺服、PLC和工业机器人，新能源汽车电驱业务由联合动力经营。", "founded": 2003}
+{"name": "大族激光", "industries": ["machinery", "semiconductor"], "business": "激光打标、切割、焊接设备与PCB专用设备", "intro": "总部位于深圳的激光装备企业，由高云峰创办，产品从激光打标机扩展至切割、焊接和半导体设备，旗下大族数控专营印制电路板加工设备。", "founded": 1996}
+{"name": "蓝箭航天", "industries": ["aerospace"], "business": "液氧甲烷运载火箭、发动机与发射服务", "intro": "北京的民营火箭企业，研制“朱雀”系列运载火箭与“天鹊”液氧甲烷发动机，朱雀二号于2023年成为全球首枚成功入轨的液氧甲烷火箭。", "founded": 2015}
+{"name": "荣盛石化", "industries": ["chemicals", "oil_gas", "textiles"], "business": "炼油、芳烃、烯烃、PTA与聚酯纤维", "intro": "荣盛控股集团旗下的石化上市公司，由聚酯化纤向上游延伸，控股舟山的浙江石化炼化一体化项目，沙特阿美为其战略股东。"}
+{"name": "恒力石化", "industries": ["chemicals", "oil_gas", "textiles"], "business": "炼油、芳烃、PTA、聚酯薄膜与涤纶长丝", "intro": "恒力集团旗下的石化上市公司，在大连长兴岛建有炼化一体化项目和大型PTA装置，并在江苏等地生产涤纶长丝、聚酯薄膜与工程塑料。"}
+{"name": "金发科技", "industries": ["materials", "chemicals"], "business": "改性塑料、可降解塑料、特种工程塑料", "intro": "总部位于广州的高分子材料企业，由袁志敏创办，以改性塑料为主业，供应汽车、家电和电子行业，并生产完全生物降解塑料和碳纤维复合材料。", "founded": 1993}
+{"name": "东方雨虹", "industries": ["building_materials", "chemicals"], "business": "防水卷材、防水涂料、砂浆粉料与建筑涂料", "intro": "总部位于北京的建筑防水材料企业，由李卫国创办，以防水卷材和涂料及施工服务为核心，旗下有零售品牌雨虹和建筑涂料品牌德爱威。", "founded": 1995}
+{"name": "新和成", "industries": ["chemicals", "pharma"], "business": "维生素、蛋氨酸、香精香料与特种高分子材料", "intro": "位于浙江新昌的精细化工企业，由胡柏藩创办，主要生产维生素E、维生素A、蛋氨酸，另有香料及聚苯硫醚等材料，用于饲料、日化和汽车行业。", "founded": 1999}
+{"name": "卫星化学", "industries": ["chemicals", "materials"], "business": "丙烯酸及酯、聚丙烯、乙二醇与环氧乙烷", "intro": "位于浙江嘉兴的化工企业，由丙烯酸业务起步，向上游建成丙烷脱氢装置，并在江苏连云港以进口乙烷为原料生产乙烯及其下游产品。"}
+{"name": "杭可科技", "industries": ["machinery", "battery"], "business": "锂电池充放电、化成分容与检测设备", "intro": "位于杭州的锂电池后处理设备企业，由曹骥创办，专注电芯化成、分容和测试环节的充放电设备与自动化物流线，供应国内外电池制造商。"}
+{"name": "联赢激光", "industries": ["machinery", "battery"], "business": "精密激光焊接机与自动化焊接生产线", "intro": "位于深圳的激光焊接设备企业，产品主要用于动力电池制造，也应用于汽车、消费电子和五金行业，以能量控制与复合焊接技术见长。", "founded": 2005}
+{"name": "利元亨", "industries": ["machinery", "battery"], "business": "锂电池电芯装配、检测与模组生产设备", "intro": "位于广东惠州的智能装备企业，为锂电池制造商提供涂布、卷绕、叠片、化成分容和模组组装等设备，消费类锂电设备是其早期主业。"}
+{"name": "赢合科技", "industries": ["machinery", "battery"], "business": "锂电池涂布、辊压、卷绕设备与电子烟", "intro": "位于深圳的锂电装备企业，提供涂布、辊压分切和卷绕叠片等电芯制造设备，由上海电气控股，旗下斯科尔从事电子雾化产品业务。", "founded": 2006, "ownership": "state"}
+{"name": "海目星", "industries": ["machinery", "battery", "solar"], "business": "激光极耳切割、电芯装配与光伏激光设备", "intro": "位于深圳的激光及自动化装备企业，锂电池极片激光制片设备和电芯干燥线是其代表产品，业务另涉及消费电子、光伏和新型显示。", "founded": 2008}
+{"name": "科瑞技术", "industries": ["machinery", "robotics"], "business": "自动化检测、装配设备与精密零部件", "intro": "位于深圳的自动化设备企业，为消费电子、锂电池、光通信等行业客户提供检测、装配设备，并加工精密零部件与治具。"}
+{"name": "博众精工", "industries": ["machinery", "robotics"], "business": "消费电子与新能源汽车自动化产线、治具", "intro": "位于苏州的自动化装备企业，主要为消费电子产品制造提供组装、检测设备和柔性生产线，并生产充换电站及半导体封装设备。", "founded": 2006}
+{"name": "浙江鼎力", "industries": ["machinery"], "business": "剪叉式、臂式与桅柱式高空作业平台", "intro": "位于浙江德清的高空作业平台制造商，由许树根创办，产品以剪叉式和臂式升降平台为主，销往设备租赁商，出口北美、欧洲等市场。"}
+{"name": "艾迪精密", "industries": ["machinery"], "business": "液压破碎锤、液压泵、马达与多路阀", "intro": "位于烟台的液压产品制造商，由破碎锤起步，后开发挖掘机用主泵、行走马达和回转马达，并进入数控机床与滚珠丝杠等领域。"}
+{"name": "科德数控", "industries": ["machinery"], "business": "五轴联动加工中心、数控系统与功能部件", "intro": "大连光洋科技集团控股的机床企业，自行研制数控系统、伺服电机、电主轴等关键部件，五轴联动机床主要用于航空航天和军工零件加工。", "standing": ["little_giant"]}
+{"name": "海天精工", "industries": ["machinery"], "business": "数控龙门加工中心、卧式与立式加工中心", "intro": "位于宁波的数控机床企业，与注塑机制造商海天国际同属海天系，以龙门加工中心为代表产品，用于汽车、模具和工程机械零件加工。"}
