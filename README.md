@@ -25,14 +25,14 @@ unless someone already works there. This list is meant to be that someone.
 
 | Where | Employers | Careers site confirmed | Recruiting system known |
 |---|---|---|---|
-| Mainland China (`cn`) | 7,750 | 1,973 | 1,074 |
-| Australia (`au`) | 3,811 | 2,233 | 444 |
-| United States (`us`) | 5,189 | 4,367 | 1,319 |
-| United Kingdom (`gb`) | 4,126 | 3,156 | 553 |
-| Japan (`jp`) | 3,648 | 3,199 | 58 |
-| Germany (`de`) | 4,017 | 3,174 | 250 |
-| Singapore (`sg`) | 588 | 367 | 101 |
-| Hong Kong (`hk`) | 391 | 180 | 45 |
+| Mainland China (`cn`) | 7,567 | 1,967 | 1,071 |
+| Australia (`au`) | 3,798 | 2,229 | 443 |
+| United States (`us`) | 5,146 | 4,343 | 1,311 |
+| United Kingdom (`gb`) | 4,092 | 3,145 | 551 |
+| Japan (`jp`) | 3,634 | 3,193 | 58 |
+| Germany (`de`) | 3,999 | 3,168 | 250 |
+| Singapore (`sg`) | 587 | 367 | 101 |
+| Hong Kong (`hk`) | 390 | 180 | 45 |
 
 Many state-owned employers' sites in mainland China answer only from inside it and still wait for a browser pass.
 
@@ -116,7 +116,7 @@ writes the first good one to `docs/logos/`, at most 96 px, named by its content.
 or pirated video gives none. Employers left without one are looked for on their own careers site
 (`logos.py fetch --careers`) and, for large Chinese ones, as the icon of the App Store app that bears exactly their
 name (`scripts/logos_apps.py`), then in the file Wikidata names (`scripts/logos_wikidata.py`). A subsidiary with none takes its group's mark; `data/logos-groups.tsv` says by hand
-where the mark of a group is when its own site gave none. 23,946 of 29,520 employers have one (4,228 of 7,750 in
+where the mark of a group is when its own site gave none. 24,300 of 29,213 employers have one (4,477 of 7,567 in
 mainland China, where most of the rest have no homepage in the list). The logos are their owners' trademarks and are here only to identify the employers.
 
 ## One employer
