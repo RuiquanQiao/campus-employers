@@ -5109,7 +5109,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Cooperative bank",
-"parent": "Rabobank",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -5139,7 +5139,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Corporate and investment bank",
-"parent": "BBVA",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -5234,7 +5234,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Corporate bank",
-"parent": "SEB",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -7542,7 +7542,7 @@
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor",
-"parent": "Multiplex",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -28325,7 +28325,7 @@
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Waste and recycling",
-"parent": "Renewi",
+"parent": "",
 "hq": "Milton Keynes",
 "cities": [
 "Milton Keynes"
@@ -30261,7 +30261,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment bank",
-"parent": "Morgan Stanley",
+"parent": "",
 "hq": "London",
 "cities": [
 "London",
@@ -30661,7 +30661,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Broker-dealer",
-"parent": "Cantor Fitzgerald",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -30728,7 +30728,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "M&A advisory",
-"parent": "Rothschild & Co",
+"parent": "",
 "hq": "London",
 "cities": [
 "London",
@@ -30836,7 +30836,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "M&A advisory",
-"parent": "Centerview Partners",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -30870,7 +30870,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "M&A advisory",
-"parent": "Moelis & Company",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -30905,7 +30905,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "M&A advisory",
-"parent": "Perella Weinberg Partners",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -31119,7 +31119,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "M&A advisory",
-"parent": "Lincoln International",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -31697,7 +31697,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Market maker",
-"parent": "Citadel Securities",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -31800,7 +31800,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Proprietary trading",
-"parent": "Hudson River Trading",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -31870,7 +31870,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Proprietary trading",
-"parent": "Tower Research Capital",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -31965,7 +31965,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Proprietary trading",
-"parent": "Susquehanna International Group",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -32549,7 +32549,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Hedge fund",
-"parent": "ExodusPoint Capital Management",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -32787,7 +32787,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Hedge fund",
-"parent": "Schonfeld Strategic Advisors",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -34766,7 +34766,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Pension fund",
-"parent": "Universities Superannuation Scheme",
+"parent": "",
 "hq": "London",
 "cities": [
 "London",
@@ -36083,7 +36083,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private markets investor",
-"parent": "HarbourVest Partners",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -36141,7 +36141,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private markets investor",
-"parent": "Ardian",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -36369,7 +36369,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity",
-"parent": "Advent International",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -36398,7 +36398,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity",
-"parent": "Warburg Pincus",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -40844,14 +40844,15 @@
 },
 {
 "name": "ION Group",
-"full_name": "",
+"full_name": "ION Group",
 "aliases": [
-"ION"
+"ION",
+"Fidessa"
 ],
 "nature": "gb.company",
-"industry": "Banking & Financial Services",
-"sub": "Fintech: trading software",
-"parent": "ION Group",
+"industry": "Technology",
+"sub": "Trading & financial software",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -40862,13 +40863,15 @@
 "campus_site": "https://iongroup.com/careers/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
-"roles": [],
-"notes": "Graduating in 2027 with a 2:1 or above",
+"roles": [
+"Software developer"
+],
+"notes": "",
 "sources": [
-"https://iongroup.com/careers/",
-"https://jobs.lever.co/ion/844b876a-a724-470d-844c-4f9ca989bba1"
+"https://iongroup.com/careers/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -42001,7 +42004,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Growth equity",
-"parent": "General Atlantic",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -42034,7 +42037,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity and credit",
-"parent": "Bain Capital",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -42065,7 +42068,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity",
-"parent": "Hellman & Friedman",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -42094,7 +42097,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity (technology)",
-"parent": "Silver Lake",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -42121,7 +42124,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity (software)",
-"parent": "Thoma Bravo",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -42363,7 +42366,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset and wealth manager",
-"parent": "Brown Advisory",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -101390,7 +101393,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Restructuring and advisory",
-"parent": "Alvarez & Marsal",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -101489,7 +101492,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Turnaround and management consulting",
-"parent": "AlixPartners",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -101644,7 +101647,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "McKinsey & Company",
+"parent": "",
 "hq": "London",
 "cities": [
 "London",
@@ -101683,7 +101686,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "Boston Consulting Group",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -101719,7 +101722,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "Bain & Company",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -101792,7 +101795,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "Kearney",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -101923,7 +101926,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Pricing and strategy consulting",
-"parent": "Simon-Kucher",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -101956,7 +101959,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "Arthur D. Little",
+"parent": "",
 "hq": "London",
 "cities": [
 "London",
@@ -102571,7 +102574,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Financial services consulting",
-"parent": "Synpulse",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -102600,7 +102603,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Management consulting",
-"parent": "Sia Partners",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -102837,7 +102840,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Technology and business consulting",
-"parent": "Slalom",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -102868,7 +102871,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Technology consulting",
-"parent": "Thoughtworks",
+"parent": "",
 "hq": "London",
 "cities": [
 "London",
@@ -103858,7 +103861,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "HR and organisational consulting",
-"parent": "Korn Ferry",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -104595,7 +104598,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Market research data",
-"parent": "Dynata",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -106245,7 +106248,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Law firm",
-"parent": "Dentons",
+"parent": "",
 "hq": "London",
 "cities": [
 "London",
@@ -113027,7 +113030,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Management and technology consulting",
-"parent": "BearingPoint",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"

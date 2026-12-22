@@ -8,7 +8,7 @@
 {"name": "合创汽车", "industries": ["auto"], "business": "合创品牌纯电动 SUV、轿车与 MPV", "intro": "合创汽车前身为广汽集团与蔚来合资设立的广汽蔚来，后引入珠江投资系股东并更名，推出过 Z03、A06、V09 等纯电动车型。", "founded": 2018}
 {"name": "特斯拉中国", "industries": ["auto", "battery", "solar"], "business": "Model 3、Model Y 等电动汽车的制造与销售", "intro": "特斯拉在上海临港建有其首座海外整车工厂，生产 Model 3 与 Model Y 并出口多个市场，另在上海设有生产 Megapack 的储能工厂。"}
 {"name": "宝马中国", "industries": ["auto"], "business": "宝马、MINI 汽车与摩托车在华进口销售及服务", "intro": "宝马中国是德国宝马集团在华全资公司，负责进口 BMW、MINI 汽车和 BMW 摩托车的销售、市场推广与经销商网络，与生产企业华晨宝马并行运作。"}
-{"name": "华晨宝马", "industries": ["auto", "battery"], "business": "国产宝马汽车、发动机与动力电池的生产", "intro": "华晨宝马由宝马集团控股、与华晨集团合资经营，生产基地位于沈阳大东和铁西，生产 3 系、5 系、X3、X5 等车型，并设有研发中心。", "founded": 2003}
+{"name": "华晨宝马", "industries": ["auto", "battery"], "business": "国产宝马汽车、发动机与动力电池的生产", "intro": "华晨宝马由宝马集团控股、与华晨中国合资经营，生产基地位于沈阳大东和铁西，生产 3 系、5 系、X3、X5 等车型，并设有研发中心。", "founded": 2003}
 {"name": "梅赛德斯-奔驰中国", "industries": ["auto"], "business": "梅赛德斯-奔驰汽车在华业务管理、研发与服务", "intro": "梅赛德斯-奔驰（中国）是德国梅赛德斯-奔驰集团在华公司，负责进口车业务、品牌与本土研发，国产车型由合资企业北京奔驰生产。"}
 {"name": "大众汽车中国", "industries": ["auto"], "business": "大众汽车集团在华投资、管理与技术研发", "intro": "大众汽车（中国）投资公司管理德国大众汽车集团的在华业务，参与一汽-大众、上汽大众和大众安徽等合资企业，并负责进口车与本土研发事务。", "founded": 2004}
 {"name": "保时捷中国", "industries": ["auto"], "business": "保时捷跑车、SUV 与电动车的进口销售和服务", "intro": "保时捷中国是德国保时捷在华销售公司，经营 911、Cayenne、Macan、Panamera 和纯电动 Taycan 等进口车型，并管理授权经销商网络。"}

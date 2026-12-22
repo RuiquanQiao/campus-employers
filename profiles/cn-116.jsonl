@@ -26,7 +26,7 @@
 {"name": "中国兵器工业第二一〇研究所", "industries": ["defense", "research", "consulting"], "business": "兵器科技信息、情报与发展战略研究", "intro": "中国兵器工业第二一〇研究所从事兵器领域的科技情报、信息资源、软科学研究和期刊出版工作。"}
 {"name": "中国兵器工业集团第五三研究所", "industries": ["materials", "defense", "testing", "research"], "business": "工程塑料、橡胶、复合材料与非金属材料研制", "intro": "中国兵器工业集团第五三研究所位于济南，从事非金属材料研究、标准物质研制和理化检测。"}
 {"name": "中国兵器工业集团第五二研究所", "industries": ["materials", "defense", "research"], "business": "装甲材料、金属材料与防护技术研究", "intro": "中国兵器工业集团第五二研究所从事金属及复合装甲材料、表面工程与材料检测技术研究，本部在包头，另有宁波、烟台等机构。"}
-{"name": "中国兵器工业集团第五五研究所", "industries": ["components", "defense", "research"], "business": "平板显示器件、像增强器与电真空器件研制", "intro": "中国兵器工业集团第五五研究所位于南京，从事军用显示、微光夜视和光电器件的研究与生产。"}
+{"name": "中国兵器工业集团第五五研究所", "industries": ["defense", "research"], "business": "兵器领域的技术研究与产品研制", "intro": "中国兵器工业集团第五五研究所是中国兵器工业集团所属的科研单位，从事兵器领域的技术研究与产品研制，与同样称“第五十五研究所”的中国电子科技集团南京研究所并非同一单位。"}
 {"name": "兵器工业第二〇二研究所", "industries": ["defense", "machinery", "research"], "business": "火炮武器系统的研究与设计", "intro": "兵器工业第二〇二研究所又称西北机电工程研究所，从事自行火炮、高炮等火炮系统的总体设计与试验。"}
 {"name": "兵器工业第二〇三研究所", "industries": ["defense", "aerospace", "research"], "business": "战术导弹与制导武器系统研制", "intro": "兵器工业第二〇三研究所又称西安现代控制技术研究所，从事反坦克导弹等制导武器的总体设计与研制。"}
 {"name": "中国兵器工业导航与控制技术研究所", "industries": ["defense", "instruments", "research"], "business": "制导武器用导航、惯性器件与控制系统研制", "intro": "中国兵器工业导航与控制技术研究所从事惯性导航、卫星导航和制导控制技术的研究与产品研制，位于北京。"}

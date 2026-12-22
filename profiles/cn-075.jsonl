@@ -33,7 +33,7 @@
 {"name": "南京新工投资集团", "industries": ["private_equity", "pharma", "machinery"], "business": "工业国有资产经营、医药与先进制造产业投资", "intro": "南京市属产业投资集团，承接南京工业系统的国有资产，旗下控股或参股南京医药、金陵药业、南京化纤等上市公司。"}
 {"name": "南京城建集团", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资、城市更新、水务燃气与房地产", "intro": "南京市属城市建设投融资主体，承担市内道路、公用设施和历史片区建设，业务涉及供水、燃气、旅游等城市服务，旗下有上市公司南京公用。"}
 {"name": "南京交通建设投资控股(集团)", "industries": ["transport", "construction"], "business": "公路、桥隧、铁路等交通项目的投资、建设与运营", "intro": "南京市属交通投融资与建设主体，参与长江过江通道、高速公路和铁路枢纽等项目，并经营相关交通资产。"}
-{"name": "南京地铁集团", "industries": ["transport"], "business": "南京地铁的建设、运营与沿线资源开发", "intro": "负责南京市轨道交通网络建设和运营的市属企业，南京地铁1号线于2005年开通，线路延伸至溧水、高淳等郊区以及省外滁州方向。"}
+{"name": "南京地铁集团", "industries": ["transport"], "business": "南京地铁的建设、运营与沿线资源开发", "intro": "负责南京市轨道交通网络建设和运营的市属企业，南京地铁1号线于2005年开通，线网延伸至溧水、高淳、六合等外围城区。"}
 {"name": "南京栖霞建设集团", "industries": ["real_estate", "property_services"], "business": "商品住宅与保障房开发、租赁及物业管理", "intro": "起步于南京栖霞区的房地产开发企业，项目集中在南京、无锡和苏州，曾开发多个保障性住房小区，旗下上市公司为栖霞建设。"}
 {"name": "南京高科", "industries": ["real_estate", "private_equity", "environment"], "business": "房地产开发、园区市政服务与股权投资", "intro": "依托南京经济技术开发区发展起来的上市公司，由南京市国资委实际控制，除地产和市政业务外，长期持有南京银行等企业股权。", "founded": 1992}
 {"name": "南京港(集团)", "industries": ["shipping", "logistics"], "business": "长江港口货物装卸、仓储与物流", "intro": "经营南京段长江港口的国有企业，从事集装箱、原油、液体化工和散杂货装卸，旗下有上市公司南京港，现纳入江苏省港口集团体系。"}
@@ -44,7 +44,7 @@
 {"name": "苏州国际发展集团", "industries": ["other_finance", "securities", "insurance", "private_equity"], "business": "证券、信托、担保、保险等金融业务的投资控股", "intro": "简称“国发集团”，苏州市属金融控股企业，控股东吴证券、苏州信托，参与设立东吴人寿，并开展创业投资和融资担保业务。", "founded": 1995}
 {"name": "苏州轨道交通集团", "industries": ["transport", "property_services"], "business": "苏州城市轨道交通的投资、建设与运营", "intro": "负责苏州轨道交通线网建设和运营的市属企业，1号线于2012年开通，其中11号线在昆山与上海轨道交通11号线衔接。"}
 {"name": "苏州城市建设投资发展", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资建设、公用事业与资产经营", "intro": "简称“苏州城投”，苏州市属城市建设投融资主体，承担市区道路桥梁、环境整治和古城保护等项目，并投资燃气等公用事业。"}
-{"name": "苏州创元投资集团", "industries": ["conglomerate", "machinery", "power_equipment"], "business": "先进制造、贸易流通、房地产与产业投资", "intro": "苏州市属综合性国有企业，由市工业系统资产改制组建，旗下有上市公司创元科技和苏州电梯配套、绝缘子、轴承等制造企业。", "founded": 1995}
+{"name": "苏州创元投资集团", "industries": ["conglomerate", "machinery", "power_equipment"], "business": "先进制造、贸易流通、房地产与产业投资", "intro": "苏州市属综合性国有企业，由市工业系统资产改制组建，控股上市公司创元科技，所属制造企业的产品包括洁净环保设备、高压绝缘子和轴承。", "founded": 1995}
 {"name": "苏州苏高新集团", "industries": ["real_estate", "private_equity", "travel"], "business": "苏州高新区的开发建设、产业投资与文旅经营", "intro": "苏州高新区的主要国有开发主体，参与狮山、科技城等片区建设，控股上市公司苏州高新，投资经营苏州乐园等旅游项目。"}
 {"name": "苏州工业园区国有资本投资运营控股", "industries": ["private_equity", "real_estate", "asset_management"], "business": "苏州工业园区国有资本投资、产业载体与股权运营", "intro": "简称“园区国控”，代表苏州工业园区管委会开展国有资本运作，管理区内国有股权，投资产业园区载体和战略性新兴产业项目。"}
 {"name": "苏州新区高新技术产业股份", "industries": ["real_estate", "private_equity", "environment"], "business": "房地产开发、产业园运营、节能环保与战略投资", "intro": "简称“苏州高新”，苏州高新区的国有上市公司，以地产开发和产业园经营为基础，另从事污水处理、旅游和产业投资。", "founded": 1994}

@@ -72790,10 +72790,11 @@
 "nature": "au.government",
 "industry": "Professional Services",
 "sub": "Legal aid and public prosecution",
-"parent": "Darwin,Alice Springs",
+"parent": "",
 "hq": "Darwin",
 "cities": [
-"Darwin"
+"Darwin",
+"Alice Springs"
 ],
 "listed": "",
 "scale": "",
@@ -72885,10 +72886,12 @@
 "nature": "au.government",
 "industry": "Professional Services",
 "sub": "Legal aid and public prosecution",
-"parent": "Sydney,Parramatta,Newcastle",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Parramatta",
+"Newcastle"
 ],
 "listed": "",
 "scale": "",
@@ -73453,10 +73456,16 @@
 "nature": "au.nonprofit",
 "industry": "Professional Services",
 "sub": "Community legal centre",
-"parent": "Sydney,Melbourne,Brisbane,Perth,Adelaide,Hobart,Canberra",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne",
+"Brisbane",
+"Perth",
+"Adelaide",
+"Hobart",
+"Canberra"
 ],
 "listed": "",
 "scale": "",
@@ -73846,10 +73855,11 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Accounting and advisory firm",
-"parent": "Hobart,Launceston",
+"parent": "",
 "hq": "Hobart",
 "cities": [
-"Hobart"
+"Hobart",
+"Launceston"
 ],
 "listed": "",
 "scale": "",
@@ -74205,10 +74215,11 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Management consulting boutique",
-"parent": "Sydney,Melbourne",
+"parent": "Wavestone",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",
@@ -74297,10 +74308,11 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Management consulting boutique",
-"parent": "Melbourne,Sydney",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
-"Melbourne"
+"Melbourne",
+"Sydney"
 ],
 "listed": "",
 "scale": "",
@@ -74419,10 +74431,12 @@
 "nature": "au.nonprofit",
 "industry": "Professional Services",
 "sub": "Social impact consultancy",
-"parent": "Sydney,Melbourne,Brisbane",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -74539,10 +74553,11 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Economic consultancy",
-"parent": "Sydney,Melbourne",
+"parent": "Berkeley Research Group",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",
@@ -74571,10 +74586,13 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Economic consultancy",
-"parent": "Brisbane,Sydney,Melbourne,Perth",
+"parent": "",
 "hq": "Brisbane",
 "cities": [
-"Brisbane"
+"Brisbane",
+"Sydney",
+"Melbourne",
+"Perth"
 ],
 "listed": "",
 "scale": "",
@@ -74848,10 +74866,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Town planning and urban design",
-"parent": "Sydney,Melbourne,Brisbane",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -75027,10 +75047,13 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Town planning and urban design",
-"parent": "Melbourne,Sydney,Brisbane,Perth",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
-"Melbourne"
+"Melbourne",
+"Sydney",
+"Brisbane",
+"Perth"
 ],
 "listed": "",
 "scale": "",
@@ -75298,10 +75321,14 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Architecture practice",
-"parent": "Sydney,Melbourne,Brisbane,Perth,Adelaide",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne",
+"Brisbane",
+"Perth",
+"Adelaide"
 ],
 "listed": "",
 "scale": "",
@@ -75359,10 +75386,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Architecture practice",
-"parent": "Melbourne,Sydney,Brisbane",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
-"Melbourne"
+"Melbourne",
+"Sydney",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -75486,10 +75515,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Architecture practice",
-"parent": "Sydney,Brisbane,Melbourne",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Brisbane",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",
@@ -76060,10 +76091,11 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Architecture practice",
-"parent": "Sydney,Melbourne",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",
@@ -76148,10 +76180,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Architecture practice",
-"parent": "Perth,Brisbane,Melbourne",
+"parent": "",
 "hq": "Perth",
 "cities": [
-"Perth"
+"Perth",
+"Brisbane",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",
@@ -76560,10 +76594,15 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Quantity surveying and cost consulting",
-"parent": "Sydney,Melbourne,Brisbane,Perth,Adelaide,Canberra",
+"parent": "Rider Levett Bucknall",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne",
+"Brisbane",
+"Perth",
+"Adelaide",
+"Canberra"
 ],
 "listed": "",
 "scale": "",
@@ -76623,10 +76662,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Quantity surveying and cost consulting",
-"parent": "Melbourne,Sydney,Brisbane",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
-"Melbourne"
+"Melbourne",
+"Sydney",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -76717,10 +76758,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Patent and trade mark attorneys",
-"parent": "Sydney,Melbourne,Brisbane",
+"parent": "IPH",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -76810,10 +76853,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Patent and trade mark attorneys",
-"parent": "Melbourne,Sydney,Brisbane",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
-"Melbourne"
+"Melbourne",
+"Sydney",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -76873,10 +76918,11 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Patent and trade mark attorneys",
-"parent": "Melbourne,Sydney",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
-"Melbourne"
+"Melbourne",
+"Sydney"
 ],
 "listed": "",
 "scale": "",
@@ -76905,10 +76951,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Patent and trade mark attorneys",
-"parent": "Melbourne,Sydney,Brisbane",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
-"Melbourne"
+"Melbourne",
+"Sydney",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -76967,10 +77015,13 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Patent and trade mark attorneys",
-"parent": "Canberra,Brisbane,Sydney,Melbourne",
+"parent": "IPH",
 "hq": "Canberra",
 "cities": [
-"Canberra"
+"Canberra",
+"Brisbane",
+"Sydney",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",
@@ -77029,10 +77080,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Patent and trade mark attorneys",
-"parent": "Sydney,Melbourne,Brisbane",
+"parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne",
+"Brisbane"
 ],
 "listed": "",
 "scale": "",
@@ -77149,10 +77202,12 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Patent and trade mark attorneys",
-"parent": "Adelaide,Melbourne,Sydney",
+"parent": "",
 "hq": "Adelaide",
 "cities": [
-"Adelaide"
+"Adelaide",
+"Melbourne",
+"Sydney"
 ],
 "listed": "",
 "scale": "",
@@ -77504,10 +77559,11 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Market research",
-"parent": "Sydney,Melbourne",
+"parent": "Circana",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",

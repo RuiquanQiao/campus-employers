@@ -61,6 +61,11 @@ def check(rec: dict, country: str = "cn") -> list[str]:
     for f in set(FIELDS) - LISTS:
         if f in rec and not isinstance(rec[f], str):
             out.append(f"{f} is not text")
+    parent = rec.get("parent") or ""   # a column slipped: a web address, its offices, or the employer itself there
+    offices = [x.strip() for x in re.split("[,、]", parent)]
+    if isinstance(parent, str) and parent and (re.match(r"https?:", parent) or parent == rec.get("name")
+                                               or len(offices) > 1 and set(offices) <= set(rec.get("cities") or [])):
+        out.append(f"parent {parent!r}")
     url = rec.get("campus_site") or ""
     if url and not (url.startswith(("http://", "https://")) and urlsplit(url).hostname):
         out.append(f"campus_site {url!r}")

@@ -1751,7 +1751,7 @@
 "nature": "hk.company",
 "industry": "Brokerage & Fintech",
 "sub": "Online broker",
-"parent": "Futu Holdings",
+"parent": "",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -6138,7 +6138,7 @@
 "nature": "hk.company",
 "industry": "Utilities",
 "sub": "Electricity utility",
-"parent": "HK Electric Investments",
+"parent": "",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"

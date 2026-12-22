@@ -28,7 +28,7 @@
 {"name": "赛多利斯中国", "industries": ["instruments", "biotech"], "business": "一次性生物工艺设备、过滤产品与实验室天平", "intro": "德国赛多利斯集团的中国业务。集团1870年创立于哥廷根，以精密天平起家，现为生物制药提供生物反应器、过滤、层析设备和实验室仪器。", "founded": 1870}
 {"name": "默克生命科学中国", "industries": ["biotech", "chemicals", "instruments"], "business": "化学与生物试剂、过滤分离与实验室纯水产品", "intro": "德国默克集团的生命科学业务，由原密理博与西格玛奥德里奇等企业整合而成，品牌有Sigma-Aldrich、Millipore、Milli-Q和Supelco。"}
 {"name": "百特中国", "industries": ["medical_devices", "pharma"], "business": "输液产品、输注设备、注射药物与手术止血产品", "intro": "美国百特公司的中国业务。百特创立于1931年，以商业化生产静脉输液起家，产品有输液溶液、输液泵、营养药物和外科止血材料。", "founded": 1931}
-{"name": "碧迪医疗中国", "industries": ["medical_devices", "instruments"], "business": "注射器、留置针、采血管与流式细胞仪", "intro": "美国碧迪公司（BD）的中国业务。公司1897年创立，以注射器和体温计起家，产品有真空采血管、留置针、输注设备，在苏州设有工厂。", "founded": 1897}
+{"name": "碧迪医疗中国", "industries": ["medical_devices"], "business": "注射器、留置针、采血管与输注设备", "intro": "美国碧迪公司（BD）的中国业务。公司1897年创立，以注射器和体温计起家，产品有真空采血管、留置针和药物输注设备，在苏州设有工厂。", "founded": 1897}
 {"name": "史赛克中国", "industries": ["medical_devices"], "business": "关节、创伤、脊柱植入物与手术设备", "intro": "美国医疗器械企业史赛克的中国业务。公司1941年由骨科医生霍默·史赛克创立，产品有人工关节、手术动力工具、内窥镜和Mako骨科手术机器人。", "founded": 1941}
 {"name": "波士顿科学中国", "industries": ["medical_devices"], "business": "心血管、内窥镜、泌尿与神经调控介入器械", "intro": "美国波士顿科学公司的中国业务。公司创立于1979年，专营微创介入器械，产品有药物洗脱支架、左心耳封堵器WATCHMAN和内镜耗材。", "founded": 1979}
 {"name": "费森尤斯卡比中国", "industries": ["pharma", "medical_devices"], "business": "肠外与肠内营养、输液、麻醉药物与输注设备", "intro": "德国费森尤斯集团旗下企业费森尤斯卡比的中国业务，产品有肠内营养制剂、脂肪乳、静脉麻醉药和输液泵，在华企业包括费森尤斯卡比华瑞制药。"}

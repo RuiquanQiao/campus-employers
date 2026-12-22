@@ -2123,7 +2123,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "Optiver",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2196,7 +2196,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Market making",
-"parent": "Citadel Securities",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2232,7 +2232,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Hedge fund",
-"parent": "Citadel",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2267,7 +2267,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "DRW",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2297,7 +2297,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Market making",
-"parent": "Flow Traders",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2335,7 +2335,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "Susquehanna International Group",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2370,7 +2370,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "Hudson River Trading",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2403,7 +2403,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "Jump Trading",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2438,7 +2438,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "Tower Research Capital",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2471,7 +2471,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Hedge fund",
-"parent": "Millennium Management",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2504,7 +2504,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Hedge fund",
-"parent": "Balyasny Asset Management",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2536,7 +2536,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Hedge fund",
-"parent": "Point72",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2568,7 +2568,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Hedge fund",
-"parent": "Marshall Wace",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2601,7 +2601,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative investment",
-"parent": "Qube Research & Technologies",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2634,7 +2634,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "XTX Markets",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2666,7 +2666,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative investment",
-"parent": "Squarepoint Capital",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2698,7 +2698,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
-"parent": "Five Rings",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2838,7 +2838,7 @@
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Fintech",
-"parent": "Airwallex",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -3201,7 +3201,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Crypto exchange",
-"parent": "Crypto.com",
+"parent": "",
 "hq": "Singapore",
 "cities": [
 "Singapore"

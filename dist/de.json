@@ -16843,7 +16843,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Hair care",
-"parent": "Wella Company",
+"parent": "",
 "hq": "Darmstadt",
 "cities": [
 "Darmstadt"
@@ -94594,7 +94594,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "McKinsey & Company",
+"parent": "",
 "hq": "Düsseldorf",
 "cities": [
 "Düsseldorf",
@@ -94636,7 +94636,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "Boston Consulting Group",
+"parent": "",
 "hq": "Munich",
 "cities": [
 "Munich",
@@ -94678,7 +94678,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Strategy consulting",
-"parent": "Bain & Company",
+"parent": "",
 "hq": "Munich",
 "cities": [
 "Munich",
@@ -95428,7 +95428,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Turnaround and performance consulting",
-"parent": "AlixPartners",
+"parent": "",
 "hq": "Munich",
 "cities": [
 "Munich",
@@ -95461,7 +95461,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Turnaround and performance consulting",
-"parent": "Alvarez & Marsal",
+"parent": "",
 "hq": "",
 "cities": [
 "Munich",
@@ -97331,7 +97331,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Energy and sustainability consulting",
-"parent": "Guidehouse",
+"parent": "",
 "hq": "",
 "cities": [
 "Cologne",
@@ -97392,7 +97392,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Sustainability and environmental consulting",
-"parent": "ERM",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -97495,7 +97495,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "HR, pensions and actuarial consulting",
-"parent": "WTW",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -98110,7 +98110,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "IT consulting",
-"parent": "Thoughtworks",
+"parent": "",
 "hq": "",
 "cities": [
 "Hamburg",
@@ -100179,7 +100179,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Freshfields",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -100215,7 +100215,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Linklaters",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -100251,7 +100251,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Clifford Chance",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100287,7 +100287,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "A&O Shearman",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100323,7 +100323,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Latham & Watkins",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100358,7 +100358,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "White & Case",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -100393,7 +100393,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Baker McKenzie",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -100428,7 +100428,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "DLA Piper",
+"parent": "",
 "hq": "",
 "cities": [
 "Cologne",
@@ -100464,7 +100464,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Herbert Smith Freehills Kramer",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100495,7 +100495,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Milbank",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -100529,7 +100529,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Sullivan & Cromwell",
+"parent": "",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt"
@@ -100561,7 +100561,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Cleary Gottlieb",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -100595,7 +100595,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Kirkland & Ellis",
+"parent": "",
 "hq": "",
 "cities": [
 "Munich",
@@ -100630,7 +100630,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Gibson Dunn",
+"parent": "",
 "hq": "",
 "cities": [
 "Munich",
@@ -100663,7 +100663,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Jones Day",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100696,7 +100696,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Mayer Brown",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100730,7 +100730,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Norton Rose Fulbright",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -100764,7 +100764,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Simmons & Simmons",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100798,7 +100798,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Pinsent Masons",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100831,7 +100831,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Osborne Clarke",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -100865,7 +100865,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Eversheds Sutherland",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -100934,7 +100934,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Orrick",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -100967,7 +100967,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Squire Patton Boggs",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -101000,7 +101000,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "K&L Gates",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -101034,7 +101034,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Bird & Bird",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -101067,7 +101067,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Fieldfisher",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -101099,7 +101099,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Dentons",
+"parent": "",
 "hq": "",
 "cities": [
 "Berlin",
@@ -101131,7 +101131,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Greenberg Traurig",
+"parent": "",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -101164,7 +101164,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "McDermott Will & Schulte",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -101201,7 +101201,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Weil, Gotshal & Manges",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -101234,7 +101234,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Willkie Farr & Gallagher",
+"parent": "",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt"
@@ -101266,7 +101266,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Goodwin",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -101299,7 +101299,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Morgan Lewis",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -101331,7 +101331,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Watson Farley & Williams",
+"parent": "",
 "hq": "",
 "cities": [
 "Hamburg",
@@ -101366,7 +101366,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Reed Smith",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -101398,7 +101398,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international, insurance)",
-"parent": "Clyde & Co",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",
@@ -101431,7 +101431,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Dechert",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -101464,7 +101464,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Debevoise & Plimpton",
+"parent": "",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt"
@@ -101494,7 +101494,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "Paul Hastings",
+"parent": "",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt"
@@ -101522,7 +101522,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (international)",
-"parent": "King & Spalding",
+"parent": "",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt"
@@ -101587,7 +101587,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Market research and consumer data",
-"parent": "NIQ",
+"parent": "",
 "hq": "",
 "cities": [
 "Frankfurt",
@@ -101758,7 +101758,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Market research and retail data",
-"parent": "Circana",
+"parent": "",
 "hq": "",
 "cities": [
 "Düsseldorf",

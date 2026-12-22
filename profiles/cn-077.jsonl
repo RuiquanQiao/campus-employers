@@ -19,7 +19,7 @@
 {"name": "山东港口集团", "industries": ["shipping", "logistics"], "business": "集装箱、矿石、原油等货物装卸与港口物流", "intro": "整合青岛港、日照港、烟台港和渤海湾港组建的山东省属企业，经营省内主要沿海港口，业务延伸至航运、金融和贸易。", "founded": 2019}
 {"name": "鲁信集团", "industries": ["private_equity", "other_finance", "culture"], "business": "创业投资、信托、产业基金与文化投资", "intro": "山东省属投资控股企业，全称山东省鲁信投资控股集团，控股上市公司鲁信创投和在香港上市的山东国信。"}
 {"name": "山东黄金集团", "industries": ["metals"], "business": "黄金及有色金属的勘探、采选、冶炼与销售", "intro": "以胶东金矿带为主要基地的山东省属黄金企业，拥有三山岛、焦家、新城等矿山，旗下有山东黄金、山金国际等上市公司。"}
-{"name": "山东钢铁集团", "industries": ["steel", "metals"], "business": "板材、型钢、优特钢等钢铁产品及铁矿资源", "intro": "由济钢、莱钢等省内钢铁企业联合组建，建有日照钢铁精品基地，参与投资几内亚西芒杜等海外矿产，旗下有上市公司山东钢铁。", "founded": 2008}
+{"name": "山东钢铁集团", "industries": ["steel", "metals"], "business": "板材、型钢、优特钢等钢铁产品及铁矿资源", "intro": "由济钢、莱钢等省内钢铁企业联合组建的山东省属钢铁集团，建有日照钢铁精品基地，旗下有上市公司山东钢铁，后由中国宝武参股。", "founded": 2008}
 {"name": "山东省国有资产投资控股", "industries": ["asset_management", "private_equity"], "business": "国有股权运营、资本投资与基金管理", "intro": "简称“山东国投公司”，由山东省人民政府出资设立，于2015年改建为省级国有资本运营公司，管理多家企业的国有股权。"}
 {"name": "山东发展投资控股集团", "industries": ["private_equity", "power", "environment"], "business": "产业基金、新能源、生态环保项目投资", "intro": "山东省属国有资本投资平台，以基金投资和产业投资支持省内重点领域，涉及新能源、海洋产业与生态环保。", "founded": 2015}
 {"name": "山东省交通运输集团", "industries": ["transport", "logistics"], "business": "道路客运、公共交通与货运物流", "intro": "山东省属道路运输企业，经营长途客运、旅游客运、城乡公交和汽车站场，并开展物流与汽车服务业务。"}

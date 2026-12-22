@@ -35,7 +35,7 @@
 {"name": "福州水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水环境治理", "intro": "福州市属国有水务企业，负责城区供水、排水和污水处理，并从事水环境治理等相关业务。"}
 {"name": "福州公交集团", "industries": ["transport"], "business": "城市公共汽车客运与场站运营", "intro": "福州市地面公共交通的主要运营企业，经营市区公共汽车线路和配套场站。"}
 {"name": "厦门市政集团", "industries": ["utilities", "environment", "construction"], "business": "供水、排水、燃气、环卫与市政设施建设运营", "intro": "厦门市属国有公用事业集团，业务覆盖城市供水与污水处理、管道燃气、垃圾处置和市政设施的建设养护。"}
-{"name": "厦门海翼集团", "industries": ["trading", "logistics", "machinery"], "business": "供应链服务、贸易与工程机械相关业务", "intro": "厦门市属国有企业，起步于机电制造，曾控股工程机械企业厦工股份，后并入厦门国贸控股集团，以供应链业务为主。"}
+{"name": "厦门海翼集团", "industries": ["trading", "logistics", "machinery"], "business": "供应链服务、贸易与工程机械相关业务", "intro": "厦门市属国有企业，起步于机电制造，后并入厦门国贸控股集团，从事供应链业务，并持有工程机械企业厦工股份的股权。"}
 {"name": "厦门安居集团", "industries": ["real_estate", "property_services"], "business": "保障性住房的投资、建设与运营管理", "intro": "厦门市属国有住房企业，负责保障性租赁住房、公共租赁住房等项目的建设、配租和运营。"}
 {"name": "厦门信息集团", "industries": ["software", "cloud", "real_estate"], "business": "信息化服务、信息基础设施与软件园区运营", "intro": "厦门市属国有信息产业企业，参与当地软件园区的开发运营，并承担城市信息化平台和信息基础设施建设。"}
 {"name": "厦门钨业", "industries": ["metals", "materials", "battery"], "business": "钨钼制品、稀土材料与锂电池正极材料", "intro": "覆盖钨矿采选、冶炼、粉末、硬质合金和切削刀具的产业链企业，旗下有厦门金鹭和科创板上市公司厦钨新能，隶属福建省冶金（控股）公司。"}

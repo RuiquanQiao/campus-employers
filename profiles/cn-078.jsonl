@@ -7,7 +7,7 @@
 {"name": "福建省建工集团", "industries": ["construction"], "business": "房屋建筑、市政、公路工程承包与机电安装", "intro": "福建省属建筑施工企业，承接省内公共建筑、住宅和基础设施工程，并在海外承包项目。", "founded": 1953}
 {"name": "福建省农垦集团", "industries": ["agriculture", "food"], "business": "农场经营、茶叶、粮食与农产品流通", "intro": "福建省属农业企业，由省农垦系统改制而来，从事农业种植、茶叶和食品加工以及农产品贸易。"}
 {"name": "福州城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施、保障房建设与房地产开发", "intro": "福州市属城市建设投融资主体，承担市区道路桥梁、安置房、内河整治和历史街区保护等项目的投资建设。"}
-{"name": "福州地铁集团", "industries": ["transport"], "business": "福州城市轨道交通的投资、建设与运营", "intro": "负责福州地铁建设运营的市属企业，1号线于2016年全线开通，并建设通往长乐机场方向的滨海快线。"}
+{"name": "福州地铁集团", "industries": ["transport"], "business": "福州城市轨道交通的投资、建设与运营", "intro": "负责福州地铁建设运营的市属企业，首条线路1号线于2016年开通首段，并建设通往长乐机场方向的滨海快线。"}
 {"name": "福州市港务集团", "industries": ["shipping", "logistics"], "business": "港口装卸、仓储与物流", "intro": "福州市的国有港口企业，经营闽江口和江阴等港区的集装箱、散杂货码头，相关港口资产已纳入福建省港口整合。"}
 {"name": "福州市金融控股", "industries": ["other_finance", "private_equity"], "business": "金融股权投资、基金管理与融资服务", "intro": "福州市属金融投资平台，从事地方金融机构股权投资和产业基金管理，并为中小企业提供融资服务。"}
 {"name": "厦门国贸控股集团", "industries": ["trading", "machinery", "medical_devices", "other_finance"], "business": "大宗商品供应链、先进制造、健康产业与金融服务", "intro": "厦门市属企业集团，旗下上市公司有厦门国贸、厦门信达、中红医疗等，大宗商品供应链为规模最大的业务。", "founded": 1995, "standing": ["global500"]}
@@ -41,7 +41,7 @@
 {"name": "广东省广物控股集团", "industries": ["trading", "logistics", "retail"], "business": "钢材等大宗商品贸易、汽车经销与物流", "intro": "前身为广东省物资系统的省属流通企业，经营金属、能源、化工材料贸易和仓储物流，“广物汽贸”从事汽车销售服务。"}
 {"name": "广州越秀集团", "industries": ["other_finance", "real_estate", "transport", "food"], "business": "金融、房地产、交通基建与乳业食品", "intro": "由香港窗口公司发展而来的广州市属企业，旗下有越秀地产、越秀资本、越秀交通基建和创兴银行，并经营风行、辉山乳业。", "founded": 1985, "standing": ["global500"]}
 {"name": "广州城市建设投资集团", "industries": ["construction", "travel", "real_estate"], "business": "城市基础设施投资、文旅与资产经营", "intro": "广州市属城市建设投资企业，参与市内重大基础设施投融资，并运营广州塔等城市地标和旅游项目。", "founded": 2008}
-{"name": "广州万力集团", "industries": ["auto_parts", "chemicals", "machinery"], "business": "轮胎制造、化工产品与工程机械", "intro": "由广州橡胶、化工等工业企业整合而成的市属集团，生产“万力”牌轮胎，并控股工程机械上市公司山河智能。"}
+{"name": "广州万力集团", "industries": ["auto_parts", "chemicals"], "business": "轮胎制造与橡胶、化工产品", "intro": "由广州橡胶、化工等工业企业整合而成的市属集团，生产“万力”牌轮胎，后并入广州工业投资控股集团。"}
 {"name": "广州环投集团", "industries": ["environment", "power"], "business": "生活垃圾焚烧发电、填埋与环卫服务", "intro": "广州市属环保企业，建设运营福山、南沙、增城等循环经济产业园的垃圾焚烧发电厂，旗下有上市公司永兴股份。", "founded": 2008}
 {"name": "广州水投集团", "industries": ["utilities", "environment"], "business": "供水、排水、污水处理与水务工程投资", "intro": "广州市属水务投资企业，统筹中心城区水务设施的投融资、建设和运营，旗下包括广州自来水和净水等专业公司。", "founded": 2008}
 {"name": "广州市建筑集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政、地铁工程施工与勘察设计", "intro": "简称“广州建筑”，广州市属建筑企业，旗下拥有多家施工、勘察和设计单位，承接房屋建筑、市政和轨道交通工程，并开展装配式建筑业务。", "standing": ["global500"]}

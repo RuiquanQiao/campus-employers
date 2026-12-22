@@ -174965,7 +174965,7 @@
 "nature": "cn.central_soe",
 "industry": "新能源",
 "sub": "动力与消费电池",
-"parent": "https://www.lishen.com.cn",
+"parent": "中国诚通",
 "hq": "天津",
 "cities": [
 "天津",
@@ -174997,7 +174997,7 @@
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "消费电池",
-"parent": "https://www.atlbattery.com",
+"parent": "TDK",
 "hq": "宁德",
 "cities": [
 "宁德",
@@ -175394,7 +175394,7 @@
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "碱性电池",
-"parent": "https://www.nanfu.com",
+"parent": "安孚科技",
 "hq": "南平",
 "cities": [
 "南平",
@@ -175486,7 +175486,7 @@
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "电池回收与材料",
-"parent": "https://www.brunp.com.cn",
+"parent": "宁德时代",
 "hq": "佛山",
 "cities": [
 "佛山",
@@ -175815,7 +175815,7 @@
 "nature": "cn.central_soe",
 "industry": "新能源",
 "sub": "继电保护与电力电子",
-"parent": "https://www.nrec.com",
+"parent": "南瑞集团",
 "hq": "南京",
 "cities": [
 "南京"
@@ -175845,7 +175845,7 @@
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "逆变器与储能",
-"parent": "https://www.growatt.com",
+"parent": "",
 "hq": "深圳",
 "cities": [
 "深圳",
@@ -175876,7 +175876,7 @@
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "逆变器与储能",
-"parent": "https://www.sofarsolar.com",
+"parent": "",
 "hq": "深圳",
 "cities": [
 "深圳",
@@ -176661,7 +176661,7 @@
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "光伏组件",
-"parent": "https://www.astronergy.com",
+"parent": "正泰集团",
 "hq": "杭州",
 "cities": [
 "杭州",

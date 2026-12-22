@@ -17,7 +17,7 @@
 {"name": "先锋基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "先锋基金由民营股东发起设立，从事公募基金管理，产品包括货币、债券和混合型基金。", "founded": 2016}
 {"name": "贝莱德基金", "industries": ["asset_management"], "business": "公募基金管理", "intro": "贝莱德基金是美国资产管理公司贝莱德的全资子公司，总部位于上海，为国内首家获批的外商独资公募基金管理公司。", "founded": 2020}
 {"name": "路博迈基金", "industries": ["asset_management"], "business": "公募基金管理", "intro": "路博迈基金由美国资产管理公司路博迈集团全资设立，总部位于上海，是较早获批的外商独资公募基金公司之一，产品包括债券和权益基金。", "founded": 2021}
-{"name": "富达基金（中国）", "industries": ["asset_management"], "business": "公募基金管理", "intro": "富达基金（中国）由富达国际全资设立，总部位于上海，属外商独资公募基金管理公司，产品包括主动权益、债券和低波红利类基金。", "founded": 2021}
+{"name": "富达基金（中国）", "industries": ["asset_management"], "business": "公募基金管理", "intro": "富达基金（中国）由富达国际全资设立，总部位于上海，属外商独资公募基金管理公司，产品包括权益类和债券类公募基金。", "founded": 2021}
 {"name": "施罗德基金", "industries": ["asset_management"], "business": "公募基金管理", "intro": "施罗德基金管理（中国）由英国资产管理公司施罗德投资全资设立，总部位于上海，与合资公司交银施罗德基金相互独立经营。"}
 {"name": "联博基金", "industries": ["asset_management"], "business": "公募基金管理", "intro": "联博基金由美国资产管理公司联博（AllianceBernstein）全资设立，总部位于上海，从事权益和固定收益类公募基金管理。"}
 {"name": "恒生前海基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "恒生前海基金由恒生银行与前海金融控股公司设立，注册于深圳前海，是在CEPA框架下设立的内地首家外资控股公募基金公司。", "founded": 2016}
