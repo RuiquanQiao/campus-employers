@@ -259,11 +259,12 @@
 "website": "https://www.targobank.de"
 },
 {
-"name": "Santander Consumer Bank",
+"name": "Openbank Deutschland",
 "full_name": "Santander Consumer Bank AG",
 "aliases": [
 "Santander Deutschland",
-"桑坦德消费银行"
+"桑坦德消费银行",
+"Santander Consumer Bank"
 ],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
@@ -435,7 +436,7 @@
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Commercial bank",
-"parent": "",
+"parent": "Crédit Mutuel Alliance Fédérale",
 "hq": "Oldenburg",
 "cities": [
 "Oldenburg",
@@ -1181,7 +1182,7 @@
 "nature": "de.state",
 "industry": "Banking & Financial Services",
 "sub": "Savings bank (Sparkasse)",
-"parent": "Landesbank Berlin Holding",
+"parent": "BSK 1818 AG",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -1926,7 +1927,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Building society (Bausparkasse)",
 "parent": "Wüstenrot & Württembergische",
-"hq": "Ludwigsburg",
+"hq": "Kornwestheim",
 "cities": [
 "Ludwigsburg",
 "Kornwestheim"
@@ -3219,9 +3220,11 @@
 "website": "https://www.sparkasse-mittelthueringen.de"
 },
 {
-"name": "Stadtsparkasse Magdeburg",
+"name": "Sparkasse Magdeburg",
 "full_name": "Stadtsparkasse Magdeburg",
-"aliases": [],
+"aliases": [
+"Stadtsparkasse Magdeburg"
+],
 "nature": "de.state",
 "industry": "Banking & Financial Services",
 "sub": "Savings bank (Sparkasse)",
@@ -3684,10 +3687,11 @@
 "website": "https://www.sparkasse-oberhessen.de"
 },
 {
-"name": "Sparkasse Hagen Herdecke",
+"name": "Sparkasse an Volme und Ruhr",
 "full_name": "Sparkasse HagenHerdecke",
 "aliases": [
-"Sparkasse Hagen"
+"Sparkasse Hagen",
+"Sparkasse Hagen Herdecke"
 ],
 "nature": "de.state",
 "industry": "Banking & Financial Services",
@@ -3954,7 +3958,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Cooperative bank",
 "parent": "",
-"hq": "Cologne",
+"hq": "Bonn",
 "cities": [
 "Cologne",
 "Bonn"
@@ -4409,9 +4413,11 @@
 "website": "https://www.eb.de"
 },
 {
-"name": "Pax-Bank",
+"name": "Pax-Bank für Kirche und Caritas",
 "full_name": "Pax-Bank für Kirche und Caritas eG",
-"aliases": [],
+"aliases": [
+"Pax-Bank"
+],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Cooperative bank",
@@ -4508,7 +4514,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Cooperative bank",
 "parent": "",
-"hq": "Darmstadt",
+"hq": "Mainz",
 "cities": [
 "Darmstadt",
 "Mainz"
@@ -5388,7 +5394,7 @@
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Consumer finance",
-"parent": "Crédit Agricole Consumer Finance",
+"parent": "Crédit Agricole Personal Finance & Mobility",
 "hq": "Stuttgart",
 "cities": [
 "Stuttgart"
@@ -5551,7 +5557,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Digital bank",
 "parent": "CHECK24",
-"hq": "Munich",
+"hq": "Frankfurt",
 "cities": [
 "Munich"
 ],
@@ -6351,10 +6357,10 @@
 "website": "https://www.sparkasse-trier.de"
 },
 {
-"name": "Sparkasse Halle",
+"name": "Saalesparkasse",
 "full_name": "Saalesparkasse",
 "aliases": [
-"Saalesparkasse"
+"Sparkasse Halle"
 ],
 "nature": "de.state",
 "industry": "Banking & Financial Services",
@@ -6995,9 +7001,11 @@
 "website": "https://www.wayss-freytag.de"
 },
 {
-"name": "BAM Deutschland",
+"name": "Zech Hochbau",
 "full_name": "BAM Deutschland AG",
-"aliases": [],
+"aliases": [
+"BAM Deutschland"
+],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building construction",
@@ -7108,7 +7116,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Road and civil construction",
 "parent": "VINCI",
-"hq": "Bottrop",
+"hq": "Berlin",
 "cities": [
 "Bottrop",
 "Berlin",
@@ -7683,7 +7691,7 @@
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering and building construction",
-"parent": "",
+"parent": "Köster",
 "hq": "Leinfelden-Echterdingen",
 "cities": [
 "Leinfelden-Echterdingen",
@@ -8287,8 +8295,8 @@
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building services engineering",
-"parent": "",
-"hq": "Hamburg",
+"parent": "Zech Group",
+"hq": "Bremen",
 "cities": [
 "Hamburg",
 "Berlin",
@@ -10088,7 +10096,7 @@
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate brokerage",
-"parent": "",
+"parent": "Permira",
 "hq": "Hamburg",
 "cities": [
 "Hamburg",
@@ -11588,7 +11596,9 @@
 "name": "Apleona",
 "full_name": "Apleona GmbH",
 "aliases": [
-"Bilfinger HSG"
+"Bilfinger HSG",
+"RGM Facility Management",
+"RGM"
 ],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -11933,39 +11943,6 @@
 "https://jobs.vebego.de/arbeitswelten/team-gebaeudereinigung"
 ],
 "website": "https://www.hectas.de"
-},
-{
-"name": "RGM Facility Management",
-"full_name": "RGM Facility Management GmbH",
-"aliases": [
-"RGM"
-],
-"nature": "de.company",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Technical facility management",
-"parent": "",
-"hq": "Dortmund",
-"cities": [
-"Dortmund",
-"Düsseldorf",
-"Frankfurt",
-"Munich"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.rgm.de"
 },
 {
 "name": "Heimstaden Germany",
@@ -12600,9 +12577,11 @@
 "website": "https://www.sauerbruchhutton.de"
 },
 {
-"name": "Behnisch Architekten",
+"name": "Behnisch Architekturbüro",
 "full_name": "Behnisch Architekten",
-"aliases": [],
+"aliases": [
+"Behnisch Architekten"
+],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture",
@@ -12827,7 +12806,7 @@
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture",
-"parent": "",
+"parent": "BKW",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -12851,10 +12830,11 @@
 "website": "https://www.hascherjehle.de"
 },
 {
-"name": "Heinle, Wischer und Partner",
+"name": "heinlewischer",
 "full_name": "Heinle, Wischer und Partner Freie Architekten",
 "aliases": [
-"HWP"
+"HWP",
+"Heinle, Wischer und Partner"
 ],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -13670,7 +13650,7 @@
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Prefabricated housebuilding",
-"parent": "",
+"parent": "Oikos Group",
 "hq": "Schlüchtern",
 "cities": [
 "Schlüchtern"
@@ -14596,10 +14576,10 @@
 "website": "https://www.chm.de"
 },
 {
-"name": "Lederer Ragnarsdóttir Oei",
+"name": "LRO",
 "full_name": "LRO Lederer Ragnarsdóttir Oei GmbH & Co. KG",
 "aliases": [
-"LRO"
+"Lederer Ragnarsdóttir Oei"
 ],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -15159,7 +15139,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Dairy cooperative",
-"parent": "",
+"parent": "Arla Foods",
 "hq": "Bremen",
 "cities": [
 "Bremen"
@@ -15479,7 +15459,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Sparkling wine",
-"parent": "Oetker-Gruppe",
+"parent": "Geschwister Oetker Beteiligungen",
 "hq": "Wiesbaden",
 "cities": [
 "Wiesbaden"
@@ -15544,7 +15524,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Coffee and retail",
-"parent": "maxingvest ag",
+"parent": "Maxingvest",
 "hq": "Hamburg",
 "cities": [
 "Hamburg"
@@ -15739,7 +15719,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Meat and plant-based foods",
-"parent": "",
+"parent": "Pfeifer & Langen",
 "hq": "Bad Zwischenahn",
 "cities": [
 "Bad Zwischenahn"
@@ -16518,7 +16498,7 @@
 "industry": "Consumer & Retail",
 "sub": "Snacks",
 "parent": "Intersnack Group",
-"hq": "Düsseldorf",
+"hq": "Cologne",
 "cities": [
 "Düsseldorf"
 ],
@@ -16588,7 +16568,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Personal care",
-"parent": "maxingvest ag",
+"parent": "Maxingvest",
 "hq": "Hamburg",
 "cities": [
 "Hamburg"
@@ -17735,34 +17715,6 @@
 "website": "https://www.marc-o-polo.com"
 },
 {
-"name": "Gerry Weber",
-"full_name": "GERRY WEBER International GmbH",
-"aliases": [],
-"nature": "de.company",
-"industry": "Consumer & Retail",
-"sub": "Fashion",
-"parent": "",
-"hq": "Halle (Westfalen)",
-"cities": [
-"Halle (Westfalen)"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.gerryweber.com"
-},
-{
 "name": "Jack Wolfskin",
 "full_name": "Jack Wolfskin Ausrüstung für Draussen GmbH & Co. KGaA",
 "aliases": [
@@ -17884,9 +17836,11 @@
 "website": "https://www.olymp.com"
 },
 {
-"name": "Engelbert Strauss",
+"name": "Strauss",
 "full_name": "engelbert strauss GmbH & Co. KG",
-"aliases": [],
+"aliases": [
+"Engelbert Strauss"
+],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Workwear",
@@ -18887,9 +18841,12 @@
 "website": "https://verbund.edeka/nordbayern-sachsen-thueringen/"
 },
 {
-"name": "Edeka Rhein-Ruhr",
+"name": "Edeka Nordwest",
 "full_name": "EDEKA Rhein-Ruhr Stiftung & Co. KG",
-"aliases": [],
+"aliases": [
+"Edeka Rhein-Ruhr",
+"Edeka Nord"
+],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail (Edeka regional company)",
@@ -18984,41 +18941,6 @@
 "website": "https://verbund.edeka/hessenring/"
 },
 {
-"name": "Edeka Nord",
-"full_name": "EDEKA Nord Stiftung & Co. KG",
-"aliases": [],
-"nature": "de.company",
-"industry": "Consumer & Retail",
-"sub": "Grocery retail (Edeka regional company)",
-"parent": "Edeka",
-"hq": "Neumünster",
-"cities": [
-"Neumünster"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://verbund.edeka/nordwest/karriere/region-rhein-ruhr/berufseinsteigende-berufserfahrene/",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://verbund.edeka/nordwest/karriere/region-rhein-ruhr/berufseinsteigende-berufserfahrene/"
-],
-"checked": "2026-12",
-"site_candidates": [
-"https://verbund.edeka/karriere/karrieremoeglichkeiten/fuer-mitarbeiter/edeka-campus/",
-"https://verbund.edeka/karriere/karrieremoeglichkeiten/fuer-mitarbeiter/edeka-campus/veranstaltungen-wettbewerbe/",
-"https://verbund.edeka/karriere/",
-"https://verbund.edeka/karriere/stellenboerse/job-abo/",
-"https://verbund.edeka/karriere/stellenboerse/?regions=NO"
-],
-"website": "https://verbund.edeka/nord/"
-},
-{
 "name": "Globus",
 "full_name": "Globus Holding GmbH & Co. KG",
 "aliases": [
@@ -19055,7 +18977,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Supermarkets",
-"parent": "Migros-Genossenschafts-Bund",
+"parent": "Genossenschaft Migros Zürich",
 "hq": "Fulda",
 "cities": [
 "Fulda"
@@ -19431,7 +19353,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Consumer electronics retail group",
-"parent": "",
+"parent": "JD.com",
 "hq": "Düsseldorf",
 "cities": [
 "Düsseldorf"
@@ -19624,7 +19546,7 @@
 "industry": "Consumer & Retail",
 "sub": "Retail holding (OBI, KiK, TEDi)",
 "parent": "",
-"hq": "Mülheim an der Ruhr",
+"hq": "Munich",
 "cities": [
 "Mülheim an der Ruhr"
 ],
@@ -20005,7 +19927,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Discount variety retail",
-"parent": "",
+"parent": "HH Holding",
 "hq": "Unna",
 "cities": [
 "Unna"
@@ -20478,18 +20400,19 @@
 "website": "https://www.aida.de"
 },
 {
-"name": "DER Touristik",
+"name": "DERTOUR Group",
 "full_name": "DER Touristik Group GmbH",
 "aliases": [
 "DERTOUR",
 "ITS",
-"Jahn Reisen"
+"Jahn Reisen",
+"DER Touristik"
 ],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Tour operator and travel agencies",
 "parent": "REWE Group",
-"hq": "Frankfurt",
+"hq": "Cologne",
 "cities": [
 "Frankfurt",
 "Cologne"
@@ -20901,7 +20824,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Hotels and hostels",
-"parent": "",
+"parent": "Holidaybreak",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -20934,7 +20857,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Hotels",
-"parent": "",
+"parent": "HR Group",
 "hq": "Bad Arolsen",
 "cities": [
 "Bad Arolsen"
@@ -21908,7 +21831,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Personal care",
-"parent": "",
+"parent": "Paul Hartmann",
 "hq": "Würzburg",
 "cities": [
 "Würzburg"
@@ -22082,7 +22005,7 @@
 "nature": "de.state",
 "industry": "Energy, Utilities & Materials",
 "sub": "Power generation and gas trading",
-"parent": "",
+"parent": "Federal Republic of Germany",
 "hq": "Düsseldorf",
 "cities": [
 "Düsseldorf",
@@ -22184,7 +22107,7 @@
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Power generation and energy services",
-"parent": "",
+"parent": "Asterion Industrial Partners",
 "hq": "Essen",
 "cities": [
 "Essen",
@@ -23383,7 +23306,7 @@
 "nature": "de.state",
 "industry": "Energy, Utilities & Materials",
 "sub": "Water and energy utility",
-"parent": "",
+"parent": "Wasser und Gas Westfalen",
 "hq": "Gelsenkirchen",
 "cities": [
 "Gelsenkirchen"
@@ -23652,7 +23575,7 @@
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Municipal utility",
-"parent": "",
+"parent": "MVV Energie",
 "hq": "Kiel",
 "cities": [
 "Kiel"
@@ -23810,7 +23733,7 @@
 "nature": "de.state",
 "industry": "Energy, Utilities & Materials",
 "sub": "Municipal utility",
-"parent": "",
+"parent": "HEAG Holding",
 "hq": "Darmstadt",
 "cities": [
 "Darmstadt"
@@ -24423,11 +24346,11 @@
 "website": "https://www.wsw-online.de"
 },
 {
-"name": "SWK Stadtwerke Krefeld",
+"name": "SWK",
 "full_name": "SWK Stadtwerke Krefeld AG",
 "aliases": [
-"SWK",
-"Stadtwerke Krefeld"
+"Stadtwerke Krefeld",
+"SWK Stadtwerke Krefeld"
 ],
 "nature": "de.state",
 "industry": "Energy, Utilities & Materials",
@@ -24898,10 +24821,10 @@
 "website": "https://www.remondis.de"
 },
 {
-"name": "ALBA Group",
+"name": "ALBA",
 "full_name": "ALBA Group plc & Co. KG",
 "aliases": [
-"ALBA"
+"ALBA Group"
 ],
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
@@ -25732,7 +25655,7 @@
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Refining",
-"parent": "Gunvor Group",
+"parent": "Centalion Group",
 "hq": "Kösching",
 "cities": [
 "Kösching"
@@ -25895,7 +25818,7 @@
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Renewable power producer",
-"parent": "",
+"parent": "KKR",
 "hq": "Hamburg",
 "cities": [
 "Hamburg"
@@ -27440,7 +27363,7 @@
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Chemical park operator",
-"parent": "",
+"parent": "Macquarie Asset Management",
 "hq": "Leverkusen",
 "cities": [
 "Leverkusen",
@@ -28469,7 +28392,7 @@
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Steel",
-"parent": "",
+"parent": "RSE Group",
 "hq": "Kehl",
 "cities": [
 "Kehl"
@@ -28532,8 +28455,8 @@
 "nature": "de.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Metals distribution",
-"parent": "",
-"hq": "Duisburg",
+"parent": "Worthington Steel",
+"hq": "Düsseldorf",
 "cities": [
 "Duisburg",
 "Berlin"
@@ -29746,33 +29669,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.mercerint.com"
-},
-{
-"name": "Kelheim Fibres",
-"full_name": "Kelheim Fibres GmbH",
-"aliases": [],
-"nature": "de.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Viscose fibres",
-"parent": "",
-"hq": "Kelheim",
-"cities": [
-"Kelheim"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.kelheim-fibres.com"
 },
 {
 "name": "ARLANXEO Germany",
@@ -32453,7 +32349,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Insurance broking and risk advisory",
 "parent": "WTW",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Frankfurt",
 "Munich",
@@ -32697,7 +32593,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Fintech (mortgage platform)",
 "parent": "",
-"hq": "Berlin",
+"hq": "Lübeck",
 "cities": [
 "Berlin",
 "Lübeck"
@@ -37929,11 +37825,12 @@
 "website": "https://www.bundesbank.de"
 },
 {
-"name": "BaFin",
+"name": "Bafin",
 "full_name": "Bundesanstalt für Finanzdienstleistungsaufsicht",
 "aliases": [
 "Federal Financial Supervisory Authority",
-"德国联邦金融监管局"
+"德国联邦金融监管局",
+"BaFin"
 ],
 "nature": "de.government",
 "industry": "Government & Research",
@@ -39874,7 +39771,7 @@
 "nature": "de.government",
 "industry": "Government & Research",
 "sub": "Federal agency",
-"parent": "Federal Ministry of Finance",
+"parent": "Federal Ministry of the Interior",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -39928,37 +39825,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.dguv.de"
-},
-{
-"name": "Federal Joint Committee",
-"full_name": "Gemeinsamer Bundesausschuss",
-"aliases": [
-"G-BA"
-],
-"nature": "de.government",
-"industry": "Government & Research",
-"sub": "Health system body",
-"parent": "",
-"hq": "Berlin",
-"cities": [
-"Berlin"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.g-ba.de/ueber-den-gba/geschaeftsstelle/stellenangebote/",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "Mandatory internships only",
-"sources": [
-"https://www.g-ba.de/ueber-den-gba/geschaeftsstelle/stellenangebote/"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": "https://www.g-ba.de"
 },
 {
 "name": "SPRIND",
@@ -41113,7 +40979,7 @@
 "industry": "Government & Research",
 "sub": "Statistics office",
 "parent": "State of Baden-Württemberg",
-"hq": "Stuttgart",
+"hq": "Fellbach",
 "cities": [
 "Stuttgart"
 ],
@@ -43577,7 +43443,7 @@
 "industry": "Technology",
 "sub": "Semiconductors (automotive ICs)",
 "parent": "",
-"hq": "Dortmund",
+"hq": "Leverkusen",
 "cities": [
 "Dortmund",
 "Duisburg",
@@ -47004,7 +46870,7 @@
 "industry": "Technology",
 "sub": "Lighting electronics",
 "parent": "Fidelium Partners",
-"hq": "Lüdenscheid",
+"hq": "Schorndorf",
 "cities": [
 "Lüdenscheid",
 "Urbach"
@@ -47572,7 +47438,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Televisions and home entertainment",
-"parent": "",
+"parent": "SkyTec Group",
 "hq": "Kronach",
 "cities": [
 "Kronach"
@@ -48062,8 +47928,8 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Machine vision components and systems",
-"parent": "",
-"hq": "Puchheim",
+"parent": "MiddleGround Capital",
+"hq": "Munich",
 "cities": [
 "Puchheim"
 ],
@@ -50179,7 +50045,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Private hospital group",
 "parent": "",
-"hq": "Prien am Chiemsee",
+"hq": "Munich",
 "cities": [
 "Munich",
 "Hamburg",
@@ -51288,7 +51154,7 @@
 "nature": "de.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Nonprofit hospital group",
-"parent": "Deutsches Rotes Kreuz",
+"parent": "DRK-Schwesternschaft Berlin",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -52677,7 +52543,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Municipal hospital group",
 "parent": "",
-"hq": "Sindelfingen",
+"hq": "Böblingen",
 "cities": [
 "Sindelfingen",
 "Böblingen",
@@ -53981,7 +53847,7 @@
 "nature": "de.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Elderly care operator",
-"parent": "",
+"parent": "Free and Hanseatic City of Hamburg",
 "hq": "Hamburg",
 "cities": [
 "Hamburg"
@@ -54287,7 +54153,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Laboratory diagnostics services",
 "parent": "Sonic Healthcare",
-"hq": "",
+"hq": "Berlin",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -54643,10 +54509,11 @@
 "website": "https://www.hdz-nrw.de"
 },
 {
-"name": "Deutsches Herzzentrum München",
+"name": "TUM Klinikum Deutsches Herzzentrum",
 "full_name": "Deutsches Herzzentrum München",
 "aliases": [
-"DHM"
+"DHM",
+"Deutsches Herzzentrum München"
 ],
 "nature": "de.state",
 "industry": "Healthcare & Life Sciences",
@@ -55431,7 +55298,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Statutory health insurer (BKK)",
 "parent": "",
-"hq": "Hamburg",
+"hq": "Munich",
 "cities": [
 "Hamburg"
 ],
@@ -55700,7 +55567,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Statutory health insurer (BKK)",
 "parent": "",
-"hq": "Osnabrück",
+"hq": "Bremen",
 "cities": [
 "Osnabrück",
 "Bremen"
@@ -55849,7 +55716,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Statutory health insurer",
 "parent": "",
-"hq": "Lübeck",
+"hq": "Hamburg",
 "cities": [
 "Lübeck"
 ],
@@ -56563,7 +56430,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Private health insurer",
 "parent": "Generali Deutschland",
-"hq": "Cologne",
+"hq": "Munich",
 "cities": [
 "Cologne"
 ],
@@ -58137,12 +58004,12 @@
 "website": "https://www.euchner.de"
 },
 {
-"name": "Maschinenfabrik Reinhausen",
+"name": "Reinhausen",
 "full_name": "Maschinenfabrik Reinhausen GmbH",
 "aliases": [
 "MR",
-"Reinhausen",
-"莱茵豪森"
+"莱茵豪森",
+"Maschinenfabrik Reinhausen"
 ],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -62958,7 +62825,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Launch vehicles",
 "parent": "",
-"hq": "Ottobrunn",
+"hq": "Vaterstetten",
 "cities": [
 "Ottobrunn"
 ],
@@ -63019,7 +62886,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Space capsules",
 "parent": "",
-"hq": "Planegg",
+"hq": "Gauting",
 "cities": [
 "Planegg"
 ],
@@ -66768,7 +66635,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Games studio (online games)",
-"parent": "",
+"parent": "Youzu Interactive",
 "hq": "Hamburg",
 "cities": [
 "Hamburg"
@@ -66859,7 +66726,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Games publisher",
-"parent": "",
+"parent": "Nacon",
 "hq": "Hamburg",
 "cities": [
 "Hamburg"
@@ -68859,7 +68726,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Outdoor route-planning app",
-"parent": "",
+"parent": "Bending Spoons",
 "hq": "Potsdam",
 "cities": [
 "Potsdam"
@@ -69193,7 +69060,8 @@
 "aliases": [
 "Parship",
 "ElitePartner",
-"The Meet Group"
+"The Meet Group",
+"LOVOO"
 ],
 "nature": "de.company",
 "industry": "Technology",
@@ -69218,34 +69086,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.parship.de"
-},
-{
-"name": "LOVOO",
-"full_name": "LOVOO GmbH",
-"aliases": [],
-"nature": "de.company",
-"industry": "Technology",
-"sub": "Dating app",
-"parent": "ParshipMeet Group",
-"hq": "Dresden",
-"cities": [
-"Dresden"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"internship",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.lovoo.com"
 },
 {
 "name": "SoundCloud",
@@ -69469,7 +69309,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Comparison portal",
-"parent": "",
+"parent": "Moltiply Group",
 "hq": "Heidelberg",
 "cities": [
 "Heidelberg",
@@ -69785,7 +69625,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Beauty e-commerce",
-"parent": "",
+"parent": "ProSiebenSat.1",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -70440,7 +70280,9 @@
 {
 "name": "BioNTech",
 "full_name": "BioNTech SE",
-"aliases": [],
+"aliases": [
+"CureVac"
+],
 "nature": "de.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "mRNA and immunotherapy biotech",
@@ -70470,36 +70312,6 @@
 "checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.biontech.com"
-},
-{
-"name": "CureVac",
-"full_name": "CureVac SE",
-"aliases": [],
-"nature": "de.company",
-"industry": "Healthcare & Life Sciences",
-"sub": "mRNA biotech",
-"parent": "BioNTech",
-"hq": "Tübingen",
-"cities": [
-"Tübingen"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://career.curevac.com/go/Students/8586055/",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://career.curevac.com/go/Students/8586055/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.curevac.com"
 },
 {
 "name": "Evotec",
@@ -72327,7 +72139,7 @@
 "nature": "de.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Vaccine and viral vector CDMO",
-"parent": "",
+"parent": "SK bioscience",
 "hq": "Dessau-Roßlau",
 "cities": [
 "Dessau-Roßlau"
@@ -75772,7 +75584,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Food and clinical diagnostic test kits",
 "parent": "",
-"hq": "Darmstadt",
+"hq": "Pfungstadt",
 "cities": [
 "Darmstadt",
 "Pfungstadt"
@@ -76411,7 +76223,7 @@
 "nature": "de.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceutical parallel import",
-"parent": "",
+"parent": "Kohl Medical",
 "hq": "Merzig",
 "cities": [
 "Merzig"
@@ -77143,7 +76955,7 @@
 "nature": "de.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical image analysis software",
-"parent": "Siemens Healthineers",
+"parent": "Varex Imaging",
 "hq": "Bremen",
 "cities": [
 "Bremen"
@@ -78570,7 +78382,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Fibre network",
 "parent": "",
-"hq": "Borken",
+"hq": "Düsseldorf",
 "cities": [
 "Borken",
 "Düsseldorf",
@@ -79757,7 +79569,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Film and TV production",
 "parent": "",
-"hq": "Munich",
+"hq": "Grünwald",
 "cities": [
 "Munich",
 "Cologne"
@@ -79853,7 +79665,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Film and TV production",
 "parent": "Fremantle",
-"hq": "Potsdam",
+"hq": "Berlin",
 "cities": [
 "Potsdam",
 "Berlin",
@@ -80319,7 +80131,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Private TV broadcaster",
-"parent": "",
+"parent": "MFE – MediaForEurope",
 "hq": "Unterföhring",
 "cities": [
 "Unterföhring",
@@ -80656,7 +80468,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Newspaper publisher",
-"parent": "",
+"parent": "FAZIT-Stiftung",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt",
@@ -80762,7 +80574,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Business news publisher",
-"parent": "",
+"parent": "DvH Medien",
 "hq": "Düsseldorf",
 "cities": [
 "Düsseldorf",
@@ -80978,10 +80790,11 @@
 "website": "https://www.noz.de"
 },
 {
-"name": "Mediengruppe Pressedruck",
+"name": "pd media",
 "full_name": "Presse-Druck- und Verlags-GmbH",
 "aliases": [
-"Augsburger Allgemeine"
+"Augsburger Allgemeine",
+"Mediengruppe Pressedruck"
 ],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
@@ -81120,7 +80933,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Newspaper publisher",
-"parent": "",
+"parent": "DvH Medien",
 "hq": "Berlin",
 "cities": [
 "Berlin"
@@ -82216,12 +82029,13 @@
 "website": "https://www.stage-entertainment.de"
 },
 {
-"name": "DFL Deutsche Fußball Liga",
+"name": "Bundesliga-Gruppe",
 "full_name": "DFL Deutsche Fußball Liga GmbH",
 "aliases": [
 "DFL",
 "Bundesliga",
-"德甲联盟"
+"德甲联盟",
+"DFL Deutsche Fußball Liga"
 ],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
@@ -82369,7 +82183,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
 "parent": "WPP",
-"hq": "Berlin",
+"hq": "Hamburg",
 "cities": [
 "Berlin",
 "Hamburg",
@@ -83263,7 +83077,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Brand design agency",
-"parent": "",
+"parent": "Publicis Groupe",
 "hq": "Berlin",
 "cities": [
 "Berlin",
@@ -84147,7 +83961,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Private radio group",
 "parent": "",
-"hq": "Berlin",
+"hq": "Kiel",
 "cities": [
 "Berlin",
 "Kiel",
@@ -84450,7 +84264,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional newspapers",
-"parent": "",
+"parent": "Deutsche Druck- und Verlagsgesellschaft (ddvg)",
 "hq": "Bielefeld",
 "cities": [
 "Bielefeld"
@@ -84479,7 +84293,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional newspapers",
-"parent": "Mediengruppe Pressedruck",
+"parent": "pd media",
 "hq": "Konstanz",
 "cities": [
 "Konstanz"
@@ -84674,7 +84488,7 @@
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Sports publisher",
-"parent": "",
+"parent": "Verlag Nürnberger Presse",
 "hq": "Nuremberg",
 "cities": [
 "Nuremberg"
@@ -84730,12 +84544,12 @@
 "website": "https://www.mediengruppe-oberfranken.de"
 },
 {
-"name": "Verlagsgruppe Rhein Main",
+"name": "VRM",
 "full_name": "VRM GmbH & Co. KG",
 "aliases": [
-"VRM",
 "Allgemeine Zeitung Mainz",
-"Wiesbadener Kurier"
+"Wiesbadener Kurier",
+"Verlagsgruppe Rhein Main"
 ],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
@@ -85145,10 +84959,11 @@
 "website": "https://www.highlight-communications.ch"
 },
 {
-"name": "Mediengruppe Thüringen",
+"name": "Funke Medien Thüringen",
 "full_name": "Mediengruppe Thüringen Verlag GmbH",
 "aliases": [
-"Thüringer Allgemeine"
+"Thüringer Allgemeine",
+"Mediengruppe Thüringen"
 ],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
@@ -91439,7 +91254,7 @@
 "industry": "Nonprofit & Education",
 "sub": "Trade union",
 "parent": "",
-"hq": "Berlin",
+"hq": "Frankfurt",
 "cities": [
 "Berlin",
 "Frankfurt"
@@ -92589,10 +92404,11 @@
 "website": "https://www.sequa.de"
 },
 {
-"name": "Senior Experten Service",
+"name": "Senior Expert Service",
 "full_name": "Senior Experten Service (SES) gGmbH",
 "aliases": [
-"SES"
+"SES",
+"Senior Experten Service"
 ],
 "nature": "de.nonprofit",
 "industry": "Nonprofit & Education",
@@ -93361,7 +93177,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (Big Four affiliated)",
 "parent": "KPMG",
-"hq": "",
+"hq": "Stuttgart",
 "cities": [
 "Berlin",
 "Frankfurt",
@@ -93397,7 +93213,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (Big Four affiliated)",
 "parent": "PwC",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Frankfurt",
 "Munich",
@@ -93622,11 +93438,11 @@
 "website": "https://www.ebnerstolz.de"
 },
 {
-"name": "Rödl & Partner",
+"name": "Rödl",
 "full_name": "Rödl & Partner GbR",
 "aliases": [
-"Rödl",
-"罗德"
+"罗德",
+"Rödl & Partner"
 ],
 "nature": "de.company",
 "industry": "Professional Services",
@@ -93768,7 +93584,7 @@
 "industry": "Professional Services",
 "sub": "Accounting and audit (mid-tier)",
 "parent": "Nexia International",
-"hq": "",
+"hq": "Düsseldorf",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -94296,16 +94112,17 @@
 "website": "https://www.audalis.de"
 },
 {
-"name": "Genossenschaftsverband – Verband der Regionen",
+"name": "Genoverband",
 "full_name": "Genossenschaftsverband – Verband der Regionen e.V.",
 "aliases": [
-"Genossenschaftsverband"
+"Genossenschaftsverband",
+"Genossenschaftsverband – Verband der Regionen"
 ],
 "nature": "de.nonprofit",
 "industry": "Professional Services",
 "sub": "Statutory audit association for cooperative banks and cooperatives",
 "parent": "",
-"hq": "Neu-Isenburg",
+"hq": "Frankfurt",
 "cities": [
 "Neu-Isenburg",
 "Düsseldorf",
@@ -94609,7 +94426,7 @@
 "industry": "Professional Services",
 "sub": "Strategy consulting",
 "parent": "PwC",
-"hq": "",
+"hq": "Düsseldorf",
 "cities": [
 "Munich",
 "Düsseldorf",
@@ -94647,7 +94464,7 @@
 "industry": "Professional Services",
 "sub": "Strategy consulting",
 "parent": "EY",
-"hq": "",
+"hq": "Düsseldorf",
 "cities": [
 "Munich",
 "Frankfurt",
@@ -94764,7 +94581,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Management and IT consulting",
-"parent": "Porsche AG",
+"parent": "Tata Consultancy Services",
 "hq": "Ludwigsburg",
 "cities": [
 "Ludwigsburg",
@@ -95206,7 +95023,7 @@
 "industry": "Professional Services",
 "sub": "Turnaround and performance consulting",
 "parent": "",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Munich",
 "Frankfurt",
@@ -95318,7 +95135,7 @@
 "industry": "Professional Services",
 "sub": "Management consulting",
 "parent": "Capgemini",
-"hq": "",
+"hq": "Berlin",
 "cities": [
 "Munich",
 "Frankfurt",
@@ -97137,7 +96954,7 @@
 "industry": "Professional Services",
 "sub": "Sustainability and environmental consulting",
 "parent": "",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Frankfurt",
 "Munich",
@@ -97203,7 +97020,7 @@
 "industry": "Professional Services",
 "sub": "HR, pensions and actuarial consulting",
 "parent": "Marsh McLennan",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Frankfurt",
 "Munich",
@@ -97240,7 +97057,7 @@
 "industry": "Professional Services",
 "sub": "HR, pensions and actuarial consulting",
 "parent": "",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Frankfurt",
 "Munich",
@@ -97368,7 +97185,7 @@
 "industry": "Professional Services",
 "sub": "HR, remuneration and pensions consulting",
 "parent": "",
-"hq": "",
+"hq": "Salzkotten",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -97548,7 +97365,7 @@
 "industry": "Professional Services",
 "sub": "IT consulting",
 "parent": "Netlight Consulting AB",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Munich",
 "Berlin",
@@ -97754,7 +97571,7 @@
 "industry": "Professional Services",
 "sub": "IT consulting",
 "parent": "Reply S.p.A.",
-"hq": "",
+"hq": "Gütersloh",
 "cities": [
 "Munich",
 "Gütersloh",
@@ -97790,7 +97607,7 @@
 "industry": "Professional Services",
 "sub": "IT consulting (Microsoft platform)",
 "parent": "Accenture",
-"hq": "",
+"hq": "Kronberg im Taunus",
 "cities": [
 "Kronberg im Taunus",
 "Munich",
@@ -97855,7 +97672,7 @@
 "industry": "Professional Services",
 "sub": "IT consulting",
 "parent": "",
-"hq": "",
+"hq": "Hamburg",
 "cities": [
 "Hamburg",
 "Berlin",
@@ -98330,7 +98147,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (German)",
 "parent": "CMS",
-"hq": "",
+"hq": "Berlin",
 "cities": [
 "Berlin",
 "Cologne",
@@ -98674,7 +98491,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (German)",
 "parent": "",
-"hq": "",
+"hq": "Berlin",
 "cities": [
 "Berlin",
 "Frankfurt",
@@ -98778,7 +98595,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (German)",
 "parent": "",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Berlin",
 "Düsseldorf",
@@ -98816,7 +98633,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (German)",
 "parent": "",
-"hq": "",
+"hq": "Freiburg",
 "cities": [
 "Freiburg",
 "Cologne",
@@ -99080,7 +98897,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (German, construction and real estate)",
 "parent": "",
-"hq": "",
+"hq": "Mönchengladbach",
 "cities": [
 "Düsseldorf",
 "Mönchengladbach",
@@ -99219,7 +99036,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (German)",
 "parent": "",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Munich",
 "Berlin",
@@ -99600,7 +99417,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (German)",
 "parent": "",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Essen",
 "Berlin",
@@ -99637,7 +99454,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (international, German partnership)",
 "parent": "",
-"hq": "",
+"hq": "Düsseldorf",
 "cities": [
 "Berlin",
 "Düsseldorf",
@@ -99920,7 +99737,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (international)",
 "parent": "",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Berlin",
 "Düsseldorf",
@@ -99992,7 +99809,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (international)",
 "parent": "",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Düsseldorf",
 "Frankfurt",
@@ -100134,7 +99951,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (international)",
 "parent": "",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Berlin",
 "Düsseldorf",
@@ -100572,7 +100389,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (international)",
 "parent": "",
-"hq": "",
+"hq": "Cologne",
 "cities": [
 "Berlin",
 "Cologne",
@@ -100606,7 +100423,7 @@
 "industry": "Professional Services",
 "sub": "Law firm (international)",
 "parent": "",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Berlin",
 "Düsseldorf",
@@ -101328,7 +101145,7 @@
 "industry": "Professional Services",
 "sub": "Market research and consumer data",
 "parent": "",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [
 "Frankfurt",
 "Nuremberg"
@@ -101396,7 +101213,7 @@
 "industry": "Professional Services",
 "sub": "Market research",
 "parent": "Kantar Group",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Munich",
 "Frankfurt",
@@ -101431,7 +101248,7 @@
 "industry": "Professional Services",
 "sub": "Social and public policy research",
 "parent": "",
-"hq": "",
+"hq": "Munich",
 "cities": [
 "Munich",
 "Berlin"
@@ -101499,7 +101316,7 @@
 "industry": "Professional Services",
 "sub": "Market research and retail data",
 "parent": "",
-"hq": "",
+"hq": "Düsseldorf",
 "cities": [
 "Düsseldorf",
 "Nuremberg"
@@ -101527,7 +101344,7 @@
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Market data and research",
-"parent": "",
+"parent": "Ströer",
 "hq": "Hamburg",
 "cities": [
 "Hamburg",
@@ -109067,9 +108884,11 @@
 "website": "https://www.mpifg.de"
 },
 {
-"name": "Max Planck Institute for Research on Collective Goods",
+"name": "Max Planck Institute for Behavioral Economics",
 "full_name": "Max-Planck-Institut zur Erforschung von Gemeinschaftsgütern",
-"aliases": [],
+"aliases": [
+"Max Planck Institute for Research on Collective Goods"
+],
 "nature": "de.research",
 "industry": "Government & Research",
 "sub": "Max Planck institute",
@@ -109405,10 +109224,11 @@
 "website": "https://www.eth.mpg.de"
 },
 {
-"name": "Max Planck Institute for the Study of Religious and Ethnic Diversity",
+"name": "Max-Planck-Institut für Politik- und Sozialwissenschaft",
 "full_name": "Max-Planck-Institut zur Erforschung multireligiöser und multiethnischer Gesellschaften",
 "aliases": [
-"MPI-MMG"
+"MPI-MMG",
+"Max Planck Institute for the Study of Religious and Ethnic Diversity"
 ],
 "nature": "de.research",
 "industry": "Government & Research",
@@ -110825,7 +110645,7 @@
 "industry": "Government & Research",
 "sub": "Fraunhofer institute",
 "parent": "Fraunhofer-Gesellschaft",
-"hq": "Bonn",
+"hq": "Wachtberg",
 "cities": [
 "Bonn",
 "Wachtberg"
@@ -111408,7 +111228,7 @@
 "industry": "Government & Research",
 "sub": "Fraunhofer institute",
 "parent": "Fraunhofer-Gesellschaft",
-"hq": "Munich",
+"hq": "Garching",
 "cities": [
 "Munich"
 ],
@@ -113956,15 +113776,16 @@
 "website": "https://www.iwt-bremen.de"
 },
 {
-"name": "Leibniz Institute for Applied Geophysics",
+"name": "LIAG Institute for Applied Geophysics",
 "full_name": "Leibniz-Institut für Angewandte Geophysik",
 "aliases": [
-"LIAG"
+"LIAG",
+"Leibniz Institute for Applied Geophysics"
 ],
 "nature": "de.research",
 "industry": "Government & Research",
 "sub": "Leibniz institute",
-"parent": "Leibniz Association",
+"parent": "",
 "hq": "Hanover",
 "cities": [
 "Hanover"
@@ -116535,7 +116356,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Integration and enterprise software",
-"parent": "",
+"parent": "Silver Lake",
 "hq": "Darmstadt",
 "cities": [
 "Darmstadt",
@@ -116752,7 +116573,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Open-source enterprise software",
-"parent": "",
+"parent": "EQT",
 "hq": "Nuremberg",
 "cities": [
 "Nuremberg"
@@ -117699,10 +117520,11 @@
 "website": "https://abas-erp.com"
 },
 {
-"name": "SER Group",
+"name": "Doxis",
 "full_name": "SER Solutions Deutschland GmbH",
 "aliases": [
-"SER"
+"SER",
+"SER Group"
 ],
 "nature": "de.company",
 "industry": "Technology",
@@ -118375,7 +118197,7 @@
 "industry": "Technology",
 "sub": "Automotive software",
 "parent": "Aumovio",
-"hq": "Erlangen",
+"hq": "Nuremberg",
 "cities": [
 "Erlangen",
 "Munich",
@@ -118873,7 +118695,7 @@
 "industry": "Technology",
 "sub": "Group IT and cloud",
 "parent": "Schwarz Gruppe",
-"hq": "Neckarsulm",
+"hq": "Bad Friedrichshall",
 "cities": [
 "Neckarsulm",
 "Heilbronn",
@@ -119400,7 +119222,7 @@
 "industry": "Technology",
 "sub": "IT services and consulting",
 "parent": "CGI",
-"hq": "",
+"hq": "Leinfelden-Echterdingen",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -119493,7 +119315,7 @@
 "industry": "Technology",
 "sub": "IT services",
 "parent": "DXC Technology",
-"hq": "",
+"hq": "Eschborn",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120033,7 +119855,7 @@
 "industry": "Technology",
 "sub": "Software engineering services",
 "parent": "",
-"hq": "Lünen",
+"hq": "Dortmund",
 "cities": [
 "Lünen"
 ],
@@ -120063,7 +119885,7 @@
 "industry": "Technology",
 "sub": "Software engineering services",
 "parent": "Zühlke Group",
-"hq": "",
+"hq": "Eschborn",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120124,7 +119946,7 @@
 "industry": "Technology",
 "sub": "IT services",
 "parent": "Tata Consultancy Services",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120153,7 +119975,7 @@
 "industry": "Technology",
 "sub": "IT services",
 "parent": "Infosys",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120182,7 +120004,7 @@
 "industry": "Technology",
 "sub": "IT services",
 "parent": "HCLTech",
-"hq": "",
+"hq": "Eschborn",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120244,7 +120066,7 @@
 "industry": "Technology",
 "sub": "IT services",
 "parent": "Cognizant",
-"hq": "",
+"hq": "Frankfurt",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120302,7 +120124,7 @@
 "industry": "Technology",
 "sub": "IT infrastructure services",
 "parent": "Kyndryl",
-"hq": "",
+"hq": "Kelsterbach",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120770,7 +120592,7 @@
 "industry": "Technology",
 "sub": "Open-source enterprise software",
 "parent": "IBM",
-"hq": "",
+"hq": "Grasbrunn",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -120926,7 +120748,7 @@
 "industry": "Technology",
 "sub": "Software licensing and cloud services",
 "parent": "SoftwareOne",
-"hq": "",
+"hq": "Leipzig",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -122538,11 +122360,12 @@
 "website": "https://www.hyundai-motorsport.com"
 },
 {
-"name": "Toyota Gazoo Racing Europe",
+"name": "Toyota Racing GmbH",
 "full_name": "Toyota Gazoo Racing Europe GmbH",
 "aliases": [
 "TGR-E",
-"Toyota Motorsport"
+"Toyota Motorsport",
+"Toyota Gazoo Racing Europe"
 ],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
@@ -122988,7 +122811,7 @@
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Rubber and plastics technology for vehicles and industry",
-"parent": "Continental",
+"parent": "Lone Star Funds",
 "hq": "Hanover",
 "cities": [
 "Hanover"
@@ -125590,10 +125413,10 @@
 "website": "https://www.bosch-engineering.com"
 },
 {
-"name": "Behr-Hella Thermocontrol",
+"name": "BHTC",
 "full_name": "Behr-Hella Thermocontrol GmbH",
 "aliases": [
-"BHTC"
+"Behr-Hella Thermocontrol"
 ],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
@@ -126120,7 +125943,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Regional rail operator",
 "parent": "Mobico Group",
-"hq": "Cologne",
+"hq": "Düsseldorf",
 "cities": [
 "Cologne"
 ],
@@ -126858,34 +126681,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.discover-airlines.com"
-},
-{
-"name": "Lufthansa CityLine",
-"full_name": "Lufthansa CityLine GmbH",
-"aliases": [],
-"nature": "de.company",
-"industry": "Transportation & Automotive",
-"sub": "Regional airline",
-"parent": "Lufthansa Group",
-"hq": "Munich",
-"cities": [
-"Munich",
-"Frankfurt"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "Lufthansa Aviation Training",
@@ -128355,7 +128150,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Contract logistics",
 "parent": "Elanders",
-"hq": "Herrenberg",
+"hq": "Böblingen",
 "cities": [
 "Herrenberg"
 ],

@@ -29,7 +29,7 @@
 {"name": "华峰测控", "industries": ["semiconductor", "instruments"], "business": "模拟、混合信号与功率芯片自动测试系统", "intro": "华峰测控源自航空工业系统的研究所，品牌为AccoTEST，STS8200和STS8300系列测试机用于模拟、混合信号和功率器件测试，并出口海外封测厂。", "founded": 1993}
 {"name": "芯碁微装", "industries": ["semiconductor", "machinery", "components"], "business": "电路板直接成像设备与泛半导体直写光刻设备", "intro": "芯碁微装由程卓创办，以无需掩膜的激光直写光刻技术为基础，直接成像设备用于印制电路板曝光，直写光刻设备用于先进封装、载板和掩膜版制版。", "founded": 2015}
 {"name": "中电科电子装备", "industries": ["semiconductor", "machinery"], "business": "离子注入、化学机械抛光、减薄划切等半导体设备", "intro": "中电科电子装备隶属中国电科，整合了第四十五所、第四十八所和第二研究所等单位的装备业务，承担国家集成电路装备研制，旗下有从事离子注入机的烁科中科信。", "founded": 2013}
-{"name": "万业企业", "industries": ["semiconductor", "machinery", "real_estate"], "business": "离子注入机等半导体设备、铋材料与房地产", "intro": "万业企业原以房地产开发为主业，收购凯世通后转向半导体，凯世通从事集成电路离子注入机研发制造，控股股东后变更为先导科技集团旗下企业。"}
+{"name": "先导基电", "industries": ["semiconductor", "machinery", "real_estate"], "business": "离子注入机等半导体设备与铋材料", "intro": "先导基电原名万业企业，原以房地产开发为主业，收购凯世通后转向半导体，凯世通从事集成电路离子注入机研发制造，控股股东后变更为先导科技集团旗下企业。"}
 {"name": "安集科技", "industries": ["semiconductor", "chemicals"], "business": "化学机械抛光液、功能性湿电子化学品与电镀液", "intro": "安集科技由王淑敏创办，率先实现铜及铜阻挡层抛光液的国产供应，产品供应中芯国际、长江存储等晶圆厂，并开发刻蚀后清洗液和电镀添加剂。", "founded": 2004}
 {"name": "鼎龙股份", "industries": ["semiconductor", "chemicals", "materials"], "business": "芯片抛光垫、显示用聚酰亚胺材料与打印耗材", "intro": "鼎龙股份由朱双全、朱顺全兄弟创办，以彩色碳粉等打印复印耗材起家，后成为国内主要的化学机械抛光垫供应商，并生产柔性显示用YPI、PSPI材料。", "founded": 2000, "standing": ["single_champion"]}
 {"name": "江丰电子", "industries": ["semiconductor", "materials", "metals"], "business": "超高纯金属溅射靶材与半导体设备精密零部件", "intro": "江丰电子由从日本归国的姚力军创办，生产芯片制造用铝、钛、钽、铜靶材，产品进入台积电、中芯国际等晶圆厂，并为半导体设备供应精密金属零部件。", "founded": 2005, "standing": ["single_champion"]}

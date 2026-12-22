@@ -376,7 +376,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Retail bank",
-"parent": "",
+"parent": "Santander UK",
 "hq": "Edinburgh",
 "cities": [
 "Edinburgh",
@@ -959,7 +959,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Digital bank",
 "parent": "",
-"hq": "",
+"hq": "Blackpool",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -1492,7 +1492,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Business bank",
 "parent": "",
-"hq": "",
+"hq": "Letchworth",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -1521,7 +1521,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Agricultural bank",
 "parent": "",
-"hq": "",
+"hq": "Chester",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -1859,7 +1859,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Private bank",
 "parent": "Weatherbys",
-"hq": "",
+"hq": "Wellingborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -2935,7 +2935,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Building society",
 "parent": "",
-"hq": "Dudley",
+"hq": "Brierley Hill",
 "cities": [
 "Dudley"
 ],
@@ -3102,9 +3102,11 @@
 "website": "https://www.harpendenbs.co.uk"
 },
 {
-"name": "Stafford Railway Building Society",
+"name": "Stafford Building Society",
 "full_name": "Stafford Railway Building Society",
-"aliases": [],
+"aliases": [
+"Stafford Railway Building Society"
+],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Building society",
@@ -3140,7 +3142,7 @@
 "nature": "gb.state",
 "industry": "Banking & Financial Services",
 "sub": "State development bank",
-"parent": "Department for Business and Trade",
+"parent": "Department for Business, Innovation, Science and Trade",
 "hq": "Sheffield",
 "cities": [
 "Sheffield",
@@ -3340,7 +3342,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Payments infrastructure",
 "parent": "Mastercard",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -3544,7 +3546,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Merchant acquiring and card processing",
 "parent": "Global Payments Inc.",
-"hq": "",
+"hq": "Leicester",
 "cities": [],
 "listed": "NYSE GPN",
 "scale": "",
@@ -3631,7 +3633,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Merchant acquiring",
 "parent": "U.S. Bancorp",
-"hq": "",
+"hq": "Watford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -4330,7 +4332,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Payments",
 "parent": "Worldline",
-"hq": "",
+"hq": "Nottingham",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -6698,7 +6700,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Specialist mortgage bank",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7038,7 +7040,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Payments system operator",
 "parent": "",
-"hq": "",
+"hq": "Harrogate",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7124,7 +7126,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Money transfer",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7230,7 +7232,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Contractor & infrastructure",
 "parent": "",
-"hq": "",
+"hq": "Salford",
 "cities": [],
 "listed": "LSE KIE",
 "scale": "",
@@ -7321,7 +7323,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Infrastructure engineering",
 "parent": "",
-"hq": "Maidenhead",
+"hq": "London",
 "cities": [],
 "listed": "LSE COST",
 "scale": "",
@@ -7424,7 +7426,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building & civil engineering contractor",
 "parent": "",
-"hq": "",
+"hq": "Kings Langley",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7454,7 +7456,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering contractor",
 "parent": "Royal BAM Group",
-"hq": "Camberley",
+"hq": "Farnborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7484,7 +7486,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor",
 "parent": "Royal BAM Group",
-"hq": "",
+"hq": "Hemel Hempstead",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7665,7 +7667,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering contractor",
 "parent": "VINCI",
-"hq": "",
+"hq": "Watford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7759,7 +7761,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -7851,7 +7853,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building & civil engineering contractor",
 "parent": "",
-"hq": "",
+"hq": "St Albans",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8000,7 +8002,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering contractor",
 "parent": "VolkerWessels UK",
-"hq": "",
+"hq": "Preston",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8028,7 +8030,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Rail infrastructure contractor",
 "parent": "VolkerWessels UK",
-"hq": "",
+"hq": "Doncaster",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8084,7 +8086,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering contractor",
 "parent": "Hochtief",
-"hq": "",
+"hq": "Swindon",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8290,7 +8292,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "",
+"hq": "Bolton",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8320,7 +8322,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "",
+"hq": "Birmingham",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8493,7 +8495,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [
 "London"
 ],
@@ -8608,7 +8610,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Geotechnical contractor",
 "parent": "Soletanche Bachy (VINCI)",
-"hq": "",
+"hq": "Burscough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8724,7 +8726,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Highways contractor",
 "parent": "VINCI",
-"hq": "",
+"hq": "Horsham",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8756,7 +8758,7 @@
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Highways contractor",
-"parent": "",
+"parent": "VINCI",
 "hq": "Sevenoaks",
 "cities": [
 "London"
@@ -8816,7 +8818,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Infrastructure services & consulting",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8843,7 +8845,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering contractor",
 "parent": "",
-"hq": "",
+"hq": "Walsall",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8872,7 +8874,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Rail & civil engineering contractor",
 "parent": "",
-"hq": "",
+"hq": "Barnsley",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -8929,7 +8931,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building services & facilities",
 "parent": "Bouygues",
-"hq": "",
+"hq": "Newcastle upon Tyne",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -9016,7 +9018,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Partnership housing",
 "parent": "Morgan Sindall Group",
-"hq": "",
+"hq": "Tamworth",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -9043,7 +9045,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor",
 "parent": "Morgan Sindall Group",
-"hq": "",
+"hq": "Rugby",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -9072,7 +9074,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering contractor",
 "parent": "Morgan Sindall Group",
-"hq": "",
+"hq": "Rugby",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -9370,7 +9372,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housebuilder",
 "parent": "",
-"hq": "",
+"hq": "Barlborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -9653,7 +9655,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Property developer",
 "parent": "",
-"hq": "London",
+"hq": "Loughton",
 "cities": [
 "London"
 ],
@@ -10194,8 +10196,8 @@
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Land & regeneration",
-"parent": "",
-"hq": "",
+"parent": "Peel Group",
+"hq": "Rotherham",
 "cities": [],
 "listed": "LSE HWG",
 "scale": "",
@@ -10680,11 +10682,12 @@
 "website": "https://www.urw.com"
 },
 {
-"name": "Brookfield Properties (UK)",
+"name": "BGRE (UK)",
 "full_name": "Brookfield Properties",
 "aliases": [
 "Brookfield",
-"博枫"
+"博枫",
+"Brookfield Properties (UK)"
 ],
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -10991,7 +10994,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11281,7 +11284,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services",
 "parent": "",
-"hq": "",
+"hq": "Leeds",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11308,7 +11311,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Property management",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11335,7 +11338,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services",
 "parent": "Begbies Traynor Group",
-"hq": "",
+"hq": "Leeds",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11394,7 +11397,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Estate agency & property services",
 "parent": "Skipton Building Society",
-"hq": "Leighton Buzzard",
+"hq": "Milton Keynes",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11507,7 +11510,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services",
 "parent": "",
-"hq": "",
+"hq": "Glasgow",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11535,7 +11538,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Rural & commercial property consultancy",
 "parent": "",
-"hq": "",
+"hq": "Ashby-de-la-Zouch",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11742,7 +11745,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Project & cost management",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11772,7 +11775,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Project & cost management",
 "parent": "",
-"hq": "",
+"hq": "Birmingham",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11801,7 +11804,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Project & cost management",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11893,7 +11896,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering & design consultancy",
 "parent": "AECOM",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11920,7 +11923,7 @@
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Multidisciplinary consultancy",
-"parent": "",
+"parent": "Artelia",
 "hq": "Leicester",
 "cities": [],
 "listed": "",
@@ -11951,7 +11954,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Multidisciplinary consultancy",
 "parent": "",
-"hq": "",
+"hq": "Woodstock",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -11979,7 +11982,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Multidisciplinary consultancy",
 "parent": "",
-"hq": "",
+"hq": "Orpington",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12004,7 +12007,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Multidisciplinary consultancy",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12032,7 +12035,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Project & cost management",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12059,7 +12062,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Project & cost management",
 "parent": "Egis",
-"hq": "",
+"hq": "Edinburgh",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12138,7 +12141,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering & design consultancy",
 "parent": "AtkinsRéalis",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12232,7 +12235,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering & design consultancy",
 "parent": "Jacobs Solutions",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12264,7 +12267,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering & design consultancy",
 "parent": "Stantec",
-"hq": "",
+"hq": "High Wycombe",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12324,7 +12327,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering & design consultancy",
 "parent": "Sweco AB",
-"hq": "",
+"hq": "Leeds",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12355,7 +12358,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering & environmental consultancy",
 "parent": "Tetra Tech",
-"hq": "",
+"hq": "Abingdon",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12385,7 +12388,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "Bath",
 "cities": [
 "London",
 "Bath"
@@ -12415,7 +12418,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building services engineering consultancy",
 "parent": "Tetra Tech",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12558,7 +12561,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "Esher",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12586,7 +12589,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "Glasgow",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12613,7 +12616,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "Liverpool",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12691,13 +12694,15 @@
 "website": "https://www.elliottwood.co.uk"
 },
 {
-"name": "AKT II",
+"name": "Tyréns AKT",
 "full_name": "AKT II Ltd",
-"aliases": [],
+"aliases": [
+"AKT II"
+],
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Structural engineering consultancy",
-"parent": "",
+"parent": "Tyréns",
 "hq": "London",
 "cities": [
 "London"
@@ -12819,7 +12824,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy",
 "parent": "Royal HaskoningDHV",
-"hq": "",
+"hq": "Peterborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12853,7 +12858,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy (bridges & tunnels)",
 "parent": "COWI",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12882,7 +12887,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Transport engineering consultancy",
 "parent": "SYSTRA",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12912,7 +12917,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Flood risk & water engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "Skipton",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -12971,7 +12976,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Environmental & engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13030,7 +13035,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering & environmental consultancy",
 "parent": "SLR Consulting",
-"hq": "",
+"hq": "Stoke-on-Trent",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13087,7 +13092,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building services engineering consultancy",
 "parent": "Tyréns",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13147,7 +13152,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil & structural engineering consultancy",
 "parent": "Ayesa",
-"hq": "",
+"hq": "Guildford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13180,7 +13185,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building services engineering consultancy",
 "parent": "HDR",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13207,7 +13212,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil & structural engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13320,7 +13325,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil & structural engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13378,7 +13383,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy",
 "parent": "",
-"hq": "",
+"hq": "Didcot",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13533,7 +13538,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture & design",
 "parent": "Nippon Koei",
-"hq": "",
+"hq": "Manchester",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13804,7 +13809,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture & heritage",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -13917,7 +13922,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture & urban design",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -14218,7 +14223,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -14355,9 +14360,11 @@
 "website": "https://www.bennettsassociates.com"
 },
 {
-"name": "Glenn Howells Architects",
+"name": "Howells",
 "full_name": "Glenn Howells Architects Ltd",
-"aliases": [],
+"aliases": [
+"Glenn Howells Architects"
+],
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture",
@@ -14421,7 +14428,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture",
 "parent": "",
-"hq": "",
+"hq": "Sheffield",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -14480,7 +14487,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture",
 "parent": "",
-"hq": "",
+"hq": "Warwick",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -14954,7 +14961,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "Basingstoke",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -14983,7 +14990,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15071,7 +15078,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "Solihull",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15130,7 +15137,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "St Helens",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15159,7 +15166,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "Middlesbrough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15188,7 +15195,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing & regeneration agency",
 "parent": "Ministry of Housing, Communities and Local Government",
-"hq": "",
+"hq": "Coventry",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15322,7 +15329,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building contractor & developer",
 "parent": "",
-"hq": "",
+"hq": "Cookstown",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15382,7 +15389,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Testing, inspection & compliance",
 "parent": "SOCOTEC Group",
-"hq": "",
+"hq": "Burton upon Trent",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15472,7 +15479,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "Liverpool",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15521,35 +15528,6 @@
 "website": "https://www.greatplaces.org.uk"
 },
 {
-"name": "Bromford",
-"full_name": "Bromford Housing Group",
-"aliases": [
-"Bromford Flagship"
-],
-"nature": "gb.nonprofit",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Housing association",
-"parent": "",
-"hq": "",
-"cities": [],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.bromford.co.uk/careers/life-at-bromford/apprentices-and-graduates/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.bromford.co.uk/careers/life-at-bromford/apprentices-and-graduates/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.bromford.co.uk"
-},
-{
 "name": "Abri",
 "full_name": "Abri Group Ltd",
 "aliases": [],
@@ -15557,7 +15535,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "Eastleigh",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -15704,7 +15682,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housing association",
 "parent": "",
-"hq": "",
+"hq": "Leicester",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -16351,7 +16329,7 @@
 "industry": "Consumer & Retail",
 "sub": "Taste and nutrition ingredients",
 "parent": "Kerry Group",
-"hq": "",
+"hq": "Bristol",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -16827,7 +16805,7 @@
 "industry": "Consumer & Retail",
 "sub": "Beef processing",
 "parent": "ABP Food Group",
-"hq": "",
+"hq": "Birmingham",
 "cities": [
 "Shrewsbury",
 "Perth",
@@ -17095,7 +17073,7 @@
 "industry": "Consumer & Retail",
 "sub": "Biscuits",
 "parent": "",
-"hq": "",
+"hq": "St Albans",
 "cities": [
 "Batley",
 "Llantarnam"
@@ -17527,7 +17505,7 @@
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Craft beer and bars",
-"parent": "",
+"parent": "Tilray Brands",
 "hq": "Ellon",
 "cities": [
 "Ellon",
@@ -17858,7 +17836,7 @@
 "industry": "Consumer & Retail",
 "sub": "Food ingredients and agribusiness",
 "parent": "Cargill, Incorporated",
-"hq": "",
+"hq": "Weybridge",
 "cities": [
 "Manchester",
 "Hull",
@@ -17983,7 +17961,7 @@
 "industry": "Consumer & Retail",
 "sub": "Crop production and grain marketing",
 "parent": "",
-"hq": "",
+"hq": "Lincoln",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -18168,7 +18146,7 @@
 "industry": "Consumer & Retail",
 "sub": "Tissue and personal care",
 "parent": "Kimberly-Clark Corporation",
-"hq": "",
+"hq": "Tadworth",
 "cities": [
 "Barton-upon-Humber",
 "Northfleet"
@@ -19286,7 +19264,7 @@
 "industry": "Consumer & Retail",
 "sub": "Value fashion and home retailer",
 "parent": "",
-"hq": "Skelmersdale",
+"hq": "Knowsley",
 "cities": [
 "Skelmersdale",
 "Liverpool"
@@ -19662,7 +19640,7 @@
 "industry": "Consumer & Retail",
 "sub": "Luxury watch and jewellery retailer",
 "parent": "",
-"hq": "",
+"hq": "Leicester",
 "cities": [
 "London"
 ],
@@ -19888,7 +19866,7 @@
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Luxury department store",
-"parent": "",
+"parent": "Frasers Group",
 "hq": "London",
 "cities": [
 "London"
@@ -20274,9 +20252,12 @@
 "website": "https://www.booths.co.uk"
 },
 {
-"name": "Central Co-op",
+"name": "OurCoop",
 "full_name": "Central Co-operative Ltd",
-"aliases": [],
+"aliases": [
+"Central Co-op",
+"Midcounties Co-operative"
+],
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Food retail cooperative",
@@ -20301,35 +20282,6 @@
 "website": "https://www.centralcoop.co.uk"
 },
 {
-"name": "Midcounties Co-operative",
-"full_name": "The Midcounties Co-operative Ltd",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Consumer & Retail",
-"sub": "Food retail and services cooperative",
-"parent": "",
-"hq": "Warwick",
-"cities": [
-"Warwick"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.careers.coop/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.careers.coop/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.midcounties.coop"
-},
-{
 "name": "Southern Co-op",
 "full_name": "The Southern Co-operative Ltd",
 "aliases": [],
@@ -20337,7 +20289,7 @@
 "industry": "Consumer & Retail",
 "sub": "Food retail and funeral cooperative",
 "parent": "",
-"hq": "",
+"hq": "Portsmouth",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -20424,7 +20376,7 @@
 "industry": "Consumer & Retail",
 "sub": "Food wholesale and convenience retail",
 "parent": "",
-"hq": "",
+"hq": "Willenhall",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -20638,7 +20590,7 @@
 "industry": "Consumer & Retail",
 "sub": "Electricals retailer",
 "parent": "",
-"hq": "London",
+"hq": "Newark",
 "cities": [
 "London",
 "Sheffield",
@@ -21340,7 +21292,7 @@
 "industry": "Consumer & Retail",
 "sub": "Contract catering",
 "parent": "Elior Group",
-"hq": "",
+"hq": "Macclesfield",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -21736,7 +21688,7 @@
 "industry": "Consumer & Retail",
 "sub": "Pubs",
 "parent": "",
-"hq": "",
+"hq": "Solihull",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -22042,7 +21994,7 @@
 "industry": "Consumer & Retail",
 "sub": "Coffee shops",
 "parent": "The Coca-Cola Company",
-"hq": "",
+"hq": "Loudwater",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -22338,7 +22290,7 @@
 "industry": "Consumer & Retail",
 "sub": "Theme parks and attractions",
 "parent": "",
-"hq": "Poole",
+"hq": "London",
 "cities": [
 "Poole",
 "London"
@@ -22532,7 +22484,7 @@
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Cruise holidays",
-"parent": "Carnival Corporation & plc",
+"parent": "Carnival Corporation",
 "hq": "Southampton",
 "cities": [
 "Southampton"
@@ -22650,7 +22602,7 @@
 "industry": "Consumer & Retail",
 "sub": "Low-cost gyms",
 "parent": "",
-"hq": "Croydon",
+"hq": "London",
 "cities": [
 "Croydon"
 ],
@@ -23221,7 +23173,7 @@
 "industry": "Consumer & Retail",
 "sub": "Pork and prepared foods",
 "parent": "Pilgrim's Pride",
-"hq": "",
+"hq": "Warwick",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -23915,7 +23867,7 @@
 "industry": "Consumer & Retail",
 "sub": "Contract catering and facilities services",
 "parent": "Aramark",
-"hq": "",
+"hq": "Farnborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -23973,7 +23925,7 @@
 "industry": "Consumer & Retail",
 "sub": "Restaurants and delivery",
 "parent": "",
-"hq": "",
+"hq": "Borehamwood",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -24002,7 +23954,7 @@
 "industry": "Consumer & Retail",
 "sub": "Dairy",
 "parent": "Groupe Lactalis",
-"hq": "",
+"hq": "Redhill",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -24679,7 +24631,7 @@
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Energy engineering services",
-"parent": "",
+"parent": "Sidara",
 "hq": "Aberdeen",
 "cities": [
 "Aberdeen",
@@ -25065,7 +25017,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Energy industrial services",
 "parent": "Altrad Group",
-"hq": "",
+"hq": "Warrington",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -25440,7 +25392,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Fuel distribution",
 "parent": "DCC",
-"hq": "",
+"hq": "Warrington",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -25590,7 +25542,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Energy supply and services",
 "parent": "",
-"hq": "Windsor",
+"hq": "Reading",
 "cities": [
 "Windsor",
 "London",
@@ -25845,7 +25797,7 @@
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Energy supply",
-"parent": "",
+"parent": "E.ON UK",
 "hq": "Bristol",
 "cities": [
 "Bristol"
@@ -26320,7 +26272,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Onshore wind",
 "parent": "Fred. Olsen",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -26349,7 +26301,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Renewables developer",
 "parent": "BayWa r.e.",
-"hq": "",
+"hq": "Edinburgh",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -26435,7 +26387,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "EV charging and solar",
 "parent": "",
-"hq": "",
+"hq": "Swindon",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -26674,7 +26626,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Flexible generation and storage",
 "parent": "",
-"hq": "",
+"hq": "Abingdon",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -26765,7 +26717,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Nuclear new build",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [
 "Leiston"
 ],
@@ -26934,7 +26886,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Nuclear waste management",
 "parent": "Nuclear Decommissioning Authority",
-"hq": "",
+"hq": "Calderbridge",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -26965,7 +26917,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Nuclear decommissioning",
 "parent": "Nuclear Decommissioning Authority",
-"hq": "",
+"hq": "Warrington",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -27416,7 +27368,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Independent utility networks",
 "parent": "BUUK Infrastructure",
-"hq": "",
+"hq": "Bury St Edmunds",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -27472,7 +27424,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Gas distribution and supply (Northern Ireland)",
 "parent": "",
-"hq": "",
+"hq": "Antrim",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -27862,7 +27814,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Water and wastewater",
 "parent": "",
-"hq": "Dunfermline",
+"hq": "Stepps",
 "cities": [
 "Dunfermline",
 "Edinburgh",
@@ -28074,7 +28026,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Water retail",
 "parent": "",
-"hq": "",
+"hq": "Blairgowrie",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -28162,7 +28114,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Water retail",
 "parent": "Anglian Water and Northumbrian Water joint venture",
-"hq": "",
+"hq": "Durham",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -28345,7 +28297,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Energy from waste",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -28406,7 +28358,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Energy from waste",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -28592,7 +28544,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Industrial minerals",
 "parent": "Sibelco",
-"hq": "",
+"hq": "Sandbach",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -28619,7 +28571,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Lithium exploration",
 "parent": "",
-"hq": "",
+"hq": "Penryn",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -28679,7 +28631,7 @@
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Steel",
-"parent": "Jingye Group",
+"parent": "UK Government",
 "hq": "Scunthorpe",
 "cities": [
 "Scunthorpe"
@@ -29528,7 +29480,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Flow battery storage",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [
 "Bathgate"
 ],
@@ -29616,10 +29568,10 @@
 "website": "https://tarmac.com"
 },
 {
-"name": "Aggregate Industries",
+"name": "Holcim UK",
 "full_name": "Aggregate Industries UK Limited",
 "aliases": [
-"Holcim UK"
+"Aggregate Industries"
 ],
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
@@ -29874,7 +29826,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Building materials",
 "parent": "Saint-Gobain",
-"hq": "",
+"hq": "East Leake",
 "cities": [
 "East Leake"
 ],
@@ -30751,7 +30703,8 @@
 "name": "Evercore",
 "full_name": "Evercore Partners International LLP",
 "aliases": [
-"艾维克"
+"艾维克",
+"Robey Warshaw"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -30955,33 +30908,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://hl.com"
-},
-{
-"name": "Robey Warshaw",
-"full_name": "Robey Warshaw LLP",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Banking & Financial Services",
-"sub": "M&A advisory",
-"parent": "Evercore Inc.",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.robeywarshaw.com"
 },
 {
 "name": "Gleacher Shacklock",
@@ -33607,7 +33533,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset manager",
-"parent": "",
+"parent": "Nuveen",
 "hq": "London",
 "cities": [
 "London",
@@ -34413,10 +34339,11 @@
 "website": "https://www.insightinvestment.com"
 },
 {
-"name": "Newton Investment Management",
+"name": "BNY Investments Newton",
 "full_name": "Newton Investment Management Limited",
 "aliases": [
-"Newton"
+"Newton",
+"Newton Investment Management"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -35093,7 +35020,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Wealth manager",
-"parent": "",
+"parent": "NatWest Group",
 "hq": "London",
 "cities": [
 "London",
@@ -35970,10 +35897,10 @@
 "website": "https://www.silverfleetcapital.com"
 },
 {
-"name": "Intermediate Capital Group",
+"name": "ICG",
 "full_name": "Intermediate Capital Group plc",
 "aliases": [
-"ICG"
+"Intermediate Capital Group"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -36040,7 +35967,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity secondaries",
-"parent": "",
+"parent": "EQT",
 "hq": "London",
 "cities": [
 "London"
@@ -38186,7 +38113,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Specialty insurer",
-"parent": "",
+"parent": "Zurich Insurance Group",
 "hq": "London",
 "cities": [
 "London"
@@ -43639,7 +43566,9 @@
 "full_name": "His Majesty's Revenue and Customs",
 "aliases": [
 "HMRC",
-"英国税务海关总署"
+"英国税务海关总署",
+"Valuation Office Agency",
+"VOA"
 ],
 "nature": "gb.government",
 "industry": "Government & Research",
@@ -43678,41 +43607,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.gov.uk/government/organisations/hm-revenue-customs"
-},
-{
-"name": "Valuation Office Agency",
-"full_name": "Valuation Office Agency",
-"aliases": [
-"VOA"
-],
-"nature": "gb.government",
-"industry": "Government & Research",
-"sub": "Executive agency",
-"parent": "HM Revenue and Customs",
-"hq": "London",
-"cities": [],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.gov.uk/government/organisations/valuation-office-agency/about/recruitment",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Graduate Surveyor"
-],
-"notes": "Right to work in the UK required",
-"sources": [
-"https://www.gov.uk/government/organisations/valuation-office-agency/about/recruitment"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.gov.uk/browse/working",
-"https://www.gov.uk/browse/working/finding-job"
-],
-"website": "https://www.gov.uk/government/organisations/valuation-office-agency"
 },
 {
 "name": "Crown Prosecution Service",
@@ -44726,7 +44620,7 @@
 "industry": "Government & Research",
 "sub": "Executive agency",
 "parent": "Department for Transport",
-"hq": "",
+"hq": "Bristol",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -44827,7 +44721,7 @@
 "industry": "Government & Research",
 "sub": "Executive agency",
 "parent": "Department for Transport",
-"hq": "",
+"hq": "York",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -44973,7 +44867,7 @@
 "industry": "Government & Research",
 "sub": "Executive agency",
 "parent": "Department for Business, Innovation, Science and Trade",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -45041,7 +44935,7 @@
 "industry": "Government & Research",
 "sub": "Regulator",
 "parent": "Department for Business, Innovation, Science and Trade",
-"hq": "",
+"hq": "Birmingham",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -45855,7 +45749,7 @@
 "industry": "Government & Research",
 "sub": "Executive agency",
 "parent": "Ministry of Defence",
-"hq": "",
+"hq": "Sealand",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -46127,7 +46021,7 @@
 "industry": "Government & Research",
 "sub": "Home Office command",
 "parent": "Home Office",
-"hq": "",
+"hq": "London",
 "cities": [
 "London",
 "Dover",
@@ -46164,7 +46058,7 @@
 "industry": "Government & Research",
 "sub": "Home Office command",
 "parent": "Home Office",
-"hq": "",
+"hq": "London",
 "cities": [
 "London",
 "Liverpool",
@@ -46202,7 +46096,7 @@
 "industry": "Government & Research",
 "sub": "Regulator",
 "parent": "Home Office",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -46231,7 +46125,7 @@
 "industry": "Government & Research",
 "sub": "Non-departmental public body",
 "parent": "",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -46260,7 +46154,7 @@
 "industry": "Government & Research",
 "sub": "Executive agency",
 "parent": "Department for Education",
-"hq": "",
+"hq": "Coventry",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -46289,7 +46183,7 @@
 "industry": "Government & Research",
 "sub": "Executive agency",
 "parent": "Department for Education",
-"hq": "",
+"hq": "Coventry",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -46496,7 +46390,7 @@
 "industry": "Government & Research",
 "sub": "Non-departmental public body",
 "parent": "Department for Energy Security and Net Zero",
-"hq": "",
+"hq": "Moor Row",
 "cities": [
 "Warrington"
 ],
@@ -46705,7 +46599,7 @@
 "industry": "Government & Research",
 "sub": "Arm's-length body",
 "parent": "Department for Work and Pensions",
-"hq": "",
+"hq": "Bedford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -46723,11 +46617,12 @@
 "website": "https://maps.org.uk"
 },
 {
-"name": "Information Commissioner's Office",
+"name": "Information Commission",
 "full_name": "Information Commissioner's Office",
 "aliases": [
 "ICO",
-"信息专员办公室"
+"信息专员办公室",
+"Information Commissioner's Office"
 ],
 "nature": "gb.government",
 "industry": "Government & Research",
@@ -46771,7 +46666,7 @@
 "industry": "Government & Research",
 "sub": "Regulator",
 "parent": "",
-"hq": "",
+"hq": "Crawley",
 "cities": [
 "Crawley",
 "London"
@@ -46844,7 +46739,7 @@
 "industry": "Government & Research",
 "sub": "Regulator",
 "parent": "Department of Health and Social Care",
-"hq": "",
+"hq": "London",
 "cities": [
 "London",
 "Newcastle"
@@ -47003,7 +46898,7 @@
 "industry": "Government & Research",
 "sub": "Regulator",
 "parent": "Department for Energy Security and Net Zero",
-"hq": "",
+"hq": "Aberdeen",
 "cities": [
 "Aberdeen",
 "London"
@@ -47071,7 +46966,7 @@
 "nature": "gb.government",
 "industry": "Government & Research",
 "sub": "Non-departmental public body",
-"parent": "Department for Culture, Media and Sport",
+"parent": "Department for Digital, Culture, Media and Sport",
 "hq": "",
 "cities": [],
 "listed": "",
@@ -47092,16 +46987,17 @@
 "website": "https://historicengland.org.uk"
 },
 {
-"name": "Parliamentary and Health Service Ombudsman",
+"name": "Public Service Ombudsman",
 "full_name": "Parliamentary and Health Service Ombudsman",
 "aliases": [
-"PHSO"
+"PHSO",
+"Parliamentary and Health Service Ombudsman"
 ],
 "nature": "gb.government",
 "industry": "Government & Research",
 "sub": "Ombudsman",
 "parent": "",
-"hq": "",
+"hq": "Manchester",
 "cities": [
 "London",
 "Manchester"
@@ -48564,10 +48460,11 @@
 "website": "https://www.southyorkshire-ca.gov.uk"
 },
 {
-"name": "North East Combined Authority",
+"name": "North East Mayoral Strategic Authority",
 "full_name": "North East Mayoral Combined Authority",
 "aliases": [
-"NECA"
+"NECA",
+"North East Combined Authority"
 ],
 "nature": "gb.government",
 "industry": "Government & Research",
@@ -52234,7 +52131,7 @@
 "industry": "Government & Research",
 "sub": "Welsh council",
 "parent": "",
-"hq": "Clydach Vale",
+"hq": "Pontypridd",
 "cities": [
 "Pontypridd"
 ],
@@ -52910,7 +52807,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Semiconductor IP",
-"parent": "",
+"parent": "SoftBank Group",
 "hq": "Cambridge",
 "cities": [
 "Cambridge",
@@ -52949,7 +52846,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Semiconductor IP",
-"parent": "",
+"parent": "Canyon Bridge Capital Partners",
 "hq": "Kings Langley",
 "cities": [
 "Kings Langley",
@@ -53347,7 +53244,7 @@
 "industry": "Technology",
 "sub": "Semiconductors",
 "parent": "Infineon Technologies",
-"hq": "",
+"hq": "Bristol",
 "cities": [
 "Bristol"
 ],
@@ -53633,7 +53530,7 @@
 "industry": "Technology",
 "sub": "ASIC design services",
 "parent": "",
-"hq": "",
+"hq": "Abingdon",
 "cities": [],
 "listed": "LSE ENSI",
 "scale": "",
@@ -54191,7 +54088,7 @@
 "industry": "Technology",
 "sub": "Quantum computing",
 "parent": "",
-"hq": "",
+"hq": "Haywards Heath",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -54406,7 +54303,7 @@
 "industry": "Technology",
 "sub": "Displays",
 "parent": "Sumitomo Chemical",
-"hq": "",
+"hq": "Godmanchester",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -54665,7 +54562,7 @@
 "industry": "Technology",
 "sub": "Power electronics",
 "parent": "",
-"hq": "",
+"hq": "Pangbourne",
 "cities": [],
 "listed": "LSE XPP",
 "scale": "",
@@ -54692,7 +54589,7 @@
 "industry": "Technology",
 "sub": "Electronic components",
 "parent": "",
-"hq": "",
+"hq": "Basingstoke",
 "cities": [],
 "listed": "LSE VLX",
 "scale": "",
@@ -54719,7 +54616,7 @@
 "industry": "Technology",
 "sub": "Electronic components",
 "parent": "",
-"hq": "",
+"hq": "Redditch",
 "cities": [],
 "listed": "LSE SOLI",
 "scale": "",
@@ -54806,7 +54703,7 @@
 "industry": "Technology",
 "sub": "RF and microwave components",
 "parent": "",
-"hq": "",
+"hq": "Sedgefield",
 "cities": [
 "Sedgefield",
 "Leeds"
@@ -55055,7 +54952,7 @@
 "industry": "Technology",
 "sub": "Telecom equipment",
 "parent": "Ericsson",
-"hq": "",
+"hq": "Reading",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -55086,7 +54983,7 @@
 "industry": "Technology",
 "sub": "Telecom equipment",
 "parent": "Nokia",
-"hq": "",
+"hq": "Bristol",
 "cities": [
 "Cambridge"
 ],
@@ -55151,7 +55048,7 @@
 "industry": "Technology",
 "sub": "Telecom equipment",
 "parent": "Huawei",
-"hq": "",
+"hq": "Reading",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -55276,7 +55173,7 @@
 "industry": "Technology",
 "sub": "Radio communications equipment",
 "parent": "Motorola Solutions",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -55374,7 +55271,7 @@
 "industry": "Technology",
 "sub": "Computers & printers",
 "parent": "HP Inc",
-"hq": "",
+"hq": "Reading",
 "cities": [
 "Bristol",
 "Reading"
@@ -55440,7 +55337,7 @@
 "industry": "Technology",
 "sub": "Computers",
 "parent": "Lenovo Group",
-"hq": "",
+"hq": "Farnborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -55570,7 +55467,7 @@
 "industry": "Technology",
 "sub": "Imaging and printing",
 "parent": "Ricoh",
-"hq": "",
+"hq": "Northampton",
 "cities": [
 "Telford"
 ],
@@ -55695,7 +55592,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Audio electronics",
-"parent": "",
+"parent": "Harman International",
 "hq": "Worthing",
 "cities": [
 "Worthing"
@@ -55757,7 +55654,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Audio electronics",
-"parent": "",
+"parent": "Barco",
 "hq": "Salisbury",
 "cities": [
 "Salisbury"
@@ -55786,7 +55683,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Audio electronics",
-"parent": "",
+"parent": "Audio Partnership",
 "hq": "London",
 "cities": [
 "London"
@@ -55997,7 +55894,7 @@
 "industry": "Technology",
 "sub": "Electronics and product development",
 "parent": "",
-"hq": "",
+"hq": "Great Chesterford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -56583,11 +56480,12 @@
 "website": "https://www.thh.nhs.uk"
 },
 {
-"name": "Kingston Hospital",
+"name": "Kingston and Richmond",
 "full_name": "Kingston and Richmond NHS Foundation Trust",
 "aliases": [
 "Kingston Hospital NHS Foundation Trust",
-"Hounslow and Richmond Community Healthcare"
+"Hounslow and Richmond Community Healthcare",
+"Kingston Hospital"
 ],
 "nature": "gb.government",
 "industry": "Healthcare & Life Sciences",
@@ -57047,7 +56945,9 @@
 "aliases": [
 "North London Mental Health Partnership",
 "Camden and Islington NHS Foundation Trust",
-"Barnet, Enfield and Haringey Mental Health NHS Trust"
+"Barnet, Enfield and Haringey Mental Health NHS Trust",
+"Tavistock and Portman",
+"The Tavistock"
 ],
 "nature": "gb.government",
 "industry": "Healthcare & Life Sciences",
@@ -57074,40 +56974,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.northlondonmentalhealth.nhs.uk"
-},
-{
-"name": "Tavistock and Portman",
-"full_name": "Tavistock and Portman NHS Foundation Trust",
-"aliases": [
-"The Tavistock"
-],
-"nature": "gb.government",
-"industry": "Healthcare & Life Sciences",
-"sub": "NHS mental health trust",
-"parent": "",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.northlondonmentalhealth.nhs.uk/recruitment",
-"https://www.healthjobsuk.com/employerdetails/525/mir/mar/North_London_NHS_Foundation_Trust?_ts=1800",
-"https://www.northlondonmentalhealth.nhs.uk/download/recruitment-a-quick-guide-for-candidates.pdf?ver=17277&doc=docm93jijm4n10589.pdf&ver=19587",
-"https://www.northlondonmentalhealth.nhs.uk/download/recruitment-a-comprehensive-guide-for-candidates.pdf?ver=17280&doc=docm93jijm4n10590.pdf&ver=19588"
-],
-"website": "https://tavistockandportman.nhs.uk"
 },
 {
 "name": "Central London Community Healthcare",
@@ -58425,11 +58291,12 @@
 "website": "https://www.pah.nhs.uk"
 },
 {
-"name": "East and North Hertfordshire",
+"name": "East and North Hertfordshire Teaching",
 "full_name": "East and North Hertfordshire Teaching NHS Trust",
 "aliases": [
 "ENHT",
-"Lister Hospital"
+"Lister Hospital",
+"East and North Hertfordshire"
 ],
 "nature": "gb.government",
 "industry": "Healthcare & Life Sciences",
@@ -60870,7 +60737,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "NHS mental health trust",
 "parent": "",
-"hq": "Manchester",
+"hq": "Prestwich",
 "cities": [
 "Manchester",
 "Salford",
@@ -61708,10 +61575,11 @@
 "website": "https://www.midyorks.nhs.uk"
 },
 {
-"name": "South West Yorkshire Partnership",
+"name": "South West Yorkshire Partnership Teaching",
 "full_name": "South West Yorkshire Partnership NHS Foundation Trust",
 "aliases": [
-"SWYPFT"
+"SWYPFT",
+"South West Yorkshire Partnership"
 ],
 "nature": "gb.government",
 "industry": "Healthcare & Life Sciences",
@@ -61973,12 +61841,13 @@
 "website": "https://www.sheffieldchildrens.nhs.uk"
 },
 {
-"name": "Sheffield Partnership University",
+"name": "Sheffield Health Partnership University",
 "full_name": "Sheffield Partnership University NHS Foundation Trust",
 "aliases": [
 "SHSC",
 "Sheffield Health and Social Care NHS Foundation Trust",
-"Sheffield Health and Social Care"
+"Sheffield Health and Social Care",
+"Sheffield Partnership University"
 ],
 "nature": "gb.government",
 "industry": "Healthcare & Life Sciences",
@@ -63416,11 +63285,15 @@
 "website": "https://www.nhs24.scot"
 },
 {
-"name": "NHS Education for Scotland",
+"name": "Public Services Delivery Scotland",
 "full_name": "NHS Education for Scotland",
 "aliases": [
 "NES",
-"NHS Scotland Management Training Scheme"
+"NHS Scotland Management Training Scheme",
+"NHS Education for Scotland",
+"NHS National Services Scotland",
+"NSS",
+"Scottish National Blood Transfusion Service"
 ],
 "nature": "gb.government",
 "industry": "Healthcare & Life Sciences",
@@ -63450,38 +63323,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.nes.scot.nhs.uk"
-},
-{
-"name": "NHS National Services Scotland",
-"full_name": "NHS National Services Scotland",
-"aliases": [
-"NSS",
-"Scottish National Blood Transfusion Service"
-],
-"nature": "gb.government",
-"industry": "Healthcare & Life Sciences",
-"sub": "NHS Scotland special health board",
-"parent": "NHS Scotland",
-"hq": "Edinburgh",
-"cities": [
-"Edinburgh",
-"Glasgow"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.nss.nhs.scot"
 },
 {
 "name": "NHS Golden Jubilee",
@@ -67052,7 +66893,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Helicopters & defence electronics",
 "parent": "Leonardo S.p.A.",
-"hq": "",
+"hq": "London",
 "cities": [
 "Yeovil",
 "Edinburgh",
@@ -67161,7 +67002,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aircraft & space",
 "parent": "Airbus SE",
-"hq": "",
+"hq": "Filton",
 "cities": [
 "Broughton",
 "Filton",
@@ -67341,7 +67182,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Energetics & countermeasures",
 "parent": "",
-"hq": "",
+"hq": "Romsey",
 "cities": [
 "Romsey",
 "Salisbury"
@@ -67442,7 +67283,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerostructures & engine systems",
 "parent": "Melrose Industries",
-"hq": "",
+"hq": "Birmingham",
 "cities": [
 "Filton",
 "Luton",
@@ -67475,7 +67316,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerospace holding group",
 "parent": "",
-"hq": "",
+"hq": "Birmingham",
 "cities": [],
 "listed": "LSE MRO",
 "scale": "",
@@ -67639,7 +67480,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defence electronics",
 "parent": "RTX",
-"hq": "",
+"hq": "Harlow",
 "cities": [
 "Broughton",
 "Glenrothes",
@@ -67675,7 +67516,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defence prime",
 "parent": "Lockheed Martin",
-"hq": "",
+"hq": "Havant",
 "cities": [
 "Ampthill",
 "Havant"
@@ -67744,7 +67585,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Armoured vehicles & defence systems",
 "parent": "General Dynamics",
-"hq": "",
+"hq": "Oakdale",
 "cities": [
 "Oakdale",
 "Merthyr Tydfil"
@@ -68234,7 +68075,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Engines & power generation",
 "parent": "Cummins",
-"hq": "",
+"hq": "Darlington",
 "cities": [
 "Darlington",
 "Daventry",
@@ -68270,7 +68111,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Automation & electrification",
 "parent": "Siemens AG",
-"hq": "",
+"hq": "Farnborough",
 "cities": [
 "Manchester",
 "Congleton",
@@ -68307,7 +68148,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Power generation & transmission equipment",
 "parent": "Omterra",
-"hq": "",
+"hq": "Newcastle",
 "cities": [
 "Lincoln",
 "Newcastle upon Tyne"
@@ -68341,7 +68182,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Electrification & automation",
 "parent": "ABB",
-"hq": "",
+"hq": "Warrington",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -68369,7 +68210,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Electrical equipment & automation",
 "parent": "Schneider Electric",
-"hq": "",
+"hq": "Telford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -68432,7 +68273,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Grid equipment",
 "parent": "Hitachi",
-"hq": "",
+"hq": "Stone",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -68529,7 +68370,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Scientific instruments",
 "parent": "",
-"hq": "Abingdon",
+"hq": "High Wycombe",
 "cities": [
 "Abingdon",
 "High Wycombe",
@@ -68562,7 +68403,7 @@
 "nature": "gb.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Precision measurement instruments",
-"parent": "",
+"parent": "KKR",
 "hq": "London",
 "cities": [],
 "listed": "",
@@ -68625,7 +68466,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Chains & power transmission",
 "parent": "MPE Partners",
-"hq": "",
+"hq": "Manchester",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -68831,7 +68672,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Launch vehicles",
 "parent": "",
-"hq": "Edinburgh",
+"hq": "Glasgow",
 "cities": [
 "Edinburgh"
 ],
@@ -68922,7 +68763,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Hydrogen-electric aircraft propulsion",
 "parent": "",
-"hq": "",
+"hq": "Kemble",
 "cities": [
 "Cranfield"
 ],
@@ -69088,7 +68929,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Materials processing machinery",
 "parent": "Terex",
-"hq": "",
+"hq": "Dungannon",
 "cities": [
 "Dungannon",
 "Omagh"
@@ -69363,7 +69204,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerostructure components",
 "parent": "",
-"hq": "",
+"hq": "Derby",
 "cities": [
 "Derby"
 ],
@@ -69593,7 +69434,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Lifts & escalators",
 "parent": "Otis Worldwide",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -69623,7 +69464,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Lifts & escalators",
 "parent": "KONE Corporation",
-"hq": "",
+"hq": "Woking",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -69779,7 +69620,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Motion control & aerospace actuation",
 "parent": "Moog Inc.",
-"hq": "",
+"hq": "Tewkesbury",
 "cities": [
 "Tewkesbury"
 ],
@@ -69842,7 +69683,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerospace composites",
 "parent": "Hexcel Corporation",
-"hq": "",
+"hq": "Duxford",
 "cities": [
 "Duxford",
 "Leicester"
@@ -69875,7 +69716,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Packaging machinery & automation",
 "parent": "",
-"hq": "",
+"hq": "Coventry",
 "cities": [],
 "listed": "AIM MPAC",
 "scale": "",
@@ -70038,7 +69879,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Compressors & industrial tools",
 "parent": "Atlas Copco AB",
-"hq": "",
+"hq": "Hemel Hempstead",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -70068,7 +69909,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defence & security systems",
 "parent": "Saab AB",
-"hq": "",
+"hq": "London",
 "cities": [
 "Fareham"
 ],
@@ -70100,7 +69941,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defence systems",
 "parent": "Northrop Grumman",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -70132,7 +69973,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defence electronics & flight training",
 "parent": "L3Harris Technologies",
-"hq": "",
+"hq": "London",
 "cities": [
 "Crawley"
 ],
@@ -71224,16 +71065,16 @@
 "website": "https://www.comparethemarket.com"
 },
 {
-"name": "GoCompare",
+"name": "Go.Compare",
 "full_name": "",
 "aliases": [
-"Go.Compare"
+"GoCompare"
 ],
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Price comparison",
 "parent": "Future plc",
-"hq": "Newport",
+"hq": "Cardiff",
 "cities": [
 "Newport"
 ],
@@ -71378,7 +71219,7 @@
 "industry": "Technology",
 "sub": "Online used-car retail",
 "parent": "Constellation Automotive Group",
-"hq": "",
+"hq": "Hook",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -71904,7 +71745,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Online learning platform",
-"parent": "",
+"parent": "Global University Systems",
 "hq": "London",
 "cities": [
 "London"
@@ -74389,7 +74230,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Video game developer",
-"parent": "Sumo Digital",
+"parent": "Roundtable Interactive",
 "hq": "Bristol",
 "cities": [
 "Bristol"
@@ -74659,7 +74500,7 @@
 "industry": "Technology",
 "sub": "Video game developer",
 "parent": "",
-"hq": "Oxford",
+"hq": "Kings Langley",
 "cities": [
 "Oxford"
 ],
@@ -75617,7 +75458,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Biotechnology",
 "parent": "Amgen",
-"hq": "",
+"hq": "Cambridge",
 "cities": [
 "Cambridge",
 "London"
@@ -76079,7 +75920,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Generic pharmaceuticals",
 "parent": "Sandoz Group",
-"hq": "",
+"hq": "Camberley",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -76131,35 +75972,6 @@
 "website": "https://www.hikma.com"
 },
 {
-"name": "Indivior",
-"full_name": "Indivior PLC",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Healthcare & Life Sciences",
-"sub": "Pharmaceuticals",
-"parent": "",
-"hq": "Slough",
-"cities": [
-"Slough",
-"Hull"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.indivior.com"
-},
-{
 "name": "Ipsen UK",
 "full_name": "Ipsen Limited",
 "aliases": [
@@ -76205,7 +76017,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
 "parent": "LEO Pharma",
-"hq": "",
+"hq": "Hurley",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -76236,7 +76048,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
 "parent": "H. Lundbeck",
-"hq": "",
+"hq": "Watford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -76266,7 +76078,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
 "parent": "Otsuka Holdings",
-"hq": "",
+"hq": "Windsor",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -76422,7 +76234,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
 "parent": "Servier",
-"hq": "",
+"hq": "Stoke Poges",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -76584,7 +76396,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Generic pharmaceuticals",
 "parent": "Intas Pharmaceuticals",
-"hq": "",
+"hq": "Harrow",
 "cities": [
 "Barnstaple"
 ],
@@ -76615,7 +76427,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Generic pharmaceuticals",
 "parent": "Dr. Reddy's Laboratories",
-"hq": "",
+"hq": "Beverley",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -76795,7 +76607,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
 "parent": "Grünenthal",
-"hq": "",
+"hq": "Maidenhead",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -77307,7 +77119,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "Boston Scientific",
-"hq": "",
+"hq": "Hemel Hempstead",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -77441,7 +77253,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "Royal Philips",
-"hq": "",
+"hq": "Farnborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -77505,7 +77317,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "Baxter International",
-"hq": "",
+"hq": "Thetford",
 "cities": [
 "Thetford"
 ],
@@ -77668,7 +77480,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "Solventum",
-"hq": "",
+"hq": "Loughborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -77828,7 +77640,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Surgical robotics",
 "parent": "Intuitive Surgical",
-"hq": "",
+"hq": "Oxford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -78002,7 +77814,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Infection prevention",
 "parent": "STERIS plc",
-"hq": "",
+"hq": "Leicester",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -78032,7 +77844,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "Getinge",
-"hq": "",
+"hq": "Derby",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -78169,7 +77981,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Life science tools",
 "parent": "Agilent Technologies",
-"hq": "",
+"hq": "Cheadle",
 "cities": [
 "Cheadle",
 "Edinburgh"
@@ -78426,7 +78238,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Life science tools and diagnostics",
 "parent": "Revvity",
-"hq": "",
+"hq": "Pontyclun",
 "cities": [
 "Cambridge",
 "Abingdon"
@@ -78491,7 +78303,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Life science tools",
 "parent": "Bio-Rad Laboratories",
-"hq": "",
+"hq": "Watford",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -78551,7 +78363,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Bioprocessing",
 "parent": "Sartorius",
-"hq": "",
+"hq": "Epsom",
 "cities": [
 "Royston"
 ],
@@ -78679,7 +78491,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Diagnostics and medical imaging",
 "parent": "Hologic",
-"hq": "",
+"hq": "Manchester",
 "cities": [
 "Manchester"
 ],
@@ -78925,7 +78737,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Diagnostics",
 "parent": "",
-"hq": "",
+"hq": "Crumlin",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -78990,7 +78802,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Testing laboratories",
 "parent": "Eurofins Scientific",
-"hq": "",
+"hq": "Wolverhampton",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -79225,7 +79037,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Contract research (CRO)",
 "parent": "Syneos Health",
-"hq": "",
+"hq": "Farnborough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -79407,7 +79219,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Contract research (CRO)",
 "parent": "",
-"hq": "",
+"hq": "Blackpool",
 "cities": [
 "Manchester",
 "Leeds",
@@ -79793,7 +79605,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Contract development and manufacturing (CDMO)",
 "parent": "",
-"hq": "",
+"hq": "Cramlington",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -80970,7 +80782,7 @@
 "nature": "gb.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Animal health",
-"parent": "",
+"parent": "EQT",
 "hq": "Northwich",
 "cities": [
 "Northwich",
@@ -82384,7 +82196,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "Arjo",
-"hq": "",
+"hq": "Houghton Regis",
 "cities": [
 "Cardiff",
 "Luton"
@@ -82651,7 +82463,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Telecom operator",
 "parent": "",
-"hq": "London",
+"hq": "Reading",
 "cities": [
 "London",
 "Slough",
@@ -82757,7 +82569,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Business network operator",
-"parent": "",
+"parent": "Fidelity Investments",
 "hq": "London",
 "cities": [
 "London"
@@ -82901,7 +82713,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional telecom operator",
-"parent": "",
+"parent": "Macquarie Group",
 "hq": "Hull",
 "cities": [
 "Hull"
@@ -83358,7 +83170,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Business telecom and cloud services",
 "parent": "Telefónica",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -83419,7 +83231,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Business communications provider",
 "parent": "",
-"hq": "",
+"hq": "Nelson",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -84108,7 +83920,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Outside broadcast services",
 "parent": "NEP Group",
-"hq": "",
+"hq": "Bracknell",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -84410,11 +84222,12 @@
 "website": "https://www.thomsonreuters.com"
 },
 {
-"name": "PA Media Group",
+"name": "The PA",
 "full_name": "PA Media Group Limited",
 "aliases": [
 "PA Media",
-"Press Association"
+"Press Association",
+"PA Media Group"
 ],
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
@@ -85014,7 +84827,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Cinema chain",
-"parent": "",
+"parent": "Regal Global Entertainment",
 "hq": "London",
 "cities": [
 "London"
@@ -86281,7 +86094,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Academic publishing",
 "parent": "",
-"hq": "Bingley",
+"hq": "Leeds",
 "cities": [
 "Bingley",
 "Leeds"
@@ -86399,7 +86212,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Business book publishing",
-"parent": "",
+"parent": "Hachette UK",
 "hq": "London",
 "cities": [
 "London"
@@ -87270,7 +87083,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Specialist magazines",
 "parent": "",
-"hq": "",
+"hq": "Yalding",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -89511,7 +89324,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Financial and corporate communications",
-"parent": "",
+"parent": "KKR",
 "hq": "London",
 "cities": [
 "London"
@@ -90112,7 +89925,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Mobile tower infrastructure",
 "parent": "",
-"hq": "",
+"hq": "Bellshill",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -90290,7 +90103,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Documentary production",
-"parent": "",
+"parent": "All3Media",
 "hq": "London",
 "cities": [
 "London"
@@ -90912,7 +90725,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Children's entertainment",
-"parent": "",
+"parent": "Candle Media",
 "hq": "London",
 "cities": [
 "London"
@@ -96868,9 +96681,11 @@
 "website": "https://www.ukonward.com"
 },
 {
-"name": "Reform",
+"name": "Re:State",
 "full_name": "Reform Research Trust",
-"aliases": [],
+"aliases": [
+"Reform"
+],
 "nature": "gb.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Think tank",
@@ -98805,7 +98620,7 @@
 "nature": "gb.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Relationship support charity",
-"parent": "",
+"parent": "Family Action",
 "hq": "Doncaster",
 "cities": [
 "Doncaster"
@@ -99159,9 +98974,11 @@
 "website": "https://scvo.scot"
 },
 {
-"name": "Children 1st",
+"name": "Children First",
 "full_name": "Royal Scottish Society for Prevention of Cruelty to Children",
-"aliases": [],
+"aliases": [
+"Children 1st"
+],
 "nature": "gb.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Children's charity",
@@ -100024,7 +99841,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Accounting and audit (mid-tier)",
-"parent": "",
+"parent": "AAB",
 "hq": "London",
 "cities": [
 "London",
@@ -101508,7 +101325,7 @@
 "industry": "Professional Services",
 "sub": "Advisory and restructuring",
 "parent": "",
-"hq": "New York",
+"hq": "London",
 "cities": [
 "London"
 ],
@@ -102579,9 +102396,11 @@
 "website": "https://www.synpulse.com"
 },
 {
-"name": "Sia Partners",
+"name": "Sia",
 "full_name": "Sia Partners UK",
-"aliases": [],
+"aliases": [
+"Sia Partners"
+],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Management consulting",
@@ -104513,7 +104332,7 @@
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Energy and resources research",
-"parent": "",
+"parent": "Veritas Capital",
 "hq": "Edinburgh",
 "cities": [
 "Edinburgh",
@@ -106121,7 +105940,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Bristol",
+"hq": "London",
 "cities": [
 "Bristol",
 "London",
@@ -106713,7 +106532,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Cambridge",
+"hq": "London",
 "cities": [
 "Cambridge",
 "Birmingham",
@@ -114928,7 +114747,7 @@
 "nature": "gb.research",
 "industry": "Government & Research",
 "sub": "University",
-"parent": "",
+"parent": "London and South East University Group",
 "hq": "Canterbury",
 "cities": [
 "Canterbury",
@@ -115759,7 +115578,7 @@
 "nature": "gb.research",
 "industry": "Government & Research",
 "sub": "University",
-"parent": "",
+"parent": "London and South East University Group",
 "hq": "London",
 "cities": [
 "London",
@@ -117358,7 +117177,7 @@
 "nature": "gb.research",
 "industry": "Government & Research",
 "sub": "National research funder (research councils)",
-"parent": "Department for Science, Innovation and Technology",
+"parent": "Department for Business, Innovation, Science and Trade",
 "hq": "Swindon",
 "cities": [
 "Swindon",
@@ -117541,10 +117360,11 @@
 "website": "https://www.gov.uk/government/organisations/uk-atomic-energy-authority"
 },
 {
-"name": "National Nuclear Laboratory",
+"name": "United Kingdom National Nuclear Laboratory",
 "full_name": "National Nuclear Laboratory Limited",
 "aliases": [
-"NNL"
+"NNL",
+"National Nuclear Laboratory"
 ],
 "nature": "gb.research",
 "industry": "Government & Research",
@@ -118865,7 +118685,7 @@
 "nature": "gb.research",
 "industry": "Government & Research",
 "sub": "Agri-food and environmental science",
-"parent": "",
+"parent": "Bridgepoint",
 "hq": "York",
 "cities": [
 "York"
@@ -119160,7 +118980,7 @@
 "nature": "gb.research",
 "industry": "Government & Research",
 "sub": "Research funding agency",
-"parent": "Department for Science, Innovation and Technology",
+"parent": "Department for Business, Innovation, Science and Trade",
 "hq": "London",
 "cities": [
 "London"
@@ -120804,7 +120624,7 @@
 "industry": "Technology",
 "sub": "IT services",
 "parent": "DXC Technology Company",
-"hq": "",
+"hq": "Farnborough",
 "cities": [],
 "listed": "NYSE DXC",
 "scale": "",
@@ -121089,7 +120909,7 @@
 "industry": "Technology",
 "sub": "IT services & digital transformation",
 "parent": "Mastek Limited",
-"hq": "",
+"hq": "Reading",
 "cities": [],
 "listed": "NSE MASTEK",
 "scale": "",
@@ -121113,8 +120933,8 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "IT services & consulting",
-"parent": "",
-"hq": "",
+"parent": "Partners Group",
+"hq": "Birmingham",
 "cities": [
 "London",
 "Belfast",
@@ -121547,7 +121367,7 @@
 "industry": "Technology",
 "sub": "Accounting, payroll & education software",
 "parent": "",
-"hq": "",
+"hq": "Slough",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -122290,7 +122110,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Email security software",
-"parent": "",
+"parent": "Permira",
 "hq": "London",
 "cities": [
 "London"
@@ -122499,7 +122319,7 @@
 "industry": "Technology",
 "sub": "Low-code & customer engagement software",
 "parent": "",
-"hq": "",
+"hq": "Bedford",
 "cities": [],
 "listed": "AIM NET",
 "scale": "",
@@ -122631,7 +122451,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Applied AI",
-"parent": "",
+"parent": "Accenture",
 "hq": "London",
 "cities": [
 "London"
@@ -122972,7 +122792,7 @@
 "industry": "Technology",
 "sub": "HR & payroll software",
 "parent": "",
-"hq": "",
+"hq": "Bristol",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -123162,7 +122982,7 @@
 "industry": "Technology",
 "sub": "Education software",
 "parent": "",
-"hq": "",
+"hq": "Bristol",
 "cities": [],
 "listed": "AIM TRB",
 "scale": "",
@@ -123683,7 +123503,7 @@
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Utility customer & billing software",
-"parent": "Octopus Energy Group",
+"parent": "",
 "hq": "London",
 "cities": [
 "London"
@@ -123906,7 +123726,7 @@
 "industry": "Technology",
 "sub": "Public-sector software",
 "parent": "Long Path Partners",
-"hq": "",
+"hq": "Woking",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -124746,7 +124566,7 @@
 "nature": "gb.company",
 "industry": "Transportation & Automotive",
 "sub": "Automaker",
-"parent": "Tata Motors",
+"parent": "Tata Motors Passenger Vehicles",
 "hq": "Coventry",
 "cities": [
 "Coventry",
@@ -125951,7 +125771,7 @@
 "nature": "gb.company",
 "industry": "Transportation & Automotive",
 "sub": "Automotive supplier (driveline)",
-"parent": "",
+"parent": "Dauch Corporation",
 "hq": "Birmingham",
 "cities": [
 "Birmingham",
@@ -126480,7 +126300,7 @@
 "nature": "gb.company",
 "industry": "Transportation & Automotive",
 "sub": "Car retailer",
-"parent": "",
+"parent": "Global Auto Holdings",
 "hq": "Altrincham",
 "cities": [
 "Altrincham"
@@ -126802,7 +126622,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Vehicle leasing",
 "parent": "Lloyds Banking Group",
-"hq": "",
+"hq": "Stockport",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -126861,7 +126681,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Vehicle leasing",
 "parent": "Société Générale",
-"hq": "",
+"hq": "Bristol",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -127413,7 +127233,7 @@
 "nature": "gb.company",
 "industry": "Transportation & Automotive",
 "sub": "Airport group",
-"parent": "",
+"parent": "AviAlliance",
 "hq": "Glasgow",
 "cities": [
 "Glasgow",
@@ -129235,7 +129055,7 @@
 "nature": "gb.government",
 "industry": "Transportation & Automotive",
 "sub": "City-region transport authority",
-"parent": "North East Combined Authority",
+"parent": "North East Mayoral Strategic Authority",
 "hq": "Newcastle upon Tyne",
 "cities": [
 "Newcastle upon Tyne"
@@ -129515,7 +129335,7 @@
 "nature": "gb.company",
 "industry": "Transportation & Automotive",
 "sub": "Port operator",
-"parent": "",
+"parent": "PSP Investments",
 "hq": "Edinburgh",
 "cities": [
 "Edinburgh",
@@ -130087,7 +129907,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Marine services",
 "parent": "",
-"hq": "",
+"hq": "Barrow-in-Furness",
 "cities": [],
 "listed": "LSE FSJ",
 "scale": "",
@@ -130153,7 +129973,7 @@
 "nature": "gb.company",
 "industry": "Transportation & Automotive",
 "sub": "Parcel delivery",
-"parent": "",
+"parent": "Apollo",
 "hq": "Leeds",
 "cities": [
 "Leeds"
@@ -130315,7 +130135,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Express delivery",
 "parent": "United Parcel Service",
-"hq": "",
+"hq": "Staines-upon-Thames",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130345,7 +130165,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Express delivery",
 "parent": "FedEx",
-"hq": "",
+"hq": "Atherstone",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130373,7 +130193,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Contract logistics",
 "parent": "GXO Logistics",
-"hq": "",
+"hq": "Northampton",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130496,7 +130316,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Temperature-controlled logistics",
 "parent": "Marks & Spencer",
-"hq": "",
+"hq": "Basingstoke",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130551,7 +130371,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Freight forwarding and logistics",
 "parent": "Kuehne + Nagel International",
-"hq": "",
+"hq": "Uxbridge",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130586,7 +130406,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Freight forwarding and logistics",
 "parent": "DSV",
-"hq": "",
+"hq": "Harwich",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130615,7 +130435,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Contract logistics and freight",
 "parent": "CMA CGM",
-"hq": "",
+"hq": "Ashby-de-la-Zouch",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130700,7 +130520,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Freight forwarding and logistics",
 "parent": "NYK Line",
-"hq": "",
+"hq": "Northampton",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130853,7 +130673,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Aviation ground services",
 "parent": "Agility",
-"hq": "",
+"hq": "London",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -130882,7 +130702,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Aviation ground services",
 "parent": "Swissport International",
-"hq": "",
+"hq": "Runcorn",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -131035,7 +130855,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Ferry operator",
 "parent": "Stena AB",
-"hq": "",
+"hq": "Holyhead",
 "cities": [
 "Holyhead",
 "Belfast",
@@ -131068,7 +130888,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Ferry and freight logistics",
 "parent": "DFDS",
-"hq": "",
+"hq": "Immingham",
 "cities": [
 "Dover",
 "Immingham",

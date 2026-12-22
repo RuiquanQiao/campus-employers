@@ -25,7 +25,7 @@
 {"name": "亿联网络", "industries": ["telecom_equipment", "software"], "business": "IP电话机、视频会议设备和商务耳麦", "intro": "亿联网络2001年创立于厦门，以“Yealink”品牌向海外企业销售SIP话机，与微软Teams、Zoom等平台合作推出会议设备，业务以出口为主。", "founded": 2001}
 {"name": "紫光股份", "industries": ["telecom_equipment", "cloud", "software"], "business": "网络设备、服务器、云平台及IT产品分销", "intro": "紫光股份属新紫光集团，前身为清华大学的校办企业，核心子公司为新华三，向政企客户供应网络、计算和存储产品，并经营IT分销业务。", "founded": 1999}
 {"name": "迈普技术", "industries": ["telecom_equipment", "cybersecurity"], "business": "路由器、交换机、无线与网络安全设备", "intro": "迈普1993年创立于成都，自主研制路由器和交换机，产品较多用于金融、政府、电力等行业的广域网和局域网建设，是国产网络设备厂商之一。", "founded": 1993}
-{"name": "诺基亚贝尔", "industries": ["telecom_equipment"], "business": "移动、固定与光网络设备的研发、制造和服务", "intro": "诺基亚贝尔的前身上海贝尔成立于1984年，以引进程控交换机起步，后成为诺基亚与中国华信合资的企业，承担诺基亚在华的通信设备业务。", "founded": 1984}
+{"name": "诺基亚贝尔", "industries": ["telecom_equipment"], "business": "移动、固定与光网络设备的研发、制造和服务", "intro": "诺基亚贝尔的前身上海贝尔成立于1984年，以引进程控交换机起步，曾为诺基亚与中国华信的合资企业，后由诺基亚收购中方股权，承担诺基亚在华的通信设备业务。", "founded": 1984}
 {"name": "爱立信中国", "industries": ["telecom_equipment"], "business": "移动通信网络设备、软件与技术服务", "intro": "爱立信中国是瑞典爱立信在华的业务机构，为国内运营商供应无线接入网和核心网设备，并在北京、南京等地设有研发或制造单位。"}
 {"name": "思科中国", "industries": ["telecom_equipment", "cybersecurity", "software"], "business": "路由器、交换机、网络安全与协作产品", "intro": "思科中国是美国思科系统在华的业务机构，向企业、政府和运营商客户销售网络设备及Webex等协作产品，并运营思科网络技术学院培训项目。"}
 {"name": "小米", "industries": ["electronics", "auto", "iot", "internet"], "business": "智能手机、智能家居产品、电动汽车与互联网服务", "intro": "小米由雷军等人于2010年在北京创办，旗下有小米和Redmi手机，以生态链模式经营物联网产品，2024年起交付首款电动汽车SU7，使用澎湃OS系统。", "founded": 2010, "standing": ["global500", "hsi"]}

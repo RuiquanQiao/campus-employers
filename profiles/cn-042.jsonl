@@ -56,5 +56,5 @@
 {"name": "三安光电", "industries": ["semiconductor", "components", "materials"], "business": "LED外延片与芯片、射频和碳化硅化合物半导体", "intro": "三安光电由林秀成创办，是全球规模居前的LED芯片制造商，子公司三安集成从事砷化镓射频和光通信芯片，湖南三安从事碳化硅，并与意法半导体合资建厂。", "founded": 2000}
 {"name": "芯联集成", "industries": ["semiconductor", "auto_parts"], "business": "功率器件、MEMS传感器等晶圆代工与模组封测", "intro": "芯联集成原名中芯集成，由中芯国际与绍兴地方资本共同设立，是国内主要的车规级IGBT、碳化硅MOSFET和MEMS代工厂，提供从晶圆制造到模组封装的服务。", "founded": 2018}
 {"name": "中芯国际", "industries": ["semiconductor"], "business": "集成电路晶圆代工、光掩模制造与设计支持服务", "intro": "中芯国际由张汝京创办，是中国大陆规模最大、工艺最先进的晶圆代工企业，在上海、北京、深圳和天津设有8英寸和12英寸晶圆厂，工艺覆盖0.35微米至FinFET。", "founded": 2000, "standing": ["hsi"]}
-{"name": "华虹公司", "industries": ["semiconductor"], "business": "嵌入式存储、功率器件等特色工艺晶圆代工", "intro": "华虹公司即华虹半导体，由华虹NEC与宏力半导体合并而成，承接国家“909”工程的产业基础，在上海和无锡设有晶圆厂，智能卡芯片和功率器件代工规模居前。"}
+{"name": "华虹宏力", "industries": ["semiconductor"], "business": "嵌入式存储、功率器件等特色工艺晶圆代工", "intro": "华虹公司即华虹半导体，由华虹NEC与宏力半导体合并而成，承接国家“909”工程的产业基础，在上海和无锡设有晶圆厂，智能卡芯片和功率器件代工规模居前。"}
 {"name": "晶合集成", "industries": ["semiconductor"], "business": "显示驱动、图像传感器等芯片的12英寸晶圆代工", "intro": "晶合集成由合肥市建设投资控股集团与台湾力晶合资设立，以液晶面板显示驱动芯片代工为主，后拓展CMOS图像传感器和电源管理芯片，与合肥面板产业相配套。", "founded": 2015}

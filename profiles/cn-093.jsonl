@@ -29,7 +29,7 @@
 {"name": "常宝股份", "industries": ["steel", "oil_gas"], "business": "油套管、锅炉管等无缝钢管的生产", "intro": "常宝股份位于江苏常州，主要产品为石油天然气开采用油套管和电站锅炉用高压锅炉管，并生产汽车、机械等行业用的精密管材。"}
 {"name": "楚江新材", "industries": ["metals", "materials", "defense"], "business": "铜板带、铜导体、铜合金线材与碳纤维复合材料", "intro": "楚江新材位于安徽芜湖，以铜基材料加工为基础，旗下天鸟高新生产飞机刹车和航天用碳纤维预制件，顶立科技生产特种热工装备。"}
 {"name": "博威合金", "industries": ["metals", "solar"], "business": "铜合金棒、线、带材和光伏电池、组件", "intro": "博威合金位于宁波，生产高强高导铜合金和精密切割丝，用于半导体引线框架、连接器和汽车，并通过康奈特经营海外光伏业务。"}
-{"name": "海亮股份", "industries": ["metals"], "business": "空调制冷用铜管、铜棒、铜箔和导体材料", "intro": "海亮股份是海亮集团旗下的上市公司，主要产品为空调制冷用铜管，在亚洲、欧洲和美洲设有生产基地，并在甘肃兰州投资建设铜箔项目。"}
+{"name": "海亮材料", "industries": ["metals"], "business": "空调制冷用铜管、铜棒、铜箔和导体材料", "intro": "海亮材料原名海亮股份，是海亮集团旗下的上市公司，主要产品为空调制冷用铜管，在亚洲、欧洲和美洲设有生产基地，并在甘肃兰州投资建设铜箔项目。"}
 {"name": "金田股份", "industries": ["metals", "materials"], "business": "铜线排、铜管、铜板带与钕铁硼永磁材料", "intro": "金田股份位于宁波，由乡镇铜加工厂发展而来，产品包括铜棒、铜管、铜线、电磁线等铜材，以及用于电机的烧结钕铁硼磁体。", "founded": 1986}
 {"name": "远东控股集团", "industries": ["power_equipment", "battery"], "business": "电线电缆、锂电池、电工材料与智慧能源服务", "intro": "远东控股集团位于江苏宜兴，由蒋锡培创办，以“远东”牌电线电缆为主业，旗下上市公司为远东股份，业务还包括锂电池、铜箔和机场工程。", "founded": 1985}
 {"name": "万马股份", "industries": ["power_equipment", "materials"], "business": "电力电缆、电缆用高分子材料与新能源充电设备", "intro": "万马股份位于杭州临安，主要产品包括高压和超高压电力电缆、交联聚乙烯绝缘料，并以“万马爱充”经营充电桩制造与运营。", "ownership": "state"}
@@ -45,7 +45,7 @@
 {"name": "华明装备", "industries": ["power_equipment", "machinery"], "business": "变压器有载、无励磁分接开关与数控机床", "intro": "华明装备以变压器分接开关为主业，旗下拥有上海华明和贵州长征电气两个分接开关生产主体，并经营钢结构数控加工设备业务。"}
 {"name": "伊戈尔", "industries": ["power_equipment", "components"], "business": "新能源变压器、工业控制变压器与照明电源", "intro": "伊戈尔位于佛山，主要产品包括光伏升压变压器、数据中心移相变压器、高频电感和LED照明电源，产品大量出口。", "founded": 1999}
 {"name": "炬华科技", "industries": ["instruments", "power_equipment", "iot"], "business": "智能电能表、用电信息采集终端和智能水表", "intro": "炬华科技位于杭州，主要产品为智能电表与采集终端，客户以国家电网、南方电网为主，并在欧洲通过捷克Logarex公司开展电表业务。", "founded": 2006}
-{"name": "三星医疗", "industries": ["instruments", "power_equipment", "healthcare"], "business": "智能电表、配电设备与康复医疗服务", "intro": "三星医疗位于宁波，属于奥克斯集团，与韩国三星无关，经营智能电表、变压器和开关柜，并以“明州”品牌运营医院和连锁康复机构。"}
+{"name": "三星电气", "industries": ["instruments", "power_equipment", "healthcare"], "business": "智能电表、配电设备与康复医疗服务", "intro": "三星电气曾名三星医疗，位于宁波，属于奥克斯集团，与韩国三星无关，经营智能电表、变压器和开关柜，并以“明州”品牌运营医院和连锁康复机构。"}
 {"name": "海兴电力", "industries": ["instruments", "power_equipment", "iot"], "business": "智能电表、配网设备、水表与能源管理系统", "intro": "海兴电力总部位于杭州，长期面向海外电力公司供应电表和用电管理系统，在巴西、印度尼西亚等国设有工厂，并发展配电和新能源产品。"}
 {"name": "德力西集团", "industries": ["power_equipment"], "business": "断路器、开关等低压电器与工业自动化产品", "intro": "德力西集团由胡成中创办，发源于温州柳市，与施耐德电气合资经营德力西电气，业务涵盖低压电器、输配电设备和环保等。", "founded": 1984}
 {"name": "人民电器集团", "industries": ["power_equipment"], "business": "高低压电器、成套设备、变压器和电线电缆", "intro": "人民电器集团由郑元豹创办，总部位于浙江乐清柳市，以“人民电器”品牌生产断路器、接触器等低压电器和输配电成套设备。"}

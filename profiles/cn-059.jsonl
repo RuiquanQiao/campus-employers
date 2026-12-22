@@ -20,7 +20,7 @@
 {"name": "格罗方德中国", "industries": ["semiconductor"], "business": "集成电路晶圆代工制造（已停业）", "intro": "美国晶圆代工企业格罗方德与成都市2017年合作设立的企业，原计划建设12英寸晶圆厂，2020年宣布停业。格罗方德2009年由超威半导体的制造业务分拆而成。", "founded": 2017}
 {"name": "西门子中国", "industries": ["robotics", "power_equipment", "software", "rail_equipment"], "business": "工业自动化、楼宇电气、轨道交通与工业软件", "intro": "德国西门子集团的中国子公司。集团1847年创立于柏林，1872年即向中国出口指针式电报机，业务包括数字化工业、智能基础设施和交通。", "founded": 1847}
 {"name": "西门子医疗中国", "industries": ["medical_devices"], "business": "CT、磁共振、X射线设备、体外诊断与放疗系统", "intro": "西门子医疗（Siemens Healthineers）的中国业务，由西门子集团的医疗业务分拆上市而来，2021年收购放疗设备企业瓦里安，在上海、深圳等地设有基地。"}
-{"name": "西门子能源中国", "industries": ["power_equipment", "wind"], "business": "燃气轮机、蒸汽轮机、输变电设备与电解槽", "intro": "德国西门子能源的中国业务。公司2020年从西门子集团分拆独立，产品有燃气轮机、高压输电设备和压缩机，旗下风电业务为西门子歌美飒。", "founded": 2020}
+{"name": "西门子能源中国", "industries": ["power_equipment", "wind"], "business": "燃气轮机、蒸汽轮机、输变电设备与电解槽", "intro": "德国能源设备企业西门子能源（现名Omterra）的中国业务。公司2020年从西门子集团分拆独立，产品有燃气轮机、高压输电设备和压缩机，旗下风电业务为西门子歌美飒。", "founded": 2020}
 {"name": "博世中国", "industries": ["auto_parts", "machinery", "appliances", "smart_driving"], "business": "汽车零部件、电动工具、工业技术与家用电器", "intro": "德国博世集团的中国业务。集团1886年由罗伯特·博世创立于斯图加特，由慈善基金会控股，产品有燃油喷射、制动与驾驶辅助系统、电动工具和家电。", "founded": 1886}
 {"name": "博世力士乐中国", "industries": ["machinery", "robotics"], "business": "液压元件、电子传动、线性传动与控制系统", "intro": "博世集团旗下的传动与控制技术企业，历史可追溯至1795年，2001年由力士乐与博世自动化技术合并而成，产品用于工程机械、工厂自动化和机床。", "founded": 1795}
 {"name": "联合汽车电子", "industries": ["auto_parts"], "business": "发动机管理、变速箱控制、电驱动与车身电子系统", "intro": "简称UAES，1995年成立于上海，由中联汽车电子与德国博世合资设立，为国内整车厂配套汽油发动机电喷系统、电驱动系统和车身控制产品。", "founded": 1995}

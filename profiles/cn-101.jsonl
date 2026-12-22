@@ -23,7 +23,7 @@
 {"name": "上海证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "上海证券是上海市属国有证券公司，由原上海财政证券与上海国际信托的证券业务合并组成，后由百联集团控股。", "founded": 2001}
 {"name": "中山证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "中山证券总部位于深圳，长期由民营上市公司锦龙股份控股，业务以证券经纪、债券承销和自营投资为主。", "ownership": "private"}
 {"name": "东莞证券", "industries": ["securities"], "business": "证券经纪、信用业务、投资银行与资产管理", "intro": "东莞证券总部位于东莞，由东莞市国有资本控股，营业网点集中于东莞及珠三角地区，以零售经纪业务为主要收入来源。", "founded": 1988}
-{"name": "信达证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "信达证券由中国信达资产管理公司发起设立并控股，在不良资产相关的投资银行业务上具有股东背景，旗下设有信达期货和信澳基金。", "founded": 2007}
+{"name": "信达证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "信达证券由中国信达资产管理公司发起设立，在不良资产相关的投资银行业务上具有股东背景，旗下设有信达期货和信澳基金。中金公司以换股方式对其吸收合并，股票已从上交所退市。", "founded": 2007}
 {"name": "长城国瑞证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "长城国瑞证券原名厦门证券，后由中国长城资产管理公司控股并更为现名，总部位于厦门，营业网点以福建为主。", "founded": 1988}
 {"name": "财达证券", "industries": ["securities"], "business": "财富管理、投资银行、资产管理与证券投资", "intro": "财达证券总部位于石家庄，是河北省属国有证券公司，实际由河钢集团体系控股，营业网点以河北为主，旗下设有财达期货。", "founded": 2002}
 {"name": "红塔证券", "industries": ["securities", "asset_management"], "business": "自营投资、财富管理、投资银行与资产管理", "intro": "红塔证券总部位于昆明，由云南烟草系统的云南合和集团控股，以自营投资为主要收入来源，旗下设有红塔期货和红塔红土基金。", "founded": 2002}

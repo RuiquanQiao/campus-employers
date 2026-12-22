@@ -1500,7 +1500,9 @@
 "name": "Fifth Third Bank",
 "full_name": "Fifth Third Bancorp",
 "aliases": [
-"Fifth Third"
+"Fifth Third",
+"Comerica",
+"Comerica Bank"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -1573,7 +1575,9 @@
 "name": "Huntington Bank",
 "full_name": "Huntington Bancshares Incorporated",
 "aliases": [
-"Huntington"
+"Huntington",
+"Cadence Bank",
+"BancorpSouth"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -1787,40 +1791,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.zionsbancorporation.com"
-},
-{
-"name": "Comerica",
-"full_name": "Comerica Incorporated",
-"aliases": [
-"Comerica Bank"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "Fifth Third Bancorp",
-"hq": "Dallas",
-"cities": [
-"Dallas",
-"Detroit",
-"San Jose",
-"Auburn Hills"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.comerica.com/us/en/job/CDKCBCUS257683EXTERNALENUS/Commercial-Banking-Intern-Detroit-MI",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://careers.comerica.com/us/en/job/CDKCBCUS257683EXTERNALENUS/Commercial-Banking-Intern-Detroit-MI"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.comerica.com"
 },
 {
 "name": "Webster Bank",
@@ -2271,41 +2241,12 @@
 "website": "https://www.prosperitybankusa.com"
 },
 {
-"name": "Cadence Bank",
-"full_name": "Cadence Bank",
-"aliases": [
-"BancorpSouth"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "Huntington Bancshares",
-"hq": "Tupelo",
-"cities": [
-"Tupelo",
-"Houston"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.cadencebank.com"
-},
-{
 "name": "Old National Bank",
 "full_name": "Old National Bancorp",
 "aliases": [
-"Old National"
+"Old National",
+"Bremer Bank",
+"Bremer"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -2341,7 +2282,9 @@
 "full_name": "Columbia Banking System, Inc.",
 "aliases": [
 "Umpqua Bank",
-"Columbia Bank"
+"Columbia Bank",
+"Pacific Premier Bank",
+"Pacific Premier"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -2767,7 +2710,9 @@
 "name": "Atlantic Union Bank",
 "full_name": "Atlantic Union Bankshares Corporation",
 "aliases": [
-"Atlantic Union"
+"Atlantic Union",
+"Sandy Spring Bank",
+"Sandy Spring"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -3159,36 +3104,6 @@
 "website": "https://www.bankofhope.com"
 },
 {
-"name": "Pacific Premier Bank",
-"full_name": "Pacific Premier Bancorp, Inc.",
-"aliases": [
-"Pacific Premier"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "Columbia Banking System",
-"hq": "Irvine",
-"cities": [
-"Irvine"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.ppbi.com"
-},
-{
 "name": "CVB Financial",
 "full_name": "CVB Financial Corp.",
 "aliases": [
@@ -3451,7 +3366,10 @@
 "full_name": "Capital One Financial Corporation",
 "aliases": [
 "Capital One Bank",
-"第一资本"
+"第一资本",
+"Discover Financial Services",
+"Discover",
+"Discover Bank"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -3484,42 +3402,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.capitalone.com"
-},
-{
-"name": "Discover Financial Services",
-"full_name": "Discover Financial Services",
-"aliases": [
-"Discover",
-"Discover Bank"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Card issuer and consumer bank",
-"parent": "Capital One Financial",
-"hq": "Riverwoods",
-"cities": [
-"Riverwoods",
-"New Albany",
-"Phoenix",
-"Wilmington"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/login",
-"system": "Workday",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://capitalone.wd12.myworkdayjobs.com/Capital_One/login"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.discover.com"
 },
 {
 "name": "Synchrony",
@@ -3674,7 +3556,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Consumer lender",
 "parent": "",
-"hq": "Wilmington",
+"hq": "Herndon",
 "cities": [
 "Wilmington",
 "Wilkes-Barre"
@@ -6691,7 +6573,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Credit union",
 "parent": "",
-"hq": "Santa Ana",
+"hq": "Tustin",
 "cities": [
 "Santa Ana"
 ],
@@ -7977,39 +7859,6 @@
 "website": "https://www.htlf.com"
 },
 {
-"name": "Bremer Bank",
-"full_name": "Bremer Financial Corporation",
-"aliases": [
-"Bremer"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "Old National Bancorp",
-"hq": "St. Paul",
-"cities": [
-"St. Paul"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers-oldnational.icims.com/jobs",
-"system": "iCIMS",
-"hires": [
-"internship",
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://careers-oldnational.icims.com/jobs",
-"https://www.oldnational.com/about-us/careers/early-career-programs/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.bremer.com"
-},
-{
 "name": "Independent Bank Corporation",
 "full_name": "Independent Bank Corporation",
 "aliases": [
@@ -8453,42 +8302,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.eaglebankcorp.com"
-},
-{
-"name": "Sandy Spring Bank",
-"full_name": "Sandy Spring Bancorp, Inc.",
-"aliases": [
-"Sandy Spring"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "Atlantic Union Bankshares",
-"hq": "Olney",
-"cities": [
-"Olney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.atlanticunionbank.com/about/careers/internship",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "Juniors or seniors currently enrolled in an undergraduate or graduate programme",
-"sources": [
-"https://www.atlanticunionbank.com/about/careers/internship"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.atlanticunionbank.com/about/careers/internship",
-"https://www.atlanticunionbank.com/about/careers",
-"https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=",
-"https://recruiting.ultipro.com/UNI1046UFMB/JobBoard/d8f90aad-672e-4f0a-bbc1-a17aa8cf1111%20/?q=&o=postedDateDesc&w=&wc=&we=&wpst=&f5=W_CS_h4eZE6hE1BkJ1_NZQ"
-],
-"website": "https://www.sandyspringbank.com"
 },
 {
 "name": "Burke & Herbert Bank",
@@ -9434,7 +9247,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
 "parent": "",
-"hq": "Bethesda",
+"hq": "McLean",
 "cities": [
 "Bethesda"
 ],
@@ -10043,7 +9856,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
 "parent": "",
-"hq": "Foster City",
+"hq": "Menlo Park",
 "cities": [
 "Foster City"
 ],
@@ -10656,7 +10469,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
 "parent": "",
-"hq": "Oak Brook",
+"hq": "Houston",
 "cities": [
 "Oak Brook"
 ],
@@ -12157,7 +11970,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Industrial and power engineering and construction",
 "parent": "",
-"hq": "Centreville",
+"hq": "Chantilly",
 "cities": [
 "Centreville",
 "Huntsville",
@@ -14940,7 +14753,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
 "parent": "",
-"hq": "Watertown",
+"hq": "Boston",
 "cities": [
 "Watertown"
 ],
@@ -16168,7 +15981,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
-"parent": "",
+"parent": "Compass",
 "hq": "Madison",
 "cities": [
 "Madison"
@@ -16257,7 +16070,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
-"parent": "",
+"parent": "Compass",
 "hq": "New York",
 "cities": [
 "New York"
@@ -16286,7 +16099,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
-"parent": "",
+"parent": "Compass",
 "hq": "Madison",
 "cities": [
 "Madison"
@@ -16386,35 +16199,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.homeservices.com"
-},
-{
-"name": "Anywhere Real Estate",
-"full_name": "",
-"aliases": [
-"Realogy"
-],
-"nature": "us.company",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Real estate services and brokerage",
-"parent": "Compass",
-"hq": "Madison",
-"cities": [
-"Madison"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://ibmqjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1",
-"system": "Oracle",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [
-"https://ibmqjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.anywhere.re"
 },
 {
 "name": "Prologis",
@@ -16647,7 +16431,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
 "parent": "",
-"hq": "Glendale",
+"hq": "Frisco",
 "cities": [
 "Glendale"
 ],
@@ -18097,11 +17881,12 @@
 "website": "https://www.rymanhp.com"
 },
 {
-"name": "Brookfield Properties",
+"name": "BGRE",
 "full_name": "",
 "aliases": [
 "Brookfield",
-"Brookfield US"
+"Brookfield US",
+"Brookfield Properties"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -18401,16 +18186,17 @@
 "website": "https://www.hillwood.com"
 },
 {
-"name": "The Howard Hughes Corporation",
+"name": "Howard Hughes Holdings",
 "full_name": "",
 "aliases": [
-"Howard Hughes"
+"Howard Hughes",
+"The Howard Hughes Corporation"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
 "parent": "",
-"hq": "Dallas",
+"hq": "The Woodlands",
 "cities": [
 "Dallas"
 ],
@@ -19450,7 +19236,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Homebuilder and residential developer",
 "parent": "Sumitomo Forestry",
-"hq": "Irvine",
+"hq": "Incline Village",
 "cities": [
 "Irvine"
 ],
@@ -21154,16 +20940,17 @@
 "website": "https://www.corporate.ferguson.com"
 },
 {
-"name": "Beacon Roofing Supply",
+"name": "QXO",
 "full_name": "",
 "aliases": [
-"Beacon"
+"Beacon",
+"Beacon Roofing Supply"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "QXO",
-"hq": "Herndon",
+"parent": "",
+"hq": "Greenwich",
 "cities": [
 "Herndon"
 ],
@@ -24314,7 +24101,7 @@
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
 "parent": "",
-"hq": "Pittsburgh",
+"hq": "Cranberry Township",
 "cities": [
 "Pittsburgh"
 ],
@@ -24336,12 +24123,13 @@
 "website": "https://www.gianteagle.com"
 },
 {
-"name": "Winn-Dixie and Southeastern Grocers",
+"name": "The Winn-Dixie Company",
 "full_name": "Southeastern Grocers, LLC",
 "aliases": [
 "Winn-Dixie",
 "Harveys",
-"Fresco y Mas"
+"Fresco y Mas",
+"Winn-Dixie and Southeastern Grocers"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -26298,7 +26086,7 @@
 "industry": "Consumer & Retail",
 "sub": "Fast casual restaurants",
 "parent": "",
-"hq": "St. Louis",
+"hq": "Fenton",
 "cities": [
 "St. Louis"
 ],
@@ -27736,11 +27524,12 @@
 "website": "https://www.dole.com"
 },
 {
-"name": "Fresh Del Monte Produce",
+"name": "Del Monte Corporation",
 "full_name": "Del Monte Corporation",
 "aliases": [
 "Del Monte Fresh",
-"Fresh Del Monte Produce Inc."
+"Fresh Del Monte Produce Inc.",
+"Fresh Del Monte Produce"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -28162,7 +27951,7 @@
 "industry": "Consumer & Retail",
 "sub": "Beer, wine & spirits",
 "parent": "",
-"hq": "Victor",
+"hq": "Rochester",
 "cities": [
 "Victor"
 ],
@@ -28318,10 +28107,10 @@
 "website": "https://www.beamsuntory.com"
 },
 {
-"name": "E. & J. Gallo Winery",
+"name": "Gallo",
 "full_name": "E. & J. Gallo Winery",
 "aliases": [
-"Gallo"
+"E. & J. Gallo Winery"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -29641,34 +29430,6 @@
 "website": "https://www.victoriassecretandco.com"
 },
 {
-"name": "Children's Place",
-"full_name": "The Children's Place, Inc.",
-"aliases": [],
-"nature": "us.company",
-"industry": "Consumer & Retail",
-"sub": "Apparel retail",
-"parent": "",
-"hq": "Secaucus",
-"cities": [
-"Secaucus"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.childrensplace.com"
-},
-{
 "name": "Chico's FAS",
 "full_name": "Chico's FAS, Inc.",
 "aliases": [
@@ -30783,7 +30544,7 @@
 "industry": "Consumer & Retail",
 "sub": "Bakery",
 "parent": "Grupo Bimbo",
-"hq": "Horsham",
+"hq": "Irving",
 "cities": [
 "Horsham"
 ],
@@ -31546,7 +31307,7 @@
 "industry": "Consumer & Retail",
 "sub": "Beverages & juice",
 "parent": "",
-"hq": "Concord",
+"hq": "Waltham",
 "cities": [
 "Concord"
 ],
@@ -32102,7 +31863,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Home organisation retail",
-"parent": "",
+"parent": "Bed Bath & Beyond",
 "hq": "Coppell",
 "cities": [
 "Coppell"
@@ -32344,7 +32105,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Coffee retail",
-"parent": "JDE Peet's",
+"parent": "Keurig Dr Pepper",
 "hq": "Emeryville",
 "cities": [
 "Emeryville"
@@ -32987,13 +32748,13 @@
 "website": "https://www.vailresorts.com"
 },
 {
-"name": "SeaWorld United Parks",
+"name": "United Parks & Resorts",
 "full_name": "United Parks & Resorts Inc.",
 "aliases": [
 "SeaWorld",
-"United Parks & Resorts",
 "Busch Gardens",
-"SeaWorld Entertainment"
+"SeaWorld Entertainment",
+"SeaWorld United Parks"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -33209,7 +32970,7 @@
 "industry": "Consumer & Retail",
 "sub": "Online electronics retail",
 "parent": "",
-"hq": "City of Industry",
+"hq": "Diamond Bar",
 "cities": [
 "City of Industry"
 ],
@@ -33770,7 +33531,7 @@
 "industry": "Consumer & Retail",
 "sub": "Coffee",
 "parent": "",
-"hq": "Northlake",
+"hq": "Fort Worth",
 "cities": [
 "Northlake"
 ],
@@ -33964,7 +33725,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Exploration & production",
 "parent": "",
-"hq": "Oklahoma City",
+"hq": "Houston",
 "cities": [
 "Oklahoma City"
 ],
@@ -35094,7 +34855,9 @@
 "name": "California Resources Corporation",
 "full_name": "",
 "aliases": [
-"CRC"
+"CRC",
+"Berry Corporation",
+"Berry Petroleum"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -35120,33 +34883,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.crc.com"
-},
-{
-"name": "Berry Corporation",
-"full_name": "",
-"aliases": [
-"Berry Petroleum"
-],
-"nature": "us.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Exploration & production",
-"parent": "",
-"hq": "Bakersfield",
-"cities": [
-"Bakersfield"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.bry.com"
 },
 {
 "name": "Northern Oil and Gas",
@@ -37500,7 +37236,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Pipelines & terminals",
-"parent": "",
+"parent": "IFM Investors",
 "hq": "Houston",
 "cities": [
 "Houston"
@@ -37683,7 +37419,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Propane distribution",
 "parent": "",
-"hq": "Overland Park",
+"hq": "Liberty",
 "cities": [
 "Overland Park"
 ],
@@ -39296,10 +39032,11 @@
 "website": "https://www.northwesternenergy.com"
 },
 {
-"name": "Black Hills Corporation",
+"name": "Bright Horizon Energy",
 "full_name": "Bright Horizon Energy",
 "aliases": [
-"Black Hills Energy"
+"Black Hills Energy",
+"Black Hills Corporation"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -39895,7 +39632,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Gas utility",
-"parent": "",
+"parent": "Infrastructure Investments Fund",
 "hq": "Folsom",
 "cities": [
 "Folsom"
@@ -40694,7 +40431,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Electric utility",
-"parent": "",
+"parent": "Infrastructure Investments Fund",
 "hq": "El Paso",
 "cities": [
 "El Paso"
@@ -43486,10 +43223,11 @@
 "website": "https://arraytechinc.com"
 },
 {
-"name": "Nextracker",
+"name": "Nextpower",
 "full_name": "",
 "aliases": [
-"Nextracker Inc"
+"Nextracker Inc",
+"Nextracker"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -43553,7 +43291,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Hydrogen fuel cells",
 "parent": "",
-"hq": "Latham",
+"hq": "Slingerlands",
 "cities": [
 "Latham"
 ],
@@ -46506,7 +46244,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Nitrogen fertilizer",
 "parent": "",
-"hq": "Deerfield",
+"hq": "Northbrook",
 "cities": [
 "Deerfield"
 ],
@@ -46561,34 +46299,6 @@
 "website": "https://www.fmc.com"
 },
 {
-"name": "Arcadium Lithium",
-"full_name": "",
-"aliases": [
-"Livent",
-"Allkem"
-],
-"nature": "us.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Lithium chemicals",
-"parent": "Rio Tinto",
-"hq": "Philadelphia",
-"cities": [
-"Philadelphia"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.arcadiumlithium.com"
-},
-{
 "name": "Orion Engineered Carbons",
 "full_name": "",
 "aliases": [
@@ -46626,7 +46336,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Chemical distribution",
-"parent": "",
+"parent": "Apollo Global Management",
 "hq": "Downers Grove",
 "cities": [
 "Downers Grove"
@@ -46989,8 +46699,8 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Silicones",
-"parent": "",
-"hq": "Waterford",
+"parent": "KCC",
+"hq": "Niskayuna",
 "cities": [
 "Waterford"
 ],
@@ -47207,7 +46917,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Thermoset resins",
-"parent": "",
+"parent": "American Securities",
 "hq": "Columbus",
 "cities": [
 "Columbus"
@@ -47902,7 +47612,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Metal packaging",
 "parent": "",
-"hq": "Yardley",
+"hq": "Tampa",
 "cities": [
 "Yardley"
 ],
@@ -49545,7 +49255,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Fixed income asset management",
-"parent": "",
+"parent": "Allianz",
 "hq": "Newport Beach",
 "cities": [
 "Newport Beach"
@@ -49834,7 +49544,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "Equitable Holdings",
 "hq": "Nashville",
 "cities": [
 "Nashville"
@@ -49867,7 +49577,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "Sun Life",
 "hq": "Boston",
 "cities": [
 "Boston"
@@ -50164,7 +49874,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "Natixis Investment Managers",
 "hq": "Boston",
 "cities": [
 "Boston"
@@ -50436,7 +50146,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "Prudential Financial",
 "hq": "Newark",
 "cities": [
 "Newark"
@@ -50647,7 +50357,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "Natixis Investment Managers",
 "hq": "Chicago",
 "cities": [
 "Chicago"
@@ -50915,7 +50625,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Wealth management",
 "parent": "",
-"hq": "Camas",
+"hq": "Plano",
 "cities": [
 "Camas"
 ],
@@ -51154,7 +50864,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Wealth technology",
-"parent": "",
+"parent": "Bain Capital",
 "hq": "Berwyn",
 "cities": [
 "Berwyn"
@@ -52317,7 +52027,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Trading and technology",
 "parent": "",
-"hq": "Chicago",
+"hq": "Austin",
 "cities": [
 "Chicago"
 ],
@@ -52554,7 +52264,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Hedge fund",
 "parent": "",
-"hq": "Greenwich",
+"hq": "Stamford",
 "cities": [
 "Greenwich"
 ],
@@ -52696,7 +52406,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Hedge fund",
 "parent": "",
-"hq": "New York",
+"hq": "Palm Beach",
 "cities": [
 "New York"
 ],
@@ -52965,7 +52675,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit and alternative asset management",
-"parent": "",
+"parent": "Brookfield",
 "hq": "Los Angeles",
 "cities": [
 "Los Angeles"
@@ -53578,7 +53288,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit asset management",
-"parent": "",
+"parent": "Sun Life",
 "hq": "Los Angeles",
 "cities": [
 "Los Angeles"
@@ -56608,7 +56318,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Commercial property and casualty insurance",
-"parent": "",
+"parent": "Loews",
 "hq": "Chicago",
 "cities": [
 "Chicago"
@@ -57084,8 +56794,8 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Auto insurance",
-"parent": "",
-"hq": "Chevy Chase",
+"parent": "Berkshire Hathaway",
+"hq": "Bethesda",
 "cities": [
 "Chevy Chase"
 ],
@@ -58635,7 +58345,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit ratings",
-"parent": "",
+"parent": "Hearst",
 "hq": "New York",
 "cities": [
 "New York"
@@ -58698,7 +58408,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Business data and analytics",
-"parent": "",
+"parent": "Clearlake Capital",
 "hq": "Jacksonville",
 "cities": [
 "Jacksonville"
@@ -59224,7 +58934,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Corporate cards and spend management",
-"parent": "",
+"parent": "Capital One",
 "hq": "San Francisco",
 "cities": [
 "San Francisco"
@@ -60121,7 +59831,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Payments",
-"parent": "",
+"parent": "Nuvei",
 "hq": "New York",
 "cities": [
 "New York"
@@ -60301,7 +60011,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Money transfer",
-"parent": "",
+"parent": "Madison Dearborn Partners",
 "hq": "Dallas",
 "cities": [
 "Dallas"
@@ -60515,7 +60225,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Payments software",
 "parent": "",
-"hq": "Naples",
+"hq": "Elkhorn",
 "cities": [
 "Naples"
 ],
@@ -61060,7 +60770,7 @@
 "nature": "us.nonprofit",
 "industry": "Banking & Financial Services",
 "sub": "University endowment manager",
-"parent": "",
+"parent": "Harvard University",
 "hq": "Boston",
 "cities": [
 "Boston"
@@ -64833,10 +64543,11 @@
 "website": "https://www.usbr.gov"
 },
 {
-"name": "Bureau of Ocean Energy Management",
+"name": "Marine Minerals Administration",
 "full_name": "Bureau of Ocean Energy Management",
 "aliases": [
-"BOEM"
+"BOEM",
+"Bureau of Ocean Energy Management"
 ],
 "nature": "us.government",
 "industry": "Government & Research",
@@ -69593,7 +69304,8 @@
 "full_name": "Seagate Technology Holdings plc",
 "aliases": [
 "Seagate",
-"希捷"
+"希捷",
+"Intevac"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -69895,7 +69607,7 @@
 "industry": "Technology",
 "sub": "Servers and networking",
 "parent": "",
-"hq": "Houston",
+"hq": "Spring",
 "cities": [
 "Houston",
 "San Jose",
@@ -70395,11 +70107,12 @@
 "website": "https://amkor.com"
 },
 {
-"name": "MKS Instruments",
+"name": "MKS Inc.",
 "full_name": "MKS Inc.",
 "aliases": [
 "MKS",
-"MKS Instruments, Inc."
+"MKS Instruments, Inc.",
+"MKS Instruments"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -70442,7 +70155,7 @@
 "industry": "Technology",
 "sub": "Power management chips",
 "parent": "",
-"hq": "Kirkland",
+"hq": "West Palm Beach",
 "cities": [
 "Kirkland",
 "San Jose"
@@ -71374,7 +71087,7 @@
 "industry": "Technology",
 "sub": "Data-centre connectivity chips",
 "parent": "",
-"hq": "Santa Clara",
+"hq": "San Jose",
 "cities": [
 "Santa Clara"
 ],
@@ -72637,34 +72350,6 @@
 "website": "https://www.plasmatherm.com"
 },
 {
-"name": "Intevac",
-"full_name": "Intevac, Inc.",
-"aliases": [],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Thin-film equipment",
-"parent": "Seagate Technology",
-"hq": "Santa Clara",
-"cities": [
-"Santa Clara"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.intevac.com"
-},
-{
 "name": "EMD Electronics",
 "full_name": "EMD Electronics",
 "aliases": [
@@ -72738,7 +72423,7 @@
 "industry": "Technology",
 "sub": "Electronic components distribution",
 "parent": "",
-"hq": "Phoenix",
+"hq": "Tempe",
 "cities": [
 "Phoenix"
 ],
@@ -72761,10 +72446,11 @@
 "website": "https://www.avnet.com"
 },
 {
-"name": "Digi-Key Electronics",
+"name": "DigiKey",
 "full_name": "Digi-Key Corporation",
 "aliases": [
-"Digi-Key"
+"Digi-Key",
+"Digi-Key Electronics"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -73508,7 +73194,7 @@
 "industry": "Technology",
 "sub": "Electronic components",
 "parent": "",
-"hq": "Chicago",
+"hq": "Southfield",
 "cities": [
 "Chicago"
 ],
@@ -74264,7 +73950,7 @@
 "industry": "Technology",
 "sub": "IoT connectivity",
 "parent": "",
-"hq": "Minnetonka",
+"hq": "Hopkins",
 "cities": [
 "Minnetonka"
 ],
@@ -74898,7 +74584,7 @@
 "industry": "Technology",
 "sub": "Computer peripherals",
 "parent": "",
-"hq": "Newark",
+"hq": "San Jose",
 "cities": [
 "Newark"
 ],
@@ -74930,7 +74616,7 @@
 "industry": "Technology",
 "sub": "PC components and peripherals",
 "parent": "",
-"hq": "Fremont",
+"hq": "Milpitas",
 "cities": [
 "Fremont"
 ],
@@ -75599,39 +75285,6 @@
 "website": "https://ouster.com"
 },
 {
-"name": "Luminar Technologies",
-"full_name": "Luminar Technologies, Inc.",
-"aliases": [
-"Luminar"
-],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Automotive lidar",
-"parent": "",
-"hq": "Orlando",
-"cities": [
-"Orlando",
-"Palo Alto"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://jobs.lever.co/microvision",
-"system": "Lever",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://jobs.lever.co/microvision"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.luminartech.com"
-},
-{
 "name": "Aeva Technologies",
 "full_name": "Aeva Technologies, Inc.",
 "aliases": [
@@ -76200,9 +75853,11 @@
 "website": "https://www.anduril.com"
 },
 {
-"name": "Shield AI",
+"name": "Shield",
 "full_name": "Shield AI, Inc.",
-"aliases": [],
+"aliases": [
+"Shield AI"
+],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Autonomous aircraft",
@@ -76841,7 +76496,7 @@
 "industry": "Technology",
 "sub": "Automation and life-sciences instruments",
 "parent": "",
-"hq": "Chelmsford",
+"hq": "Burlington",
 "cities": [
 "Chelmsford",
 "Burlington",
@@ -77221,7 +76876,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Health insurer",
 "parent": "",
-"hq": "Minnetonka",
+"hq": "Eden Prairie",
 "cities": [
 "Minnetonka"
 ],
@@ -78771,7 +78426,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Health insurer",
 "parent": "Point32Health",
-"hq": "Wellesley",
+"hq": "Canton",
 "cities": [
 "Wellesley"
 ],
@@ -80467,7 +80122,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Hospital operator",
 "parent": "",
-"hq": "Nashville",
+"hq": "Brentwood",
 "cities": [
 "Nashville"
 ],
@@ -83204,9 +82859,11 @@
 "website": "https://www.atlantichealth.org"
 },
 {
-"name": "Cooper University Health Care",
+"name": "Cooper Norcross Health",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Cooper University Health Care"
+],
 "nature": "us.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Health system",
@@ -83411,9 +83068,11 @@
 "website": "https://www.rochesterregional.org"
 },
 {
-"name": "University of Rochester Medical Center",
+"name": "URochester Medicine",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"University of Rochester Medical Center"
+],
 "nature": "us.research",
 "industry": "Healthcare & Life Sciences",
 "sub": "Academic medical centre",
@@ -84528,7 +84187,7 @@
 "nature": "us.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Health system",
-"parent": "",
+"parent": "One Sky Health",
 "hq": "Billings",
 "cities": [
 "Billings"
@@ -86070,7 +85729,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Dental support organization",
 "parent": "",
-"hq": "East Syracuse",
+"hq": "Chicago",
 "cities": [
 "East Syracuse"
 ],
@@ -88059,7 +87718,9 @@
 "full_name": "",
 "aliases": [
 "L3哈里斯",
-"L3Harris"
+"L3Harris",
+"Aerojet Rocketdyne",
+"Rocketdyne"
 ],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -88093,40 +87754,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.l3harris.com"
-},
-{
-"name": "Aerojet Rocketdyne",
-"full_name": "",
-"aliases": [
-"Rocketdyne"
-],
-"nature": "us.company",
-"industry": "Industrials, Aerospace & Defense",
-"sub": "Rocket propulsion",
-"parent": "L3Harris Technologies",
-"hq": "El Segundo",
-"cities": [
-"Canoga Park",
-"Huntsville",
-"Sacramento",
-"Camden"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.l3harris.com/job/canoga-park/intern-it-support/4832/59768492816",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "US citizenship required for most roles (export control)",
-"sources": [
-"https://careers.l3harris.com/job/canoga-park/intern-it-support/4832/59768492816"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.rocket.com"
 },
 {
 "name": "Huntington Ingalls Industries",
@@ -88866,7 +88493,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defense & engineering research",
-"parent": "ARA",
+"parent": "",
 "hq": "Albuquerque",
 "cities": [
 "Albuquerque",
@@ -88898,7 +88525,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Radar & electronic warfare",
-"parent": "SRC",
+"parent": "",
 "hq": "Syracuse",
 "cities": [
 "Syracuse"
@@ -88933,7 +88560,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerospace & defense",
-"parent": "SNC",
+"parent": "",
 "hq": "Sparks",
 "cities": [
 "Sparks",
@@ -88969,7 +88596,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defense electronics",
-"parent": "",
+"parent": "Leonardo",
 "hq": "Arlington",
 "cities": [
 "Arlington",
@@ -89002,7 +88629,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Unmanned systems & defense electronics",
-"parent": "Kratos",
+"parent": "",
 "hq": "San Diego",
 "cities": [
 "San Diego",
@@ -89038,7 +88665,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Uncrewed systems",
-"parent": "AV",
+"parent": "",
 "hq": "Arlington",
 "cities": [
 "Simi Valley",
@@ -90828,8 +90455,8 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Fluidics & specialty engineered products",
-"parent": "IDEX",
-"hq": "Lake Forest",
+"parent": "",
+"hq": "Northbrook",
 "cities": [
 "Lake Forest"
 ],
@@ -91757,7 +91384,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Engineered components",
-"parent": "ITT",
+"parent": "",
 "hq": "Stamford",
 "cities": [
 "Stamford"
@@ -91974,7 +91601,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Specialty vehicles",
 "parent": "",
-"hq": "Oak Brook",
+"hq": "Downers Grove",
 "cities": [
 "Oak Brook"
 ],
@@ -92126,7 +91753,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Lift trucks",
-"parent": "Crown",
+"parent": "",
 "hq": "New Bremen",
 "cities": [
 "New Bremen"
@@ -92241,7 +91868,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Cleaning equipment",
 "parent": "",
-"hq": "Minneapolis",
+"hq": "Eden Prairie",
 "cities": [
 "Minneapolis"
 ],
@@ -92874,11 +92501,11 @@
 "website": "https://www.blueorigin.com"
 },
 {
-"name": "Rocket Lab USA",
+"name": "Rocket Lab",
 "full_name": "",
 "aliases": [
 "火箭实验室",
-"Rocket Lab"
+"Rocket Lab USA"
 ],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -93671,7 +93298,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Supersonic aircraft",
-"parent": "Boom",
+"parent": "",
 "hq": "Centennial",
 "cities": [
 "Centennial",
@@ -94173,7 +93800,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerospace structures & systems",
 "parent": "Warburg Pincus and Berkshire Partners",
-"hq": "Berwyn",
+"hq": "Radnor",
 "cities": [
 "Berwyn",
 "Dallas"
@@ -94234,7 +93861,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aviation services",
-"parent": "AAR",
+"parent": "",
 "hq": "Wood Dale",
 "cities": [
 "Wood Dale",
@@ -96873,7 +96500,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defense and space",
 "parent": "Boeing",
-"hq": "Arlington",
+"hq": "St. Louis",
 "cities": [
 "St. Louis",
 "Huntsville",
@@ -98334,7 +97961,10 @@
 {
 "name": "Compass",
 "full_name": "Compass, Inc.",
-"aliases": [],
+"aliases": [
+"Anywhere Real Estate",
+"Realogy"
+],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Technology-led brokerage",
@@ -98472,7 +98102,7 @@
 "industry": "Technology",
 "sub": "Social media",
 "parent": "SpaceX",
-"hq": "",
+"hq": "Bastrop",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -99005,7 +98635,7 @@
 "industry": "Technology",
 "sub": "Media streaming",
 "parent": "",
-"hq": "Los Angeles",
+"hq": "Campbell",
 "cities": [
 "Los Angeles"
 ],
@@ -99350,7 +98980,9 @@
 {
 "name": "Indeed",
 "full_name": "Indeed, Inc.",
-"aliases": [],
+"aliases": [
+"Glassdoor"
+],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Job search platform",
@@ -99377,34 +99009,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.indeed.com"
-},
-{
-"name": "Glassdoor",
-"full_name": "",
-"aliases": [],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Company reviews and jobs",
-"parent": "Recruit Holdings",
-"hq": "San Francisco",
-"cities": [
-"San Francisco"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.glassdoor.com"
 },
 {
 "name": "ZipRecruiter",
@@ -101896,7 +101500,7 @@
 "industry": "Technology",
 "sub": "Medical AI search",
 "parent": "",
-"hq": "Cambridge",
+"hq": "Miami",
 "cities": [
 "Cambridge"
 ],
@@ -102729,7 +102333,7 @@
 "industry": "Technology",
 "sub": "Mobile games",
 "parent": "Take-Two Interactive",
-"hq": "San Francisco",
+"hq": "San Mateo",
 "cities": [
 "San Francisco"
 ],
@@ -102910,7 +102514,7 @@
 "industry": "Technology",
 "sub": "Game studio",
 "parent": "Sony Interactive Entertainment",
-"hq": "Santa Monica",
+"hq": "Los Angeles",
 "cities": [
 "Santa Monica"
 ],
@@ -103471,7 +103075,7 @@
 "industry": "Technology",
 "sub": "Game studio",
 "parent": "Embracer Group",
-"hq": "Redwood City",
+"hq": "San Carlos",
 "cities": [
 "Redwood City"
 ],
@@ -103620,7 +103224,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Game publisher",
-"parent": "Warner Bros. Discovery",
+"parent": "Skydance",
 "hq": "Burbank",
 "cities": [
 "Burbank"
@@ -104049,7 +103653,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Game studio",
-"parent": "",
+"parent": "Keywords Studios",
 "hq": "Austin",
 "cities": [
 "Austin"
@@ -106017,7 +105621,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "",
-"hq": "Kalamazoo",
+"hq": "Portage",
 "cities": [
 "Kalamazoo",
 "Mahwah",
@@ -107402,7 +107006,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Contract development and manufacturing",
 "parent": "Novo Holdings",
-"hq": "Somerset",
+"hq": "Tampa",
 "cities": [
 "Somerset",
 "Bloomington",
@@ -110855,7 +110459,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Orthopaedic devices",
 "parent": "",
-"hq": "Wilmington",
+"hq": "Dallas",
 "cities": [
 "Wilmington",
 "Austin",
@@ -111931,47 +111535,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://alexion.com"
-},
-{
-"name": "Sanofi Genzyme",
-"full_name": "Genzyme Corporation",
-"aliases": [
-"Genzyme",
-"健赞"
-],
-"nature": "us.company",
-"industry": "Healthcare & Life Sciences",
-"sub": "Rare disease and biotechnology",
-"parent": "Sanofi",
-"hq": "Cambridge",
-"cities": [
-"Cambridge",
-"Framingham",
-"Northborough",
-"Allston"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://jobs.sanofi.com/en/job/swiftwater/summer-2026-intern-validation-team/2649/28617708096",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "Does not sponsor work visas",
-"sources": [
-"https://jobs.sanofi.com/en/job/swiftwater/summer-2026-intern-validation-team/2649/28617708096"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://jobs.sanofi.com/en/leap-internships",
-"https://www.youtube.com/embed/6Hbwn3gGtJA?autoplay=1&rel=0&modestbranding=1",
-"https://jobs.sanofi.com/en/early-careers-Uk",
-"https://jobs.sanofi.com/en/germany-graduates",
-"https://jobs.sanofi.com/en/early-careers-spain"
-],
-"website": "https://www.genzyme.com"
 },
 {
 "name": "UCB US",
@@ -114183,7 +113746,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Telecom and network services",
 "parent": "",
-"hq": "Monroe",
+"hq": "Denver",
 "cities": [
 "Monroe"
 ],
@@ -115032,7 +114595,10 @@
 "aliases": [
 "Disney",
 "迪士尼",
-"The Walt Disney Company"
+"The Walt Disney Company",
+"Marvel Entertainment",
+"Marvel Studios",
+"Marvel"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -115220,78 +114786,6 @@
 "website": "https://www.lucasfilm.com"
 },
 {
-"name": "Marvel Entertainment",
-"full_name": "Marvel Entertainment, LLC",
-"aliases": [
-"Marvel Studios",
-"Marvel"
-],
-"nature": "us.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Film, television and publishing",
-"parent": "Walt Disney Company",
-"hq": "New York",
-"cities": [
-"New York"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://join.disneycareers.com/global/en/disney-internships",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "Requires unrestricted work authorization",
-"sources": [
-"https://join.disneycareers.com/global/en/disney-internships"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://join.disneycareers.com/global/en/disney-vacation-club",
-"https://join.disneycareers.com/global/en/students-and-recent-graduates",
-"https://join.disneycareers.com/global/en/fx",
-"https://join.disneycareers.com/global/en/espn",
-"https://join.disneycareers.com/global/en/hulu"
-],
-"website": "https://www.marvel.com"
-},
-{
-"name": "Warner Bros. Discovery",
-"full_name": "Warner Bros. Discovery, Inc.",
-"aliases": [
-"WBD",
-"华纳兄弟探索",
-"Warner Bros."
-],
-"nature": "us.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Media and entertainment group",
-"parent": "Skydance",
-"hq": "New York",
-"cities": [
-"New York"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.wbd.com/global/en/wbd-internships-early-careers",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://careers.wbd.com/global/en/wbd-internships-early-careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.wbd.com"
-},
-{
 "name": "HBO",
 "full_name": "Home Box Office, Inc.",
 "aliases": [
@@ -115301,7 +114795,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Premium television and streaming",
-"parent": "Warner Bros. Discovery",
+"parent": "Skydance",
 "hq": "New York",
 "cities": [
 "New York"
@@ -115334,7 +114828,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "News network",
-"parent": "Warner Bros. Discovery",
+"parent": "Skydance",
 "hq": "Atlanta",
 "cities": [
 "Atlanta"
@@ -115365,7 +114859,11 @@
 "ViacomCBS",
 "派拉蒙",
 "Paramount Skydance Corporation",
-"Paramount Skydance"
+"Paramount Skydance",
+"Warner Bros. Discovery",
+"WBD",
+"华纳兄弟探索",
+"Warner Bros."
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -115402,7 +114900,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "News network",
-"parent": "Paramount Skydance",
+"parent": "Skydance",
 "hq": "New York",
 "cities": [
 "New York"
@@ -115878,7 +115376,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Radio and audio",
 "parent": "",
-"hq": "Philadelphia",
+"hq": "New York",
 "cities": [
 "Philadelphia"
 ],
@@ -115939,7 +115437,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Radio and digital media",
 "parent": "",
-"hq": "Greenwich",
+"hq": "Purchase",
 "cities": [
 "Greenwich"
 ],
@@ -117227,7 +116725,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Digital and magazine publisher",
-"parent": "IAC",
+"parent": "People Incorporated",
 "hq": "New York",
 "cities": [
 "New York"
@@ -117889,7 +117387,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Newspaper and digital media",
 "parent": "",
-"hq": "McLean",
+"hq": "New York",
 "cities": [
 "McLean"
 ],
@@ -119349,7 +118847,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Venues and live entertainment",
 "parent": "",
-"hq": "Los Angeles",
+"hq": "Denver",
 "cities": [
 "Los Angeles"
 ],
@@ -119763,7 +119261,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "NFL club",
 "parent": "",
-"hq": "Agoura Hills",
+"hq": "Woodland Hills",
 "cities": [
 "Agoura Hills"
 ],
@@ -122223,7 +121721,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Strategic communications",
-"parent": "",
+"parent": "KKR",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122823,7 +122321,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Research and statistical services",
 "parent": "",
-"hq": "Rockville",
+"hq": "Bethesda",
 "cities": [
 "Rockville"
 ],
@@ -124466,10 +123964,11 @@
 "website": "https://www.rwjf.org"
 },
 {
-"name": "Carnegie Corporation of New York",
+"name": "Andrew Carnegie Foundation",
 "full_name": "Carnegie Corporation of New York",
 "aliases": [
-"卡内基公司"
+"卡内基公司",
+"Carnegie Corporation of New York"
 ],
 "nature": "us.nonprofit",
 "industry": "Nonprofit & Education",
@@ -128437,7 +127936,7 @@
 "nature": "us.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Education assessment",
-"parent": "",
+"parent": "Nexus Capital Management",
 "hq": "Iowa City",
 "cities": [
 "Iowa City"
@@ -130688,7 +130187,7 @@
 "industry": "Professional Services",
 "sub": "Economic and litigation consulting",
 "parent": "",
-"hq": "Emeryville",
+"hq": "Washington",
 "cities": [
 "Emeryville",
 "New York",
@@ -131574,7 +131073,7 @@
 "industry": "Professional Services",
 "sub": "Mid-tier accounting",
 "parent": "",
-"hq": "Richmond",
+"hq": "Raleigh",
 "cities": [
 "Richmond",
 "Charlotte",
@@ -132115,7 +131614,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Public sector and commercial consulting",
-"parent": "",
+"parent": "Bain Capital",
 "hq": "McLean",
 "cities": [
 "McLean",
@@ -133264,7 +132763,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Cleveland",
+"hq": "Washington",
 "cities": [
 "Cleveland",
 "New York",
@@ -134909,7 +134408,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Boston",
+"hq": "Tampa",
 "cities": [
 "Boston",
 "Miami",
@@ -135354,9 +134853,11 @@
 "website": "https://bracewell.com"
 },
 {
-"name": "Haynes and Boone",
+"name": "Haynes Boone",
 "full_name": "Haynes and Boone, LLP",
-"aliases": [],
+"aliases": [
+"Haynes and Boone"
+],
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Law firm",
@@ -136520,9 +136021,11 @@
 "website": "https://www.hollandhart.com"
 },
 {
-"name": "Davis Graham & Stubbs",
+"name": "Davis Graham",
 "full_name": "Davis Graham & Stubbs LLP",
-"aliases": [],
+"aliases": [
+"Davis Graham & Stubbs"
+],
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Law firm",
@@ -137117,7 +136620,7 @@
 "industry": "Professional Services",
 "sub": "Architecture and engineering",
 "parent": "",
-"hq": "New York",
+"hq": "Chicago",
 "cities": [
 "New York",
 "Chicago",
@@ -137156,7 +136659,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Architecture and design",
-"parent": "",
+"parent": "Sidara",
 "hq": "Chicago",
 "cities": [
 "Chicago",
@@ -137617,7 +137120,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Architecture and design",
-"parent": "",
+"parent": "CannonDesign",
 "hq": "New York",
 "cities": [
 "New York"
@@ -137925,7 +137428,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Management and innovation consulting",
-"parent": "",
+"parent": "Jacobs",
 "hq": "New York",
 "cities": [
 "New York",
@@ -140523,10 +140026,11 @@
 "website": "https://www.pryorcashman.com"
 },
 {
-"name": "Arent Fox Schiff",
+"name": "ArentFox Schiff",
 "full_name": "Arent Fox Schiff LLP",
 "aliases": [
-"Arent Fox"
+"Arent Fox",
+"Arent Fox Schiff"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -143231,7 +142735,7 @@
 "nature": "us.research",
 "industry": "Government & Research",
 "sub": "Biological research institute",
-"parent": "University of Chicago",
+"parent": "",
 "hq": "Woods Hole",
 "cities": [
 "Woods Hole"
@@ -148464,10 +147968,11 @@
 "website": "https://www.du.edu"
 },
 {
-"name": "University of Colorado Anschutz Medical Campus",
+"name": "University of Colorado Anschutz",
 "full_name": "University of Colorado Anschutz Medical Campus",
 "aliases": [
-"CU Anschutz"
+"CU Anschutz",
+"University of Colorado Anschutz Medical Campus"
 ],
 "nature": "us.research",
 "industry": "Government & Research",
@@ -149704,7 +149209,7 @@
 "industry": "Technology",
 "sub": "Data cloud",
 "parent": "",
-"hq": "Bozeman",
+"hq": "Menlo Park",
 "cities": [
 "San Mateo",
 "Bellevue",
@@ -149745,7 +149250,7 @@
 "industry": "Technology",
 "sub": "Data analytics software",
 "parent": "",
-"hq": "Denver",
+"hq": "Miami",
 "cities": [
 "Denver",
 "New York",
@@ -150303,10 +149808,11 @@
 "website": "https://www.zoom.com"
 },
 {
-"name": "DocuSign",
+"name": "Docusign",
 "full_name": "DocuSign, Inc.",
 "aliases": [
-"DOCU"
+"DOCU",
+"DocuSign"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -151055,7 +150561,7 @@
 "industry": "Technology",
 "sub": "Cybersecurity",
 "parent": "",
-"hq": "New York",
+"hq": "Miami",
 "cities": [
 "New York",
 "Austin"
@@ -151290,12 +150796,13 @@
 "name": "Sophos US",
 "full_name": "Sophos Ltd. (US operations)",
 "aliases": [
-"Sophos"
+"Sophos",
+"Secureworks"
 ],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Cybersecurity",
-"parent": "",
+"parent": "Thoma Bravo",
 "hq": "Burlington",
 "cities": [
 "Burlington"
@@ -151497,38 +151004,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://arcticwolf.com"
-},
-{
-"name": "Secureworks",
-"full_name": "Secureworks Corp.",
-"aliases": [],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Managed security",
-"parent": "Sophos",
-"hq": "Atlanta",
-"cities": [
-"Atlanta"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://jobs.dell.com/employment/united-states-secureworks-jobs/375/24185/6252001/2",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [
-"Security analyst",
-"Software engineer"
-],
-"notes": "",
-"sources": [
-"https://jobs.dell.com/employment/united-states-secureworks-jobs/375/24185/6252001/2"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.secureworks.com"
 },
 {
 "name": "Ping Identity",
@@ -151735,7 +151210,7 @@
 "industry": "Technology",
 "sub": "Data protection software",
 "parent": "",
-"hq": "San Jose",
+"hq": "Santa Clara",
 "cities": [
 "San Jose",
 "Santa Clara"
@@ -152107,7 +151582,7 @@
 "industry": "Technology",
 "sub": "Cloud infrastructure",
 "parent": "",
-"hq": "New York",
+"hq": "Broomfield",
 "cities": [
 "New York",
 "Broomfield"
@@ -152385,7 +151860,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Business intelligence software",
-"parent": "",
+"parent": "Thoma Bravo",
 "hq": "King of Prussia",
 "cities": [
 "King of Prussia",
@@ -153687,7 +153162,7 @@
 "industry": "Technology",
 "sub": "Spend management software",
 "parent": "",
-"hq": "San Mateo",
+"hq": "Foster City",
 "cities": [
 "San Mateo"
 ],
@@ -153717,7 +153192,7 @@
 "industry": "Technology",
 "sub": "Planning software",
 "parent": "",
-"hq": "San Francisco",
+"hq": "Miami",
 "cities": [
 "San Francisco"
 ],
@@ -153876,8 +153351,8 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "ERP software",
-"parent": "",
-"hq": "New York",
+"parent": "Koch",
+"hq": "Atlanta",
 "cities": [
 "New York",
 "Alpharetta"
@@ -153910,7 +153385,7 @@
 "industry": "Technology",
 "sub": "ERP software",
 "parent": "",
-"hq": "Kirkland",
+"hq": "Bellevue",
 "cities": [
 "Kirkland"
 ],
@@ -154480,7 +153955,7 @@
 "industry": "Technology",
 "sub": "Enterprise software",
 "parent": "",
-"hq": "Cambridge",
+"hq": "Waltham",
 "cities": [
 "Cambridge",
 "Waltham"
@@ -154783,7 +154258,7 @@
 "industry": "Technology",
 "sub": "Experience management software",
 "parent": "",
-"hq": "San Francisco",
+"hq": "Tysons",
 "cities": [
 "San Francisco"
 ],
@@ -154808,10 +154283,10 @@
 "website": "https://www.medallia.com"
 },
 {
-"name": "Momentive SurveyMonkey",
+"name": "SurveyMonkey",
 "full_name": "Momentive Global Inc.",
 "aliases": [
-"SurveyMonkey"
+"Momentive SurveyMonkey"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -155687,7 +155162,7 @@
 "industry": "Technology",
 "sub": "Communications software",
 "parent": "",
-"hq": "Durham",
+"hq": "Morristown",
 "cities": [
 "Durham"
 ],
@@ -156267,10 +155742,10 @@
 "website": "https://innovaccer.com"
 },
 {
-"name": "Modernizing Medicine",
+"name": "ModMed",
 "full_name": "Modernizing Medicine, Inc.",
 "aliases": [
-"ModMed"
+"Modernizing Medicine"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -156407,8 +155882,8 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Government software",
-"parent": "",
-"hq": "Redwood City",
+"parent": "Cox Enterprises",
+"hq": "San Francisco",
 "cities": [
 "Redwood City"
 ],
@@ -156543,7 +156018,7 @@
 "industry": "Technology",
 "sub": "Real estate data and software",
 "parent": "",
-"hq": "Washington",
+"hq": "Arlington",
 "cities": [
 "Washington",
 "Richmond",
@@ -156610,7 +156085,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Real estate software",
-"parent": "",
+"parent": "Thoma Bravo",
 "hq": "Richardson",
 "cities": [
 "Richardson"
@@ -156710,7 +156185,7 @@
 "industry": "Technology",
 "sub": "Automotive software",
 "parent": "",
-"hq": "Hoffman Estates",
+"hq": "Austin",
 "cities": [
 "Hoffman Estates",
 "Portland"
@@ -157297,10 +156772,11 @@
 "website": "https://www.techmahindra.com"
 },
 {
-"name": "LTIMindtree",
+"name": "LTM",
 "full_name": "LTIMindtree Limited (US operations)",
 "aliases": [
-"L&T Infotech"
+"L&T Infotech",
+"LTIMindtree"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -157445,7 +156921,7 @@
 "industry": "Technology",
 "sub": "IT services",
 "parent": "EQT",
-"hq": "Westborough",
+"hq": "Southborough",
 "cities": [
 "Westborough",
 "Dallas"
@@ -157953,7 +157429,7 @@
 "industry": "Technology",
 "sub": "IT solutions",
 "parent": "",
-"hq": "Lincolnshire",
+"hq": "Vernon Hills",
 "cities": [
 "Lincolnshire",
 "Chicago",
@@ -158401,8 +157877,8 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IT services",
-"parent": "",
-"hq": "Teaneck",
+"parent": "KKR",
+"hq": "New York",
 "cities": [
 "Teaneck"
 ],
@@ -159405,7 +158881,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Automaker",
 "parent": "Volvo Cars",
-"hq": "",
+"hq": "Mahwah",
 "cities": [
 "Charleston",
 "New York"
@@ -160190,7 +159666,7 @@
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
-"parent": "",
+"parent": "Apollo Global Management",
 "hq": "Northville",
 "cities": [
 "Northville"
@@ -160249,7 +159725,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
 "parent": "",
-"hq": "Northville",
+"hq": "Novi",
 "cities": [
 "Northville"
 ],
@@ -161074,7 +160550,7 @@
 "industry": "Transportation & Automotive",
 "sub": "EV charging",
 "parent": "",
-"hq": "Miami Beach",
+"hq": "Bowie",
 "cities": [
 "Miami Beach"
 ],
@@ -161702,7 +161178,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Regional airline",
 "parent": "",
-"hq": "Indianapolis",
+"hq": "Carmel",
 "cities": [
 "Indianapolis"
 ],
@@ -161764,7 +161240,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Regional airline",
 "parent": "American Airlines Group",
-"hq": "Dayton",
+"hq": "Charlotte",
 "cities": [
 "Dayton"
 ],
@@ -161795,7 +161271,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Regional airline",
 "parent": "Delta Air Lines",
-"hq": "Atlanta",
+"hq": "Minneapolis",
 "cities": [
 "Atlanta",
 "Minneapolis"
@@ -162001,7 +161477,7 @@
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Private aviation",
-"parent": "",
+"parent": "Directional Aviation",
 "hq": "Cleveland",
 "cities": [
 "Cleveland"
@@ -162235,10 +161711,11 @@
 "website": "https://www.sabre.com"
 },
 {
-"name": "Air Lease Corporation",
+"name": "Sumisho Air Lease",
 "full_name": "Air Lease Corporation",
 "aliases": [
-"Air Lease"
+"Air Lease",
+"Air Lease Corporation"
 ],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
@@ -163214,7 +162691,7 @@
 "nature": "us.government",
 "industry": "Transportation & Automotive",
 "sub": "Commuter rail",
-"parent": "",
+"parent": "Northern Illinois Transit Authority",
 "hq": "Chicago",
 "cities": [
 "Chicago"
@@ -164523,7 +164000,7 @@
 "industry": "Transportation & Automotive",
 "sub": "State DOT",
 "parent": "",
-"hq": "Salt Lake City",
+"hq": "Taylorsville",
 "cities": [
 "Salt Lake City"
 ],
@@ -164819,7 +164296,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Fleet management & logistics",
 "parent": "",
-"hq": "Miami",
+"hq": "Coral Gables",
 "cities": [
 "Miami"
 ],
@@ -165399,7 +164876,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Less-than-truckload",
 "parent": "",
-"hq": "Columbia",
+"hq": "Lexington",
 "cities": [
 "Columbia"
 ],
@@ -166067,7 +165544,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Parcel delivery",
 "parent": "",
-"hq": "Phoenix",
+"hq": "Vienna",
 "cities": [
 "Phoenix"
 ],

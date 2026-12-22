@@ -24,7 +24,7 @@
 {"name": "红狮控股", "industries": ["building_materials", "environment"], "business": "水泥、熟料的生产销售与固废协同处置", "intro": "红狮控股总部位于浙江兰溪，是以水泥为主业的民营企业，生产基地分布于浙江、江西、福建、四川等省，并在老挝、尼泊尔等国投资建厂。", "founded": 1994}
 {"name": "塔牌集团", "industries": ["building_materials"], "business": "硅酸盐水泥与预拌混凝土的生产销售", "intro": "塔牌集团位于广东梅州，生产基地分布在梅州、惠州以及福建龙岩，“塔牌”水泥主要销往粤东和珠三角地区。"}
 {"name": "万年青", "industries": ["building_materials"], "business": "水泥、商品混凝土、骨料与新型墙材的生产", "intro": "万年青始建于1958年，是江西省建材行业首家上市公司，“万年青”牌水泥主要销往江西及周边省份，并配套发展混凝土和骨料业务。", "founded": 1958}
-{"name": "上峰水泥", "industries": ["building_materials"], "business": "水泥、熟料、骨料的生产销售与固废处置", "intro": "上峰水泥发源于浙江诸暨，在安徽铜陵、怀宁等地设有熟料基地，除水泥、骨料主业外，还从事水泥窑协同处置和股权投资。"}
+{"name": "上峰材料", "industries": ["building_materials"], "business": "水泥、熟料、骨料的生产销售与固废处置", "intro": "上峰材料原名上峰水泥，发源于浙江诸暨，在安徽铜陵、怀宁等地设有熟料基地，除水泥、骨料主业外，还从事水泥窑协同处置和股权投资。"}
 {"name": "祁连山", "industries": ["building_materials"], "business": "水泥、熟料与商品混凝土的生产销售", "intro": "祁连山水泥是甘肃、青海地区的主要水泥品牌之一，产品用于当地铁路、公路和水利工程，企业隶属中国建材集团。"}
 {"name": "亚泰集团", "industries": ["building_materials", "real_estate", "pharma"], "business": "水泥建材、房地产与医药的生产经营", "intro": "亚泰集团是长春市国资参与的综合企业，水泥业务使用“鼎鹿”等品牌，主要服务东北市场，同时经营地产、医药，并持有东北证券股权。", "founded": 1986}
 {"name": "西部建设", "industries": ["building_materials"], "business": "预拌混凝土的研发、生产与配送", "intro": "西部建设是中国建筑集团的预拌混凝土专业平台，起步于新疆，后整合中建系统混凝土业务，为超高层建筑和基础设施工程供应商品混凝土。"}

@@ -19,7 +19,7 @@
 {"name": "广州公交集团", "industries": ["transport"], "business": "城市公共汽车、出租车、水上巴士客运", "intro": "广州市属国有公共交通企业，经营市内公共汽车、出租车和珠江水上巴士，旗下“羊城通”为当地通用的公共交通支付卡。"}
 {"name": "广东恒健投资控股", "industries": ["private_equity", "asset_management"], "business": "国有资本运营、产业基金与战略性股权投资", "intro": "广东省级国有资本运营公司，持有核电、钢铁等领域大型企业的省方股权，并管理多支产业投资基金。"}
 {"name": "广东省广晟控股集团", "industries": ["metals", "components", "environment"], "business": "有色金属采选冶炼、电子元器件与工程环保", "intro": "广东省属矿业与电子信息企业集团，旗下上市公司包括中金岭南、风华高科、国星光电和佛山照明，业务从铅锌铜矿延伸至电容和照明器件。", "founded": 1999}
-{"name": "广晟有色", "industries": ["metals", "materials"], "business": "稀土开采、冶炼分离与钨等有色金属业务", "intro": "以广东稀土资源为主的上市公司，从事稀土矿开采、分离和深加工，原由广东省广晟控股集团控股，后划归中国稀土集团并更名为中稀有色。"}
+{"name": "中稀有色", "industries": ["metals", "materials"], "business": "稀土开采、冶炼分离与钨等有色金属业务", "intro": "中稀有色原名广晟有色，以广东稀土资源为主，从事稀土矿开采、分离和深加工，原由广东省广晟控股集团控股，后划归中国稀土集团并更名。"}
 {"name": "粤海集团", "industries": ["utilities", "environment", "property_services", "food"], "business": "供水、水环境治理、城市综合体与食品业务", "intro": "广东省政府在境外规模较大的国有企业，经营向香港、深圳和东莞供水的东深供水工程，旗下港股上市公司有粤海投资。"}
 {"name": "广东省交通集团", "industries": ["transport", "construction"], "business": "高速公路投资建设运营与道路客货运输", "intro": "广东省属国有交通企业，投资经营省内大部分高速公路，承担过多项跨江跨海桥隧项目建设，旗下有上市公司粤高速和粤运交通。", "founded": 2000}
 {"name": "广东省能源集团", "industries": ["power", "nuclear"], "business": "火力发电、燃气发电、风电与光伏发电", "intro": "广东省属发电企业，前身为粤电集团，在省内运营大量燃煤、燃气电厂并投资海上风电，核心上市公司为粤电力。", "founded": 2001}

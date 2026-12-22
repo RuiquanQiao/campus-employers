@@ -101,7 +101,9 @@ def main() -> int:
             continue
         recs = json.loads(f.read_text(encoding="utf-8"))
         for r in recs:
-            r["logo"] = logos.get(r.get("website") or "") or logos.get(r.get("campus_site") or "", "")
+            item = (wd.get(f"{f.stem}:{r['name']}") or {}).get("item")
+            r["logo"] = (logos.get(r.get("website") or "") or logos.get(r.get("campus_site") or "")
+                         or logos.get(f"https://www.wikidata.org/wiki/{item}", ""))
         group_logos(recs, marks)
         enrich(recs, f.stem, fin, wd, names)
         rows = [[r.get(k) or ([] if k in LISTS else {} if k == "facts" else "") for k in FIELDS]

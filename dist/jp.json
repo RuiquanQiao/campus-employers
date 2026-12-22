@@ -723,7 +723,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "ATM and retail bank",
-"parent": "Seven & i Holdings",
+"parent": "",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -821,7 +821,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Online bank",
-"parent": "",
+"parent": "PayPay",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -853,7 +853,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Online bank",
-"parent": "",
+"parent": "au Financial Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -3225,10 +3225,11 @@
 "website": "https://www.toyamabank.co.jp"
 },
 {
-"name": "Toyama Daiichi Bank",
+"name": "First Bank of Toyama",
 "full_name": "株式会社富山第一銀行",
 "aliases": [
-"富山第一銀行"
+"富山第一銀行",
+"Toyama Daiichi Bank"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -4654,10 +4655,11 @@
 "website": "https://www.oitabank.co.jp"
 },
 {
-"name": "Hoyo Bank",
+"name": "Howa Bank",
 "full_name": "株式会社豊和銀行",
 "aliases": [
-"豊和銀行"
+"豊和銀行",
+"Hoyo Bank"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -7488,13 +7490,14 @@
 "website": "https://www.okumuragumi.co.jp"
 },
 {
-"name": "Sumitomo Mitsui Construction",
+"name": "Arsocia Construction",
 "full_name": "アルソシア建設株式会社",
 "aliases": [
 "三井住友建設",
 "SMCC",
 "三井住友建设",
-"三井住友建設株式会社"
+"三井住友建設株式会社",
+"Sumitomo Mitsui Construction"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -7894,7 +7897,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor (marine civil)",
-"parent": "",
+"parent": "Aso Corporation",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -8036,7 +8039,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor (tunnelling and civil)",
-"parent": "",
+"parent": "Aso Corporation",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -8549,7 +8552,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Slope protection and ground engineering contractor",
-"parent": "",
+"parent": "Aso Corporation",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -8580,7 +8583,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Road paving contractor",
-"parent": "",
+"parent": "ENEOS Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -9971,7 +9974,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Plant engineering (EPC)",
 "parent": "",
-"hq": "Narashino",
+"hq": "Chiba",
 "cities": [
 "Narashino",
 "Tokyo"
@@ -11072,7 +11075,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Housebuilder",
-"parent": "",
+"parent": "Tomoku",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -15527,7 +15530,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building and facility management",
-"parent": "",
+"parent": "Nippon Kanzai Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -16468,7 +16471,7 @@
 "industry": "Consumer & Retail",
 "sub": "Instant noodles",
 "parent": "",
-"hq": "Osaka",
+"hq": "Suita",
 "cities": [
 "Osaka",
 "Tokyo"
@@ -16569,7 +16572,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Meat & processed foods",
-"parent": "",
+"parent": "Itochu",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -19821,11 +19824,12 @@
 "website": "https://www.mpuni.co.jp"
 },
 {
-"name": "Pentel",
+"name": "Astrum",
 "full_name": "ぺんてる株式会社",
 "aliases": [
 "ぺんてる",
-"派通"
+"派通",
+"Pentel"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -20339,7 +20343,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel retail",
-"parent": "",
+"parent": "and ST HD",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -20998,7 +21002,7 @@
 "industry": "Consumer & Retail",
 "sub": "Jewellery",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Kobe",
 "cities": [
 "Tokyo",
 "Kobe"
@@ -22349,11 +22353,12 @@
 "website": "https://www.summitstore.co.jp"
 },
 {
-"name": "OK Store",
+"name": "OK Corporation",
 "full_name": "オーケー株式会社",
 "aliases": [
 "オーケー",
-"OKストア"
+"OKストア",
+"OK Store"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -23507,7 +23512,7 @@
 "industry": "Consumer & Retail",
 "sub": "Consumer electronics retail",
 "parent": "",
-"hq": "Yokohama",
+"hq": "Tokyo",
 "cities": [
 "Yokohama"
 ],
@@ -23530,11 +23535,12 @@
 "website": "https://www.nojima.co.jp"
 },
 {
-"name": "Joshin Denki",
+"name": "Joshin Corporation",
 "full_name": "上新電機株式会社",
 "aliases": [
 "ジョーシン",
-"Joshin"
+"Joshin",
+"Joshin Denki"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -23705,7 +23711,7 @@
 "industry": "Consumer & Retail",
 "sub": "Bookstores & lifestyle retail",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Yokohama",
 "cities": [
 "Tokyo"
 ],
@@ -24413,7 +24419,7 @@
 "industry": "Consumer & Retail",
 "sub": "Bento & restaurant chains",
 "parent": "",
-"hq": "Fukuoka",
+"hq": "Tokyo",
 "cities": [
 "Fukuoka",
 "Tokyo"
@@ -24582,7 +24588,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Fast food",
-"parent": "",
+"parent": "Carlyle",
 "hq": "Yokohama",
 "cities": [
 "Yokohama",
@@ -25840,7 +25846,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Theme parks & resorts",
-"parent": "",
+"parent": "PAG",
 "hq": "Sasebo",
 "cities": [
 "Sasebo"
@@ -26130,7 +26136,7 @@
 "industry": "Consumer & Retail",
 "sub": "Supermarkets",
 "parent": "",
-"hq": "Fukuyama",
+"hq": "Hayashima",
 "cities": [
 "Fukuyama",
 "Okayama"
@@ -27584,10 +27590,11 @@
 "website": "https://www.tohogas.co.jp"
 },
 {
-"name": "Saibu Gas",
+"name": "Saibu Gas Holdings",
 "full_name": "西部ガスホールディングス株式会社",
 "aliases": [
-"西部ガス"
+"西部ガス",
+"Saibu Gas"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -28414,7 +28421,7 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Water and wastewater systems",
-"parent": "",
+"parent": "Infroneer Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -28448,7 +28455,7 @@
 "nature": "jp.state",
 "industry": "Energy, Utilities & Materials",
 "sub": "Water utility services",
-"parent": "",
+"parent": "Tokyo Metropolitan Government",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -28481,7 +28488,7 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Renewable power",
-"parent": "",
+"parent": "Toyota Tsusho",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -29671,7 +29678,7 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Industrial gases",
-"parent": "",
+"parent": "Mitsubishi Chemical Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -30814,7 +30821,7 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Liquid crystals and specialty chemicals",
-"parent": "",
+"parent": "Chisso",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -30848,7 +30855,7 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Petrochemicals",
-"parent": "",
+"parent": "Cosmo Energy Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -31270,7 +31277,7 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Agrochemicals",
-"parent": "",
+"parent": "ADEKA",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -33321,13 +33328,14 @@
 "website": "https://jp.toto.com"
 },
 {
-"name": "NGK Insulators",
+"name": "NGK Corporation",
 "full_name": "NGK株式会社",
 "aliases": [
 "NGK",
 "日本ガイシ",
 "日本碍子",
-"日本碍子株式会社"
+"日本碍子株式会社",
+"NGK Insulators"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -33392,12 +33400,13 @@
 "website": "https://www.niterra.com"
 },
 {
-"name": "Shinagawa Refractories",
+"name": "Shinagawa Refra",
 "full_name": "品川リフラ株式会社",
 "aliases": [
 "品川リフラクトリーズ",
 "品川白煉瓦",
-"品川リフラクトリーズ株式会社"
+"品川リフラクトリーズ株式会社",
+"Shinagawa Refractories"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -33526,11 +33535,12 @@
 "website": "https://www.soc.co.jp"
 },
 {
-"name": "UBE Mitsubishi Cement",
+"name": "Mitsubishi UBE Cement",
 "full_name": "UBE三菱セメント株式会社",
 "aliases": [
 "UBE三菱セメント",
-"MUCC"
+"MUCC",
+"UBE Mitsubishi Cement"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -34351,12 +34361,13 @@
 "website": "https://www.maruichikokan.co.jp"
 },
 {
-"name": "Yodogawa Steel Works",
+"name": "Yodoko",
 "full_name": "株式会社ヨドコウ",
 "aliases": [
 "淀川製鋼所",
 "ヨドコウ",
-"株式会社淀川製鋼所"
+"株式会社淀川製鋼所",
+"Yodogawa Steel Works"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -34520,16 +34531,17 @@
 "website": "https://www.dai-ichi-life-hd.com"
 },
 {
-"name": "Dai-ichi Life Insurance",
+"name": "Daiichi Life Insurance",
 "full_name": "第一生命保険株式会社",
 "aliases": [
 "第一生命",
-"第一生命保险"
+"第一生命保险",
+"Dai-ichi Life Insurance"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Life insurance",
-"parent": "Dai-ichi Life Holdings",
+"parent": "Daiichi Life Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -35938,11 +35950,12 @@
 "website": "https://www.nisshinfire.co.jp"
 },
 {
-"name": "E.design Insurance",
+"name": "Tokio Marine Direct Insurance",
 "full_name": "東京海上ダイレクト",
 "aliases": [
 "イーデザイン損保",
-"イーデザイン損害保険株式会社"
+"イーデザイン損害保険株式会社",
+"E.design Insurance"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -36203,7 +36216,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Non-life insurance",
-"parent": "",
+"parent": "JA Kyosai (Zenkyoren)",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -37446,7 +37459,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Online brokerage",
-"parent": "",
+"parent": "PayPay",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -40557,11 +40570,12 @@
 "website": "https://www.necap.co.jp"
 },
 {
-"name": "Ricoh Leasing",
+"name": "Ritres",
 "full_name": "リトレス株式会社",
 "aliases": [
 "リコーリース",
-"リコーリース株式会社"
+"リコーリース株式会社",
+"Ricoh Leasing"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -47383,12 +47397,13 @@
 "website": "https://www.nite.go.jp"
 },
 {
-"name": "Information-technology Promotion Agency",
+"name": "Innovation Platform Agency",
 "full_name": "独立行政法人情報処理推進機構",
 "aliases": [
 "IPA",
 "情報処理推進機構",
-"日本信息处理推进机构"
+"日本信息处理推进机构",
+"Information-technology Promotion Agency"
 ],
 "nature": "jp.state",
 "industry": "Government & Research",
@@ -48683,7 +48698,7 @@
 "industry": "Technology",
 "sub": "Diversified electronics & infrastructure",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Kawasaki",
 "cities": [
 "Tokyo",
 "Kawasaki",
@@ -48833,7 +48848,7 @@
 "industry": "Technology",
 "sub": "Consumer electronics & displays",
 "parent": "Hon Hai Precision Industry (Foxconn)",
-"hq": "Sakai",
+"hq": "Osaka",
 "cities": [
 "Sakai",
 "Osaka",
@@ -51835,7 +51850,7 @@
 "industry": "Technology",
 "sub": "Resistors",
 "parent": "",
-"hq": "Ina",
+"hq": "Minowa",
 "cities": [
 "Ina"
 ],
@@ -52660,7 +52675,7 @@
 "industry": "Technology",
 "sub": "Batteries & optical components",
 "parent": "",
-"hq": "Otokuni",
+"hq": "Tokyo",
 "cities": [
 "Kyoto",
 "Tokyo"
@@ -53476,11 +53491,12 @@
 "website": "https://www.buffalo.jp"
 },
 {
-"name": "I-O Data Device",
+"name": "I-O Data",
 "full_name": "株式会社アイ・オー・データ機器",
 "aliases": [
 "I-O DATA",
-"アイ・オー・データ"
+"アイ・オー・データ",
+"I-O Data Device"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -54829,7 +54845,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Business telephones & measuring instruments",
-"parent": "",
+"parent": "Ai Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -54925,7 +54941,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Lighting & UV equipment",
-"parent": "",
+"parent": "Stanley Electric",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -58212,7 +58228,7 @@
 "nature": "jp.research",
 "industry": "Healthcare & Life Sciences",
 "sub": "University hospital (national)",
-"parent": "Osaka University",
+"parent": "University of Osaka",
 "hq": "Suita",
 "cities": [
 "Suita"
@@ -59028,7 +59044,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "University hospital (private)",
 "parent": "Kindai University",
-"hq": "Osakasayama",
+"hq": "Sakai",
 "cities": [
 "Osakasayama",
 "Nara"
@@ -59698,11 +59714,12 @@
 "website": "https://sunwels.jp/"
 },
 {
-"name": "UNIMAT Retirement Community",
+"name": "Soyokaze",
 "full_name": "株式会社ユニマットリタイアメント・コミュニティ",
 "aliases": [
 "ユニマットリタイアメント・コミュニティ",
-"ユニマット"
+"ユニマット",
+"UNIMAT Retirement Community"
 ],
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
@@ -62364,7 +62381,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Robots, bearings, cutting tools and hydraulics",
 "parent": "",
-"hq": "Toyama",
+"hq": "Tokyo",
 "cities": [
 "Toyama",
 "Tokyo"
@@ -63342,7 +63359,7 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Fire detection and suppression systems",
-"parent": "",
+"parent": "Secom",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -63406,7 +63423,7 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Elevators and escalators",
-"parent": "",
+"parent": "EQT",
 "hq": "Hikone",
 "cities": [
 "Hikone",
@@ -63807,17 +63824,18 @@
 "website": "https://www.anest-iwata.co.jp"
 },
 {
-"name": "Hokuetsu Industries",
+"name": "Airman",
 "full_name": "北越工業株式会社",
 "aliases": [
 "北越工業",
-"AIRMAN"
+"AIRMAN",
+"Hokuetsu Industries"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Compressors and generators",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Tsubame",
 "cities": [
 "Tokyo",
 "Tsubame"
@@ -63880,7 +63898,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Industrial valves",
 "parent": "",
-"hq": "Chiba",
+"hq": "Tokyo",
 "cities": [
 "Chiba",
 "Chino"
@@ -64374,7 +64392,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Precision balls and rollers",
 "parent": "",
-"hq": "Katsuragi",
+"hq": "Osaka",
 "cities": [
 "Katsuragi"
 ],
@@ -64531,11 +64549,12 @@
 "website": "https://www.muratec.jp"
 },
 {
-"name": "Mitsubishi Logisnext",
+"name": "Logisnext",
 "full_name": "三菱ロジスネクスト株式会社",
 "aliases": [
 "三菱ロジスネクスト",
-"Nichiyu"
+"Nichiyu",
+"Mitsubishi Logisnext"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -65434,7 +65453,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Special-purpose vehicles",
 "parent": "",
-"hq": "Nishinomiya",
+"hq": "Osaka",
 "cities": [
 "Nishinomiya",
 "Fukuoka"
@@ -65605,7 +65624,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Flight simulators and aerospace guidance equipment",
 "parent": "",
-"hq": "Kamakura",
+"hq": "Tokyo",
 "cities": [
 "Kamakura",
 "Tokyo"
@@ -65829,7 +65848,7 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "SAR satellites",
-"parent": "",
+"parent": "QPS Holdings",
 "hq": "Fukuoka",
 "cities": [
 "Fukuoka"
@@ -66026,7 +66045,7 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Shipbuilding and naval vessels",
-"parent": "",
+"parent": "Imabari Shipbuilding",
 "hq": "Yokohama",
 "cities": [
 "Yokohama",
@@ -66693,7 +66712,7 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Marine generators and motors",
-"parent": "",
+"parent": "Toshiba",
 "hq": "Himeji",
 "cities": [
 "Himeji"
@@ -67030,10 +67049,11 @@
 "website": "https://www.sinto.co.jp"
 },
 {
-"name": "Nippon Pillar Packing",
+"name": "Pillar",
 "full_name": "日本ピラー工業株式会社",
 "aliases": [
-"日本ピラー工業"
+"日本ピラー工業",
+"Nippon Pillar Packing"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -67094,10 +67114,11 @@
 "website": "https://ekk.nokgrp.com/"
 },
 {
-"name": "Teikoku Electric Manufacturing",
+"name": "Teikoku",
 "full_name": "株式会社帝国電機製作所",
 "aliases": [
-"帝国電機製作所"
+"帝国電機製作所",
+"Teikoku Electric Manufacturing"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -67330,12 +67351,12 @@
 "website": "https://dena.com"
 },
 {
-"name": "GREE",
+"name": "GREE Holdings",
 "full_name": "グリーホールディングス株式会社",
 "aliases": [
 "グリー",
-"GREE Holdings",
-"Wright Flyer Studios"
+"Wright Flyer Studios",
+"GREE"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -68328,7 +68349,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Industrial supplies e-commerce",
-"parent": "",
+"parent": "W.W. Grainger",
 "hq": "Osaka",
 "cities": [
 "Osaka",
@@ -68359,12 +68380,12 @@
 "website": "https://corp.monotaro.com"
 },
 {
-"name": "Oisix ra daichi",
+"name": "Oisix",
 "full_name": "オイシックス・ラ・大地株式会社",
 "aliases": [
 "オイシックス",
-"Oisix",
-"らでぃっしゅぼーや"
+"らでぃっしゅぼーや",
+"Oisix ra daichi"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -68608,7 +68629,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Press-release distribution platform",
-"parent": "",
+"parent": "Vector",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -68672,11 +68693,11 @@
 "website": "https://www.kayac.com"
 },
 {
-"name": "Ateam",
+"name": "Ateam Holdings",
 "full_name": "株式会社エイチーム",
 "aliases": [
 "エイチーム",
-"Ateam Holdings"
+"Ateam"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -68859,7 +68880,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Internet advertising",
-"parent": "",
+"parent": "Dentsu Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -68895,7 +68916,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Ad technology",
-"parent": "",
+"parent": "NTT Docomo",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -69483,39 +69504,6 @@
 "website": "https://www.interspace.ne.jp"
 },
 {
-"name": "Digital Holdings",
-"full_name": "株式会社デジタルホールディングス",
-"aliases": [
-"デジタルホールディングス",
-"オプト",
-"Opt"
-],
-"nature": "jp.company",
-"industry": "Technology",
-"sub": "Internet advertising & digital transformation",
-"parent": "",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.opt.ne.jp/recruit/new-grad",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.opt.ne.jp/recruit/new-grad"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://digital-holdings.co.jp"
-},
-{
 "name": "pixiv",
 "full_name": "ピクシブ株式会社",
 "aliases": [
@@ -69526,7 +69514,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Illustration community platform",
-"parent": "",
+"parent": "Animate Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -70342,7 +70330,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "YouTube creator network",
-"parent": "",
+"parent": "FreakOut Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -71480,7 +71468,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Video games",
-"parent": "",
+"parent": "Dwango",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -71740,7 +71728,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Game development studio",
-"parent": "",
+"parent": "NJ Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -74260,7 +74248,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices (endoscopy)",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Hachioji",
 "cities": [
 "Tokyo",
 "Hachioji",
@@ -74340,7 +74328,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices and pharmaceuticals",
 "parent": "",
-"hq": "Osaka",
+"hq": "Settsu",
 "cities": [
 "Osaka",
 "Kusatsu",
@@ -74942,7 +74930,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
 "parent": "",
-"hq": "Osaka",
+"hq": "Izumi",
 "cities": [
 "Osaka",
 "Izumi"
@@ -78494,16 +78482,16 @@
 "website": "https://www.tokai-com.co.jp"
 },
 {
-"name": "Starcat Cable Network",
+"name": "Starcat",
 "full_name": "スターキャット・ケーブルネットワーク株式会社",
 "aliases": [
 "スターキャット",
-"Starcat"
+"Starcat Cable Network"
 ],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Cable television and broadband operator",
-"parent": "",
+"parent": "Community Network Center",
 "hq": "Nagoya",
 "cities": [
 "Nagoya"
@@ -79198,7 +79186,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Commercial television (Kansai)",
-"parent": "Fuji Media Holdings",
+"parent": "",
 "hq": "Osaka",
 "cities": [
 "Osaka"
@@ -79788,7 +79776,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional television (Hokkaido)",
-"parent": "",
+"parent": "Hokkaido Shimbun",
 "hq": "Sapporo",
 "cities": [
 "Sapporo"
@@ -79889,7 +79877,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional television and radio (Fukuoka)",
-"parent": "",
+"parent": "KBC Group Holdings",
 "hq": "Fukuoka",
 "cities": [
 "Fukuoka"
@@ -80248,7 +80236,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional television (Miyagi)",
-"parent": "",
+"parent": "Fuji Media Holdings",
 "hq": "Sendai",
 "cities": [
 "Sendai"
@@ -80510,7 +80498,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional television and radio (Okayama)",
-"parent": "",
+"parent": "RSK Holdings",
 "hq": "Okayama",
 "cities": [
 "Okayama"
@@ -84038,7 +84026,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Publishing (books, magazines and manga)",
-"parent": "",
+"parent": "Culture Entertainment Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -84130,7 +84118,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Book and magazine publishing",
-"parent": "",
+"parent": "Culture Entertainment Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -84253,7 +84241,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Textbook publishing",
-"parent": "",
+"parent": "Toppan Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -84673,7 +84661,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Book distribution",
-"parent": "",
+"parent": "Nippan Group Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -85023,7 +85011,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "",
+"parent": "Tokyu Corporation",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -85668,7 +85656,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Film distribution",
-"parent": "",
+"parent": "JCOM",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -85955,7 +85943,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Film and character production",
-"parent": "",
+"parent": "Tsuburaya Fields Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -86244,7 +86232,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Talent management and entertainment production",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Fujikawaguchiko",
 "cities": [
 "Tokyo"
 ],
@@ -86274,7 +86262,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Talent management and stage production",
-"parent": "",
+"parent": "Horipro Group Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -86476,7 +86464,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Ticketing",
-"parent": "",
+"parent": "Sony Music Entertainment (Japan)",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -91898,7 +91886,7 @@
 "nature": "jp.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Consumer co-operative (Osaka)",
-"parent": "Palsystem",
+"parent": "",
 "hq": "Osaka",
 "cities": [
 "Osaka"
@@ -97622,11 +97610,12 @@
 "website": "https://www.jircas.go.jp"
 },
 {
-"name": "NIBIOHN",
+"name": "NIBN",
 "full_name": "国立研究開発法人医薬基盤・健康・栄養研究所",
 "aliases": [
 "National Institutes of Biomedical Innovation, Health and Nutrition",
-"医薬健栄研"
+"医薬健栄研",
+"NIBIOHN"
 ],
 "nature": "jp.research",
 "industry": "Government & Research",
@@ -99675,12 +99664,13 @@
 "website": "https://www.kyoto-u.ac.jp"
 },
 {
-"name": "Osaka University",
+"name": "University of Osaka",
 "full_name": "国立大学法人大阪大学",
 "aliases": [
 "Handai",
 "阪大",
-"大阪大学"
+"大阪大学",
+"Osaka University"
 ],
 "nature": "jp.research",
 "industry": "Government & Research",
@@ -103885,7 +103875,7 @@
 "industry": "Technology",
 "sub": "IT services & systems",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Kawasaki",
 "cities": [
 "Tokyo",
 "Kawasaki",
@@ -107073,7 +107063,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "System integrator & embedded software",
-"parent": "",
+"parent": "KKR",
 "hq": "Yokohama",
 "cities": [
 "Yokohama",
@@ -107848,10 +107838,11 @@
 "website": "https://www.cresco.co.jp"
 },
 {
-"name": "System Information",
+"name": "SI&C",
 "full_name": "株式会社システム情報",
 "aliases": [
-"システム情報"
+"システム情報",
+"System Information"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -107950,7 +107941,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Data centre & system integration",
-"parent": "",
+"parent": "ORIX",
 "hq": "Yokohama",
 "cities": [
 "Yokohama",
@@ -108665,7 +108656,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Custom software development",
-"parent": "",
+"parent": "NTT Data",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -108690,11 +108681,11 @@
 "website": "https://www.jastec.co.jp"
 },
 {
-"name": "Nippon Systemware",
+"name": "NSW",
 "full_name": "日本システムウエア株式会社",
 "aliases": [
-"NSW",
-"日本システムウエア"
+"日本システムウエア",
+"Nippon Systemware"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -108797,7 +108788,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Healthcare & enterprise IT",
-"parent": "",
+"parent": "NS Solutions",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -109638,7 +109629,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Talent management SaaS",
-"parent": "",
+"parent": "Carlyle",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -110428,7 +110419,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Financial & public-sector systems",
-"parent": "",
+"parent": "NTT Data",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -114325,11 +114316,12 @@
 "website": "https://www.djk.co.jp"
 },
 {
-"name": "Yuasa Trading",
+"name": "YUASA",
 "full_name": "株式会社YUASA",
 "aliases": [
 "ユアサ商事",
-"ユアサ商事株式会社"
+"ユアサ商事株式会社",
+"Yuasa Trading"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -114893,7 +114885,7 @@
 "nature": "jp.company",
 "industry": "Trading Companies",
 "sub": "Electronics trading",
-"parent": "",
+"parent": "Toyota Tsusho",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -117067,7 +117059,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Powertrain, chassis and ADAS systems",
-"parent": "",
+"parent": "Honda Motor",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -117484,7 +117476,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Oil seals and sealing products",
-"parent": "",
+"parent": "NOK Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -117585,7 +117577,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Seats",
 "parent": "",
-"hq": "Akishima",
+"hq": "Ome",
 "cities": [
 "Akishima"
 ],
@@ -119176,7 +119168,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Private railway group",
 "parent": "",
-"hq": "Tokorozawa",
+"hq": "Tokyo",
 "cities": [
 "Tokorozawa",
 "Tokyo"
@@ -119912,7 +119904,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Regional railway, tram and buses",
-"parent": "",
+"parent": "Iyotetsu Group",
 "hq": "Matsuyama",
 "cities": [
 "Matsuyama"
@@ -120571,7 +120563,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Regional airline",
-"parent": "ANA Holdings",
+"parent": "Japan Digital Laboratory",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -121351,7 +121343,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Long-distance ferries",
-"parent": "",
+"parent": "Meitetsu",
 "hq": "Nagoya",
 "cities": [
 "Nagoya",
@@ -121919,7 +121911,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Logistics",
 "parent": "",
-"hq": "Osaka",
+"hq": "Tokyo",
 "cities": [
 "Osaka",
 "Tokyo"
@@ -122249,11 +122241,12 @@
 "website": "https://www.hikkoshi-sakai.co.jp"
 },
 {
-"name": "Art Corporation",
+"name": "Art Moving Company",
 "full_name": "アートコーポレーション株式会社",
 "aliases": [
 "Art Hikkoshi Center",
-"アート引越センター"
+"アート引越センター",
+"Art Corporation"
 ],
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
@@ -122391,11 +122384,12 @@
 "website": "https://www.sumitomo-soko.co.jp"
 },
 {
-"name": "Shibusawa Warehouse",
+"name": "Shibusawa Logistics",
 "full_name": "株式会社澁澤倉庫",
 "aliases": [
 "澁澤倉庫",
-"渋沢倉庫"
+"渋沢倉庫",
+"Shibusawa Warehouse"
 ],
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
@@ -122638,7 +122632,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Third-party logistics",
-"parent": "",
+"parent": "KKR",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",

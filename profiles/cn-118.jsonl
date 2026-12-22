@@ -51,10 +51,10 @@
 {"name": "安恒信息", "industries": ["cybersecurity", "software"], "business": "Web应用防护、数据安全与安全服务", "intro": "安恒信息由范渊创办，以Web应用防火墙和数据库审计产品起家，曾为杭州G20峰会、杭州亚运会提供网络安保。", "founded": 2007}
 {"name": "迪普科技", "industries": ["cybersecurity", "telecom_equipment"], "business": "防火墙、应用交付与网络交换设备", "intro": "迪普科技由郑树生创办，核心团队多来自华三通信，产品包括网络安全设备、应用交付和基础网络设备，客户以运营商和政府为主。", "founded": 2008}
 {"name": "山石网科", "industries": ["cybersecurity", "software"], "business": "下一代防火墙、微隔离与安全运营产品", "intro": "山石网科由前NetScreen技术人员罗东平等人创办，以下一代防火墙和云安全微隔离产品见长，研发机构设在苏州等地。"}
-{"name": "卫士通", "industries": ["cybersecurity", "telecom_equipment", "semiconductor"], "business": "密码芯片、加密设备与安全服务", "intro": "卫士通现名电科网安，由中国电科三十所发起设立，从事商用密码产品、网络安全设备和安全集成服务。", "founded": 1998}
+{"name": "电科网安", "industries": ["cybersecurity", "telecom_equipment", "semiconductor"], "business": "密码芯片、加密设备与安全服务", "intro": "电科网安原名卫士通，由中国电科三十所发起设立，从事商用密码产品、网络安全设备和安全集成服务。", "founded": 1998}
 {"name": "三未信安", "industries": ["cybersecurity", "semiconductor"], "business": "密码芯片、密码卡、密码机与密码系统", "intro": "三未信安由张岳公创办，以密码板卡、服务器密码机和密钥管理系统为主要产品，用于金融、证券与电子政务等领域。", "founded": 2008}
 {"name": "格尔软件", "industries": ["cybersecurity", "software"], "business": "数字证书认证系统与身份管理产品", "intro": "格尔软件是国内较早开发公钥基础设施（PKI）的企业，产品包括证书认证系统、安全网关和电子签章系统。", "founded": 1998}
 {"name": "数字认证", "industries": ["cybersecurity", "software"], "business": "电子认证、电子签名与安全集成服务", "intro": "数字认证即北京CA，是北京市属国有控股企业，持有电子认证服务许可，签名产品在医疗机构、政务领域应用较多。", "founded": 2001}
 {"name": "信安世纪", "industries": ["cybersecurity", "software"], "business": "签名验签、应用安全网关与密码产品", "intro": "信安世纪由李伟等人创办，以应用安全网关、签名验签服务器为主要产品，主要客户为银行等金融机构。", "founded": 1998}
 {"name": "永信至诚", "industries": ["cybersecurity", "education"], "business": "网络靶场、测试评估与安全人才培训", "intro": "永信至诚由蔡晶晶、陈俊创办，运营网络安全培训平台i春秋，并为“网鼎杯”等网络安全竞赛提供技术支撑。", "founded": 2010}
-{"name": "美亚柏科", "industries": ["cybersecurity", "software", "ai"], "business": "电子数据取证、公共安全大数据与网络安全", "intro": "美亚柏科现名国投智能，由国投集团控股，以电子数据取证设备见长，主要客户为公安等执法机关。", "founded": 1999, "ownership": "state"}
+{"name": "国投智能", "industries": ["cybersecurity", "software", "ai"], "business": "电子数据取证、公共安全大数据与网络安全", "intro": "国投智能原名美亚柏科，由国投集团控股，以电子数据取证设备见长，主要客户为公安等执法机关。", "ownership": "state", "founded": 1999}

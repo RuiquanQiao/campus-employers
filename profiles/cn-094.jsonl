@@ -44,7 +44,7 @@
 {"name": "江苏华辰", "industries": ["power_equipment"], "business": "干式变压器、油浸式变压器与箱式变电站", "intro": "江苏华辰位于徐州铜山，主要生产节能型配电变压器及成套设备，产品用于电网、新能源发电、轨道交通和工业企业。", "founded": 2007}
 {"name": "科陆电子", "industries": ["power_equipment", "battery", "instruments"], "business": "智能电表、标准仪器仪表与电化学储能系统", "intro": "科陆电子位于深圳，以电能计量标准仪器和智能电表起家，后以储能系统为重点业务，控股股东已变更为美的集团。", "founded": 1996, "ownership": "private"}
 {"name": "天能重工", "industries": ["wind", "machinery", "power"], "business": "陆上及海上风电塔筒、单桩与风电场运营", "intro": "天能重工位于青岛胶州，以风机塔架制造为主业，在全国多地设有生产基地，并投资运营风电、光伏电站，由珠海港集团控股。", "founded": 2006, "ownership": "state"}
-{"name": "杭汽轮", "industries": ["machinery", "power_equipment"], "business": "工业汽轮机、燃气轮机及配套服务", "intro": "杭汽轮是杭州市属国有控股企业，以工业驱动汽轮机为主要产品，用于石化、化工和发电等领域，并自主研制中小功率燃气轮机。", "founded": 1958}
+{"name": "汽轮科技", "industries": ["machinery", "power_equipment"], "business": "工业汽轮机、燃气轮机及配套服务", "intro": "汽轮科技原名杭汽轮，是杭州市属国有控股企业，以工业驱动汽轮机为主要产品，用于石化、化工和发电等领域，并自主研制中小功率燃气轮机。", "founded": 1958}
 {"name": "哈电集团", "industries": ["power_equipment", "nuclear", "machinery"], "business": "水电、火电、核电机组及舰船动力装置", "intro": "哈电集团是中央直接管理的发电设备制造企业，由“一五”时期的重点工程发展而来，旗下有电机厂、锅炉厂、汽轮机厂，为三峡、白鹤滩等水电站制造机组。", "founded": 1951}
 {"name": "东方锅炉", "industries": ["power_equipment", "nuclear", "environment"], "business": "电站锅炉、核岛设备与脱硫脱硝装置", "intro": "东方锅炉位于四川自贡，是东方电气集团的核心制造企业，主要产品为大型煤粉锅炉和循环流化床锅炉，并生产核反应堆压力容器等设备。", "founded": 1966}
 {"name": "上海锅炉厂", "industries": ["power_equipment", "machinery"], "business": "电站锅炉、煤气化设备与储能换热设备", "intro": "上海锅炉厂位于上海闵行，隶属上海电气集团，主要产品为超临界、超超临界电站锅炉，并发展气化炉、熔盐储能和生物质利用装备。", "founded": 1953}

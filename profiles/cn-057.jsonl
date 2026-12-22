@@ -50,7 +50,7 @@
 {"name": "西马克中国", "industries": ["machinery", "engineering"], "business": "炼钢、连铸、轧制等冶金成套设备与工程", "intro": "德国冶金设备企业西马克集团的中国业务。集团始于1871年，由家族控股，为钢铁和有色金属企业设计、制造连铸机、轧机和处理线。", "founded": 1871}
 {"name": "克朗斯中国", "industries": ["machinery"], "business": "饮料灌装、贴标、包装生产线与厂内物流设备", "intro": "德国克朗斯集团的中国业务，在太仓设有工厂。集团1951年创立于巴伐利亚州诺伊特劳布林，以贴标机起家，为饮料和液体食品企业提供整线设备。", "founded": 1951}
 {"name": "利勃海尔中国", "industries": ["machinery", "appliances"], "business": "起重机、挖掘机、机床与冷藏设备", "intro": "利勃海尔集团的中国业务。集团1949年由汉斯·利勃海尔创立于德国，为家族企业，产品有塔式与移动式起重机、挖掘机、航空部件和冰箱。", "founded": 1949}
-{"name": "康尼格中国", "industries": ["machinery"], "business": "工业起重机、港口起重设备及维保服务", "intro": "芬兰起重设备企业科尼集团（Konecranes）的中国业务。集团1994年从通力分拆成立，产品有桥式起重机、电动葫芦、集装箱起重机和相关维保。", "founded": 1994}
+{"name": "科尼中国", "industries": ["machinery"], "business": "工业起重机、港口起重设备及维保服务", "intro": "芬兰起重设备企业科尼集团（Konecranes）的中国业务。集团1994年从通力分拆成立，产品有桥式起重机、电动葫芦、集装箱起重机和相关维保。", "founded": 1994}
 {"name": "瓦锡兰中国", "industries": ["shipbuilding", "machinery", "battery"], "business": "船用发动机、推进系统、电站与储能设备", "intro": "芬兰瓦锡兰集团的中国业务。集团创立于1834年，为船舶提供中速发动机、推进器和自动化系统，为电力客户提供燃气内燃机电站，在华设有合资工厂。", "founded": 1834}
 {"name": "洋马中国", "industries": ["machinery"], "business": "小型柴油机、农业机械与小型工程机械", "intro": "日本洋马集团的中国业务。洋马1912年由山冈孙吉创立于大阪，1933年研制出小型实用柴油机，产品有收割机、插秧机、小型挖掘机和船用发动机。", "founded": 1912}
 {"name": "柯尼卡美能达中国", "industries": ["electronics", "instruments", "medical_devices"], "business": "办公多功能复合机、数码印刷、色彩测量与医疗影像", "intro": "日本柯尼卡美能达的中国业务。公司2003年由柯尼卡与美能达合并而成，已退出相机与胶卷业务，现以bizhub复合机、印刷和测量仪器为主。", "founded": 2003}

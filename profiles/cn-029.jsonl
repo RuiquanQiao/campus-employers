@@ -5,7 +5,7 @@
 {"name": "创维集团", "industries": ["electronics", "appliances", "solar"], "business": "电视机、机顶盒、白色家电和户用光伏", "intro": "1988年由黄宏生在香港创办，以彩电制造起家，旗下有酷开系统、上市公司创维数字和海外品牌METZ，后发展户用光伏业务。", "founded": 1988}
 {"name": "长虹美菱", "industries": ["appliances"], "business": "冰箱、冷柜、空调、洗衣机与低温存储设备", "intro": "前身为合肥第二轻工机械厂，1983年开始生产美菱冰箱，后由四川长虹控股，旗下的中科美菱从事超低温冰箱等生物医疗低温存储设备。", "founded": 1983}
 {"name": "四川长虹", "industries": ["appliances", "electronics", "software"], "business": "电视、冰箱、空调、压缩机与ICT产品分销", "intro": "1958年创建于四川绵阳，早期生产机载雷达，后以长虹彩电闻名，旗下控股长虹美菱、长虹华意和从事ICT分销的长虹佳华等公司。", "founded": 1958}
-{"name": "康佳集团", "industries": ["electronics", "appliances", "semiconductor"], "business": "彩电、冰箱、洗衣机等家电与半导体业务", "intro": "1980年成立的中外合资电子企业，以康佳彩电为人所知，曾长期由华侨城集团控股，业务还包括白色家电、存储芯片封测和Micro LED。", "founded": 1980}
+{"name": "康佳集团", "industries": ["electronics", "appliances", "semiconductor"], "business": "彩电、冰箱、洗衣机等家电与半导体业务", "intro": "1980年成立的中外合资电子企业，以康佳彩电为人所知，曾长期由华侨城集团控股，后由华润集团入主，业务还包括白色家电、存储芯片封测和Micro LED。", "founded": 1980}
 {"name": "奥克斯", "industries": ["appliances", "power_equipment"], "business": "家用空调、中央空调、小家电与电力设备", "intro": "由郑坚江在宁波创办的民营企业集团，以奥克斯空调为人所知，集团旗下另有从事电能表和配电设备的三星医疗。"}
 {"name": "方太", "industries": ["appliances", "furniture"], "business": "吸油烟机、灶具、水槽洗碗机和集成橱柜", "intro": "1996年由茅理翔、茅忠群父子在宁波创办，专注高端厨房电器，主要产品有吸油烟机、水槽洗碗机和集成烹饪中心，旗下另有柏厨橱柜。", "founded": 1996}
 {"name": "老板电器", "industries": ["appliances"], "business": "吸油烟机、燃气灶、蒸烤一体机和洗碗机", "intro": "由任建华在杭州余杭创办，前身是乡镇企业余杭红星五金厂，以“老板”牌大吸力油烟机为代表产品，旗下另有“名气”品牌。", "founded": 1979}

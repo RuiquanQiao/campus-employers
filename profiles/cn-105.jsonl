@@ -53,7 +53,7 @@
 {"name": "金谷信托", "industries": ["other_finance", "asset_management"], "business": "不良资产相关信托、资产证券化与资金信托", "intro": "金谷信托全称中国金谷国际信托，由中国信达资产管理公司控股，围绕特殊资产处置和资产证券化开展信托业务。", "founded": 1993}
 {"name": "永安期货", "industries": ["securities", "asset_management"], "business": "期货经纪、期货资产管理、风险管理与基金销售", "intro": "永安期货成立于1992年，总部位于杭州，是财通证券参股、浙江省国资背景的期货公司，通过子公司永安资本开展场外衍生品和基差贸易业务。", "founded": 1992}
 {"name": "中信期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "中信期货是中信证券的全资子公司，客户以机构投资者和产业企业为主，提供商品期货、股指期货、国债期货和期权的经纪与研究服务。", "founded": 1993}
-{"name": "国泰君安期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "国泰君安期货由国泰君安证券全资设立，在股指期货、国债期货等金融期货经纪方面业务较多，并通过风险管理子公司服务产业客户。"}
+{"name": "国泰君安期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "国泰君安期货由原国泰君安证券全资设立，现属国泰海通证券，在股指期货、国债期货等金融期货经纪方面业务较多，并通过风险管理子公司服务产业客户。"}
 {"name": "海通期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "海通期货是国泰海通证券旗下的期货公司，总部位于上海，提供商品期货、金融期货与期权经纪，以及资产管理和投资咨询服务。"}
 {"name": "银河期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货交易咨询与风险管理", "intro": "银河期货是中国银河证券的全资子公司，总部位于北京，曾为与外资合资经营的期货公司，业务涵盖经纪、资产管理和风险管理。"}
 {"name": "华泰期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "华泰期货是华泰证券旗下的期货公司，前身为长城伟业期货，总部位于广州，并在境外经营期货经纪与清算业务。"}

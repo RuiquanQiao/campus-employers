@@ -57,4 +57,4 @@
 {"name": "郑州水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水务工程", "intro": "郑州市属国有水务企业，负责城区供水、排水与污水处理设施的投资、建设和运营。"}
 {"name": "平煤神马集团", "industries": ["coal", "chemicals", "materials"], "business": "炼焦煤、尼龙化工、焦化与新能源材料", "intro": "由平煤集团与神马集团合并组建的河南省属企业，以炼焦煤和尼龙66产业链为主业，旗下上市公司有平煤股份、神马股份和易成新能。", "founded": 2008}
 {"name": "河南钢铁集团", "industries": ["steel"], "business": "板材、建筑用钢等钢铁产品的生产与销售", "intro": "以安阳钢铁集团为基础组建的河南省属钢铁企业，负责省内钢铁产业的整合，旗下上市公司为安阳钢铁。"}
-{"name": "郑煤机", "industries": ["machinery", "auto_parts"], "business": "煤矿液压支架、刮板输送机与汽车零部件", "intro": "原国家重点煤机企业，以煤矿综采液压支架为主要产品，后收购亚新科和德国博世的起动机与发电机业务（SEG），形成煤机、汽车零部件两大主业，现名中创智领。", "founded": 1958, "standing": ["single_champion"]}
+{"name": "中创智领", "industries": ["machinery", "auto_parts"], "business": "煤矿液压支架、刮板输送机与汽车零部件", "intro": "中创智领原名郑煤机，前身为1958年设立的郑州煤矿机械厂，以煤矿综采液压支架为主要产品，后收购亚新科和德国博世的起动机与发电机业务（SEG），形成煤机、汽车零部件两大主业。", "standing": ["single_champion"], "founded": 1958}

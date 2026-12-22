@@ -46,7 +46,7 @@
 {"name": "泰康保险集团", "industries": ["insurance", "asset_management", "social_care", "healthcare"], "business": "人身保险、保险资产管理与养老、医疗服务", "intro": "泰康保险集团由陈东升创办，以寿险为核心，运营“泰康之家”养老社区和泰康仙林鼓楼医院等医疗机构，旗下设有泰康人寿、泰康资产。", "founded": 1996, "standing": ["global500"]}
 {"name": "中国太平", "industries": ["insurance", "asset_management"], "business": "人寿保险、财产保险、再保险与养老、资产管理", "intro": "中国太平1929年创立于上海，是总部设在香港的中央金融企业，旗下包括太平人寿、太平财险、太平养老及太平再保险等公司。", "founded": 1929, "standing": ["global500"]}
 {"name": "中国再保险集团", "industries": ["insurance", "asset_management"], "business": "财产再保险、人身再保险、直接保险与资产管理", "intro": "中国再保险是中央汇金控股的国有再保险集团，由原中国人民保险公司的再保险业务发展而来，旗下有中再产险、中再寿险和大地保险，并在英国持有桥社公司。"}
-{"name": "阳光保险集团", "industries": ["insurance", "asset_management", "healthcare"], "business": "人寿保险、财产保险、信用保证保险与资产管理", "intro": "阳光保险由张维功创办，总部位于北京，旗下包括阳光人寿、阳光财险、阳光资产，并在山东潍坊开办阳光融和医院。", "founded": 2005}
+{"name": "阳光保险集团", "industries": ["insurance", "asset_management", "healthcare"], "business": "人寿保险、财产保险、信用保证保险与资产管理", "intro": "阳光保险由张维功创办，2005年成立于北京，总部后迁至深圳，旗下包括阳光人寿、阳光财险、阳光资产，并在山东潍坊开办阳光融和医院。", "founded": 2005}
 {"name": "中华联合保险", "industries": ["insurance"], "business": "农业保险、机动车辆保险等财产险与人寿保险", "intro": "中华联合保险前身为新疆生产建设兵团农牧业生产保险公司，以农业保险见长，旗下主要有中华财险和中华人寿。", "founded": 1986}
 {"name": "大家保险集团", "industries": ["insurance", "asset_management", "social_care"], "business": "人寿、财产、养老保险与资产管理、养老服务", "intro": "大家保险集团为承接安邦保险集团的合规资产与业务而设立，由中国保险保障基金公司控股，旗下有大家人寿、大家财险，并运营养老社区。", "founded": 2019}
 {"name": "友邦保险中国", "industries": ["insurance"], "business": "人寿保险、重大疾病保险、医疗与年金保险", "intro": "友邦保险1919年起源于上海，1992年重返内地经营，内地业务主体友邦人寿是首家获批的外资独资人身保险公司，隶属香港上市的友邦保险集团。", "founded": 1919}

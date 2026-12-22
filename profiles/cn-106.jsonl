@@ -23,7 +23,7 @@
 {"name": "大地期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "大地期货是浙江省属国有控股上市公司浙江东方旗下的期货公司，总部位于杭州，通过子公司开展基差贸易和场外期权等风险管理业务。", "founded": 1995}
 {"name": "中国信达资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、债转股资产管理与金融服务", "intro": "中国信达成立于1999年，是首家为处置国有银行不良贷款而设立的金融资产管理公司，旗下有南洋商业银行、信达证券、金谷信托等机构。", "founded": 1999}
 {"name": "中国华融资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、问题企业重组与资产管理", "intro": "中国华融是1999年成立的四家国有金融资产管理公司之一，最初承接工商银行不良资产，后并入中信集团，现名中国中信金融资产管理股份有限公司。", "founded": 1999}
-{"name": "中国东方资产管理", "industries": ["other_finance", "asset_management", "insurance"], "business": "不良资产收购处置、保险、证券、信托与普惠金融", "intro": "中国东方是1999年成立的四家国有金融资产管理公司之一，最初承接中国银行不良资产，旗下有中华联合保险、东兴证券、大连银行、大业信托等。", "founded": 1999}
+{"name": "中国东方资产管理", "industries": ["other_finance", "asset_management", "insurance"], "business": "不良资产收购处置、保险、证券、信托与普惠金融", "intro": "中国东方是1999年成立的四家国有金融资产管理公司之一，最初承接中国银行不良资产，旗下有中华联合保险、大连银行、大业信托等，并发起设立了东兴证券。", "founded": 1999}
 {"name": "中国长城资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业重组与资产管理", "intro": "中国长城资产是1999年成立的四家国有金融资产管理公司之一，最初承接农业银行不良资产，旗下有长城华西银行、长城国瑞证券、长城新盛信托等。", "founded": 1999}
 {"name": "中国银河资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、债务重组与资产管理", "intro": "中国银河资产是继信达、华融、东方、长城之后的第五家全国性金融资产管理公司，由建投中信资产管理公司转型而来，中国银河金控为其控股股东。"}
 {"name": "浙商资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产收购处置、企业重组与资产管理", "intro": "浙商资产成立于2013年，由浙江省国贸集团控股，是浙江省第一家可批量受让金融不良资产的省级资产管理公司。", "founded": 2013}

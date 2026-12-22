@@ -194,6 +194,11 @@ def year_of(w: dict) -> dict:
     return out
 
 
+# an item about the whole group on the row of its branch in one country, or a figure that is plainly not the employer's own
+NOT_ITS_OWN = {"de:Bain & Company", "de:C&A Deutschland", "de:Friedrich-Ebert-Stiftung", "gb:Morgan Stanley", "gb:Lazard", "gb:EY", "gb:KPMG",
+               "hk:Lenovo Hong Kong"}
+
+
 def facts() -> None:
     fin = json.loads((ROOT / "data" / "finance.json").read_text(encoding="utf-8"))
     out: dict[str, dict] = {}
@@ -221,7 +226,7 @@ def facts() -> None:
             name = now[name]
             if uses[w["item"]] > 1 or not set(w.get("land") or []) & COUNTRY[cc]:   # a group's item, on its branches too
                 continue
-            v = year_of(w)
+            v = {} if f"{cc}:{name}" in NOT_ITS_OWN else year_of(w)
             k = fin.get(f"{cc}:{name}") or {}
             if v.get("revenue") and k.get("revenue") and v["currency"] == k.get("currency") and v["period"] == str(k.get("period"))[:4]:
                 ok = abs(v["revenue"] / k["revenue"] - 1) < .1
