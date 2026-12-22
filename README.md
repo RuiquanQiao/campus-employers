@@ -109,6 +109,16 @@ What none of these reach (an anti-bot check, a site that answers only inside mai
 `dist/find-report-<sector>.tsv` for a browser pass. `scripts/coverage.py` prints the counts per sector;
 `scripts/tidy.py` empties `roles` lists copied across a sub-sector.
 
+**Logos.** `scripts/logos.py fetch` opens each homepage and keeps the icons it declares, its favicon, a picture it
+calls "logo", and the icon Google's favicon service has for the domain; `scripts/logos_pick.py` draws them all and
+passes over blank, tiny, over-wide and generic ones (a site builder's default icon, found on unrelated employers), then
+writes the first good one to `docs/logos/`, at most 96 px, named by its content. A lapsed domain now showing gambling
+or pirated video gives none. Employers left without one are looked for on their own careers site
+(`logos.py fetch --careers`) and, for large Chinese ones, as the icon of the App Store app that bears exactly their
+name (`scripts/logos_apps.py`). A subsidiary with none takes its group's mark; `data/logos-groups.tsv` says by hand
+where the mark of a group is when its own site gave none. 23,946 of 29,520 employers have one (4,228 of 7,750 in
+mainland China, where most of the rest have no homepage in the list). The logos are their owners' trademarks and are here only to identify the employers.
+
 ## One employer
 
 ```json
@@ -137,6 +147,7 @@ What none of these reach (an anti-bot check, a site that answers only inside mai
 | `notes` | facts that decide who can apply (只招中国籍, 需本地户口, 硕士起) |
 | `sources` | where each fact was read |
 | `checked` | the month the careers site was last confirmed |
+| `logo` | in `docs/data/` only: its picture's file name in `docs/logos/`, `""` when none was found |
 | `website` | the employer's official homepage, where the careers site is looked for |
 | `site_candidates` | careers addresses found or believed but not yet confirmed, best first |
 

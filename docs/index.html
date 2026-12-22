@@ -66,6 +66,8 @@ a:hover { text-decoration: underline; }
 .ced-row:hover { background: var(--hover); }
 .ced-row[aria-expanded="true"] { background: var(--hover); }
 .ced-name { font-weight: 600; overflow-wrap: anywhere; }
+.ced-who { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 10px; }
+.ced-logo { width: 28px; height: 28px; border-radius: 6px; background: #fff; box-shadow: 0 0 0 1px var(--line); object-fit: contain; padding: 2px; }
 .ced-sub { color: var(--muted); font-size: var(--fs-s); overflow-wrap: anywhere; }
 .ced-note { display: inline-block; margin-top: 4px; color: var(--warn); background: var(--warn-soft); font-size: var(--fs-s);
   border-radius: 5px; padding: 1px 7px; overflow-wrap: anywhere; }
@@ -261,9 +263,9 @@ function row(o, i) {
                  o.website && `<a href="${esc(o.website)}" target="_blank" rel="noopener">${esc(t().home)}</a>`].filter(Boolean);
   const k = country + ":" + o.name;
   return `<div class="ced-row" role="listitem" tabindex="0" data-k="${esc(k)}" aria-expanded="${open.has(k)}">
-    <div><div class="ced-name">${esc(o.name)}</div>
+    <div class="ced-who">${o.logo ? `<img class="ced-logo" src="logos/${esc(o.logo)}" alt="" loading="lazy">` : "<span></span>"}<div><div class="ced-name">${esc(o.name)}</div>
       ${o.full_name && o.full_name !== o.name ? `<div class="ced-sub">${esc(o.full_name)}</div>` : ""}
-      ${o.notes ? `<span class="ced-note">${esc(o.notes)}</span>` : ""}</div>
+      ${o.notes ? `<span class="ced-note">${esc(o.notes)}</span>` : ""}</div></div>
     <div class="ced-c-ind">${esc(o.industry)}${o.sub ? `<div class="ced-sub">${esc(o.sub)}</div>` : ""}</div>
     <div class="ced-c-nat"><span class="ced-tag">${esc(natLabel(o.nature))}</span></div>
     <div class="ced-c-hq">${esc(o.hq)}</div>
