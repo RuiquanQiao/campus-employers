@@ -3697,8 +3697,10 @@
 },
 {
 "name": "道通智能",
-"full_name": "深圳市道通科技股份有限公司",
-"aliases": [],
+"full_name": "深圳市道通智能航空技术股份有限公司",
+"aliases": [
+"深圳市道通科技股份有限公司"
+],
 "nature": "cn.private",
 "industry": "人工智能与机器人",
 "sub": "无人机与智能设备",
@@ -3707,7 +3709,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "上交所 688208",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4268,7 +4270,7 @@
 "cities": [
 "嘉兴"
 ],
-"listed": "",
+"listed": "港交所 1274",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4413,7 +4415,7 @@
 "cities": [
 "苏州"
 ],
-"listed": "",
+"listed": "港交所 2665",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4801,7 +4803,7 @@
 "cities": [
 "哈尔滨"
 ],
-"listed": "",
+"listed": "深交所 002698",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4861,7 +4863,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "",
+"listed": "深交所 300853",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4890,7 +4892,7 @@
 "cities": [
 "合肥"
 ],
-"listed": "",
+"listed": "深交所 300222",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -5346,7 +5348,7 @@
 "柳州",
 "上海"
 ],
-"listed": "港交所 0489",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://app.mokahr.com/social-recruitment/dfmc/168368",
@@ -5433,15 +5435,17 @@
 "website": "https://www.dongfeng-honda.com"
 },
 {
-"name": "东风悦达起亚",
-"full_name": "东风悦达起亚汽车有限公司",
+"name": "悦达起亚",
+"full_name": "起亚汽车有限公司",
 "aliases": [
-"Dongfeng Yueda Kia"
+"Dongfeng Yueda Kia",
+"东风悦达起亚汽车有限公司",
+"东风悦达起亚"
 ],
 "nature": "cn.foreign",
 "industry": "汽车",
 "sub": "合资整车",
-"parent": "东风汽车集团",
+"parent": "",
 "hq": "盐城",
 "cities": [
 "盐城",
@@ -6369,9 +6373,7 @@
 {
 "name": "广汽研究院",
 "full_name": "广州汽车集团股份有限公司汽车工程研究院",
-"aliases": [
-"广汽研究院"
-],
+"aliases": [],
 "nature": "cn.local_soe",
 "industry": "汽车",
 "sub": "整车研发",
@@ -7310,7 +7312,9 @@
 "full_name": "沃尔沃汽车亚太投资控股有限公司",
 "aliases": [
 "Volvo Cars China",
-"沃尔沃亚太"
+"沃尔沃亚太",
+"Volvo Cars Asia Pacific",
+"沃尔沃汽车亚太投资控股有限公司"
 ],
 "nature": "cn.foreign",
 "industry": "汽车",
@@ -12206,14 +12210,17 @@
 "website": "https://www.adient.com"
 },
 {
-"name": "湘油泵",
-"full_name": "湖南机油泵股份有限公司",
-"aliases": [],
+"name": "美湖股份",
+"full_name": "湖南美湖智造股份有限公司",
+"aliases": [
+"湖南机油泵股份有限公司",
+"湘油泵"
+],
 "nature": "cn.private",
 "industry": "汽车",
 "sub": "机油泵与水泵",
 "parent": "",
-"hq": "株洲",
+"hq": "衡阳",
 "cities": [
 "株洲"
 ],
@@ -12725,8 +12732,7 @@
 "name": "中国进出口银行",
 "full_name": "",
 "aliases": [
-"进出口银行",
-"中国进出口银行"
+"进出口银行"
 ],
 "nature": "cn.state_finance",
 "industry": "银行",
@@ -13518,7 +13524,7 @@
 "industry": "银行",
 "sub": "股份制商业银行",
 "parent": "",
-"hq": "烟台",
+"hq": "济南",
 "cities": [
 "烟台",
 "济南",
@@ -13712,7 +13718,7 @@
 "industry": "银行",
 "sub": "民营互联网银行",
 "parent": "",
-"hq": "重庆",
+"hq": "长春",
 "cities": [
 "重庆",
 "北京"
@@ -14382,7 +14388,7 @@
 "锦州",
 "营口"
 ],
-"listed": "港交所 2066",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -14757,35 +14763,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.jx-bank.com/"
-},
-{
-"name": "锦州银行",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "城商行",
-"parent": "",
-"hq": "锦州",
-"cities": [
-"锦州",
-"沈阳",
-"大连"
-],
-"listed": "港交所 0416",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.jinzhoubank.com"
 },
 {
 "name": "河北银行",
@@ -15542,12 +15519,14 @@
 {
 "name": "长城华西银行",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"德阳银行"
+],
 "nature": "cn.state_finance",
 "industry": "银行",
 "sub": "城商行",
 "parent": "",
-"hq": "雅安",
+"hq": "德阳",
 "cities": [
 "雅安",
 "成都",
@@ -16149,38 +16128,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.qzccbank.com"
-},
-{
-"name": "洛阳银行",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "城商行",
-"parent": "",
-"hq": "洛阳",
-"cities": [
-"洛阳",
-"郑州",
-"三门峡",
-"济源",
-"平顶山",
-"南阳"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.bankofluoyang.com.cn"
 },
 {
 "name": "烟台银行",
@@ -17327,64 +17274,6 @@
 "website": "https://www.fuxinbank.com"
 },
 {
-"name": "长治银行",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "城商行",
-"parent": "",
-"hq": "长治",
-"cities": [
-"长治",
-"太原",
-"晋城"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "晋城银行",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "城商行",
-"parent": "",
-"hq": "晋城",
-"cities": [
-"晋城",
-"太原",
-"长治"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "鄂尔多斯银行",
 "full_name": "",
 "aliases": [],
@@ -17485,7 +17374,7 @@
 "industry": "银行",
 "sub": "城商行",
 "parent": "",
-"hq": "南京",
+"hq": "靖江",
 "cities": [
 "南京",
 "苏州",
@@ -18659,7 +18548,7 @@
 "industry": "银行",
 "sub": "银行科技子公司",
 "parent": "中国工商银行",
-"hq": "",
+"hq": "雄安",
 "cities": [
 "北京",
 "杭州",
@@ -19786,34 +19675,6 @@
 "hq": "上海",
 "cities": [
 "上海"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "邮储理财",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "理财子公司",
-"parent": "中国邮政储蓄银行",
-"hq": "北京",
-"cities": [
-"北京"
 ],
 "listed": "",
 "scale": "",
@@ -22161,34 +22022,6 @@
 "website": ""
 },
 {
-"name": "攀枝花市商业银行",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "城商行",
-"parent": "",
-"hq": "攀枝花",
-"cities": [
-"攀枝花"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"社招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "自贡银行",
 "full_name": "",
 "aliases": [],
@@ -22304,34 +22137,6 @@
 "website": ""
 },
 {
-"name": "德阳银行",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "城商行",
-"parent": "",
-"hq": "德阳",
-"cities": [
-"德阳"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"社招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "曲靖市商业银行",
 "full_name": "",
 "aliases": [],
@@ -22404,34 +22209,6 @@
 "hq": "拉萨",
 "cities": [
 "拉萨"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"社招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "辽阳银行",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "银行",
-"sub": "城商行",
-"parent": "",
-"hq": "辽阳",
-"cities": [
-"辽阳"
 ],
 "listed": "",
 "scale": "",
@@ -23239,7 +23016,7 @@
 "industry": "银行",
 "sub": "消费金融公司",
 "parent": "中国银行",
-"hq": "北京",
+"hq": "上海",
 "cities": [
 "北京"
 ],
@@ -23436,7 +23213,7 @@
 "nature": "cn.private",
 "industry": "银行",
 "sub": "消费金融公司",
-"parent": "苏宁易购",
+"parent": "南京银行",
 "hq": "南京",
 "cities": [
 "南京"
@@ -24309,7 +24086,7 @@
 "industry": "银行",
 "sub": "汽车金融公司",
 "parent": "东风汽车",
-"hq": "武汉",
+"hq": "上海",
 "cities": [
 "武汉"
 ],
@@ -24332,7 +24109,9 @@
 {
 "name": "中邮理财",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"邮储理财"
+],
 "nature": "cn.state_finance",
 "industry": "银行",
 "sub": "理财子公司",
@@ -24364,7 +24143,7 @@
 "nature": "cn.state_finance",
 "industry": "银行",
 "sub": "中外合资理财子公司",
-"parent": "中国光大银行",
+"parent": "东方汇理资产管理",
 "hq": "上海",
 "cities": [
 "上海"
@@ -24477,7 +24256,7 @@
 "industry": "银行",
 "sub": "理财子公司",
 "parent": "恒丰银行",
-"hq": "烟台",
+"hq": "青岛",
 "cities": [
 "烟台"
 ],
@@ -24700,12 +24479,12 @@
 "nature": "cn.state_finance",
 "industry": "银行",
 "sub": "金融租赁",
-"parent": "江苏银行",
+"parent": "江苏交通控股",
 "hq": "南京",
 "cities": [
 "南京"
 ],
-"listed": "",
+"listed": "上交所 600901",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.jsleasing.cn/index.php/join/campus.html",
@@ -24787,7 +24566,7 @@
 "industry": "银行",
 "sub": "金融租赁",
 "parent": "长江联合",
-"hq": "武汉",
+"hq": "上海",
 "cities": [
 "武汉"
 ],
@@ -25223,9 +25002,10 @@
 },
 {
 "name": "国网北京电力",
-"full_name": "国网北京电力有限公司",
+"full_name": "国网北京市电力公司",
 "aliases": [
-"国网北京"
+"国网北京",
+"国网北京电力有限公司"
 ],
 "nature": "cn.central_soe",
 "industry": "央企",
@@ -25843,9 +25623,10 @@
 },
 {
 "name": "国网蒙东电力",
-"full_name": "国网蒙东电力有限公司",
+"full_name": "国网内蒙古东部电力有限公司",
 "aliases": [
-"国网蒙东"
+"国网蒙东",
+"国网蒙东电力有限公司"
 ],
 "nature": "cn.central_soe",
 "industry": "央企",
@@ -25998,9 +25779,10 @@
 },
 {
 "name": "国网新疆电力",
-"full_name": "国网新疆省电力有限公司",
+"full_name": "国网新疆电力有限公司",
 "aliases": [
-"国网新疆"
+"国网新疆",
+"国网新疆省电力有限公司"
 ],
 "nature": "cn.central_soe",
 "industry": "央企",
@@ -26029,9 +25811,10 @@
 },
 {
 "name": "国网西藏电力",
-"full_name": "国网西藏省电力有限公司",
+"full_name": "国网西藏电力有限公司",
 "aliases": [
-"国网西藏"
+"国网西藏",
+"国网西藏省电力有限公司"
 ],
 "nature": "cn.central_soe",
 "industry": "央企",
@@ -26948,7 +26731,9 @@
 "full_name": "中国兵器装备集团有限公司",
 "aliases": [
 "兵器装备",
-"兵装集团"
+"兵装集团",
+"中国南方工业",
+"中国南方工业集团有限公司"
 ],
 "nature": "cn.central_soe",
 "industry": "央企",
@@ -28567,12 +28352,14 @@
 },
 {
 "name": "大唐高鸿",
-"full_name": "大唐高鸿数据网络技术股份有限公司",
-"aliases": [],
+"full_name": "大唐高鸿网络股份有限公司",
+"aliases": [
+"大唐高鸿数据网络技术股份有限公司"
+],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "信息通信",
-"parent": "中国大唐",
+"parent": "",
 "hq": "北京",
 "cities": [
 "北京"
@@ -29267,7 +29054,9 @@
 {
 "name": "国家电投氢能",
 "full_name": "国家电投集团氢能科技发展有限公司",
-"aliases": [],
+"aliases": [
+"国氢科技"
+],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "氢能",
@@ -30650,7 +30439,9 @@
 {
 "name": "中国核建",
 "full_name": "中国核工业建设股份有限公司",
-"aliases": [],
+"aliases": [
+"中国核工业建设"
+],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "核工程建设",
@@ -30888,20 +30679,22 @@
 "website": ""
 },
 {
-"name": "中核钛白",
-"full_name": "中核华原钛白股份有限公司",
+"name": "钛能化学",
+"full_name": "钛能化学集团股份有限公司",
 "aliases": [
-"中核华原钛白"
+"中核华原钛白",
+"中核华原钛白股份有限公司",
+"中核钛白"
 ],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "化工",
-"parent": "中国核工业集团",
+"parent": "",
 "hq": "苏州",
 "cities": [
 "苏州"
 ],
-"listed": "",
+"listed": "深交所 002145",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -31849,8 +31642,10 @@
 },
 {
 "name": "中国石油煤层气",
-"full_name": "中联煤层气有限责任公司",
-"aliases": [],
+"full_name": "中石油煤层气有限责任公司",
+"aliases": [
+"中联煤层气有限责任公司"
+],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "煤层气",
@@ -31939,7 +31734,9 @@
 {
 "name": "中国石油管道局",
 "full_name": "中国石油管道局工程有限公司",
-"aliases": [],
+"aliases": [
+"中国石油管道局工程"
+],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "管道建设",
@@ -34075,7 +33872,7 @@
 "industry": "央企",
 "sub": "施工",
 "parent": "中国石化",
-"hq": "兰州",
+"hq": "广州",
 "cities": [
 "兰州"
 ],
@@ -35386,7 +35183,7 @@
 "industry": "央企",
 "sub": "综合",
 "parent": "",
-"hq": "深圳",
+"hq": "香港",
 "cities": [
 "深圳"
 ],
@@ -37074,33 +36871,6 @@
 "website": ""
 },
 {
-"name": "中船海洋与防务装备",
-"full_name": "中船海洋与防务装备股份有限公司",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "央企",
-"sub": "船舶",
-"parent": "中国船舶集团",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "上交所 600685",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "中船科技",
 "full_name": "中船科技股份有限公司",
 "aliases": [],
@@ -38544,33 +38314,6 @@
 "website": ""
 },
 {
-"name": "中国南方工业",
-"full_name": "中国南方工业集团有限公司",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "央企",
-"sub": "防务",
-"parent": "中国兵器工业集团",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.csgc.com.cn"
-},
-{
 "name": "中国长安汽车集团",
 "full_name": "中国长安汽车集团有限公司",
 "aliases": [],
@@ -38857,7 +38600,7 @@
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "信息技术",
-"parent": "中国电子信息产业集团",
+"parent": "中国电子科技集团",
 "hq": "北京",
 "cities": [
 "北京"
@@ -38965,7 +38708,10 @@
 {
 "name": "中移在线服务",
 "full_name": "中移在线服务有限公司",
-"aliases": [],
+"aliases": [
+"中移在线",
+"中国移动在线服务有限公司"
+],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "客服运营",
@@ -39764,7 +39510,7 @@
 "industry": "建筑、工程与地产",
 "sub": "房地产",
 "parent": "中国建筑",
-"hq": "北京",
+"hq": "武汉",
 "cities": [
 "北京"
 ],
@@ -40621,7 +40367,7 @@
 "nature": "cn.central_soe",
 "industry": "建筑、工程与地产",
 "sub": "勘察设计",
-"parent": "中国中铁",
+"parent": "中国铁建",
 "hq": "西安",
 "cities": [
 "西安"
@@ -41109,7 +40855,7 @@
 "industry": "建筑、工程与地产",
 "sub": "铁路工程总包",
 "parent": "中国铁建",
-"hq": "重庆",
+"hq": "成都",
 "cities": [
 "重庆"
 ],
@@ -41243,7 +40989,7 @@
 "nature": "cn.central_soe",
 "industry": "建筑、工程与地产",
 "sub": "房建总包",
-"parent": "中国铁建",
+"parent": "中国中铁",
 "hq": "北京",
 "cities": [
 "北京"
@@ -44721,7 +44467,7 @@
 "industry": "建筑、工程与地产",
 "sub": "化工工程施工",
 "parent": "中国化学",
-"hq": "南京",
+"hq": "合肥",
 "cities": [
 "南京"
 ],
@@ -44848,33 +44594,6 @@
 "checked": "",
 "site_candidates": [],
 "website": ""
-},
-{
-"name": "中国核工业建设",
-"full_name": "",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "建筑、工程与地产",
-"sub": "核工程建设",
-"parent": "",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.cnecc.com"
 },
 {
 "name": "中核二三建设",
@@ -45473,8 +45192,8 @@
 "nature": "cn.central_soe",
 "industry": "建筑、工程与地产",
 "sub": "冶金建设",
-"parent": "",
-"hq": "北京",
+"parent": "中国有色矿业集团",
+"hq": "黄石",
 "cities": [
 "北京"
 ],
@@ -45737,33 +45456,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.segroup.cn"
-},
-{
-"name": "中国石油管道局工程",
-"full_name": "",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "建筑、工程与地产",
-"sub": "管道工程",
-"parent": "中国石油",
-"hq": "廊坊",
-"cities": [
-"廊坊"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "中国航天建设集团",
@@ -46573,7 +46265,9 @@
 {
 "name": "北京首都开发控股",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"北京首都开发控股(集团)有限公司"
+],
 "nature": "cn.local_soe",
 "industry": "建筑、工程与地产",
 "sub": "房地产",
@@ -47280,8 +46974,11 @@
 },
 {
 "name": "华东建筑集团",
-"full_name": "",
-"aliases": [],
+"full_name": "华东建筑集团股份有限公司",
+"aliases": [
+"华建集团",
+"上海现代"
+],
 "nature": "cn.local_soe",
 "industry": "建筑、工程与地产",
 "sub": "建筑设计",
@@ -47290,7 +46987,7 @@
 "cities": [
 "上海"
 ],
-"listed": "",
+"listed": "上交所 600629",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -48405,33 +48102,6 @@
 "website": ""
 },
 {
-"name": "厦门联发集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "建筑、工程与地产",
-"sub": "房地产",
-"parent": "厦门国贸控股",
-"hq": "厦门",
-"cities": [
-"厦门"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "厦门国贸地产",
 "full_name": "",
 "aliases": [],
@@ -48984,7 +48654,7 @@
 "nature": "cn.local_soe",
 "industry": "建筑、工程与地产",
 "sub": "水利水电工程",
-"parent": "中国能建",
+"parent": "广东省建筑工程集团",
 "hq": "广州",
 "cities": [
 "广州"
@@ -49991,18 +49661,20 @@
 "website": ""
 },
 {
-"name": "中航三鑫",
-"full_name": "",
-"aliases": [],
+"name": "海南发展",
+"full_name": "海控南海发展股份有限公司",
+"aliases": [
+"中航三鑫"
+],
 "nature": "cn.private",
 "industry": "建筑、工程与地产",
 "sub": "幕墙",
 "parent": "",
-"hq": "北京",
+"hq": "深圳",
 "cities": [
 "北京"
 ],
-"listed": "",
+"listed": "深交所 002163",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -52004,7 +51676,7 @@
 "nature": "cn.private",
 "industry": "建筑、工程与地产",
 "sub": "物业服务",
-"parent": "太盟投资集团",
+"parent": "中国恒大",
 "hq": "深圳",
 "cities": [
 "深圳"
@@ -53189,7 +52861,7 @@
 "cities": [
 "泉州"
 ],
-"listed": "港交所 3799",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -54137,7 +53809,7 @@
 "industry": "消费、零售与服务业",
 "sub": "水果罐头",
 "parent": "",
-"hq": "漳州",
+"hq": "湛江",
 "cities": [
 "漳州"
 ],
@@ -56798,7 +56470,7 @@
 "industry": "消费、零售与服务业",
 "sub": "女装",
 "parent": "",
-"hq": "杭州",
+"hq": "上海",
 "cities": [
 "杭州"
 ],
@@ -57577,12 +57249,12 @@
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "生活用纸",
-"parent": "",
+"parent": "亚太资源集团",
 "hq": "江门",
 "cities": [
 "江门"
 ],
-"listed": "港交所 3331",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -58230,7 +57902,7 @@
 "industry": "消费、零售与服务业",
 "sub": "宠物用品",
 "parent": "",
-"hq": "嘉兴",
+"hq": "温州",
 "cities": [
 "嘉兴"
 ],
@@ -58856,7 +58528,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "港交所 1275",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -59316,7 +58988,7 @@
 "cities": [
 "南通"
 ],
-"listed": "深交所 000961",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "http://www.zhongnangroup.cn/join/campus.html",
@@ -59653,7 +59325,9 @@
 {
 "name": "东方甄选",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"新东方在线"
+],
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "直播电商",
@@ -60560,7 +60234,7 @@
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "出版",
-"parent": "",
+"parent": "安徽新华发行集团",
 "hq": "合肥",
 "cities": [
 "合肥"
@@ -60729,7 +60403,7 @@
 "industry": "消费、零售与服务业",
 "sub": "现制茶饮",
 "parent": "",
-"hq": "长沙",
+"hq": "蚌埠",
 "cities": [
 "长沙"
 ],
@@ -60815,7 +60489,7 @@
 "industry": "消费、零售与服务业",
 "sub": "咖啡",
 "parent": "",
-"hq": "深圳",
+"hq": "上海",
 "cities": [
 "深圳"
 ],
@@ -60985,7 +60659,7 @@
 "industry": "消费、零售与服务业",
 "sub": "连锁餐饮",
 "parent": "",
-"hq": "台州",
+"hq": "上海",
 "cities": [
 "台州"
 ],
@@ -61495,7 +61169,7 @@
 "industry": "消费、零售与服务业",
 "sub": "连锁餐饮",
 "parent": "",
-"hq": "北京",
+"hq": "深圳",
 "cities": [
 "北京"
 ],
@@ -62134,11 +61808,11 @@
 "industry": "消费、零售与服务业",
 "sub": "预制菜",
 "parent": "",
-"hq": "临沂",
+"hq": "诸城",
 "cities": [
 "临沂"
 ],
-"listed": "",
+"listed": "上交所 603536",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -62396,7 +62070,7 @@
 "industry": "消费、零售与服务业",
 "sub": "面粉",
 "parent": "",
-"hq": "石家庄",
+"hq": "邯郸",
 "cities": [
 "石家庄"
 ],
@@ -62818,7 +62492,7 @@
 "industry": "消费、零售与服务业",
 "sub": "休闲食品",
 "parent": "",
-"hq": "福州",
+"hq": "晋江",
 "cities": [
 "福州"
 ],
@@ -62846,11 +62520,11 @@
 "industry": "消费、零售与服务业",
 "sub": "休闲食品",
 "parent": "",
-"hq": "马鞍山",
+"hq": "芜湖",
 "cities": [
 "马鞍山"
 ],
-"listed": "",
+"listed": "港交所 06658",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -62873,7 +62547,7 @@
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "休闲食品",
-"parent": "好想你",
+"parent": "百事公司",
 "hq": "杭州",
 "cities": [
 "杭州"
@@ -63239,11 +62913,13 @@
 {
 "name": "习酒",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"贵州习酒"
+],
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "白酒",
-"parent": "茅台集团",
+"parent": "",
 "hq": "遵义",
 "cities": [
 "遵义"
@@ -63478,7 +63154,7 @@
 "cities": [
 "福州"
 ],
-"listed": "",
+"listed": "深交所 002264",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -63557,12 +63233,12 @@
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "大型商超",
-"parent": "",
+"parent": "德弘资本",
 "hq": "上海",
 "cities": [
 "上海"
 ],
-"listed": "",
+"listed": "港交所 06808",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -64220,7 +63896,7 @@
 "industry": "消费、零售与服务业",
 "sub": "区域连锁商超",
 "parent": "",
-"hq": "深圳",
+"hq": "太原",
 "cities": [
 "深圳"
 ],
@@ -64334,7 +64010,7 @@
 "industry": "消费、零售与服务业",
 "sub": "水果连锁",
 "parent": "百果园",
-"hq": "杭州",
+"hq": "北京",
 "cities": [
 "杭州"
 ],
@@ -64478,11 +64154,11 @@
 "industry": "消费、零售与服务业",
 "sub": "百货",
 "parent": "",
-"hq": "深圳",
+"hq": "成都",
 "cities": [
 "深圳"
 ],
-"listed": "",
+"listed": "上交所 600828",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -64528,8 +64204,11 @@
 },
 {
 "name": "广百股份",
-"full_name": "",
-"aliases": [],
+"full_name": "广州市广百股份有限公司",
+"aliases": [
+"广州市广百集团",
+"广州市广百股份有限公司"
+],
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "百货",
@@ -64648,7 +64327,7 @@
 "industry": "消费、零售与服务业",
 "sub": "户外用品",
 "parent": "",
-"hq": "苏州",
+"hq": "广州",
 "cities": [
 "苏州"
 ],
@@ -64793,8 +64472,8 @@
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "休闲服饰",
-"parent": "",
-"hq": "泉州",
+"parent": "博洋集团",
+"hq": "宁波",
 "cities": [
 "泉州"
 ],
@@ -65248,7 +64927,7 @@
 "industry": "消费、零售与服务业",
 "sub": "内衣",
 "parent": "",
-"hq": "北京",
+"hq": "上海",
 "cities": [
 "北京"
 ],
@@ -65515,7 +65194,7 @@
 "cities": [
 "北京"
 ],
-"listed": "港交所 01761",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -65599,7 +65278,7 @@
 "industry": "消费、零售与服务业",
 "sub": "鞋履",
 "parent": "",
-"hq": "深圳",
+"hq": "佛山",
 "cities": [
 "深圳"
 ],
@@ -66109,7 +65788,7 @@
 "industry": "消费、零售与服务业",
 "sub": "美妆",
 "parent": "",
-"hq": "青岛",
+"hq": "广州",
 "cities": [
 "青岛"
 ],
@@ -66389,7 +66068,7 @@
 "industry": "消费、零售与服务业",
 "sub": "美妆",
 "parent": "山东福瑞达",
-"hq": "广州",
+"hq": "济南",
 "cities": [
 "广州"
 ],
@@ -66503,7 +66182,7 @@
 "industry": "消费、零售与服务业",
 "sub": "美发护理",
 "parent": "",
-"hq": "广州",
+"hq": "珠海",
 "cities": [
 "广州"
 ],
@@ -66851,7 +66530,7 @@
 "industry": "消费、零售与服务业",
 "sub": "厨电",
 "parent": "",
-"hq": "金华",
+"hq": "绍兴",
 "cities": [
 "金华"
 ],
@@ -67077,7 +66756,7 @@
 "industry": "消费、零售与服务业",
 "sub": "照明",
 "parent": "",
-"hq": "杭州",
+"hq": "绍兴",
 "cities": [
 "杭州"
 ],
@@ -67287,7 +66966,7 @@
 "industry": "消费、零售与服务业",
 "sub": "家具",
 "parent": "",
-"hq": "广州",
+"hq": "伊春",
 "cities": [
 "广州"
 ],
@@ -67315,7 +66994,7 @@
 "industry": "消费、零售与服务业",
 "sub": "家具",
 "parent": "",
-"hq": "东莞",
+"hq": "深圳",
 "cities": [
 "东莞"
 ],
@@ -67371,7 +67050,7 @@
 "industry": "消费、零售与服务业",
 "sub": "地板",
 "parent": "",
-"hq": "上海",
+"hq": "佛山",
 "cities": [
 "上海"
 ],
@@ -67575,8 +67254,8 @@
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "涂料",
-"parent": "",
-"hq": "中山",
+"parent": "北新建材",
+"hq": "江门",
 "cities": [
 "中山"
 ],
@@ -67608,7 +67287,7 @@
 "cities": [
 "佛山"
 ],
-"listed": "",
+"listed": "深交所 001386",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -67660,7 +67339,7 @@
 "industry": "消费、零售与服务业",
 "sub": "瓷砖",
 "parent": "",
-"hq": "佛山",
+"hq": "杭州",
 "cities": [
 "佛山"
 ],
@@ -67687,7 +67366,7 @@
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "瓷砖",
-"parent": "",
+"parent": "马可波罗",
 "hq": "佛山",
 "cities": [
 "佛山"
@@ -67804,7 +67483,7 @@
 "industry": "消费、零售与服务业",
 "sub": "宠物",
 "parent": "",
-"hq": "深圳",
+"hq": "上海",
 "cities": [
 "深圳"
 ],
@@ -68480,12 +68159,14 @@
 },
 {
 "name": "联发集团",
-"full_name": "",
-"aliases": [],
+"full_name": "联发集团有限公司",
+"aliases": [
+"厦门联发集团"
+],
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "住宅地产",
-"parent": "",
+"parent": "建发股份",
 "hq": "厦门",
 "cities": [
 "厦门"
@@ -68735,37 +68416,6 @@
 "website": "https://www.youdao.com"
 },
 {
-"name": "新东方在线",
-"full_name": "",
-"aliases": [],
-"nature": "cn.private",
-"industry": "消费、零售与服务业",
-"sub": "教育科技",
-"parent": "",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "港交所 01797",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"http://www.huibo.com",
-"http://zhaopin.koolearn.com/"
-],
-"website": "https://www.koolearn.com"
-},
-{
 "name": "读客文化",
 "full_name": "",
 "aliases": [],
@@ -68822,34 +68472,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.readinglife.com"
-},
-{
-"name": "南方出版传媒",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "消费、零售与服务业",
-"sub": "出版",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "上交所 601900",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "读者传媒",
@@ -69627,7 +69249,7 @@
 "industry": "电子与通信设备",
 "sub": "光传输设备",
 "parent": "",
-"hq": "上海",
+"hq": "无锡",
 "cities": [
 "上海"
 ],
@@ -72839,7 +72461,7 @@
 "nature": "cn.central_soe",
 "industry": "电子与通信设备",
 "sub": "显示玻璃与面板",
-"parent": "中国电子",
+"parent": "咸阳金控",
 "hq": "咸阳",
 "cities": [
 "咸阳"
@@ -74394,9 +74016,11 @@
 "website": "https://www.canon.com.cn"
 },
 {
-"name": "韦尔股份",
-"full_name": "",
-"aliases": [],
+"name": "豪威集团",
+"full_name": "豪威集成电路（集团）股份有限公司",
+"aliases": [
+"韦尔股份"
+],
 "nature": "cn.private",
 "industry": "电子与通信设备",
 "sub": "图像传感器与模拟芯片",
@@ -78316,7 +77940,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "港交所 0877",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "http://www.o-netcom.com/job.aspx?TypeId=1&FId=t11:1:11",
@@ -78371,7 +77995,7 @@
 "nature": "cn.private",
 "industry": "电子与通信设备",
 "sub": "光模块",
-"parent": "",
+"parent": "东山精密",
 "hq": "成都",
 "cities": [
 "成都"
@@ -80336,7 +79960,7 @@
 "industry": "电子与通信设备",
 "sub": "射频前端芯片",
 "parent": "",
-"hq": "无锡",
+"hq": "深圳",
 "cities": [
 "无锡"
 ],
@@ -81536,7 +81160,7 @@
 "industry": "电子与通信设备",
 "sub": "无线充电与电源芯片",
 "parent": "",
-"hq": "上海",
+"hq": "北京",
 "cities": [
 "上海"
 ],
@@ -81903,7 +81527,7 @@
 "industry": "电子与通信设备",
 "sub": "液晶显示模组",
 "parent": "",
-"hq": "昆山",
+"hq": "深圳",
 "cities": [
 "昆山"
 ],
@@ -82522,7 +82146,7 @@
 "industry": "电子与通信设备",
 "sub": "安防监控设备",
 "parent": "",
-"hq": "深圳",
+"hq": "济南",
 "cities": [
 "深圳"
 ],
@@ -83953,9 +83577,7 @@
 {
 "name": "欧冶云商",
 "full_name": "欧冶云商股份有限公司",
-"aliases": [
-"欧冶云商"
-],
+"aliases": [],
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
 "sub": "钢铁电商",
@@ -84045,9 +83667,7 @@
 {
 "name": "宝武环科",
 "full_name": "宝武环境科技股份有限公司",
-"aliases": [
-"宝武环科"
-],
+"aliases": [],
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
 "sub": "冶金固废与环保",
@@ -84075,9 +83695,7 @@
 {
 "name": "宝武水务",
 "full_name": "宝武水务科技有限公司",
-"aliases": [
-"宝武水务"
-],
+"aliases": [],
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
 "sub": "水处理",
@@ -84160,9 +83778,11 @@
 },
 {
 "name": "宝武镁业",
-"full_name": "宝武镁业科技集团有限公司",
+"full_name": "宝武镁业科技股份有限公司",
 "aliases": [
-"宝武镁业"
+"宝武镁业科技集团有限公司",
+"云海金属",
+"南京云海特种金属股份有限公司"
 ],
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
@@ -84173,7 +83793,7 @@
 "南京",
 "太原"
 ],
-"listed": "",
+"listed": "深交所 002182",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -84600,7 +84220,7 @@
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
 "sub": "矿冶研究",
-"parent": "中国五矿",
+"parent": "",
 "hq": "北京",
 "cities": [
 "北京"
@@ -86809,10 +86429,12 @@
 "website": "https://www.crcgas.com"
 },
 {
-"name": "华润水泥",
-"full_name": "华润水泥控股有限公司",
+"name": "华润建材科技",
+"full_name": "华润建材科技控股有限公司",
 "aliases": [
-"CR Cement"
+"CR Cement",
+"华润水泥控股有限公司",
+"华润水泥"
 ],
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
@@ -88344,11 +87966,13 @@
 {
 "name": "盐湖股份",
 "full_name": "青海盐湖工业股份有限公司",
-"aliases": [],
+"aliases": [
+"青海盐湖工业"
+],
 "nature": "cn.local_soe",
 "industry": "能源、化工与材料",
 "sub": "钾肥与锂盐",
-"parent": "",
+"parent": "中国五矿",
 "hq": "格尔木",
 "cities": [
 "格尔木",
@@ -89087,17 +88711,19 @@
 },
 {
 "name": "利民股份",
-"full_name": "利民化学有限责任公司",
-"aliases": [],
+"full_name": "利民控股集团股份有限公司",
+"aliases": [
+"利民化学有限责任公司"
+],
 "nature": "cn.private",
 "industry": "能源、化工与材料",
 "sub": "农药",
 "parent": "",
-"hq": "新泰",
+"hq": "新沂",
 "cities": [
 "新泰"
 ],
-"listed": "",
+"listed": "深交所 002734",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -89143,9 +88769,10 @@
 },
 {
 "name": "华谊集团",
-"full_name": "上海华谊控股集团有限公司",
+"full_name": "上海华谊集团股份有限公司",
 "aliases": [
-"上海华谊"
+"上海华谊",
+"上海华谊控股集团有限公司"
 ],
 "nature": "cn.local_soe",
 "industry": "能源、化工与材料",
@@ -89155,7 +88782,7 @@
 "cities": [
 "上海"
 ],
-"listed": "上交所 600623（华谊集团）",
+"listed": "上交所 600623",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -90463,7 +90090,7 @@
 "鄂尔多斯",
 "呼和浩特"
 ],
-"listed": "港交所 03948",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -90593,34 +90220,6 @@
 "website": "http://www.chinalanhua.com"
 },
 {
-"name": "靖远煤业",
-"full_name": "甘肃靖远煤电股份有限公司",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "能源、化工与材料",
-"sub": "煤炭",
-"parent": "",
-"hq": "白银",
-"cities": [
-"白银"
-],
-"listed": "深交所 000552",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"社招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "鄂尔多斯集团",
 "full_name": "内蒙古鄂尔多斯资源股份有限公司",
 "aliases": [],
@@ -90657,7 +90256,7 @@
 "nature": "cn.private",
 "industry": "能源、化工与材料",
 "sub": "钢铁",
-"parent": "复星国际",
+"parent": "中国中信集团",
 "hq": "南京",
 "cities": [
 "南京"
@@ -91263,7 +90862,7 @@
 "nature": "cn.local_soe",
 "industry": "能源、化工与材料",
 "sub": "锡铅锌",
-"parent": "广西投资集团",
+"parent": "广西关键金属集团",
 "hq": "南宁",
 "cities": [
 "南宁",
@@ -91558,34 +91157,6 @@
 "https://www.xingfa.com/join.html"
 ],
 "website": "https://www.xingfa.com"
-},
-{
-"name": "云海金属",
-"full_name": "南京云海特种金属股份有限公司",
-"aliases": [],
-"nature": "cn.private",
-"industry": "能源、化工与材料",
-"sub": "镁合金",
-"parent": "",
-"hq": "南京",
-"cities": [
-"南京"
-],
-"listed": "深交所 002182",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"社招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "立中集团",
@@ -92292,12 +91863,12 @@
 "nature": "cn.central_soe",
 "industry": "能源、化工与材料",
 "sub": "玻璃纤维",
-"parent": "中国建材集团",
+"parent": "云天化集团",
 "hq": "重庆",
 "cities": [
 "重庆"
 ],
-"listed": "",
+"listed": "深交所 301526",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -92674,7 +92245,9 @@
 "name": "陶氏化学中国",
 "full_name": "陶氏化学(中国)投资有限公司",
 "aliases": [
-"Dow China"
+"Dow China",
+"陶氏中国",
+"Dow"
 ],
 "nature": "cn.foreign",
 "industry": "能源、化工与材料",
@@ -92830,7 +92403,10 @@
 "name": "英国石油中国",
 "full_name": "英国石油(中国)有限公司",
 "aliases": [
-"BP China"
+"BP China",
+"bp中国",
+"英国石油",
+"BP"
 ],
 "nature": "cn.foreign",
 "industry": "能源、化工与材料",
@@ -92845,7 +92421,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "",
+"campus_site": "https://www.bp.com.cn/zh_cn/china/home/careers.html",
 "system": "",
 "hires": [
 "校招",
@@ -92854,7 +92430,9 @@
 ],
 "roles": [],
 "notes": "",
-"sources": [],
+"sources": [
+"https://www.bp.com.cn/zh_cn/china/home/careers.html"
+],
 "checked": "",
 "site_candidates": [
 "https://www.bp.com.cn/zh_cn/china/home/careers.html"
@@ -93743,7 +93321,8 @@
 "name": "联合利华",
 "full_name": "联合利华（中国）有限公司",
 "aliases": [
-"Unilever"
+"Unilever",
+"联合利华中国"
 ],
 "nature": "cn.foreign",
 "industry": "外资消费与服务",
@@ -94695,7 +94274,7 @@
 "cities": [
 "上海"
 ],
-"listed": "港交所 0973",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -95409,7 +94988,7 @@
 "nature": "cn.foreign",
 "industry": "外资消费与服务",
 "sub": "零售",
-"parent": "和记黄埔",
+"parent": "长江和记",
 "hq": "广州",
 "cities": [
 "广州",
@@ -97716,7 +97295,7 @@
 "nature": "cn.foreign",
 "industry": "外资消费与服务",
 "sub": "母婴食品",
-"parent": "利洁时中国",
+"parent": "春华资本",
 "hq": "广州",
 "cities": [
 "广州",
@@ -99222,37 +98801,6 @@
 "checked": "",
 "site_candidates": [],
 "website": ""
-},
-{
-"name": "万宁中国",
-"full_name": "万宁（中国）",
-"aliases": [
-"Mannings"
-],
-"nature": "cn.foreign",
-"industry": "外资消费与服务",
-"sub": "零售",
-"parent": "",
-"hq": "香港",
-"cities": [
-"香港",
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.mannings.com.cn"
 },
 {
 "name": "雅芳中国",
@@ -101072,44 +100620,6 @@
 "website": "https://www.honda.com.cn"
 },
 {
-"name": "沃尔沃亚太",
-"full_name": "沃尔沃汽车亚太投资控股有限公司",
-"aliases": [
-"Volvo Cars Asia Pacific"
-],
-"nature": "cn.foreign",
-"industry": "外资工业与医药",
-"sub": "整车",
-"parent": "",
-"hq": "上海",
-"cities": [
-"上海",
-"成都",
-"大庆",
-"张家口"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.volvocars.com/intl/careers/",
-"https://www.volvocars.com.cn/zh-cn/l/about/our-company/careers/",
-"https://www.volvocars.com.cn/zh-cn/l/about/our-company/careers/our-application-process/",
-"https://www.volvocars.com.cn/zh-cn/l/dealer-recruitment-zhaomu/"
-],
-"website": "https://www.volvocars.com/cn"
-},
-{
 "name": "马自达（中国）",
 "full_name": "",
 "aliases": [
@@ -101300,37 +100810,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.evonik.cn"
-},
-{
-"name": "陶氏中国",
-"full_name": "",
-"aliases": [
-"Dow"
-],
-"nature": "cn.foreign",
-"industry": "外资工业与医药",
-"sub": "化工与材料",
-"parent": "",
-"hq": "上海",
-"cities": [
-"上海",
-"张家港"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.dow.com/zh-cn"
 },
 {
 "name": "杜邦中国",
@@ -102088,41 +101567,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://totalenergies.cn"
-},
-{
-"name": "bp中国",
-"full_name": "",
-"aliases": [
-"英国石油",
-"BP"
-],
-"nature": "cn.foreign",
-"industry": "外资工业与医药",
-"sub": "能源与化工",
-"parent": "",
-"hq": "北京",
-"cities": [
-"北京",
-"上海",
-"珠海"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.bp.com.cn/zh_cn/china/home/careers.html",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.bp.com.cn/zh_cn/china/home/careers.html"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.bp.com.cn"
 },
 {
 "name": "日立能源中国",
@@ -104740,13 +104184,13 @@
 "nature": "cn.foreign",
 "industry": "外资工业与医药",
 "sub": "家电与专业设备",
-"parent": "",
-"hq": "上海",
+"parent": "格兰仕",
+"hq": "合肥",
 "cities": [
 "上海",
 "合肥"
 ],
-"listed": "",
+"listed": "上交所 600983",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.51job.com/campus/caCGxdO1c8VGoHYAVmVjs.html",
@@ -104762,38 +104206,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.whirlpool.com.cn"
-},
-{
-"name": "联合利华中国",
-"full_name": "",
-"aliases": [
-"Unilever"
-],
-"nature": "cn.foreign",
-"industry": "外资工业与医药",
-"sub": "日化与工业品牌",
-"parent": "",
-"hq": "上海",
-"cities": [
-"上海",
-"合肥",
-"天津"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.unilever.com.cn"
 },
 {
 "name": "百得中国",
@@ -105622,7 +105034,7 @@
 "nature": "cn.foreign",
 "industry": "外资工业与医药",
 "sub": "测试测量",
-"parent": "丹纳赫中国",
+"parent": "Fortive",
 "hq": "上海",
 "cities": [
 "上海"
@@ -106692,10 +106104,11 @@
 },
 {
 "name": "Ansys中国",
-"full_name": "安世亚太科技股份有限公司",
+"full_name": "",
 "aliases": [
 "Ansys",
-"安世中德"
+"安世中德",
+"安世亚太科技股份有限公司"
 ],
 "nature": "cn.foreign",
 "industry": "外企（科技与工业）",
@@ -107545,40 +106958,6 @@
 "website": "https://www.advantest.com"
 },
 {
-"name": "格罗方德中国",
-"full_name": "格罗方德半导体（成都）有限公司",
-"aliases": [
-"GlobalFoundries"
-],
-"nature": "cn.foreign",
-"industry": "外企（科技与工业）",
-"sub": "晶圆制造",
-"parent": "",
-"hq": "成都",
-"cities": [
-"成都",
-"上海"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://gf.com/careers/",
-"system": "",
-"hires": [
-"校招",
-"实习",
-"社招"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://gf.com/careers/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://gf.com"
-},
-{
 "name": "西门子中国",
 "full_name": "西门子（中国）有限公司",
 "aliases": [
@@ -108121,7 +107500,7 @@
 "上海",
 "大连"
 ],
-"listed": "东京 6502",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "http://www.toshiba.com.cn/aboutus/job/shzp/",
@@ -112575,7 +111954,7 @@
 "industry": "游戏",
 "sub": "游戏研发与发行",
 "parent": "",
-"hq": "北京",
+"hq": "苏州",
 "cities": [
 "北京"
 ],
@@ -112605,7 +111984,7 @@
 "industry": "游戏",
 "sub": "游戏研发与发行",
 "parent": "",
-"hq": "北京",
+"hq": "厦门",
 "cities": [
 "北京"
 ],
@@ -112987,7 +112366,7 @@
 "industry": "游戏",
 "sub": "独立游戏研发",
 "parent": "",
-"hq": "北京",
+"hq": "深圳",
 "cities": [
 "北京"
 ],
@@ -113173,7 +112552,7 @@
 "nature": "cn.local_soe",
 "industry": "游戏",
 "sub": "棋牌游戏平台",
-"parent": "浙文互联",
+"parent": "浙数文化",
 "hq": "杭州",
 "cities": [
 "杭州"
@@ -113237,7 +112616,7 @@
 "industry": "游戏",
 "sub": "游戏美术外包",
 "parent": "",
-"hq": "上海",
+"hq": "南京",
 "cities": [
 "上海"
 ],
@@ -115268,13 +114647,13 @@
 },
 {
 "name": "仟源医药",
-"full_name": "仟源医药",
+"full_name": "山西仟源医药集团股份有限公司",
 "aliases": [],
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "化学药",
 "parent": "",
-"hq": "寿阳",
+"hq": "大同",
 "cities": [
 "寿阳"
 ],
@@ -115707,7 +115086,7 @@
 "industry": "医药与医疗",
 "sub": "中药",
 "parent": "",
-"hq": "北京",
+"hq": "潍坊",
 "cities": [
 "北京"
 ],
@@ -118511,7 +117890,7 @@
 "industry": "医药与医疗",
 "sub": "医疗器械",
 "parent": "",
-"hq": "上海",
+"hq": "北京",
 "cities": [
 "上海"
 ],
@@ -119733,7 +119112,7 @@
 "industry": "医药与医疗",
 "sub": "体外诊断",
 "parent": "",
-"hq": "济南",
+"hq": "杭州",
 "cities": [
 "济南"
 ],
@@ -120005,13 +119384,15 @@
 },
 {
 "name": "普瑞眼科",
-"full_name": "普瑞眼科医院股份有限公司",
-"aliases": [],
+"full_name": "成都普瑞眼科医院集团股份有限公司",
+"aliases": [
+"普瑞眼科医院股份有限公司"
+],
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "医疗服务",
 "parent": "",
-"hq": "武汉",
+"hq": "成都",
 "cities": [
 "武汉"
 ],
@@ -123033,13 +122414,15 @@
 },
 {
 "name": "圣诺生物",
-"full_name": "圣诺生物医药技术股份有限公司",
-"aliases": [],
+"full_name": "成都圣诺生物科技股份有限公司",
+"aliases": [
+"圣诺生物医药技术股份有限公司"
+],
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "CXO",
 "parent": "",
-"hq": "深圳",
+"hq": "成都",
 "cities": [
 "深圳"
 ],
@@ -123783,13 +123166,16 @@
 "website": "https://www.vazyme.com"
 },
 {
-"name": "心通医疗",
-"full_name": "心通医疗-B",
-"aliases": [],
+"name": "微创心通",
+"full_name": "微创心通医疗科技有限公司",
+"aliases": [
+"心通医疗-B",
+"心通医疗"
+],
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "医疗器械",
-"parent": "",
+"parent": "微创医疗",
 "hq": "上海",
 "cities": [
 "上海",
@@ -123853,7 +123239,7 @@
 "industry": "医药与医疗",
 "sub": "医疗器械",
 "parent": "",
-"hq": "上海",
+"hq": "苏州",
 "cities": [
 "上海"
 ],
@@ -123962,9 +123348,9 @@
 "industry": "医药与医疗",
 "sub": "医疗器械",
 "parent": "",
-"hq": "",
+"hq": "杭州",
 "cities": [],
-"listed": "港交所 09997",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://kangjimedical.com/human-resources-online-recruitment/",
@@ -124490,7 +123876,7 @@
 "industry": "医药与医疗",
 "sub": "医药流通与零售",
 "parent": "",
-"hq": "南京",
+"hq": "上海",
 "cities": [
 "南京"
 ],
@@ -124797,7 +124183,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "港交所 06606",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -124824,7 +124210,7 @@
 "cities": [
 "北京"
 ],
-"listed": "纳斯达克 GTH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -125589,7 +124975,6 @@
 "name": "小红书",
 "full_name": "",
 "aliases": [
-"小红书",
 "RED"
 ],
 "nature": "cn.private",
@@ -126409,7 +125794,7 @@
 "上海",
 "北京"
 ],
-"listed": "纳斯达克 DADA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://campus.jd.com",
@@ -126577,8 +125962,7 @@
 "name": "飞书",
 "full_name": "",
 "aliases": [
-"Lark",
-"飞书"
+"Lark"
 ],
 "nature": "cn.private",
 "industry": "互联网",
@@ -127070,7 +126454,6 @@
 "name": "同程旅行",
 "full_name": "",
 "aliases": [
-"同程旅行",
 "LY.com"
 ],
 "nature": "cn.private",
@@ -127181,7 +126564,7 @@
 "nature": "cn.private",
 "industry": "互联网",
 "sub": "在线旅游",
-"parent": "",
+"parent": "携程集团",
 "hq": "北京",
 "cities": [
 "北京"
@@ -128187,7 +127570,7 @@
 "北京",
 "上海"
 ],
-"listed": "港交所 8083",
+"listed": "港交所 6051",
 "scale": "",
 "funding": "",
 "campus_site": "https://job.youzan.com",
@@ -129018,7 +128401,7 @@
 "nature": "cn.private",
 "industry": "互联网",
 "sub": "社交",
-"parent": "",
+"parent": "挚文集团",
 "hq": "北京",
 "cities": [
 "北京"
@@ -129592,7 +128975,7 @@
 "nature": "cn.private",
 "industry": "互联网",
 "sub": "门户媒体",
-"parent": "",
+"parent": "凤凰卫视",
 "hq": "北京",
 "cities": [
 "北京"
@@ -130054,7 +129437,7 @@
 "北京",
 "厦门"
 ],
-"listed": "",
+"listed": "港交所 2482",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -132982,7 +132365,7 @@
 "nature": "cn.private",
 "industry": "互联网",
 "sub": "餐饮SaaS",
-"parent": "",
+"parent": "阿里巴巴集团",
 "hq": "杭州",
 "cities": [
 "杭州"
@@ -133043,7 +132426,7 @@
 "industry": "互联网",
 "sub": "海外语音社交",
 "parent": "",
-"hq": "杭州",
+"hq": "迪拜",
 "cities": [
 "杭州"
 ],
@@ -134112,35 +133495,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.bii.com.cn"
-},
-{
-"name": "北京首都开发控股(集团)有限公司",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "房地产",
-"parent": "",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://campus.51job.com/bcdh2026",
-"system": "前程无忧",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://campus.51job.com/bcdh2026"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.bcdh.com.cn"
 },
 {
 "name": "北京电子控股",
@@ -136934,7 +136288,7 @@
 "cities": [
 "南京"
 ],
-"listed": "上交所 601928",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -138026,7 +137380,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "",
+"listed": "上交所 600704",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -138516,7 +137870,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "",
+"listed": "上交所 600032",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -138790,7 +138144,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "",
+"listed": "上交所 605011",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -139523,7 +138877,7 @@
 "cities": [
 "合肥"
 ],
-"listed": "",
+"listed": "上交所 603357",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -140301,7 +139655,7 @@
 "cities": [
 "济南"
 ],
-"listed": "",
+"listed": "港交所 01697",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -142085,36 +141439,11 @@
 "website": "http://www.gdykjt.com"
 },
 {
-"name": "广东省广弘控股",
-"full_name": "广东广弘控股股份有限公司",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "食品贸易",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.ghkg000529.com"
-},
-{
 "name": "广东粤海控股集团",
-"full_name": "",
-"aliases": [],
+"full_name": "广东粤海控股集团有限公司",
+"aliases": [
+"粤海集团"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "水务与投资",
@@ -142137,33 +141466,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.gdh.com.hk"
-},
-{
-"name": "广东南方出版传媒集团",
-"full_name": "南方出版传媒股份有限公司",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "出版传媒",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "广东省广播电视网络股份有限公司",
@@ -142280,33 +141582,6 @@
 "website": ""
 },
 {
-"name": "广东省广物控股集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "物流贸易",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "http://www.gdwz.com"
-},
-{
 "name": "广州越秀集团",
 "full_name": "",
 "aliases": [],
@@ -142336,33 +141611,6 @@
 "website": "https://www.yuexiu.com"
 },
 {
-"name": "广州城市建设投资集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "城市建设",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "广州万力集团",
 "full_name": "",
 "aliases": [],
@@ -142390,33 +141638,6 @@
 "website": ""
 },
 {
-"name": "广州环投集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "环保",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "http://www.gzepi.com.cn"
-},
-{
 "name": "广州水投集团",
 "full_name": "",
 "aliases": [
@@ -142425,33 +141646,6 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "水务",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "广州市建筑集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "建筑工程",
 "parent": "",
 "hq": "广州",
 "cities": [
@@ -142501,8 +141695,10 @@
 },
 {
 "name": "广州数字科技集团",
-"full_name": "",
-"aliases": [],
+"full_name": "广州数字科技集团有限公司",
+"aliases": [
+"广州无线电集团"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "信息技术",
@@ -142554,87 +141750,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.hengyun.com.cn"
-},
-{
-"name": "广州广电运通金融电子股份有限公司",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "金融设备",
-"parent": "广州无线电集团",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "深交所 002152",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "广州市广百集团",
-"full_name": "广州市广百股份有限公司",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "零售",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "广州市公共交通集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "公共交通",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "广州市水务集团",
@@ -142693,7 +141808,9 @@
 {
 "name": "深圳市地铁集团",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"深圳地铁集团"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "轨道交通",
@@ -142799,33 +141916,6 @@
 "website": ""
 },
 {
-"name": "深圳资本集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "国有资本投资",
-"parent": "",
-"hq": "深圳",
-"cities": [
-"深圳"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "深圳市福田投资控股有限公司",
 "full_name": "",
 "aliases": [],
@@ -142891,7 +141981,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "",
+"listed": "深交所 000029",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -142967,33 +142057,6 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "工程设计",
-"parent": "",
-"hq": "深圳",
-"cities": [
-"深圳"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "深圳市深国际控股",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "物流与基础设施",
 "parent": "",
 "hq": "深圳",
 "cities": [
@@ -143394,8 +142457,10 @@
 },
 {
 "name": "东莞控股",
-"full_name": "",
-"aliases": [],
+"full_name": "东莞发展控股股份有限公司",
+"aliases": [
+"东莞发展控股股份有限公司"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "高速公路",
@@ -143418,33 +142483,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.dgholdings.cn"
-},
-{
-"name": "东莞发展控股股份有限公司",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "高速公路",
-"parent": "",
-"hq": "东莞",
-"cities": [
-"东莞"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "http://www.dgholdings.cn"
 },
 {
 "name": "东莞市交通投资集团",
@@ -144134,9 +143172,11 @@
 "website": "http://www.bsam.com.cn"
 },
 {
-"name": "北京京投交通发展",
-"full_name": "",
-"aliases": [],
+"name": "京投发展",
+"full_name": "京投发展股份有限公司",
+"aliases": [
+"北京京投交通发展"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "轨道交通",
@@ -144145,7 +143185,7 @@
 "cities": [
 "北京"
 ],
-"listed": "",
+"listed": "上交所 600683",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -144215,9 +143255,11 @@
 "website": "http://www.btg.com.cn"
 },
 {
-"name": "北京城乡商业(集团)",
-"full_name": "",
-"aliases": [],
+"name": "北京人力",
+"full_name": "北京国际人力资本集团股份有限公司",
+"aliases": [
+"北京城乡商业(集团)"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "零售",
@@ -144226,7 +143268,7 @@
 "cities": [
 "北京"
 ],
-"listed": "",
+"listed": "上交所 600861",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -144960,7 +144002,7 @@
 "cities": [
 "廊坊"
 ],
-"listed": "",
+"listed": "上交所 600149",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -146530,33 +145572,6 @@
 "website": "https://www.hangyang.com"
 },
 {
-"name": "杭州汽轮动力集团",
-"full_name": "杭州汽轮动力集团股份有限公司",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "汽轮机",
-"parent": "",
-"hq": "杭州",
-"cities": [
-"杭州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "杭叉集团",
 "full_name": "",
 "aliases": [],
@@ -146568,7 +145583,7 @@
 "cities": [
 "杭州"
 ],
-"listed": "",
+"listed": "上交所 603298",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -146885,7 +145900,9 @@
 {
 "name": "福建省广播影视集团",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"福建广播影视集团"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "传媒",
@@ -148954,35 +147971,6 @@
 "website": ""
 },
 {
-"name": "深圳地铁集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "轨道交通",
-"parent": "",
-"hq": "深圳",
-"cities": [
-"深圳"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.szmc.net"
-],
-"website": "https://www.szmc.net"
-},
-{
 "name": "深圳能源",
 "full_name": "",
 "aliases": [],
@@ -149323,7 +148311,8 @@
 "name": "深圳市资本运营集团",
 "full_name": "深圳市资本运营集团有限公司",
 "aliases": [
-"深圳市远致投资"
+"深圳市远致投资",
+"深圳资本集团"
 ],
 "nature": "cn.state_finance",
 "industry": "地方国企",
@@ -149499,7 +148488,7 @@
 "cities": [
 "广州"
 ],
-"listed": "",
+"listed": "港交所 00123",
 "scale": "",
 "funding": "",
 "campus_site": "https://yxdc2027.zhaopin.com/",
@@ -149547,8 +148536,10 @@
 },
 {
 "name": "广州产业投资控股集团",
-"full_name": "",
-"aliases": [],
+"full_name": "广州产业投资控股集团有限公司",
+"aliases": [
+"广州国资发展控股"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "产业投资",
@@ -149657,8 +148648,10 @@
 },
 {
 "name": "广州城投集团",
-"full_name": "",
-"aliases": [],
+"full_name": "广州市城市建设投资集团有限公司",
+"aliases": [
+"广州城市建设投资集团"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "城市建设",
@@ -149711,8 +148704,10 @@
 },
 {
 "name": "广州建筑集团",
-"full_name": "",
-"aliases": [],
+"full_name": "广州市建筑集团有限公司",
+"aliases": [
+"广州市建筑集团"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "建筑",
@@ -149737,36 +148732,11 @@
 "website": ""
 },
 {
-"name": "广州国资发展控股",
-"full_name": "",
-"aliases": [],
-"nature": "cn.state_finance",
-"industry": "地方国企",
-"sub": "国资运营",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "广州环保投资集团",
-"full_name": "",
-"aliases": [],
+"full_name": "广州环保投资集团有限公司",
+"aliases": [
+"广州环投集团"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "环保",
@@ -149789,33 +148759,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "http://www.gzepi.com.cn"
-},
-{
-"name": "广州无线电集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "电子信息",
-"parent": "",
-"hq": "广州",
-"cities": [
-"广州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "广州岭南集团",
@@ -149873,8 +148816,10 @@
 },
 {
 "name": "广州公交集团",
-"full_name": "广州公共交通集团有限公司",
-"aliases": [],
+"full_name": "广州市公共交通集团有限公司",
+"aliases": [
+"广州市公共交通集团"
+],
 "nature": "cn.local_soe",
 "industry": "交通运输与物流",
 "sub": "城市公共交通",
@@ -149983,33 +148928,6 @@
 "http://www.gsysgf.com/col53/list"
 ],
 "website": "http://www.gsysgf.com"
-},
-{
-"name": "粤海集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "水务综合",
-"parent": "",
-"hq": "香港",
-"cities": [
-"香港"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "http://www.gdh.com.hk"
 },
 {
 "name": "广东省交通集团",
@@ -151294,7 +150212,9 @@
 {
 "name": "武汉金融控股集团",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"武汉经济发展投资集团"
+],
 "nature": "cn.state_finance",
 "industry": "地方国企",
 "sub": "金融控股",
@@ -151316,7 +150236,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": ""
+"website": "http://www.wedic.cn"
 },
 {
 "name": "武汉城市建设投资开发集团",
@@ -151373,33 +150293,6 @@
 "https://www.whrt.com.cn"
 ],
 "website": "http://www.wuhanrt.com"
-},
-{
-"name": "武汉经济发展投资集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "投资",
-"parent": "",
-"hq": "武汉",
-"cities": [
-"武汉"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "http://www.wedic.cn"
 },
 {
 "name": "武汉商贸集团",
@@ -153028,7 +151921,7 @@
 "cities": [
 "阳泉"
 ],
-"listed": "上交所 600348",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -155507,33 +154400,6 @@
 "website": ""
 },
 {
-"name": "云南省城市建设投资集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "城建",
-"parent": "",
-"hq": "昆明",
-"cities": [
-"昆明"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "云南省滇中产业发展集团",
 "full_name": "",
 "aliases": [],
@@ -155670,33 +154536,6 @@
 "https://www.moutaichina.com"
 ],
 "website": "https://www.moutaichina.com"
-},
-{
-"name": "贵州习酒",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "白酒",
-"parent": "茅台集团",
-"hq": "遵义",
-"cities": [
-"遵义"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "贵州磷化集团",
@@ -156009,7 +154848,7 @@
 "cities": [
 "贵阳"
 ],
-"listed": "",
+"listed": "上交所 600903",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -156471,35 +155310,6 @@
 "website": ""
 },
 {
-"name": "青海盐湖工业",
-"full_name": "",
-"aliases": [],
-"nature": "cn.local_soe",
-"industry": "地方国企",
-"sub": "盐湖化工",
-"parent": "",
-"hq": "格尔木",
-"cities": [
-"格尔木"
-],
-"listed": "深交所 000792",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.qhyhgf.com"
-],
-"website": "https://www.qhyhgf.com"
-},
-{
 "name": "青海省交通控股集团",
 "full_name": "",
 "aliases": [],
@@ -156946,7 +155756,7 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "装备制造",
-"parent": "",
+"parent": "中国兵器工业集团",
 "hq": "包头",
 "cities": [
 "包头"
@@ -157112,7 +155922,7 @@
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "港口",
-"parent": "",
+"parent": "招商局集团",
 "hq": "大连",
 "cities": [
 "大连"
@@ -158184,7 +156994,7 @@
 "cities": [
 "沈阳"
 ],
-"listed": "上交所 601999 (辽宁出版传媒)",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -159801,12 +158611,15 @@
 },
 {
 "name": "广弘控股",
-"full_name": "",
-"aliases": [],
+"full_name": "广东广弘控股股份有限公司",
+"aliases": [
+"广东省广弘控股",
+"广东广弘控股股份有限公司"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "食品贸易",
-"parent": "广东省广新控股集团",
+"parent": "广东省出版集团",
 "hq": "广州",
 "cities": [
 "广州"
@@ -159855,12 +158668,14 @@
 },
 {
 "name": "广电运通",
-"full_name": "",
-"aliases": [],
+"full_name": "广电运通集团股份有限公司",
+"aliases": [
+"广州广电运通金融电子股份有限公司"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "金融设备",
-"parent": "广州无线电集团",
+"parent": "广州数字科技集团",
 "hq": "广州",
 "cities": [
 "广州"
@@ -160106,8 +158921,10 @@
 },
 {
 "name": "深圳国际控股",
-"full_name": "",
-"aliases": [],
+"full_name": "深圳国际控股有限公司",
+"aliases": [
+"深圳市深国际控股"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "物流港口",
@@ -160898,7 +159715,8 @@
 "name": "云南省康旅控股集团",
 "full_name": "云南省康旅控股集团有限公司",
 "aliases": [
-"云南城投集团"
+"云南城投集团",
+"云南省城市建设投资集团"
 ],
 "nature": "cn.local_soe",
 "industry": "地方国企",
@@ -160908,7 +159726,7 @@
 "cities": [
 "昆明"
 ],
-"listed": "上交所 600239 (云南城投置业)",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -161606,9 +160424,11 @@
 },
 {
 "name": "甘肃能化",
-"full_name": "",
+"full_name": "甘肃能化股份有限公司",
 "aliases": [
-"靖远煤电"
+"靖远煤电",
+"靖远煤业",
+"甘肃靖远煤电股份有限公司"
 ],
 "nature": "cn.local_soe",
 "industry": "地方国企",
@@ -164453,7 +163273,7 @@
 },
 {
 "name": "天兵科技",
-"full_name": "",
+"full_name": "江苏天兵航天科技股份有限公司",
 "aliases": [
 "Space Pioneer"
 ],
@@ -164461,7 +163281,7 @@
 "industry": "先进制造与材料",
 "sub": "商业运载火箭",
 "parent": "",
-"hq": "北京",
+"hq": "苏州",
 "cities": [
 "北京"
 ],
@@ -169315,7 +168135,7 @@
 "cities": [
 "南京"
 ],
-"listed": "港交所 00658",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -169665,7 +168485,9 @@
 "name": "杭汽轮",
 "full_name": "杭州汽轮动力集团股份有限公司",
 "aliases": [
-"杭州汽轮机"
+"杭州汽轮机",
+"杭州汽轮动力集团",
+"杭州汽轮动力集团股份有限公司"
 ],
 "nature": "cn.local_soe",
 "industry": "先进制造与材料",
@@ -170413,7 +169235,7 @@
 "cities": [
 "广州"
 ],
-"listed": "上交所 600685 / 港交所 00317",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -170516,7 +169338,10 @@
 {
 "name": "中船防务",
 "full_name": "中船海洋与防务装备股份有限公司",
-"aliases": [],
+"aliases": [
+"中船海洋与防务装备",
+"中船海洋与防务装备股份有限公司"
+],
 "nature": "cn.central_soe",
 "industry": "先进制造与材料",
 "sub": "船舶与海工装备",
@@ -170810,34 +169635,6 @@
 "https://www.crrcgc.cc/zj/28_1564/28_4531/index.html"
 ],
 "website": "https://www.crrcgc.cc/zj"
-},
-{
-"name": "中车长客",
-"full_name": "中车长春轨道客车股份有限公司",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "先进制造与材料",
-"sub": "动车组与轨道客车",
-"parent": "中国中车",
-"hq": "长春",
-"cities": [
-"长春"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"社招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "鼎汉技术",
@@ -175205,13 +174002,15 @@
 },
 {
 "name": "海基新能源",
-"full_name": "海基新能源有限公司",
-"aliases": [],
+"full_name": "江苏海基新能源股份有限公司",
+"aliases": [
+"海基新能源有限公司"
+],
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "动力与储能电池",
-"parent": "",
-"hq": "厦门",
+"parent": "百川股份",
+"hq": "无锡",
 "cities": [
 "厦门",
 "惠州"
@@ -175240,7 +174039,7 @@
 "industry": "新能源",
 "sub": "动力电池",
 "parent": "",
-"hq": "常州",
+"hq": "南京",
 "cities": [
 "常州",
 "深圳"
@@ -175660,13 +174459,15 @@
 },
 {
 "name": "奇点能源",
-"full_name": "奇点能源科技有限公司",
-"aliases": [],
+"full_name": "西安奇点能源股份有限公司",
+"aliases": [
+"奇点能源科技有限公司"
+],
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "光储系统",
 "parent": "",
-"hq": "北京",
+"hq": "西安",
 "cities": [
 "北京",
 "青岛"
@@ -176175,7 +174976,7 @@
 "industry": "新能源",
 "sub": "硅片",
 "parent": "",
-"hq": "徐州",
+"hq": "镇江",
 "cities": [
 "徐州",
 "上海"
@@ -176566,8 +175367,10 @@
 },
 {
 "name": "爱康科技",
-"full_name": "爱康科技股份有限公司",
-"aliases": [],
+"full_name": "浙江爱康新能源科技股份有限公司",
+"aliases": [
+"爱康科技股份有限公司"
+],
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "光伏组件与电站",
@@ -176578,7 +175381,7 @@
 "湖州",
 "赣州"
 ],
-"listed": "深交所 002610",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -176715,17 +175518,19 @@
 },
 {
 "name": "海泰新能",
-"full_name": "海泰新能科技股份有限公司",
-"aliases": [],
+"full_name": "唐山海泰新能科技股份有限公司",
+"aliases": [
+"海泰新能科技股份有限公司"
+],
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "光伏组件",
 "parent": "",
-"hq": "天津",
+"hq": "唐山",
 "cities": [
 "天津"
 ],
-"listed": "北交所 835985",
+"listed": "北交所 920985",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -177196,8 +176001,8 @@
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "锂电隔膜",
-"parent": "",
-"hq": "苏州",
+"parent": "璞泰来",
+"hq": "常州",
 "cities": [
 "苏州"
 ],
@@ -178484,13 +177289,15 @@
 },
 {
 "name": "氢璞创能",
-"full_name": "氢璞创能科技(上海)有限公司",
-"aliases": [],
+"full_name": "北京氢璞创能科技有限公司",
+"aliases": [
+"氢璞创能科技(上海)有限公司"
+],
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "氢燃料电池",
 "parent": "",
-"hq": "上海",
+"hq": "北京",
 "cities": [
 "上海"
 ],
@@ -178743,34 +177550,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "http://www.hyfun.cn"
-},
-{
-"name": "国氢科技",
-"full_name": "国家能源集团氢能科技发展有限公司",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "新能源",
-"sub": "氢能",
-"parent": "国家电投",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "爱德曼氢能",
@@ -179262,16 +178041,17 @@
 "website": "http://www.hailu-boiler.cn"
 },
 {
-"name": "荣发核电",
-"full_name": "台海玛努尔核电设备股份有限公司",
+"name": "融发核电",
+"full_name": "融发核电设备股份有限公司",
 "aliases": [
-"台海核电"
+"台海核电",
+"台海玛努尔核电设备股份有限公司"
 ],
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "核电主管道",
 "parent": "",
-"hq": "泰州",
+"hq": "烟台",
 "cities": [
 "泰州"
 ],
@@ -179523,18 +178303,20 @@
 },
 {
 "name": "绿能慧充",
-"full_name": "绿能慧充数字技术有限公司",
-"aliases": [],
+"full_name": "绿能慧充数字能源技术股份有限公司",
+"aliases": [
+"绿能慧充数字技术有限公司"
+],
 "nature": "cn.private",
 "industry": "新能源",
 "sub": "电动汽车充电",
 "parent": "",
-"hq": "北京",
+"hq": "临沂",
 "cities": [
 "北京",
 "成都"
 ],
-"listed": "",
+"listed": "上交所 600212",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -183327,9 +182109,12 @@
 "website": "https://www.zhfund.com"
 },
 {
-"name": "泰达宏利基金",
-"full_name": "泰达宏利基金管理有限公司",
-"aliases": [],
+"name": "宏利基金",
+"full_name": "宏利基金管理有限公司",
+"aliases": [
+"泰达宏利基金管理有限公司",
+"泰达宏利基金"
+],
 "nature": "cn.foreign",
 "industry": "证券、基金与保险",
 "sub": "公募基金",
@@ -183961,9 +182746,12 @@
 "website": "http://www.furamc.com.cn"
 },
 {
-"name": "中融基金",
-"full_name": "中融基金管理有限公司",
-"aliases": [],
+"name": "国联基金",
+"full_name": "国联基金管理有限公司",
+"aliases": [
+"中融基金管理有限公司",
+"中融基金"
+],
 "nature": "cn.state_finance",
 "industry": "证券、基金与保险",
 "sub": "公募基金",
@@ -188526,7 +187314,7 @@
 "industry": "证券、基金与保险",
 "sub": "信托公司",
 "parent": "",
-"hq": "上海",
+"hq": "北京",
 "cities": [
 "上海"
 ],
@@ -189975,37 +188763,6 @@
 "website": "https://www.cinda.com.cn"
 },
 {
-"name": "中国华融资产管理",
-"full_name": "中国华融资产管理股份有限公司",
-"aliases": [
-"中国华融",
-"中国华融资产"
-],
-"nature": "cn.state_finance",
-"industry": "证券、基金与保险",
-"sub": "金融资产管理公司",
-"parent": "",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "港交所 2799",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.huarong.com.cn"
-},
-{
 "name": "中国东方资产管理",
 "full_name": "中国东方资产管理股份有限公司",
 "aliases": [
@@ -190135,13 +188892,15 @@
 },
 {
 "name": "江苏资产管理",
-"full_name": "江苏省资产管理有限公司",
-"aliases": [],
+"full_name": "江苏资产管理有限公司",
+"aliases": [
+"江苏省资产管理有限公司"
+],
 "nature": "cn.state_finance",
 "industry": "证券、基金与保险",
 "sub": "金融资产管理公司",
 "parent": "",
-"hq": "南京",
+"hq": "无锡",
 "cities": [
 "南京"
 ],
@@ -190508,10 +189267,14 @@
 },
 {
 "name": "中信金融资产管理",
-"full_name": "中信金融资产管理股份有限公司",
+"full_name": "中国中信金融资产管理股份有限公司",
 "aliases": [
 "中信金融资产",
-"中国华融资产管理"
+"中国华融资产管理",
+"中信金融资产管理股份有限公司",
+"中国华融",
+"中国华融资产",
+"中国华融资产管理股份有限公司"
 ],
 "nature": "cn.state_finance",
 "industry": "证券、基金与保险",
@@ -190521,7 +189284,7 @@
 "cities": [
 "北京"
 ],
-"listed": "",
+"listed": "港交所 02799",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -190585,7 +189348,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "深交所",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -190619,7 +189382,7 @@
 "cities": [
 "北京"
 ],
-"listed": "北交所",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -196293,38 +195056,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.cadg.cn"
-},
-{
-"name": "华建集团",
-"full_name": "华建集团股份有限公司",
-"aliases": [
-"上海现代"
-],
-"nature": "cn.local_soe",
-"industry": "专业服务",
-"sub": "建筑设计",
-"parent": "",
-"hq": "上海",
-"cities": [
-"上海",
-"北京",
-"深圳"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.arcplus.com.cn"
 },
 {
 "name": "上海建筑设计研究院",
@@ -204427,33 +203158,6 @@
 "website": ""
 },
 {
-"name": "西安空间无线电技术研究所（航天五院504所）",
-"full_name": "",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "科研院所与高校",
-"sub": "航天科技集团研究院所",
-"parent": "中国航天科技集团",
-"hq": "西安",
-"cities": [
-"西安"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "兰州空间技术物理研究所（航天五院510所）",
 "full_name": "",
 "aliases": [],
@@ -204486,7 +203190,9 @@
 {
 "name": "中国空间技术研究院西安分院",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"西安空间无线电技术研究所（航天五院504所）"
+],
 "nature": "cn.central_soe",
 "industry": "科研院所与高校",
 "sub": "航天科技集团研究院所",
@@ -204785,7 +203491,7 @@
 "website": ""
 },
 {
-"name": "上海卫星工程研究所（航天八院805所）",
+"name": "上海卫星工程研究所（航天八院509所）",
 "full_name": "",
 "aliases": [],
 "nature": "cn.central_soe",
@@ -204839,7 +203545,7 @@
 "website": ""
 },
 {
-"name": "上海机电工程研究所（航天八院802所）",
+"name": "上海机电工程研究所（航天八院八部）",
 "full_name": "",
 "aliases": [],
 "nature": "cn.central_soe",
@@ -205335,13 +204041,13 @@
 "website": ""
 },
 {
-"name": "航天科工集团第二研究院七〇三所",
+"name": "航天材料及工艺研究所（航天一院703所）",
 "full_name": "",
 "aliases": [],
 "nature": "cn.central_soe",
 "industry": "科研院所与高校",
 "sub": "航天科技集团研究院所",
-"parent": "中国航天科工集团",
+"parent": "中国航天科技集团",
 "hq": "北京",
 "cities": [
 "北京"
@@ -207567,7 +206273,7 @@
 "industry": "科研院所与高校",
 "sub": "航空工业研究所",
 "parent": "中国航空工业集团",
-"hq": "苏州",
+"hq": "无锡",
 "cities": [
 "苏州"
 ],
@@ -207888,7 +206594,7 @@
 "website": "http://www.cape.avic.com"
 },
 {
-"name": "中国航空无线电电子研究所（航空工业无线电所，631所）",
+"name": "中国航空无线电电子研究所（航空工业上电所，615所）",
 "full_name": "",
 "aliases": [],
 "nature": "cn.central_soe",
@@ -208189,7 +206895,7 @@
 "website": ""
 },
 {
-"name": "西安机电信息技术研究所（兵器205所）",
+"name": "西安机电信息技术研究所（兵器212所）",
 "full_name": "",
 "aliases": [],
 "nature": "cn.central_soe",
@@ -208492,7 +207198,7 @@
 "nature": "cn.central_soe",
 "industry": "科研院所与高校",
 "sub": "中国兵器研究所",
-"parent": "中国兵器工业集团",
+"parent": "中国兵器装备集团",
 "hq": "绵阳",
 "cities": [
 "绵阳"
@@ -208573,7 +207279,7 @@
 "nature": "cn.central_soe",
 "industry": "科研院所与高校",
 "sub": "中国兵器研究所",
-"parent": "中国兵器工业集团",
+"parent": "中国兵器装备集团",
 "hq": "上海",
 "cities": [
 "上海"
@@ -209195,33 +207901,6 @@
 },
 {
 "name": "中国联通研究院",
-"full_name": "",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "科研院所与高校",
-"sub": "其他中央企业研究院所",
-"parent": "",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
-"name": "中国移动通信研究院",
 "full_name": "",
 "aliases": [],
 "nature": "cn.central_soe",
@@ -212540,7 +211219,7 @@
 "上海",
 "北京"
 ],
-"listed": "港交所 1806",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://huifu.zhiye.com/",
@@ -218656,34 +217335,6 @@
 "website": "https://xj.10010.com"
 },
 {
-"name": "中移在线",
-"full_name": "中国移动在线服务有限公司",
-"aliases": [],
-"nature": "cn.central_soe",
-"industry": "通信运营、传媒与教育",
-"sub": "电信运营商专业子公司",
-"parent": "中国移动",
-"hq": "北京",
-"cities": [
-"北京"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "中移物联网",
 "full_name": "中移物联网有限公司",
 "aliases": [],
@@ -218744,7 +217395,9 @@
 {
 "name": "中国移动研究院",
 "full_name": "中移研究院",
-"aliases": [],
+"aliases": [
+"中国移动通信研究院"
+],
 "nature": "cn.central_soe",
 "industry": "通信运营、传媒与教育",
 "sub": "电信运营商专业子公司",
@@ -219990,7 +218643,7 @@
 "nature": "cn.central_soe",
 "industry": "通信运营、传媒与教育",
 "sub": "电信工程与服务",
-"parent": "中国电信",
+"parent": "中国联通",
 "hq": "北京",
 "cities": [
 "北京"
@@ -220898,34 +219551,6 @@
 "website": "https://www.ahtv.cn"
 },
 {
-"name": "福建广播影视集团",
-"full_name": "",
-"aliases": [],
-"nature": "cn.public",
-"industry": "通信运营、传媒与教育",
-"sub": "广播电视",
-"parent": "",
-"hq": "福州",
-"cities": [
-"福州"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"校招",
-"实习"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.fjtv.net"
-},
-{
 "name": "深圳广电集团",
 "full_name": "",
 "aliases": [
@@ -221656,7 +220281,7 @@
 "nature": "cn.private",
 "industry": "通信运营、传媒与教育",
 "sub": "出版",
-"parent": "中信集团",
+"parent": "中国中信集团",
 "hq": "北京",
 "cities": [
 "北京"
@@ -222325,7 +220950,11 @@
 {
 "name": "南方传媒",
 "full_name": "南方出版传媒股份有限公司",
-"aliases": [],
+"aliases": [
+"广东南方出版传媒集团",
+"南方出版传媒股份有限公司",
+"南方出版传媒"
+],
 "nature": "cn.local_soe",
 "industry": "通信运营、传媒与教育",
 "sub": "出版",
@@ -224651,17 +223280,19 @@
 },
 {
 "name": "21世纪教育",
-"full_name": "21世纪教育集团有限公司",
-"aliases": [],
+"full_name": "中国21世纪教育集团有限公司",
+"aliases": [
+"21世纪教育集团有限公司"
+],
 "nature": "cn.private",
 "industry": "通信运营、传媒与教育",
 "sub": "民办教育",
 "parent": "",
-"hq": "上海",
+"hq": "石家庄",
 "cities": [
 "上海"
 ],
-"listed": "港交所 1598",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -225421,17 +224052,19 @@
 },
 {
 "name": "中国国际货运航空",
-"full_name": "中国国际货运航空有限公司",
-"aliases": [],
+"full_name": "中国国际货运航空股份有限公司",
+"aliases": [
+"中国国际货运航空有限公司"
+],
 "nature": "cn.central_soe",
 "industry": "交通运输与物流",
 "sub": "货运航空",
-"parent": "中国国际航空",
+"parent": "中国航空集团",
 "hq": "北京",
 "cities": [
 "北京"
 ],
-"listed": "",
+"listed": "深交所 001391",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -227218,7 +225851,10 @@
 {
 "name": "中车长春轨道客车",
 "full_name": "中车长春轨道客车股份有限公司",
-"aliases": [],
+"aliases": [
+"中车长客",
+"中车长春轨道客车股份有限公司"
+],
 "nature": "cn.central_soe",
 "industry": "交通运输与物流",
 "sub": "轨道交通装备",
@@ -229808,7 +228444,7 @@
 "industry": "交通运输与物流",
 "sub": "跨境物流",
 "parent": "",
-"hq": "福州",
+"hq": "深圳",
 "cities": [
 "福州",
 "深圳"
@@ -230587,7 +229223,7 @@
 "cities": [
 "深圳"
 ],
-"listed": "港交所 0494",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -230666,7 +229302,9 @@
 {
 "name": "广物控股",
 "full_name": "广东省广物控股集团有限公司",
-"aliases": [],
+"aliases": [
+"广东省广物控股集团"
+],
 "nature": "cn.local_soe",
 "industry": "交通运输与物流",
 "sub": "供应链",

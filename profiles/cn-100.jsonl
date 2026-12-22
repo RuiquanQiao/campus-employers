@@ -13,7 +13,7 @@
 {"name": "协鑫能科", "industries": ["power", "utilities", "battery"], "business": "燃气热电联产、风电、储能电站与电力交易、虚拟电厂", "intro": "协鑫能科隶属协鑫集团，以燃机热电联产等清洁能源发电起家，向工业园区供电供热，并开展储能、虚拟电厂和充换电等能源服务。"}
 {"name": "佳电股份", "industries": ["machinery", "power_equipment", "nuclear"], "business": "防爆电机、起重冶金电机、屏蔽电机电泵与核用电机", "intro": "佳电股份隶属哈尔滨电气集团，前身为佳木斯电机厂，以防爆电机和起重冶金电机为传统产品，并为核电站供应主氦风机、屏蔽泵等设备。", "founded": 1937}
 {"name": "海陆重工", "industries": ["machinery", "nuclear", "environment"], "business": "余热锅炉、压力容器、核安全设备制造与环保工程", "intro": "海陆重工位于江苏张家港，以工业余热锅炉为主要产品，用于冶金、焦化和化工行业，同时制造核电站堆内构件吊篮筒体等核安全设备。"}
-{"name": "荣发核电", "industries": ["nuclear", "power_equipment", "steel"], "business": "核电站一回路主管道与高端铸锻件的制造", "intro": "台海玛努尔引进法国玛努尔工业集团的铸造技术，在山东烟台生产第三代核电站主管道等核岛铸锻件，经重整后由青岛西海岸新区国有资本控股。", "ownership": "state"}
+{"name": "融发核电", "industries": ["nuclear", "power_equipment", "steel"], "business": "核电站一回路主管道与高端铸锻件的制造", "intro": "台海玛努尔引进法国玛努尔工业集团的铸造技术，在山东烟台生产第三代核电站主管道等核岛铸锻件，经重整后由青岛西海岸新区国有资本控股。", "ownership": "state"}
 {"name": "景业智能", "industries": ["nuclear", "robotics", "machinery"], "business": "核工业机器人、智能装备系统与放射性物料转运设备", "intro": "景业智能位于杭州，为核燃料循环产业链提供电随动机械手、箱室智能装备等，用于放射性环境下的远程操作，客户以中核集团下属单位为主。", "founded": 2015}
 {"name": "华锐风电", "industries": ["wind", "machinery"], "business": "陆上与海上风力发电机组的制造与运维服务", "intro": "华锐风电由大连重工方面发起设立，是中国较早规模化生产大型风电机组的企业，曾为上海东海大桥海上风电场供应3兆瓦机组。", "founded": 2006}
 {"name": "吉鑫科技", "industries": ["wind", "machinery"], "business": "风电机组用轮毂、底座、轴承座等球墨铸铁件", "intro": "吉鑫科技位于江苏江阴，专业生产兆瓦级风电机组的大型铸件，供应国内外风电整机制造商。", "founded": 2003}

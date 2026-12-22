@@ -729,9 +729,7 @@
 {
 "name": "Harris Williams",
 "full_name": "Harris Williams & Co.",
-"aliases": [
-"Harris Williams"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Advisory boutique",
@@ -3323,8 +3321,7 @@
 "name": "Washington Federal",
 "full_name": "WaFd, Inc.",
 "aliases": [
-"WaFd Bank",
-"Washington Federal"
+"WaFd Bank"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -3355,9 +3352,7 @@
 {
 "name": "Eastern Bank",
 "full_name": "Eastern Bankshares, Inc.",
-"aliases": [
-"Eastern Bank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -3969,9 +3964,7 @@
 {
 "name": "Greenhill",
 "full_name": "Greenhill & Co., Inc.",
-"aliases": [
-"Greenhill"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Advisory boutique",
@@ -4094,9 +4087,7 @@
 {
 "name": "LionTree",
 "full_name": "LionTree Advisors LLC",
-"aliases": [
-"LionTree"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Advisory boutique",
@@ -4436,9 +4427,7 @@
 {
 "name": "BTIG",
 "full_name": "BTIG, LLC",
-"aliases": [
-"BTIG"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment bank and broker",
@@ -4502,9 +4491,7 @@
 {
 "name": "Craig-Hallum",
 "full_name": "Craig-Hallum Capital Group LLC",
-"aliases": [
-"Craig-Hallum"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment bank",
@@ -4825,9 +4812,7 @@
 {
 "name": "Apple Bank",
 "full_name": "Apple Bank for Savings",
-"aliases": [
-"Apple Bank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -6058,9 +6043,7 @@
 {
 "name": "Glenmede",
 "full_name": "The Glenmede Trust Company, N.A.",
-"aliases": [
-"Glenmede"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Private bank",
@@ -6506,9 +6489,7 @@
 {
 "name": "FINRA",
 "full_name": "Financial Industry Regulatory Authority, Inc.",
-"aliases": [
-"FINRA"
-],
+"aliases": [],
 "nature": "us.nonprofit",
 "industry": "Banking & Financial Services",
 "sub": "Self-regulatory organization",
@@ -6672,9 +6653,7 @@
 {
 "name": "BECU",
 "full_name": "Boeing Employees' Credit Union",
-"aliases": [
-"BECU"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit union",
@@ -7268,9 +7247,7 @@
 {
 "name": "CoBank",
 "full_name": "CoBank, ACB",
-"aliases": [
-"CoBank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Agricultural cooperative bank",
@@ -7301,9 +7278,7 @@
 {
 "name": "AgFirst",
 "full_name": "AgFirst Farm Credit Bank",
-"aliases": [
-"AgFirst"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Agricultural cooperative bank",
@@ -7781,9 +7756,7 @@
 {
 "name": "BancFirst",
 "full_name": "BancFirst Corporation",
-"aliases": [
-"BancFirst"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -7878,9 +7851,7 @@
 {
 "name": "WesBanco",
 "full_name": "WesBanco, Inc.",
-"aliases": [
-"WesBanco"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8360,9 +8331,7 @@
 {
 "name": "Home Bank",
 "full_name": "Home Bancorp, Inc.",
-"aliases": [
-"Home Bank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8392,9 +8361,7 @@
 {
 "name": "Capital City Bank",
 "full_name": "Capital City Bank Group, Inc.",
-"aliases": [
-"Capital City Bank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8588,9 +8555,7 @@
 {
 "name": "Carter Bank",
 "full_name": "Carter Bankshares, Inc.",
-"aliases": [
-"Carter Bank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8618,9 +8583,7 @@
 {
 "name": "TowneBank",
 "full_name": "Towne Bank",
-"aliases": [
-"TowneBank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8681,9 +8644,7 @@
 {
 "name": "Ocean Bank",
 "full_name": "Ocean Bankshares, Inc.",
-"aliases": [
-"Ocean Bank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8840,9 +8801,7 @@
 {
 "name": "Washington Trust",
 "full_name": "Washington Trust Bancorp, Inc.",
-"aliases": [
-"Washington Trust"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8873,9 +8832,7 @@
 {
 "name": "Bangor Savings",
 "full_name": "Bangor Savings Bank",
-"aliases": [
-"Bangor Savings"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -8935,9 +8892,7 @@
 {
 "name": "Rockland Trust",
 "full_name": "Independent Bank Corp.",
-"aliases": [
-"Rockland Trust"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -9030,9 +8985,7 @@
 {
 "name": "ConnectOne",
 "full_name": "ConnectOne Bancorp, Inc.",
-"aliases": [
-"ConnectOne"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -9154,9 +9107,7 @@
 {
 "name": "Northwest Bank",
 "full_name": "Northwest Bancshares, Inc.",
-"aliases": [
-"Northwest Bank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
@@ -9252,9 +9203,7 @@
 {
 "name": "Wilmington Trust",
 "full_name": "Wilmington Trust, National Association",
-"aliases": [
-"Wilmington Trust"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Trust bank",
@@ -11506,9 +11455,7 @@
 {
 "name": "Walbridge",
 "full_name": "",
-"aliases": [
-"Walbridge"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
@@ -11632,9 +11579,7 @@
 {
 "name": "Batson-Cook",
 "full_name": "",
-"aliases": [
-"Batson-Cook"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
@@ -13109,9 +13054,7 @@
 {
 "name": "Kleinfelder",
 "full_name": "",
-"aliases": [
-"Kleinfelder"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
@@ -13849,9 +13792,7 @@
 {
 "name": "Jensen Hughes",
 "full_name": "",
-"aliases": [
-"Jensen Hughes"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
@@ -14350,9 +14291,7 @@
 {
 "name": "Salas O'Brien",
 "full_name": "",
-"aliases": [
-"Salas O'Brien"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
@@ -14708,9 +14647,7 @@
 {
 "name": "Wood Rodgers",
 "full_name": "",
-"aliases": [
-"Wood Rodgers"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
@@ -14737,9 +14674,7 @@
 {
 "name": "Psomas",
 "full_name": "",
-"aliases": [
-"Psomas"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
@@ -14766,9 +14701,7 @@
 {
 "name": "Dudek",
 "full_name": "",
-"aliases": [
-"Dudek"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
@@ -14970,9 +14903,7 @@
 {
 "name": "Studio Gang",
 "full_name": "",
-"aliases": [
-"Studio Gang"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
@@ -15066,9 +14997,7 @@
 {
 "name": "Shepley Bulfinch",
 "full_name": "",
-"aliases": [
-"Shepley Bulfinch"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
@@ -15160,9 +15089,7 @@
 {
 "name": "EwingCole",
 "full_name": "",
-"aliases": [
-"EwingCole"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
@@ -15249,9 +15176,7 @@
 {
 "name": "Mithun",
 "full_name": "",
-"aliases": [
-"Mithun"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
@@ -15426,9 +15351,7 @@
 {
 "name": "Hickok Cole",
 "full_name": "",
-"aliases": [
-"Hickok Cole"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
@@ -15538,9 +15461,7 @@
 {
 "name": "Clark Nexsen",
 "full_name": "",
-"aliases": [
-"Clark Nexsen"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
@@ -15598,9 +15519,7 @@
 {
 "name": "Rockwell Group",
 "full_name": "",
-"aliases": [
-"Rockwell Group"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
@@ -15942,9 +15861,7 @@
 {
 "name": "Kidder Mathews",
 "full_name": "",
-"aliases": [
-"Kidder Mathews"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
@@ -16061,9 +15978,7 @@
 {
 "name": "Berkadia",
 "full_name": "",
-"aliases": [
-"Berkadia"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
@@ -18339,9 +18254,7 @@
 {
 "name": "Rockefeller Group",
 "full_name": "",
-"aliases": [
-"Rockefeller Group"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -18548,9 +18461,7 @@
 {
 "name": "Irvine Company",
 "full_name": "",
-"aliases": [
-"Irvine Company"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -18673,9 +18584,7 @@
 {
 "name": "Wood Partners",
 "full_name": "",
-"aliases": [
-"Wood Partners"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -18946,9 +18855,7 @@
 {
 "name": "Invesco Real Estate",
 "full_name": "",
-"aliases": [
-"Invesco Real Estate"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -18978,9 +18885,7 @@
 {
 "name": "PGIM Real Estate",
 "full_name": "",
-"aliases": [
-"PGIM Real Estate"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -19009,9 +18914,7 @@
 {
 "name": "Nuveen Real Estate",
 "full_name": "",
-"aliases": [
-"Nuveen Real Estate"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -19041,9 +18944,7 @@
 {
 "name": "JBG SMITH",
 "full_name": "",
-"aliases": [
-"JBG SMITH"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -21725,9 +21626,7 @@
 {
 "name": "CyrusOne",
 "full_name": "",
-"aliases": [
-"CyrusOne"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Data centre and digital infrastructure",
@@ -21931,9 +21830,7 @@
 {
 "name": "DataBank",
 "full_name": "",
-"aliases": [
-"DataBank"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Data centre and digital infrastructure",
@@ -21960,9 +21857,7 @@
 {
 "name": "Flexential",
 "full_name": "",
-"aliases": [
-"Flexential"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Data centre and digital infrastructure",
@@ -22070,9 +21965,7 @@
 {
 "name": "Cologix",
 "full_name": "",
-"aliases": [
-"Cologix"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Data centre and digital infrastructure",
@@ -22099,9 +21992,7 @@
 {
 "name": "Element Critical",
 "full_name": "",
-"aliases": [
-"Element Critical"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Data centre and digital infrastructure",
@@ -22676,7 +22567,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Confectionery",
-"parent": "Mars, Incorporated",
+"parent": "Mars",
 "hq": "Chicago",
 "cities": [
 "Chicago",
@@ -22888,7 +22779,6 @@
 "name": "Clorox",
 "full_name": "The Clorox Company",
 "aliases": [
-"Clorox",
 "高乐氏"
 ],
 "nature": "us.company",
@@ -23039,9 +22929,7 @@
 {
 "name": "Coty",
 "full_name": "Coty Inc.",
-"aliases": [
-"Coty"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Beauty & fragrance",
@@ -23203,7 +23091,6 @@
 "name": "Nike",
 "full_name": "NIKE, Inc.",
 "aliases": [
-"Nike",
 "耐克"
 ],
 "nature": "us.company",
@@ -23240,7 +23127,6 @@
 "name": "Lululemon",
 "full_name": "lululemon athletica inc.",
 "aliases": [
-"Lululemon",
 "露露乐檬"
 ],
 "nature": "us.company",
@@ -23564,7 +23450,6 @@
 "name": "Carter's",
 "full_name": "Carter's, Inc.",
 "aliases": [
-"Carter's",
 "OshKosh"
 ],
 "nature": "us.company",
@@ -23691,9 +23576,7 @@
 {
 "name": "Crocs",
 "full_name": "Crocs, Inc.",
-"aliases": [
-"Crocs"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Footwear",
@@ -23756,9 +23639,7 @@
 {
 "name": "Foot Locker",
 "full_name": "Foot Locker, Inc.",
-"aliases": [
-"Foot Locker"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Footwear retail",
@@ -23855,7 +23736,6 @@
 "name": "Target",
 "full_name": "Target Corporation",
 "aliases": [
-"Target",
 "塔吉特"
 ],
 "nature": "us.company",
@@ -23894,7 +23774,6 @@
 "name": "Walmart",
 "full_name": "Walmart Inc.",
 "aliases": [
-"Walmart",
 "沃尔玛"
 ],
 "nature": "us.company",
@@ -23932,9 +23811,7 @@
 {
 "name": "Sam's Club",
 "full_name": "Sam's West, Inc.",
-"aliases": [
-"Sam's Club"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Warehouse club",
@@ -23964,7 +23841,6 @@
 "name": "Costco",
 "full_name": "Costco Wholesale Corporation",
 "aliases": [
-"Costco",
 "开市客"
 ],
 "nature": "us.company",
@@ -24026,9 +23902,7 @@
 {
 "name": "Kroger",
 "full_name": "The Kroger Co.",
-"aliases": [
-"Kroger"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
@@ -24187,9 +24061,7 @@
 {
 "name": "Meijer",
 "full_name": "Meijer, Inc.",
-"aliases": [
-"Meijer"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery & general merchandise",
@@ -24346,9 +24218,7 @@
 {
 "name": "Trader Joe's",
 "full_name": "Trader Joe's Company",
-"aliases": [
-"Trader Joe's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
@@ -24409,9 +24279,7 @@
 {
 "name": "Hy-Vee",
 "full_name": "Hy-Vee, Inc.",
-"aliases": [
-"Hy-Vee"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
@@ -24441,9 +24309,7 @@
 {
 "name": "Giant Eagle",
 "full_name": "Giant Eagle, Inc.",
-"aliases": [
-"Giant Eagle"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
@@ -24537,9 +24403,7 @@
 {
 "name": "Raley's",
 "full_name": "Raley's",
-"aliases": [
-"Raley's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
@@ -24567,9 +24431,7 @@
 {
 "name": "Schnucks",
 "full_name": "Schnuck Markets, Inc.",
-"aliases": [
-"Schnucks"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
@@ -24629,9 +24491,7 @@
 {
 "name": "Harris Teeter",
 "full_name": "Harris Teeter Supermarkets, Inc.",
-"aliases": [
-"Harris Teeter"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery retail",
@@ -24659,9 +24519,7 @@
 {
 "name": "US Foods",
 "full_name": "US Foods Holding Corp.",
-"aliases": [
-"US Foods"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Foodservice distribution",
@@ -24690,9 +24548,7 @@
 {
 "name": "Sysco",
 "full_name": "Sysco Corporation",
-"aliases": [
-"Sysco"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Foodservice distribution",
@@ -24782,9 +24638,7 @@
 {
 "name": "SpartanNash",
 "full_name": "SpartanNash Company",
-"aliases": [
-"SpartanNash"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery distribution",
@@ -24813,7 +24667,6 @@
 "name": "Home Depot",
 "full_name": "The Home Depot, Inc.",
 "aliases": [
-"Home Depot",
 "家得宝"
 ],
 "nature": "us.company",
@@ -24850,7 +24703,6 @@
 "name": "Lowe's",
 "full_name": "Lowe's Companies, Inc.",
 "aliases": [
-"Lowe's",
 "劳氏"
 ],
 "nature": "us.company",
@@ -24881,9 +24733,7 @@
 {
 "name": "Menards",
 "full_name": "Menard, Inc.",
-"aliases": [
-"Menards"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Home improvement retail",
@@ -24941,9 +24791,7 @@
 {
 "name": "Tractor Supply",
 "full_name": "Tractor Supply Company",
-"aliases": [
-"Tractor Supply"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Rural lifestyle retail",
@@ -24971,9 +24819,7 @@
 {
 "name": "Floor & Decor",
 "full_name": "Floor & Decor Holdings, Inc.",
-"aliases": [
-"Floor & Decor"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Home improvement retail",
@@ -25004,7 +24850,6 @@
 "name": "Best Buy",
 "full_name": "Best Buy Co., Inc.",
 "aliases": [
-"Best Buy",
 "百思买"
 ],
 "nature": "us.company",
@@ -25035,9 +24880,7 @@
 {
 "name": "GameStop",
 "full_name": "GameStop Corp.",
-"aliases": [
-"GameStop"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Video game retail",
@@ -25068,7 +24911,6 @@
 "name": "Macy's",
 "full_name": "Macy's, Inc.",
 "aliases": [
-"Macy's",
 "梅西百货"
 ],
 "nature": "us.company",
@@ -25099,7 +24941,6 @@
 "name": "Nordstrom",
 "full_name": "Nordstrom, Inc.",
 "aliases": [
-"Nordstrom",
 "诺德斯特龙"
 ],
 "nature": "us.company",
@@ -25130,9 +24971,7 @@
 {
 "name": "Kohl's",
 "full_name": "Kohl's Corporation",
-"aliases": [
-"Kohl's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Department store",
@@ -25161,9 +25000,7 @@
 {
 "name": "Dillard's",
 "full_name": "Dillard's, Inc.",
-"aliases": [
-"Dillard's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Department store",
@@ -25360,9 +25197,7 @@
 {
 "name": "Dollar General",
 "full_name": "Dollar General Corporation",
-"aliases": [
-"Dollar General"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Discount retail",
@@ -25392,7 +25227,6 @@
 "name": "Dollar Tree",
 "full_name": "Dollar Tree, Inc.",
 "aliases": [
-"Dollar Tree",
 "Family Dollar"
 ],
 "nature": "us.company",
@@ -25422,9 +25256,7 @@
 {
 "name": "Five Below",
 "full_name": "Five Below, Inc.",
-"aliases": [
-"Five Below"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Discount retail",
@@ -25484,9 +25316,7 @@
 {
 "name": "Wayfair",
 "full_name": "Wayfair Inc.",
-"aliases": [
-"Wayfair"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "E-commerce, home goods",
@@ -25516,9 +25346,7 @@
 {
 "name": "Chewy",
 "full_name": "Chewy, Inc.",
-"aliases": [
-"Chewy"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Pet e-commerce",
@@ -25674,9 +25502,7 @@
 {
 "name": "La-Z-Boy",
 "full_name": "La-Z-Boy Incorporated",
-"aliases": [
-"La-Z-Boy"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Furniture",
@@ -25738,9 +25564,7 @@
 {
 "name": "Sleep Number",
 "full_name": "Sleep Number Corporation",
-"aliases": [
-"Sleep Number"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Mattresses",
@@ -25837,9 +25661,7 @@
 {
 "name": "Spectrum Brands",
 "full_name": "Spectrum Brands Holdings, Inc.",
-"aliases": [
-"Spectrum Brands"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Consumer products",
@@ -25932,9 +25754,7 @@
 {
 "name": "Helen of Troy",
 "full_name": "Helen of Troy Limited",
-"aliases": [
-"Helen of Troy"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Consumer products",
@@ -25994,7 +25814,6 @@
 "name": "Whirlpool",
 "full_name": "Whirlpool Corporation",
 "aliases": [
-"Whirlpool",
 "惠而浦"
 ],
 "nature": "us.company",
@@ -26027,9 +25846,7 @@
 {
 "name": "iRobot",
 "full_name": "iRobot Corporation",
-"aliases": [
-"iRobot"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Consumer robotics",
@@ -26090,7 +25907,6 @@
 "name": "Starbucks",
 "full_name": "Starbucks Corporation",
 "aliases": [
-"Starbucks",
 "星巴克"
 ],
 "nature": "us.company",
@@ -26123,7 +25939,6 @@
 "name": "McDonald's",
 "full_name": "McDonald's Corporation",
 "aliases": [
-"McDonald's",
 "麦当劳"
 ],
 "nature": "us.company",
@@ -26190,9 +26005,7 @@
 {
 "name": "Taco Bell",
 "full_name": "Taco Bell Corp.",
-"aliases": [
-"Taco Bell"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Quick-service restaurants",
@@ -26319,9 +26132,7 @@
 {
 "name": "Wendy's",
 "full_name": "The Wendy's Company",
-"aliases": [
-"Wendy's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Quick-service restaurants",
@@ -26450,9 +26261,7 @@
 {
 "name": "Chick-fil-A",
 "full_name": "Chick-fil-A, Inc.",
-"aliases": [
-"Chick-fil-A"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Quick-service restaurants",
@@ -26573,9 +26382,7 @@
 {
 "name": "Cracker Barrel",
 "full_name": "Cracker Barrel Old Country Store, Inc.",
-"aliases": [
-"Cracker Barrel"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Casual dining",
@@ -26603,9 +26410,7 @@
 {
 "name": "Texas Roadhouse",
 "full_name": "Texas Roadhouse, Inc.",
-"aliases": [
-"Texas Roadhouse"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Casual dining",
@@ -26633,9 +26438,7 @@
 {
 "name": "Cheesecake Factory",
 "full_name": "The Cheesecake Factory Incorporated",
-"aliases": [
-"Cheesecake Factory"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Casual dining",
@@ -26665,9 +26468,7 @@
 {
 "name": "Shake Shack",
 "full_name": "Shake Shack Inc.",
-"aliases": [
-"Shake Shack"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Fast casual restaurants",
@@ -26695,9 +26496,7 @@
 {
 "name": "Sweetgreen",
 "full_name": "Sweetgreen, Inc.",
-"aliases": [
-"Sweetgreen"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Fast casual restaurants",
@@ -26727,9 +26526,7 @@
 {
 "name": "Wingstop",
 "full_name": "Wingstop Inc.",
-"aliases": [
-"Wingstop"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Quick-service restaurants",
@@ -26759,9 +26556,7 @@
 {
 "name": "Jack in the Box",
 "full_name": "Jack in the Box Inc.",
-"aliases": [
-"Jack in the Box"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Quick-service restaurants",
@@ -26853,7 +26648,6 @@
 "name": "Hilton",
 "full_name": "Hilton Worldwide Holdings Inc.",
 "aliases": [
-"Hilton",
 "希尔顿"
 ],
 "nature": "us.company",
@@ -26951,9 +26745,7 @@
 {
 "name": "Choice Hotels",
 "full_name": "Choice Hotels International, Inc.",
-"aliases": [
-"Choice Hotels"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Hotels",
@@ -27109,7 +26901,6 @@
 "name": "Hershey",
 "full_name": "The Hershey Company",
 "aliases": [
-"Hershey",
 "好时"
 ],
 "nature": "us.company",
@@ -27305,9 +27096,7 @@
 {
 "name": "Lamb Weston",
 "full_name": "Lamb Weston Holdings, Inc.",
-"aliases": [
-"Lamb Weston"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Frozen potato products",
@@ -27571,7 +27360,6 @@
 "name": "Cargill",
 "full_name": "Cargill, Incorporated",
 "aliases": [
-"Cargill",
 "嘉吉"
 ],
 "nature": "us.company",
@@ -27636,7 +27424,6 @@
 "name": "Bunge",
 "full_name": "Bunge Global SA",
 "aliases": [
-"Bunge",
 "邦吉"
 ],
 "nature": "us.company",
@@ -27668,9 +27455,7 @@
 {
 "name": "Ingredion",
 "full_name": "Ingredion Incorporated",
-"aliases": [
-"Ingredion"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Food ingredients",
@@ -27699,9 +27484,7 @@
 {
 "name": "Land O'Lakes",
 "full_name": "Land O'Lakes, Inc.",
-"aliases": [
-"Land O'Lakes"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Agricultural cooperative",
@@ -28020,9 +27803,7 @@
 {
 "name": "Driscoll's",
 "full_name": "Driscoll's, Inc.",
-"aliases": [
-"Driscoll's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Fresh produce",
@@ -28118,9 +27899,7 @@
 {
 "name": "Mission Produce",
 "full_name": "Mission Produce, Inc.",
-"aliases": [
-"Mission Produce"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Fresh produce",
@@ -28178,9 +27957,7 @@
 {
 "name": "Limoneira",
 "full_name": "Limoneira Company",
-"aliases": [
-"Limoneira"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Agriculture",
@@ -28208,9 +27985,7 @@
 {
 "name": "Alico",
 "full_name": "Alico, Inc.",
-"aliases": [
-"Alico"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Agriculture",
@@ -28811,7 +28586,6 @@
 "name": "Mattel",
 "full_name": "Mattel, Inc.",
 "aliases": [
-"Mattel",
 "Barbie",
 "美泰"
 ],
@@ -28844,7 +28618,6 @@
 "name": "Hasbro",
 "full_name": "Hasbro, Inc.",
 "aliases": [
-"Hasbro",
 "孩之宝"
 ],
 "nature": "us.company",
@@ -28876,9 +28649,7 @@
 {
 "name": "Funko",
 "full_name": "Funko, Inc.",
-"aliases": [
-"Funko"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Toys & collectibles",
@@ -28969,9 +28740,7 @@
 {
 "name": "Hobby Lobby",
 "full_name": "Hobby Lobby Stores, Inc.",
-"aliases": [
-"Hobby Lobby"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Arts & crafts retail",
@@ -29000,9 +28769,7 @@
 {
 "name": "Barnes & Noble",
 "full_name": "Barnes & Noble, Inc.",
-"aliases": [
-"Barnes & Noble"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Bookstores",
@@ -29030,9 +28797,7 @@
 {
 "name": "Staples",
 "full_name": "Staples, Inc.",
-"aliases": [
-"Staples"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Office supplies retail",
@@ -29062,7 +28827,6 @@
 "name": "Office Depot",
 "full_name": "ODP Corporation",
 "aliases": [
-"Office Depot",
 "ODP"
 ],
 "nature": "us.company",
@@ -29092,9 +28856,7 @@
 {
 "name": "Petco",
 "full_name": "Petco Health and Wellness Company, Inc.",
-"aliases": [
-"Petco"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Pet retail",
@@ -29122,9 +28884,7 @@
 {
 "name": "PetSmart",
 "full_name": "PetSmart LLC",
-"aliases": [
-"PetSmart"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Pet retail",
@@ -29217,9 +28977,7 @@
 {
 "name": "Wawa",
 "full_name": "Wawa, Inc.",
-"aliases": [
-"Wawa"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Convenience retail",
@@ -29248,9 +29006,7 @@
 {
 "name": "Sheetz",
 "full_name": "Sheetz, Inc.",
-"aliases": [
-"Sheetz"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Convenience retail",
@@ -29310,9 +29066,7 @@
 {
 "name": "QuikTrip",
 "full_name": "QuikTrip Corporation",
-"aliases": [
-"QuikTrip"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Convenience retail",
@@ -29341,9 +29095,7 @@
 {
 "name": "RaceTrac",
 "full_name": "RaceTrac Petroleum, Inc.",
-"aliases": [
-"RaceTrac"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Convenience retail",
@@ -29373,9 +29125,7 @@
 {
 "name": "Buc-ee's",
 "full_name": "Buc-ee's, Ltd.",
-"aliases": [
-"Buc-ee's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Convenience retail",
@@ -29405,9 +29155,7 @@
 {
 "name": "Murphy USA",
 "full_name": "Murphy USA Inc.",
-"aliases": [
-"Murphy USA"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Convenience retail",
@@ -29435,9 +29183,7 @@
 {
 "name": "AutoZone",
 "full_name": "AutoZone, Inc.",
-"aliases": [
-"AutoZone"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Auto parts retail",
@@ -29528,9 +29274,7 @@
 {
 "name": "CarMax",
 "full_name": "CarMax, Inc.",
-"aliases": [
-"CarMax"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Used car retail",
@@ -29559,9 +29303,7 @@
 {
 "name": "AutoNation",
 "full_name": "AutoNation, Inc.",
-"aliases": [
-"AutoNation"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Auto retail",
@@ -29681,9 +29423,7 @@
 {
 "name": "Sonic Automotive",
 "full_name": "Sonic Automotive, Inc.",
-"aliases": [
-"Sonic Automotive"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Auto retail",
@@ -29743,9 +29483,7 @@
 {
 "name": "Carvana",
 "full_name": "Carvana Co.",
-"aliases": [
-"Carvana"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Online used car retail",
@@ -29844,7 +29582,6 @@
 "name": "Urban Outfitters",
 "full_name": "URBN",
 "aliases": [
-"Urban Outfitters",
 "Anthropologie",
 "Free People"
 ],
@@ -29877,9 +29614,7 @@
 {
 "name": "Victoria's Secret",
 "full_name": "Victoria's Secret & Co.",
-"aliases": [
-"Victoria's Secret"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel retail",
@@ -29908,9 +29643,7 @@
 {
 "name": "Children's Place",
 "full_name": "The Children's Place, Inc.",
-"aliases": [
-"Children's Place"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel retail",
@@ -29970,9 +29703,7 @@
 {
 "name": "Torrid",
 "full_name": "Torrid Holdings Inc.",
-"aliases": [
-"Torrid"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel retail",
@@ -30001,9 +29732,7 @@
 {
 "name": "Lands' End",
 "full_name": "Lands' End, Inc.",
-"aliases": [
-"Lands' End"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel retail",
@@ -30093,9 +29822,7 @@
 {
 "name": "Patagonia",
 "full_name": "Patagonia, Inc.",
-"aliases": [
-"Patagonia"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Outdoor apparel",
@@ -30123,9 +29850,7 @@
 {
 "name": "Carhartt",
 "full_name": "Carhartt, Inc.",
-"aliases": [
-"Carhartt"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Workwear",
@@ -30153,9 +29878,7 @@
 {
 "name": "Fanatics",
 "full_name": "Fanatics, Inc.",
-"aliases": [
-"Fanatics"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Sports merchandise",
@@ -30218,9 +29941,7 @@
 {
 "name": "Camping World",
 "full_name": "Camping World Holdings, Inc.",
-"aliases": [
-"Camping World"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Recreational vehicle retail",
@@ -30250,9 +29971,7 @@
 {
 "name": "Polaris",
 "full_name": "Polaris Inc.",
-"aliases": [
-"Polaris"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Powersports",
@@ -30281,9 +30000,7 @@
 {
 "name": "Harley-Davidson",
 "full_name": "Harley-Davidson, Inc.",
-"aliases": [
-"Harley-Davidson"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Motorcycles",
@@ -30343,9 +30060,7 @@
 {
 "name": "Planet Fitness",
 "full_name": "Planet Fitness, Inc.",
-"aliases": [
-"Planet Fitness"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Fitness clubs",
@@ -30531,9 +30246,7 @@
 {
 "name": "Steve Madden",
 "full_name": "Steven Madden, Ltd.",
-"aliases": [
-"Steve Madden"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Footwear",
@@ -30752,9 +30465,7 @@
 {
 "name": "Guess",
 "full_name": "Guess?, Inc.",
-"aliases": [
-"Guess"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel",
@@ -30783,9 +30494,7 @@
 {
 "name": "Skims",
 "full_name": "Skims Body, Inc.",
-"aliases": [
-"Skims"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel",
@@ -30816,9 +30525,7 @@
 {
 "name": "Warby Parker",
 "full_name": "Warby Parker Inc.",
-"aliases": [
-"Warby Parker"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Eyewear retail",
@@ -30877,9 +30584,7 @@
 {
 "name": "StarKist",
 "full_name": "StarKist Co.",
-"aliases": [
-"StarKist"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Seafood",
@@ -31040,7 +30745,6 @@
 "name": "Flowers Foods",
 "full_name": "Flowers Foods, Inc.",
 "aliases": [
-"Flowers Foods",
 "Nature's Own"
 ],
 "nature": "us.company",
@@ -31224,9 +30928,7 @@
 {
 "name": "J&J Snack Foods",
 "full_name": "J & J Snack Foods Corp.",
-"aliases": [
-"J&J Snack Foods"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Snacks",
@@ -31318,9 +31020,7 @@
 {
 "name": "Koch Foods",
 "full_name": "Koch Foods, Inc.",
-"aliases": [
-"Koch Foods"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Poultry",
@@ -31414,9 +31114,7 @@
 {
 "name": "Foster Farms",
 "full_name": "Foster Poultry Farms",
-"aliases": [
-"Foster Farms"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Poultry",
@@ -31509,9 +31207,7 @@
 {
 "name": "Johnsonville",
 "full_name": "Johnsonville, LLC",
-"aliases": [
-"Johnsonville"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Packaged meat",
@@ -31541,9 +31237,7 @@
 {
 "name": "Land O'Frost",
 "full_name": "Land O'Frost, Inc.",
-"aliases": [
-"Land O'Frost"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Packaged meat",
@@ -31609,7 +31303,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Plant-based food",
-"parent": "Mars, Incorporated",
+"parent": "Mars",
 "hq": "Battle Creek",
 "cities": [
 "Battle Creek"
@@ -31633,9 +31327,7 @@
 {
 "name": "Beyond Meat",
 "full_name": "Beyond Meat, Inc.",
-"aliases": [
-"Beyond Meat"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Plant-based food",
@@ -31727,9 +31419,7 @@
 {
 "name": "Chobani",
 "full_name": "Chobani, LLC",
-"aliases": [
-"Chobani"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Dairy",
@@ -31792,9 +31482,7 @@
 {
 "name": "Ben & Jerry's",
 "full_name": "Ben & Jerry's Homemade, Inc.",
-"aliases": [
-"Ben & Jerry's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Ice cream",
@@ -31853,9 +31541,7 @@
 {
 "name": "Welch's",
 "full_name": "Welch Foods Inc.",
-"aliases": [
-"Welch's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Beverages & juice",
@@ -31951,7 +31637,6 @@
 "name": "SC Johnson",
 "full_name": "S. C. Johnson & Son, Inc.",
 "aliases": [
-"SC Johnson",
 "庄臣"
 ],
 "nature": "us.company",
@@ -32047,7 +31732,6 @@
 "name": "Kenvue",
 "full_name": "Kenvue Inc.",
 "aliases": [
-"Kenvue",
 "Band-Aid",
 "Tylenol"
 ],
@@ -32143,9 +31827,7 @@
 {
 "name": "Herbalife",
 "full_name": "Herbalife Ltd.",
-"aliases": [
-"Herbalife"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Nutrition",
@@ -32206,9 +31888,7 @@
 {
 "name": "Olaplex",
 "full_name": "Olaplex Holdings, Inc.",
-"aliases": [
-"Olaplex"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Beauty",
@@ -32238,9 +31918,7 @@
 {
 "name": "Glossier",
 "full_name": "Glossier, Inc.",
-"aliases": [
-"Glossier"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Beauty",
@@ -32301,9 +31979,7 @@
 {
 "name": "Mary Kay",
 "full_name": "Mary Kay Inc.",
-"aliases": [
-"Mary Kay"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Beauty & direct sales",
@@ -32333,7 +32009,6 @@
 "name": "Amway",
 "full_name": "Amway Corp.",
 "aliases": [
-"Amway",
 "安利"
 ],
 "nature": "us.company",
@@ -32363,9 +32038,7 @@
 {
 "name": "Lifetime Brands",
 "full_name": "Lifetime Brands, Inc.",
-"aliases": [
-"Lifetime Brands"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Housewares",
@@ -32425,9 +32098,7 @@
 {
 "name": "Container Store",
 "full_name": "The Container Store Group, Inc.",
-"aliases": [
-"Container Store"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Home organisation retail",
@@ -32458,7 +32129,6 @@
 "name": "Crate & Barrel",
 "full_name": "Crate and Barrel Holdings, Inc.",
 "aliases": [
-"Crate & Barrel",
 "CB2"
 ],
 "nature": "us.company",
@@ -32489,9 +32159,7 @@
 {
 "name": "Ethan Allen",
 "full_name": "Ethan Allen Interiors Inc.",
-"aliases": [
-"Ethan Allen"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Furniture",
@@ -32552,9 +32220,7 @@
 {
 "name": "Rooms To Go",
 "full_name": "Rooms To Go, Inc.",
-"aliases": [
-"Rooms To Go"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Furniture retail",
@@ -32582,9 +32248,7 @@
 {
 "name": "Lovesac",
 "full_name": "The Lovesac Company",
-"aliases": [
-"Lovesac"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Furniture",
@@ -32644,9 +32308,7 @@
 {
 "name": "Traeger",
 "full_name": "Traeger, Inc.",
-"aliases": [
-"Traeger"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Outdoor cooking",
@@ -32708,9 +32370,7 @@
 {
 "name": "Dutch Bros",
 "full_name": "Dutch Bros Inc.",
-"aliases": [
-"Dutch Bros"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Coffee retail",
@@ -32770,9 +32430,7 @@
 {
 "name": "Krispy Kreme",
 "full_name": "Krispy Kreme, Inc.",
-"aliases": [
-"Krispy Kreme"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Bakery & coffee",
@@ -32833,9 +32491,7 @@
 {
 "name": "Portillo's",
 "full_name": "Portillo's Inc.",
-"aliases": [
-"Portillo's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Quick-service restaurants",
@@ -32864,9 +32520,7 @@
 {
 "name": "Dave & Buster's",
 "full_name": "Dave & Buster's Entertainment, Inc.",
-"aliases": [
-"Dave & Buster's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Entertainment dining",
@@ -32896,9 +32550,7 @@
 {
 "name": "Red Robin",
 "full_name": "Red Robin Gourmet Burgers, Inc.",
-"aliases": [
-"Red Robin"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Casual dining",
@@ -32926,9 +32578,7 @@
 {
 "name": "Denny's",
 "full_name": "Denny's Corporation",
-"aliases": [
-"Denny's"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Casual dining",
@@ -32988,9 +32638,7 @@
 {
 "name": "Aramark",
 "full_name": "Aramark",
-"aliases": [
-"Aramark"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Food & facilities services",
@@ -33214,9 +32862,7 @@
 {
 "name": "Loews Hotels",
 "full_name": "Loews Hotels Holding Corporation",
-"aliases": [
-"Loews Hotels"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Hotels",
@@ -33377,9 +33023,7 @@
 {
 "name": "Stitch Fix",
 "full_name": "Stitch Fix, Inc.",
-"aliases": [
-"Stitch Fix"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Online apparel retail",
@@ -33409,9 +33053,7 @@
 {
 "name": "Rent the Runway",
 "full_name": "Rent the Runway, Inc.",
-"aliases": [
-"Rent the Runway"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Fashion rental",
@@ -33441,9 +33083,7 @@
 {
 "name": "ThredUp",
 "full_name": "ThredUp Inc.",
-"aliases": [
-"ThredUp"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Online resale",
@@ -33564,9 +33204,7 @@
 {
 "name": "Newegg",
 "full_name": "Newegg Commerce, Inc.",
-"aliases": [
-"Newegg"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Online electronics retail",
@@ -33625,9 +33263,7 @@
 {
 "name": "Micro Center",
 "full_name": "Micro Electronics, Inc.",
-"aliases": [
-"Micro Center"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Electronics retail",
@@ -33720,14 +33356,13 @@
 "name": "Mars Petcare",
 "full_name": "Mars Petcare US, Inc.",
 "aliases": [
-"Mars Petcare",
 "Pedigree",
 "Royal Canin"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Pet care",
-"parent": "Mars, Incorporated",
+"parent": "Mars",
 "hq": "Franklin",
 "cities": [
 "Franklin"
@@ -33790,9 +33425,7 @@
 {
 "name": "Blue Buffalo",
 "full_name": "Blue Buffalo Company, Ltd.",
-"aliases": [
-"Blue Buffalo"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Pet food",
@@ -33822,9 +33455,7 @@
 {
 "name": "Freshpet",
 "full_name": "Freshpet, Inc.",
-"aliases": [
-"Freshpet"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Pet food",
@@ -33915,9 +33546,7 @@
 {
 "name": "GROWMARK",
 "full_name": "GROWMARK, Inc.",
-"aliases": [
-"GROWMARK"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Agricultural cooperative",
@@ -34072,9 +33701,7 @@
 {
 "name": "Tree Top",
 "full_name": "Tree Top, Inc.",
-"aliases": [
-"Tree Top"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Agricultural cooperative",
@@ -44232,9 +43859,7 @@
 {
 "name": "Lightsource bp",
 "full_name": "",
-"aliases": [
-"Lightsource BP"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Solar development",
@@ -47671,20 +47296,17 @@
 },
 {
 "name": "Entegris",
-"full_name": "Entegris, Inc.",
+"full_name": "",
 "aliases": [
-"Entegris"
+"Entegris Inc"
 ],
 "nature": "us.company",
-"industry": "Technology",
+"industry": "Energy, Utilities & Materials",
 "sub": "Semiconductor materials",
 "parent": "",
 "hq": "Billerica",
 "cities": [
-"Billerica",
-"Chaska",
-"Colorado Springs",
-"Hayward"
+"Billerica"
 ],
 "listed": "Nasdaq ENTG",
 "scale": "",
@@ -47692,7 +47314,6 @@
 "campus_site": "https://www.entegris.com/en/home/about-us/careers/campus-programs.html",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
@@ -69273,7 +68894,6 @@
 "name": "NVIDIA",
 "full_name": "NVIDIA Corporation",
 "aliases": [
-"Nvidia",
 "英伟达"
 ],
 "nature": "us.company",
@@ -70613,9 +70233,7 @@
 {
 "name": "Qorvo",
 "full_name": "Qorvo, Inc.",
-"aliases": [
-"Qorvo"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "RF chips",
@@ -70714,9 +70332,7 @@
 {
 "name": "Lumentum",
 "full_name": "Lumentum Holdings Inc.",
-"aliases": [
-"Lumentum"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Optical components",
@@ -70883,9 +70499,7 @@
 {
 "name": "Ambarella",
 "full_name": "Ambarella, Inc.",
-"aliases": [
-"Ambarella"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Vision processors",
@@ -70948,9 +70562,7 @@
 {
 "name": "Rambus",
 "full_name": "Rambus Inc.",
-"aliases": [
-"Rambus"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Memory interface chips",
@@ -70981,9 +70593,7 @@
 {
 "name": "SiTime",
 "full_name": "SiTime Corporation",
-"aliases": [
-"SiTime"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Timing chips",
@@ -71014,7 +70624,6 @@
 "name": "Silicon Labs",
 "full_name": "Silicon Laboratories Inc.",
 "aliases": [
-"Silicon Labs",
 "芯科科技"
 ],
 "nature": "us.company",
@@ -71045,9 +70654,7 @@
 {
 "name": "Synaptics",
 "full_name": "Synaptics Incorporated",
-"aliases": [
-"Synaptics"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Interface and IoT chips",
@@ -71077,9 +70684,7 @@
 {
 "name": "Semtech",
 "full_name": "Semtech Corporation",
-"aliases": [
-"Semtech"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Analog and IoT chips",
@@ -71109,9 +70714,7 @@
 {
 "name": "Power Integrations",
 "full_name": "Power Integrations, Inc.",
-"aliases": [
-"Power Integrations"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Power conversion chips",
@@ -71333,9 +70936,7 @@
 {
 "name": "FormFactor",
 "full_name": "FormFactor, Inc.",
-"aliases": [
-"FormFactor"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Wafer probe cards",
@@ -71366,9 +70967,7 @@
 {
 "name": "Cohu",
 "full_name": "Cohu, Inc.",
-"aliases": [
-"Cohu"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor test handlers",
@@ -71460,9 +71059,7 @@
 {
 "name": "Photronics",
 "full_name": "Photronics, Inc.",
-"aliases": [
-"Photronics"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Photomasks",
@@ -71586,9 +71183,7 @@
 {
 "name": "Impinj",
 "full_name": "Impinj, Inc.",
-"aliases": [
-"Impinj"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "RFID chips",
@@ -71617,9 +71212,7 @@
 {
 "name": "CEVA",
 "full_name": "CEVA, Inc.",
-"aliases": [
-"Ceva"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor IP",
@@ -71649,9 +71242,7 @@
 {
 "name": "PDF Solutions",
 "full_name": "PDF Solutions, Inc.",
-"aliases": [
-"PDF Solutions"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor analytics",
@@ -71808,9 +71399,7 @@
 {
 "name": "MaxLinear",
 "full_name": "MaxLinear, Inc.",
-"aliases": [
-"MaxLinear"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Broadband and connectivity chips",
@@ -71841,9 +71430,7 @@
 {
 "name": "QuickLogic",
 "full_name": "QuickLogic Corporation",
-"aliases": [
-"QuickLogic"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "FPGAs",
@@ -71905,9 +71492,7 @@
 {
 "name": "Netlist",
 "full_name": "Netlist, Inc.",
-"aliases": [
-"Netlist"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Memory modules",
@@ -72106,9 +71691,7 @@
 {
 "name": "Altera",
 "full_name": "Altera Corporation",
-"aliases": [
-"Altera"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "FPGAs",
@@ -72173,9 +71756,7 @@
 {
 "name": "SiFive",
 "full_name": "SiFive, Inc.",
-"aliases": [
-"SiFive"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "RISC-V processor IP",
@@ -72206,9 +71787,7 @@
 {
 "name": "Tenstorrent",
 "full_name": "Tenstorrent Inc.",
-"aliases": [
-"Tenstorrent"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "AI processors",
@@ -72271,9 +71850,7 @@
 {
 "name": "Groq",
 "full_name": "Groq, Inc.",
-"aliases": [
-"Groq"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "AI inference chips",
@@ -72366,9 +71943,7 @@
 {
 "name": "Etched",
 "full_name": "Etched.ai, Inc.",
-"aliases": [
-"Etched"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "AI chips",
@@ -72398,9 +71973,7 @@
 {
 "name": "d-Matrix",
 "full_name": "d-Matrix Corporation",
-"aliases": [
-"d-Matrix"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "AI inference chips",
@@ -72430,9 +72003,7 @@
 {
 "name": "Lightmatter",
 "full_name": "Lightmatter, Inc.",
-"aliases": [
-"Lightmatter"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Photonic computing",
@@ -72462,9 +72033,7 @@
 {
 "name": "Ayar Labs",
 "full_name": "Ayar Labs, Inc.",
-"aliases": [
-"Ayar Labs"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Optical interconnect",
@@ -72492,9 +72061,7 @@
 {
 "name": "Celestial AI",
 "full_name": "Celestial AI Inc.",
-"aliases": [
-"Celestial AI"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Photonic interconnect",
@@ -72523,9 +72090,7 @@
 {
 "name": "Rivos",
 "full_name": "Rivos Inc.",
-"aliases": [
-"Rivos"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "RISC-V server chips",
@@ -72554,9 +72119,7 @@
 {
 "name": "Mythic",
 "full_name": "Mythic, Inc.",
-"aliases": [
-"Mythic"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Analog AI chips",
@@ -72586,9 +72149,7 @@
 {
 "name": "Enfabrica",
 "full_name": "Enfabrica Corporation",
-"aliases": [
-"Enfabrica"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Networking chips",
@@ -72616,9 +72177,7 @@
 {
 "name": "Eliyan",
 "full_name": "Eliyan Corporation",
-"aliases": [
-"Eliyan"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Chiplet interconnect",
@@ -72648,9 +72207,7 @@
 {
 "name": "Efinix",
 "full_name": "Efinix, Inc.",
-"aliases": [
-"Efinix"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "FPGAs",
@@ -72710,9 +72267,7 @@
 {
 "name": "Silvaco",
 "full_name": "Silvaco Group, Inc.",
-"aliases": [
-"Silvaco"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "EDA software",
@@ -72742,9 +72297,7 @@
 {
 "name": "Arteris",
 "full_name": "Arteris, Inc.",
-"aliases": [
-"Arteris"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor IP",
@@ -72774,9 +72327,7 @@
 {
 "name": "Movellus",
 "full_name": "Movellus Circuits, Inc.",
-"aliases": [
-"Movellus"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor IP",
@@ -72807,9 +72358,7 @@
 {
 "name": "Atomera",
 "full_name": "Atomera Incorporated",
-"aliases": [
-"Atomera"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor materials IP",
@@ -72936,9 +72485,7 @@
 {
 "name": "Brewer Science",
 "full_name": "Brewer Science, Inc.",
-"aliases": [
-"Brewer Science"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor materials",
@@ -73062,9 +72609,7 @@
 {
 "name": "Plasma-Therm",
 "full_name": "Plasma-Therm LLC",
-"aliases": [
-"Plasma-Therm"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Etch and deposition equipment",
@@ -73094,9 +72639,7 @@
 {
 "name": "Intevac",
 "full_name": "Intevac, Inc.",
-"aliases": [
-"Intevac"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Thin-film equipment",
@@ -73190,9 +72733,7 @@
 {
 "name": "Avnet",
 "full_name": "Avnet, Inc.",
-"aliases": [
-"Avnet"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Electronic components distribution",
@@ -73381,7 +72922,6 @@
 "name": "Tektronix",
 "full_name": "Tektronix, Inc.",
 "aliases": [
-"Tektronix",
 "泰克"
 ],
 "nature": "us.company",
@@ -73413,7 +72953,6 @@
 "name": "Fluke",
 "full_name": "Fluke Corporation",
 "aliases": [
-"Fluke",
 "福禄克"
 ],
 "nature": "us.company",
@@ -73544,9 +73083,7 @@
 {
 "name": "AMETEK",
 "full_name": "AMETEK, Inc.",
-"aliases": [
-"Ametek"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Electronic instruments",
@@ -73608,7 +73145,6 @@
 "name": "Jabil",
 "full_name": "Jabil Inc.",
 "aliases": [
-"Jabil",
 "捷普"
 ],
 "nature": "us.company",
@@ -73678,7 +73214,6 @@
 "name": "Sanmina",
 "full_name": "Sanmina Corporation",
 "aliases": [
-"Sanmina",
 "新美亚"
 ],
 "nature": "us.company",
@@ -73745,9 +73280,7 @@
 {
 "name": "Plexus",
 "full_name": "Plexus Corp.",
-"aliases": [
-"Plexus"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Electronics manufacturing services",
@@ -73813,9 +73346,7 @@
 {
 "name": "Kimball Electronics",
 "full_name": "Kimball Electronics, Inc.",
-"aliases": [
-"Kimball Electronics"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Electronics manufacturing services",
@@ -73845,9 +73376,7 @@
 {
 "name": "Key Tronic",
 "full_name": "Key Tronic Corporation",
-"aliases": [
-"Key Tronic"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Electronics manufacturing services",
@@ -73942,9 +73471,7 @@
 {
 "name": "Vicor",
 "full_name": "Vicor Corporation",
-"aliases": [
-"Vicor"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Power modules",
@@ -74006,9 +73533,7 @@
 {
 "name": "Bel Fuse",
 "full_name": "Bel Fuse Inc.",
-"aliases": [
-"Bel Fuse"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Electronic components",
@@ -74070,9 +73595,7 @@
 {
 "name": "Littelfuse",
 "full_name": "Littelfuse, Inc.",
-"aliases": [
-"Littelfuse"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Circuit protection and sensors",
@@ -74103,7 +73626,6 @@
 "name": "Amphenol",
 "full_name": "Amphenol Corporation",
 "aliases": [
-"Amphenol",
 "安费诺"
 ],
 "nature": "us.company",
@@ -74169,7 +73691,6 @@
 "name": "Molex",
 "full_name": "Molex, LLC",
 "aliases": [
-"Molex",
 "莫仕"
 ],
 "nature": "us.company",
@@ -74200,9 +73721,7 @@
 {
 "name": "Belden",
 "full_name": "Belden Inc.",
-"aliases": [
-"Belden"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Networking cable and connectivity",
@@ -74364,9 +73883,7 @@
 {
 "name": "nLight",
 "full_name": "nLIGHT, Inc.",
-"aliases": [
-"nLight"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Semiconductor and fibre lasers",
@@ -74460,9 +73977,7 @@
 {
 "name": "Ciena",
 "full_name": "Ciena Corporation",
-"aliases": [
-"Ciena"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Optical networking",
@@ -74495,9 +74010,7 @@
 {
 "name": "Calix",
 "full_name": "Calix, Inc.",
-"aliases": [
-"Calix"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Broadband access",
@@ -74527,9 +74040,7 @@
 {
 "name": "ADTRAN",
 "full_name": "ADTRAN Holdings, Inc.",
-"aliases": [
-"Adtran"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Network access",
@@ -74592,9 +74103,7 @@
 {
 "name": "Ubiquiti",
 "full_name": "Ubiquiti Inc.",
-"aliases": [
-"Ubiquiti"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Networking hardware",
@@ -74625,7 +74134,6 @@
 "name": "NETGEAR",
 "full_name": "NETGEAR, Inc.",
 "aliases": [
-"Netgear",
 "网件"
 ],
 "nature": "us.company",
@@ -74689,9 +74197,7 @@
 {
 "name": "Harmonic",
 "full_name": "Harmonic Inc.",
-"aliases": [
-"Harmonic"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Video and broadband delivery",
@@ -74783,9 +74289,7 @@
 {
 "name": "Lantronix",
 "full_name": "Lantronix, Inc.",
-"aliases": [
-"Lantronix"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IoT hardware",
@@ -74815,9 +74319,7 @@
 {
 "name": "Inseego",
 "full_name": "Inseego Corp.",
-"aliases": [
-"Inseego"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Wireless broadband devices",
@@ -75011,9 +74513,7 @@
 {
 "name": "NetApp",
 "full_name": "NetApp, Inc.",
-"aliases": [
-"NetApp"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Data storage",
@@ -75238,9 +74738,7 @@
 {
 "name": "Solidigm",
 "full_name": "Solidigm",
-"aliases": [
-"Solidigm"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Solid-state drives",
@@ -75271,9 +74769,7 @@
 {
 "name": "Vertiv",
 "full_name": "Vertiv Holdings Co",
-"aliases": [
-"Vertiv"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Data-centre power and cooling",
@@ -75334,9 +74830,7 @@
 {
 "name": "Xerox",
 "full_name": "Xerox Holdings Corporation",
-"aliases": [
-"Xerox"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Printers and imaging",
@@ -75366,9 +74860,7 @@
 {
 "name": "Lexmark",
 "full_name": "Lexmark International, Inc.",
-"aliases": [
-"Lexmark"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Printers",
@@ -75400,7 +74892,6 @@
 "name": "Logitech",
 "full_name": "Logitech International S.A.",
 "aliases": [
-"Logitech",
 "罗技"
 ],
 "nature": "us.company",
@@ -75464,9 +74955,7 @@
 {
 "name": "Sonos",
 "full_name": "Sonos, Inc.",
-"aliases": [
-"Sonos"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Audio hardware",
@@ -75498,9 +74987,7 @@
 {
 "name": "GoPro",
 "full_name": "GoPro, Inc.",
-"aliases": [
-"GoPro"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Cameras",
@@ -75652,9 +75139,7 @@
 {
 "name": "Oura",
 "full_name": "Oura Health Oy",
-"aliases": [
-"Oura"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Wearables",
@@ -75683,9 +75168,7 @@
 {
 "name": "WHOOP",
 "full_name": "Whoop, Inc.",
-"aliases": [
-"Whoop"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Wearables",
@@ -75714,9 +75197,7 @@
 {
 "name": "Samsara",
 "full_name": "Samsara Inc.",
-"aliases": [
-"Samsara"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Connected operations hardware and cloud",
@@ -75749,9 +75230,7 @@
 {
 "name": "Magic Leap",
 "full_name": "Magic Leap, Inc.",
-"aliases": [
-"Magic Leap"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Augmented-reality headsets",
@@ -75781,9 +75260,7 @@
 {
 "name": "Kopin",
 "full_name": "Kopin Corporation",
-"aliases": [
-"Kopin"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Microdisplays",
@@ -75813,9 +75290,7 @@
 {
 "name": "Vuzix",
 "full_name": "Vuzix Corporation",
-"aliases": [
-"Vuzix"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Smart glasses",
@@ -75845,9 +75320,7 @@
 {
 "name": "Xperi",
 "full_name": "Xperi Inc.",
-"aliases": [
-"Xperi"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Consumer electronics technology",
@@ -76098,9 +75571,7 @@
 {
 "name": "Ouster",
 "full_name": "Ouster, Inc.",
-"aliases": [
-"Ouster"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Lidar sensors",
@@ -76195,9 +75666,7 @@
 {
 "name": "IonQ",
 "full_name": "IonQ, Inc.",
-"aliases": [
-"IonQ"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Quantum computing",
@@ -76261,9 +75730,7 @@
 {
 "name": "PsiQuantum",
 "full_name": "PsiQuantum Corp.",
-"aliases": [
-"PsiQuantum"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Quantum computing",
@@ -76294,9 +75761,7 @@
 {
 "name": "Quantinuum",
 "full_name": "Quantinuum Ltd",
-"aliases": [
-"Quantinuum"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Quantum computing",
@@ -76359,9 +75824,7 @@
 {
 "name": "Infleqtion",
 "full_name": "Infleqtion, Inc.",
-"aliases": [
-"Infleqtion"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Quantum computing and sensing",
@@ -76391,9 +75854,7 @@
 {
 "name": "Atom Computing",
 "full_name": "Atom Computing, Inc.",
-"aliases": [
-"Atom Computing"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Quantum computing",
@@ -76489,7 +75950,6 @@
 "name": "Boston Dynamics",
 "full_name": "Boston Dynamics, Inc.",
 "aliases": [
-"Boston Dynamics",
 "波士顿动力"
 ],
 "nature": "us.company",
@@ -76521,9 +75981,7 @@
 {
 "name": "Symbotic",
 "full_name": "Symbotic Inc.",
-"aliases": [
-"Symbotic"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Warehouse robotics",
@@ -76648,9 +76106,7 @@
 {
 "name": "Apptronik",
 "full_name": "Apptronik, Inc.",
-"aliases": [
-"Apptronik"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Humanoid robots",
@@ -76680,9 +76136,7 @@
 {
 "name": "Skydio",
 "full_name": "Skydio, Inc.",
-"aliases": [
-"Skydio"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Drones",
@@ -76748,9 +76202,7 @@
 {
 "name": "Shield AI",
 "full_name": "Shield AI, Inc.",
-"aliases": [
-"Shield AI"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Autonomous aircraft",
@@ -76812,9 +76264,7 @@
 {
 "name": "Epirus",
 "full_name": "Epirus, Inc.",
-"aliases": [
-"Epirus"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Directed-energy systems",
@@ -76844,9 +76294,7 @@
 {
 "name": "Zipline",
 "full_name": "Zipline International Inc.",
-"aliases": [
-"Zipline"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Delivery drones",
@@ -76939,9 +76387,7 @@
 {
 "name": "Dexterity",
 "full_name": "Dexterity, Inc.",
-"aliases": [
-"Dexterity"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Logistics robots",
@@ -76970,9 +76416,7 @@
 {
 "name": "Nuro",
 "full_name": "Nuro, Inc.",
-"aliases": [
-"Nuro"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Autonomous vehicles",
@@ -77035,9 +76479,7 @@
 {
 "name": "Waymo",
 "full_name": "Waymo LLC",
-"aliases": [
-"Waymo"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Autonomous vehicles",
@@ -77068,9 +76510,7 @@
 {
 "name": "Zoox",
 "full_name": "Zoox, Inc.",
-"aliases": [
-"Zoox"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Autonomous vehicles",
@@ -77168,9 +76608,7 @@
 {
 "name": "Applied Intuition",
 "full_name": "Applied Intuition, Inc.",
-"aliases": [
-"Applied Intuition"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Autonomy software and hardware",
@@ -77202,9 +76640,7 @@
 {
 "name": "Carbon Robotics",
 "full_name": "Carbon Robotics, Inc.",
-"aliases": [
-"Carbon Robotics"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Agricultural robots",
@@ -77367,7 +76803,6 @@
 "name": "Cognex",
 "full_name": "Cognex Corporation",
 "aliases": [
-"Cognex",
 "康耐视"
 ],
 "nature": "us.company",
@@ -77624,9 +77059,7 @@
 {
 "name": "Bright Machines",
 "full_name": "Bright Machines, Inc.",
-"aliases": [
-"Bright Machines"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Microfactory automation",
@@ -77654,9 +77087,7 @@
 {
 "name": "Machina Labs",
 "full_name": "Machina Labs, Inc.",
-"aliases": [
-"Machina Labs"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Robotic manufacturing",
@@ -77686,9 +77117,7 @@
 {
 "name": "Hadrian",
 "full_name": "Hadrian Automation, Inc.",
-"aliases": [
-"Hadrian"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Automated precision manufacturing",
@@ -89535,8 +88964,7 @@
 "name": "Leonardo DRS",
 "full_name": "",
 "aliases": [
-"DRS Technologies",
-"Leonardo DRS"
+"DRS Technologies"
 ],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -105199,32 +104627,29 @@
 {
 "name": "Yext",
 "full_name": "Yext, Inc.",
-"aliases": [
-"YEXT"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
-"sub": "Search software",
+"sub": "Digital presence platform",
 "parent": "",
 "hq": "New York",
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "NYSE YEXT",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.yext.com/careers",
 "system": "",
 "hires": [
-"graduate",
-"internship"
+"internship",
+"graduate"
 ],
-"roles": [
-"Software engineer"
-],
+"roles": [],
 "notes": "",
 "sources": [
-"https://www.yext.com/careers"
+"https://www.yext.com/careers",
+"https://www.yext.com/careers/interns-new-grads"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -106782,7 +106207,6 @@
 "name": "GE HealthCare",
 "full_name": "GE HealthCare Technologies Inc.",
 "aliases": [
-"GE Healthcare",
 "通用电气医疗"
 ],
 "nature": "us.company",
@@ -107808,7 +107232,6 @@
 "name": "Labcorp",
 "full_name": "Laboratory Corporation of America Holdings",
 "aliases": [
-"LabCorp",
 "Covance",
 "徕博科"
 ],
@@ -108178,7 +107601,6 @@
 "name": "PPD",
 "full_name": "Pharmaceutical Product Development, LLC",
 "aliases": [
-"PPD",
 "Thermo Fisher Clinical Research"
 ],
 "nature": "us.company",
@@ -108596,7 +108018,6 @@
 "name": "Cytiva",
 "full_name": "Global Life Sciences Solutions USA LLC",
 "aliases": [
-"Cytiva",
 "思拓凡"
 ],
 "nature": "us.company",
@@ -116064,9 +115485,7 @@
 {
 "name": "Fox Sports",
 "full_name": "",
-"aliases": [
-"FOX Sports"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Sports media",
@@ -117980,7 +117399,6 @@
 "name": "Time",
 "full_name": "Time USA, LLC",
 "aliases": [
-"TIME",
 "Time USA"
 ],
 "nature": "us.company",
@@ -118131,9 +117549,7 @@
 {
 "name": "Politico",
 "full_name": "Politico LLC",
-"aliases": [
-"POLITICO"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Political news",
@@ -119609,9 +119025,7 @@
 {
 "name": "PGA TOUR",
 "full_name": "PGA TOUR, Inc.",
-"aliases": [
-"PGA Tour"
-],
+"aliases": [],
 "nature": "us.nonprofit",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Professional golf",
@@ -121733,7 +121147,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -121763,7 +121177,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -121790,7 +121204,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "San Francisco",
 "cities": [
 "San Francisco"
@@ -121817,7 +121231,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -121842,7 +121256,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -121871,7 +121285,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -121900,7 +121314,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -121929,7 +121343,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media and marketing services",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122215,7 +121629,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Marketing data and technology",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "Conway",
 "cities": [
 "Conway"
@@ -122611,7 +122025,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122644,7 +122058,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "St. Louis",
 "cities": [
 "St. Louis"
@@ -122676,7 +122090,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122771,7 +122185,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "New York",
 "cities": [
 "New York"
@@ -125585,9 +124999,7 @@
 {
 "name": "Knight Foundation",
 "full_name": "John S. and James L. Knight Foundation",
-"aliases": [
-"Knight Foundation"
-],
+"aliases": [],
 "nature": "us.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Foundation",
@@ -139742,9 +139154,7 @@
 {
 "name": "Baker Donelson",
 "full_name": "Baker, Donelson, Bearman, Caldwell & Berkowitz, PC",
-"aliases": [
-"Baker Donelson"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Law firm",
@@ -150694,9 +150104,7 @@
 {
 "name": "Okta",
 "full_name": "Okta, Inc.",
-"aliases": [
-"OKTA"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Identity software",
@@ -150930,9 +150338,7 @@
 {
 "name": "Box",
 "full_name": "Box, Inc.",
-"aliases": [
-"BOX"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Content management software",
@@ -151129,9 +150535,7 @@
 {
 "name": "Ansys",
 "full_name": "Ansys, Inc.",
-"aliases": [
-"ANSYS"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Engineering simulation software",
@@ -152940,9 +152344,7 @@
 {
 "name": "Domo",
 "full_name": "Domo, Inc.",
-"aliases": [
-"DOMO"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Business intelligence software",
@@ -153544,7 +152946,6 @@
 "name": "Esri",
 "full_name": "Environmental Systems Research Institute, Inc.",
 "aliases": [
-"Esri",
 "ArcGIS"
 ],
 "nature": "us.company",
@@ -153618,7 +153019,6 @@
 "name": "PTC",
 "full_name": "PTC Inc.",
 "aliases": [
-"PTC",
 "PTC Creo"
 ],
 "nature": "us.company",
@@ -153691,9 +153091,7 @@
 {
 "name": "Altair",
 "full_name": "Altair Engineering Inc.",
-"aliases": [
-"Altair"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Engineering simulation software",
@@ -154534,9 +153932,7 @@
 {
 "name": "ADP",
 "full_name": "Automatic Data Processing, Inc.",
-"aliases": [
-"ADP"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "HR software and services",
@@ -154938,9 +154334,7 @@
 {
 "name": "Jamf",
 "full_name": "Jamf Holding Corp.",
-"aliases": [
-"JAMF"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Device management software",
@@ -155278,9 +154672,7 @@
 {
 "name": "Olo",
 "full_name": "Olo Inc.",
-"aliases": [
-"Olo"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Restaurant software",
@@ -155921,9 +155313,7 @@
 {
 "name": "Sentry",
 "full_name": "Functional Software, Inc. (Sentry)",
-"aliases": [
-"Sentry"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Developer tools",
@@ -156575,9 +155965,7 @@
 {
 "name": "athenahealth",
 "full_name": "athenahealth, Inc.",
-"aliases": [
-"athenahealth"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Healthcare IT",
@@ -156610,9 +155998,7 @@
 {
 "name": "MEDITECH",
 "full_name": "Medical Information Technology, Inc.",
-"aliases": [
-"MEDITECH"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Healthcare IT",
@@ -157909,7 +157295,6 @@
 "name": "LTIMindtree",
 "full_name": "LTIMindtree Limited (US operations)",
 "aliases": [
-"LTIMindtree",
 "L&T Infotech"
 ],
 "nature": "us.company",
@@ -157947,9 +157332,7 @@
 {
 "name": "Mphasis",
 "full_name": "Mphasis Corporation",
-"aliases": [
-"Mphasis"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IT services",
@@ -157984,9 +157367,7 @@
 {
 "name": "Hexaware",
 "full_name": "Hexaware Technologies Inc.",
-"aliases": [
-"Hexaware"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IT services",
@@ -158272,9 +157653,7 @@
 {
 "name": "Kyndryl",
 "full_name": "Kyndryl Holdings, Inc.",
-"aliases": [
-"Kyndryl"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IT services",
@@ -158564,9 +157943,7 @@
 {
 "name": "CDW",
 "full_name": "CDW Corporation",
-"aliases": [
-"CDW"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IT solutions",
@@ -158668,9 +158045,7 @@
 {
 "name": "ePlus",
 "full_name": "ePlus inc.",
-"aliases": [
-"ePlus"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IT solutions",
@@ -160656,9 +160031,7 @@
 {
 "name": "Gentex",
 "full_name": "Gentex Corporation",
-"aliases": [
-"Gentex"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
@@ -160688,9 +160061,7 @@
 {
 "name": "Visteon",
 "full_name": "Visteon Corporation",
-"aliases": [
-"Visteon"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
@@ -160717,9 +160088,7 @@
 {
 "name": "Adient",
 "full_name": "Adient plc",
-"aliases": [
-"Adient"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
@@ -160749,9 +160118,7 @@
 {
 "name": "Autoliv",
 "full_name": "Autoliv, Inc.",
-"aliases": [
-"Autoliv"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
@@ -160872,9 +160239,7 @@
 {
 "name": "Gentherm",
 "full_name": "Gentherm Incorporated",
-"aliases": [
-"Gentherm"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
@@ -160903,9 +160268,7 @@
 {
 "name": "Stoneridge",
 "full_name": "Stoneridge, Inc.",
-"aliases": [
-"Stoneridge"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
@@ -161495,9 +160858,7 @@
 {
 "name": "Copart",
 "full_name": "Copart, Inc.",
-"aliases": [
-"Copart"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Vehicle auctions",
@@ -161649,9 +161010,7 @@
 {
 "name": "ChargePoint",
 "full_name": "ChargePoint Holdings, Inc.",
-"aliases": [
-"ChargePoint"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "EV charging",
@@ -161678,9 +161037,7 @@
 {
 "name": "EVgo",
 "full_name": "EVgo Inc.",
-"aliases": [
-"EVgo"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "EV charging",
@@ -161734,9 +161091,7 @@
 {
 "name": "Motional",
 "full_name": "Motional AD Inc.",
-"aliases": [
-"Motional"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Autonomous vehicles",
@@ -161767,9 +161122,7 @@
 {
 "name": "Gatik",
 "full_name": "Gatik AI Inc.",
-"aliases": [
-"Gatik"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Autonomous trucking",
@@ -161831,9 +161184,7 @@
 {
 "name": "May Mobility",
 "full_name": "May Mobility, Inc.",
-"aliases": [
-"May Mobility"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Autonomous vehicles",
@@ -161863,9 +161214,7 @@
 {
 "name": "Uber Freight",
 "full_name": "Uber Freight LLC",
-"aliases": [
-"Uber Freight"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Freight brokerage",
@@ -162343,9 +161692,7 @@
 {
 "name": "Republic Airways",
 "full_name": "Republic Airways Holdings Inc.",
-"aliases": [
-"Republic Airways"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Regional airline",
@@ -162559,9 +161906,7 @@
 {
 "name": "Cape Air",
 "full_name": "Hyannis Air Service, Inc.",
-"aliases": [
-"Cape Air"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Regional airline",
@@ -162588,9 +161933,7 @@
 {
 "name": "Wheels Up",
 "full_name": "Wheels Up Experience Inc.",
-"aliases": [
-"Wheels Up"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Private aviation",
@@ -162619,9 +161962,7 @@
 {
 "name": "NetJets",
 "full_name": "NetJets Inc.",
-"aliases": [
-"NetJets"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Private aviation",
@@ -162651,9 +161992,7 @@
 {
 "name": "Flexjet",
 "full_name": "Flexjet, LLC",
-"aliases": [
-"Flexjet"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Private aviation",
@@ -163713,7 +163052,6 @@
 "name": "Amtrak",
 "full_name": "National Railroad Passenger Corporation",
 "aliases": [
-"Amtrak",
 "美国国家铁路客运公司"
 ],
 "nature": "us.state",
@@ -163747,7 +163085,6 @@
 "name": "Brightline",
 "full_name": "Brightline Holdings LLC",
 "aliases": [
-"Brightline",
 "Virgin Trains USA"
 ],
 "nature": "us.company",
@@ -163777,9 +163114,7 @@
 {
 "name": "GATX",
 "full_name": "GATX Corporation",
-"aliases": [
-"GATX"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Railcar leasing",
@@ -163870,9 +163205,7 @@
 {
 "name": "Metra",
 "full_name": "Northeast Illinois Regional Commuter Railroad Corporation",
-"aliases": [
-"Metra"
-],
+"aliases": [],
 "nature": "us.government",
 "industry": "Transportation & Automotive",
 "sub": "Commuter rail",
@@ -164117,9 +163450,7 @@
 {
 "name": "Sound Transit",
 "full_name": "Central Puget Sound Regional Transit Authority",
-"aliases": [
-"Sound Transit"
-],
+"aliases": [],
 "nature": "us.government",
 "industry": "Transportation & Automotive",
 "sub": "Transit agency",
@@ -164149,9 +163480,7 @@
 {
 "name": "NJ TRANSIT",
 "full_name": "New Jersey Transit Corporation",
-"aliases": [
-"NJ Transit"
-],
+"aliases": [],
 "nature": "us.government",
 "industry": "Transportation & Automotive",
 "sub": "Transit agency",
@@ -164248,9 +163577,7 @@
 {
 "name": "King County Metro",
 "full_name": "King County Metro Transit",
-"aliases": [
-"King County Metro"
-],
+"aliases": [],
 "nature": "us.government",
 "industry": "Transportation & Automotive",
 "sub": "Transit agency",
@@ -165351,7 +164678,6 @@
 "name": "RXO",
 "full_name": "RXO, Inc.",
 "aliases": [
-"RXO",
 "Coyote"
 ],
 "nature": "us.company",
@@ -165733,9 +165059,7 @@
 {
 "name": "Hub Group",
 "full_name": "Hub Group, Inc.",
-"aliases": [
-"Hub Group"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Intermodal",
@@ -165796,7 +165120,6 @@
 "name": "ArcBest",
 "full_name": "ArcBest Corporation",
 "aliases": [
-"ArcBest",
 "ABF Freight"
 ],
 "nature": "us.company",
@@ -165857,9 +165180,7 @@
 {
 "name": "Forward Air",
 "full_name": "Forward Air Corporation",
-"aliases": [
-"Forward Air"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Freight",
@@ -166093,9 +165414,7 @@
 {
 "name": "Pitt Ohio",
 "full_name": "Pitt Ohio Express, LLC",
-"aliases": [
-"Pitt Ohio"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Less-than-truckload",
@@ -166218,7 +165537,6 @@
 "name": "Crete Carrier",
 "full_name": "Crete Carrier Corporation",
 "aliases": [
-"Crete Carrier",
 "Shaffer Trucking"
 ],
 "nature": "us.company",
@@ -166410,9 +165728,7 @@
 {
 "name": "Loadsmart",
 "full_name": "Loadsmart, Inc.",
-"aliases": [
-"Loadsmart"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Freight technology",
@@ -166468,9 +165784,7 @@
 {
 "name": "FourKites",
 "full_name": "FourKites, Inc.",
-"aliases": [
-"FourKites"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Supply chain visibility",
@@ -166773,9 +166087,7 @@
 {
 "name": "Veho",
 "full_name": "Veho Technologies, Inc.",
-"aliases": [
-"Veho"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Parcel delivery",
@@ -166965,7 +166277,6 @@
 "name": "Saltchuk",
 "full_name": "Saltchuk Resources, Inc.",
 "aliases": [
-"Saltchuk",
 "Foss Maritime",
 "Tote"
 ],
@@ -167283,9 +166594,7 @@
 {
 "name": "Holman",
 "full_name": "Holman Enterprises",
-"aliases": [
-"Holman"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Fleet leasing & dealerships",

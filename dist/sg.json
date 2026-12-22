@@ -80,7 +80,6 @@
 "name": "UOB",
 "full_name": "United Overseas Bank Limited",
 "aliases": [
-"UOB",
 "大华银行",
 "大华"
 ],
@@ -1406,7 +1405,6 @@
 "full_name": "Singapore Life Pte. Ltd.",
 "aliases": [
 "Singlife with Aviva",
-"Singlife",
 "Aviva Singapore"
 ],
 "nature": "sg.company",
@@ -1605,7 +1603,6 @@
 "name": "GIC",
 "full_name": "GIC Private Limited",
 "aliases": [
-"GIC",
 "Government of Singapore Investment Corporation",
 "新加坡政府投资公司"
 ],
@@ -1644,7 +1641,8 @@
 "full_name": "Temasek Holdings (Private) Limited",
 "aliases": [
 "Temasek Holdings",
-"淡马锡"
+"淡马锡",
+"Temasek Holdings (Private) Limited"
 ],
 "nature": "sg.state",
 "industry": "Finance & Professional Services",
@@ -2117,7 +2115,6 @@
 "name": "Optiver",
 "full_name": "Optiver Asia Pacific",
 "aliases": [
-"Optiver",
 "欧普提"
 ],
 "nature": "sg.company",
@@ -2190,9 +2187,7 @@
 {
 "name": "Citadel Securities",
 "full_name": "Citadel Securities (Singapore) Pte. Ltd.",
-"aliases": [
-"Citadel Securities"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Market making",
@@ -2291,9 +2286,7 @@
 {
 "name": "Flow Traders",
 "full_name": "Flow Traders Asia Pte. Ltd.",
-"aliases": [
-"Flow Traders"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Market making",
@@ -2397,9 +2390,7 @@
 {
 "name": "Jump Trading",
 "full_name": "Jump Trading Singapore",
-"aliases": [
-"Jump Trading"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Quantitative trading",
@@ -2562,9 +2553,7 @@
 {
 "name": "Marshall Wace",
 "full_name": "Marshall Wace Asia Pte. Ltd.",
-"aliases": [
-"Marshall Wace"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Hedge fund",
@@ -2869,7 +2858,6 @@
 "name": "Nium",
 "full_name": "Nium Pte. Ltd.",
 "aliases": [
-"Nium",
 "InstaReM"
 ],
 "nature": "sg.company",
@@ -2934,9 +2922,7 @@
 {
 "name": "Endowus",
 "full_name": "Endowus Singapore Pte. Ltd.",
-"aliases": [
-"Endowus"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Wealth fintech",
@@ -2967,9 +2953,7 @@
 {
 "name": "StashAway",
 "full_name": "StashAway Pte. Ltd.",
-"aliases": [
-"StashAway"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Wealth fintech",
@@ -3000,9 +2984,7 @@
 {
 "name": "Syfe",
 "full_name": "Syfe Pte. Ltd.",
-"aliases": [
-"Syfe"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Wealth fintech",
@@ -3034,7 +3016,6 @@
 "name": "Aspire",
 "full_name": "Aspire Fintech Pte. Ltd.",
 "aliases": [
-"Aspire",
 "Aspire Finance"
 ],
 "nature": "sg.company",
@@ -3068,8 +3049,7 @@
 "name": "GXS Bank",
 "full_name": "GXS Bank Pte. Ltd.",
 "aliases": [
-"GXS",
-"GXS Bank"
+"GXS"
 ],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
@@ -3133,7 +3113,6 @@
 "name": "MariBank",
 "full_name": "MariBank Singapore Private Limited",
 "aliases": [
-"MariBank",
 "Sea Bank"
 ],
 "nature": "sg.company",
@@ -3195,7 +3174,6 @@
 "name": "Crypto.com",
 "full_name": "Foris DAX Asia Pte. Ltd.",
 "aliases": [
-"Crypto.com",
 "Foris DAX"
 ],
 "nature": "sg.company",
@@ -3257,9 +3235,7 @@
 {
 "name": "Thunes",
 "full_name": "Thunes Pte. Ltd.",
-"aliases": [
-"Thunes"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Fintech / payments",
@@ -3359,7 +3335,6 @@
 "name": "Ant International",
 "full_name": "Ant International Pte. Ltd.",
 "aliases": [
-"Ant International",
 "Antom",
 "Alipay+",
 "蚂蚁国际"
@@ -3395,7 +3370,6 @@
 "name": "Funding Societies",
 "full_name": "Funding Societies Pte. Ltd.",
 "aliases": [
-"Funding Societies",
 "Modalku"
 ],
 "nature": "sg.company",
@@ -4363,8 +4337,7 @@
 "name": "Moore Singapore",
 "full_name": "Moore Stephens LLP",
 "aliases": [
-"Moore Stephens",
-"Moore Singapore"
+"Moore Stephens"
 ],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
@@ -4424,9 +4397,7 @@
 {
 "name": "Nexia TS",
 "full_name": "Nexia TS Pte Ltd",
-"aliases": [
-"Nexia TS"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Mid-tier accounting",
@@ -5275,7 +5246,6 @@
 "full_name": "Baker & McKenzie.Wong & Leow",
 "aliases": [
 "Baker McKenzie",
-"Baker McKenzie Wong & Leow",
 "贝克·麦坚时"
 ],
 "nature": "sg.company",
@@ -5381,7 +5351,6 @@
 "full_name": "Dentons Rodyk & Davidson LLP",
 "aliases": [
 "Dentons",
-"Dentons Rodyk",
 "大成"
 ],
 "nature": "sg.company",
@@ -5580,8 +5549,7 @@
 "name": "Morgan Lewis Stamford",
 "full_name": "Morgan, Lewis & Bockius LLP, Singapore (Morgan Lewis Stamford LLC)",
 "aliases": [
-"Morgan Lewis",
-"Morgan Lewis Stamford"
+"Morgan Lewis"
 ],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
@@ -5647,9 +5615,7 @@
 {
 "name": "Lee & Lee",
 "full_name": "Lee & Lee",
-"aliases": [
-"Lee & Lee"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Law firm (Singapore)",
@@ -5746,7 +5712,6 @@
 "full_name": "Phillip Securities Pte Ltd",
 "aliases": [
 "Phillip Capital",
-"Phillip Securities",
 "辉立证券"
 ],
 "nature": "sg.company",
@@ -7536,9 +7501,7 @@
 {
 "name": "Pavilion Capital",
 "full_name": "Pavilion Capital International Pte. Ltd.",
-"aliases": [
-"Pavilion Capital"
-],
+"aliases": [],
 "nature": "sg.state",
 "industry": "Finance & Professional Services",
 "sub": "Investment company",
@@ -8452,7 +8415,6 @@
 "name": "Agoda",
 "full_name": "Agoda Services Co., Ltd. (Singapore)",
 "aliases": [
-"Agoda",
 "Booking Holdings",
 "安可达"
 ],
@@ -9015,9 +8977,7 @@
 {
 "name": "Carousell",
 "full_name": "Carousell Group",
-"aliases": [
-"Carousell"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Online marketplace",
@@ -9052,9 +9012,7 @@
 {
 "name": "ShopBack",
 "full_name": "ShopBack Pte. Ltd.",
-"aliases": [
-"ShopBack"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Cashback and e-commerce",
@@ -9089,9 +9047,7 @@
 {
 "name": "PropertyGuru",
 "full_name": "PropertyGuru Group Limited",
-"aliases": [
-"PropertyGuru"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Property platform",
@@ -9156,9 +9112,7 @@
 {
 "name": "Ninja Van",
 "full_name": "Ninja Logistics Pte. Ltd.",
-"aliases": [
-"Ninja Van"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Logistics technology",
@@ -11701,7 +11655,6 @@
 "name": "Seatrium",
 "full_name": "Seatrium Limited",
 "aliases": [
-"Seatrium",
 "Sembcorp Marine",
 "Keppel O&M",
 "胜科海事"
@@ -11956,7 +11909,6 @@
 "name": "Scoot",
 "full_name": "Scoot Pte. Ltd.",
 "aliases": [
-"Scoot",
 "酷航"
 ],
 "nature": "sg.state",
@@ -12166,7 +12118,6 @@
 "name": "SP Group",
 "full_name": "SP Group (Singapore Power Limited)",
 "aliases": [
-"SP Group",
 "Singapore Power",
 "新加坡能源集团"
 ],
@@ -15012,42 +14963,6 @@
 "website": "https://www.csa.gov.sg"
 },
 {
-"name": "Temasek Holdings",
-"full_name": "Temasek Holdings (Private) Limited",
-"aliases": [
-"Temasek",
-"淡马锡"
-],
-"nature": "sg.state",
-"industry": "Technology, Industry & Government",
-"sub": "Investment company",
-"parent": "Ministry of Finance",
-"hq": "Singapore",
-"cities": [
-"Singapore"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship",
-"experienced"
-],
-"roles": [
-"Investment analyst"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.temasek.com.sg/en/careers"
-],
-"website": "https://www.temasek.com.sg"
-},
-{
 "name": "National Research Foundation Singapore",
 "full_name": "National Research Foundation, Singapore",
 "aliases": [
@@ -15485,9 +15400,7 @@
 {
 "name": "Pavilion Energy",
 "full_name": "Pavilion Energy Pte. Ltd.",
-"aliases": [
-"Pavilion Energy"
-],
+"aliases": [],
 "nature": "sg.state",
 "industry": "Technology, Industry & Government",
 "sub": "LNG and energy",
@@ -16874,9 +16787,7 @@
 {
 "name": "Zalora",
 "full_name": "Zalora",
-"aliases": [
-"Zalora"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Online fashion",
@@ -19085,9 +18996,7 @@
 {
 "name": "Tuas Power",
 "full_name": "Tuas Power",
-"aliases": [
-"Tuas Power"
-],
+"aliases": [],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Power generation",

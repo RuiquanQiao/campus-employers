@@ -229,9 +229,7 @@
 {
 "name": "Targobank",
 "full_name": "TARGOBANK AG",
-"aliases": [
-"TARGOBANK"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Retail bank",
@@ -955,7 +953,6 @@
 "name": "DZ Bank",
 "full_name": "DZ BANK AG Deutsche Zentral-Genossenschaftsbank",
 "aliases": [
-"DZ BANK",
 "德国中央合作银行"
 ],
 "nature": "de.company",
@@ -5759,9 +5756,7 @@
 {
 "name": "PAYONE",
 "full_name": "PAYONE GmbH",
-"aliases": [
-"Payone"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Payments",
@@ -7787,9 +7782,7 @@
 {
 "name": "Kaefer",
 "full_name": "KAEFER SE & Co. KG",
-"aliases": [
-"KAEFER"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Insulation, scaffolding and interior finishing",
@@ -8022,9 +8015,7 @@
 {
 "name": "Peri",
 "full_name": "PERI SE",
-"aliases": [
-"PERI"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Formwork and scaffolding",
@@ -8057,9 +8048,7 @@
 {
 "name": "Dreßler Bau",
 "full_name": "Dreßler Bau GmbH",
-"aliases": [
-"Dressler Bau"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building construction",
@@ -8739,9 +8728,7 @@
 {
 "name": "Vivawest",
 "full_name": "Vivawest GmbH",
-"aliases": [
-"VIVAWEST"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Residential real estate",
@@ -9201,9 +9188,7 @@
 {
 "name": "Groß & Partner",
 "full_name": "Groß & Partner Grundstücksentwicklungsgesellschaft mbH",
-"aliases": [
-"Gross & Partner"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Project development",
@@ -13652,9 +13637,7 @@
 {
 "name": "Huf Haus",
 "full_name": "HUF HAUS GmbH u. Co. KG",
-"aliases": [
-"HUF HAUS"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Prefabricated housebuilding",
@@ -14343,9 +14326,7 @@
 {
 "name": "J. MAYER H.",
 "full_name": "J. MAYER H. und Partner, Architekten mbB",
-"aliases": [
-"J. Mayer H."
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture",
@@ -14822,7 +14803,7 @@
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Confectionery, food and pet care",
-"parent": "Mars, Incorporated",
+"parent": "Mars",
 "hq": "Verden",
 "cities": [
 "Verden"
@@ -15846,7 +15827,6 @@
 "name": "HiPP",
 "full_name": "HiPP GmbH & Co. Vertrieb KG",
 "aliases": [
-"Hipp",
 "喜宝"
 ],
 "nature": "de.company",
@@ -16129,9 +16109,7 @@
 {
 "name": "Frosta",
 "full_name": "FRoSTA AG",
-"aliases": [
-"FRoSTA"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Frozen food",
@@ -17573,7 +17551,6 @@
 "name": "Puma",
 "full_name": "PUMA SE",
 "aliases": [
-"PUMA",
 "彪马"
 ],
 "nature": "de.company",
@@ -17820,9 +17797,7 @@
 {
 "name": "Vaude",
 "full_name": "VAUDE Sport GmbH & Co. KG",
-"aliases": [
-"VAUDE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Outdoor apparel and equipment",
@@ -18284,9 +18259,7 @@
 {
 "name": "Snipes",
 "full_name": "SNIPES SE",
-"aliases": [
-"SNIPES"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Sneaker and streetwear retail",
@@ -18403,7 +18376,6 @@
 "name": "Playmobil",
 "full_name": "Horst Brandstätter Group",
 "aliases": [
-"PLAYMOBIL",
 "geobra Brandstätter",
 "摩比世界"
 ],
@@ -18568,7 +18540,6 @@
 "name": "Aldi Süd",
 "full_name": "ALDI SÜD Dienstleistungs-SE & Co. oHG",
 "aliases": [
-"ALDI SÜD",
 "Aldi Sued",
 "奥乐齐"
 ],
@@ -18603,7 +18574,6 @@
 "name": "Aldi Nord",
 "full_name": "ALDI Einkauf SE & Co. oHG",
 "aliases": [
-"ALDI Nord",
 "奥乐齐"
 ],
 "nature": "de.company",
@@ -18668,9 +18638,7 @@
 {
 "name": "Penny",
 "full_name": "PENNY Markt GmbH",
-"aliases": [
-"PENNY"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Discount supermarkets",
@@ -18763,7 +18731,6 @@
 "name": "Edeka",
 "full_name": "EDEKA ZENTRALE Stiftung & Co. KG",
 "aliases": [
-"EDEKA",
 "Edeka Zentrale",
 "Edeka-Verbund"
 ],
@@ -19116,9 +19083,7 @@
 {
 "name": "Norma",
 "full_name": "NORMA Lebensmittelfilialbetrieb Stiftung & Co. KG",
-"aliases": [
-"NORMA"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Discount supermarkets",
@@ -19278,7 +19243,6 @@
 "name": "Rossmann",
 "full_name": "Dirk Rossmann GmbH",
 "aliases": [
-"ROSSMANN",
 "罗斯曼"
 ],
 "nature": "de.company",
@@ -19771,9 +19735,7 @@
 {
 "name": "Hornbach",
 "full_name": "Hornbach Holding AG & Co. KGaA",
-"aliases": [
-"HORNBACH"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "DIY retail",
@@ -21322,9 +21284,7 @@
 {
 "name": "Nordsee",
 "full_name": "NORDSEE GmbH",
-"aliases": [
-"NORDSEE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Seafood restaurants",
@@ -21536,9 +21496,7 @@
 {
 "name": "Meggle",
 "full_name": "MEGGLE GmbH & Co. KG",
-"aliases": [
-"MEGGLE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Dairy and pharmaceutical lactose",
@@ -21916,9 +21874,7 @@
 {
 "name": "Bogner",
 "full_name": "Willy Bogner GmbH & Co. KGaA",
-"aliases": [
-"BOGNER"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Consumer & Retail",
 "sub": "Luxury sportswear",
@@ -23140,7 +23096,6 @@
 "name": "Hamburg Wasser",
 "full_name": "Hamburger Wasserwerke GmbH",
 "aliases": [
-"HAMBURG WASSER",
 "Hamburger Stadtentwässerung"
 ],
 "nature": "de.state",
@@ -32587,9 +32542,7 @@
 {
 "name": "Südvers",
 "full_name": "SÜDVERS Holding GmbH & Co. KG",
-"aliases": [
-"SÜDVERS"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Insurance broking",
@@ -32648,9 +32601,7 @@
 {
 "name": "FERI",
 "full_name": "FERI AG",
-"aliases": [
-"Feri"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Wealth management and investment research",
@@ -32830,9 +32781,7 @@
 {
 "name": "SCHUFA",
 "full_name": "SCHUFA Holding AG",
-"aliases": [
-"Schufa"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit bureau",
@@ -33453,9 +33402,7 @@
 {
 "name": "HANSAINVEST",
 "full_name": "HANSAINVEST Hanseatische Investment-GmbH",
-"aliases": [
-"Hansainvest"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Fund administration",
@@ -33575,9 +33522,7 @@
 {
 "name": "ACATIS",
 "full_name": "ACATIS Investment Kapitalverwaltungsgesellschaft mbH",
-"aliases": [
-"Acatis"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
@@ -33604,9 +33549,7 @@
 {
 "name": "PATRIZIA",
 "full_name": "PATRIZIA SE",
-"aliases": [
-"Patrizia"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Real assets investment management",
@@ -34531,8 +34474,7 @@
 "name": "ODDO BHF",
 "full_name": "ODDO BHF SE",
 "aliases": [
-"BHF Bank",
-"Oddo BHF"
+"BHF Bank"
 ],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
@@ -35301,9 +35243,7 @@
 {
 "name": "capiton",
 "full_name": "capiton AG",
-"aliases": [
-"Capiton"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity (mid-market)",
@@ -35364,9 +35304,7 @@
 {
 "name": "AFINUM",
 "full_name": "AFINUM Management GmbH",
-"aliases": [
-"Afinum"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity (mid-market)",
@@ -35396,9 +35334,7 @@
 {
 "name": "AURELIUS",
 "full_name": "AURELIUS Group",
-"aliases": [
-"Aurelius"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Private equity (special situations)",
@@ -36522,9 +36458,7 @@
 {
 "name": "smava",
 "full_name": "smava GmbH",
-"aliases": [
-"Smava"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Fintech (loan comparison)",
@@ -36698,9 +36632,7 @@
 {
 "name": "LIQID",
 "full_name": "LIQID Investments GmbH",
-"aliases": [
-"Liqid"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Fintech (digital wealth management)",
@@ -36900,9 +36832,7 @@
 {
 "name": "COMPEON",
 "full_name": "COMPEON GmbH",
-"aliases": [
-"Compeon"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Fintech (SME financing platform)",
@@ -36925,33 +36855,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.compeon.de"
-},
-{
-"name": "creditshelf",
-"full_name": "creditshelf AG",
-"aliases": [],
-"nature": "de.company",
-"industry": "Banking & Financial Services",
-"sub": "Fintech (SME lending)",
-"parent": "",
-"hq": "Frankfurt",
-"cities": [
-"Frankfurt"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.creditshelf.com"
 },
 {
 "name": "Exporo",
@@ -41236,7 +41139,6 @@
 "name": "Straßen.NRW",
 "full_name": "Landesbetrieb Straßenbau Nordrhein-Westfalen",
 "aliases": [
-"Straßen.NRW",
 "Landesbetrieb Straßenbau NRW"
 ],
 "nature": "de.government",
@@ -43839,7 +43741,6 @@
 "name": "Zeiss",
 "full_name": "Carl Zeiss AG",
 "aliases": [
-"ZEISS",
 "Carl Zeiss",
 "ZEISS SMT",
 "蔡司"
@@ -44813,9 +44714,7 @@
 {
 "name": "Centrotherm",
 "full_name": "centrotherm international AG",
-"aliases": [
-"centrotherm"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Thermal process equipment for semiconductors",
@@ -44845,9 +44744,7 @@
 {
 "name": "Von Ardenne",
 "full_name": "VON ARDENNE GmbH",
-"aliases": [
-"VON ARDENNE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Vacuum coating equipment",
@@ -45712,9 +45609,7 @@
 {
 "name": "Scanlab",
 "full_name": "SCANLAB GmbH",
-"aliases": [
-"SCANLAB"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Laser scan systems",
@@ -45744,9 +45639,7 @@
 {
 "name": "Raylase",
 "full_name": "RAYLASE GmbH",
-"aliases": [
-"RAYLASE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Laser deflection units",
@@ -46598,7 +46491,6 @@
 "name": "Gossen Metrawatt",
 "full_name": "GMC-I Messtechnik GmbH",
 "aliases": [
-"Gossen Metrawatt",
 "GMC-I"
 ],
 "nature": "de.company",
@@ -46660,9 +46552,7 @@
 {
 "name": "Vitronic",
 "full_name": "VITRONIC Dr.-Ing. Stein Bildverarbeitungssysteme GmbH",
-"aliases": [
-"VITRONIC"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Machine vision and traffic enforcement systems",
@@ -47045,7 +46935,6 @@
 "name": "Varta",
 "full_name": "VARTA AG",
 "aliases": [
-"VARTA",
 "瓦尔塔"
 ],
 "nature": "de.company",
@@ -47198,9 +47087,7 @@
 {
 "name": "Rutronik",
 "full_name": "Rutronik Elektronische Bauelemente GmbH",
-"aliases": [
-"RUTRONIK"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Electronic components distribution",
@@ -47293,7 +47180,6 @@
 "name": "Katek",
 "full_name": "KATEK SE",
 "aliases": [
-"KATEK",
 "Beflex",
 "Limtronik"
 ],
@@ -47522,9 +47408,7 @@
 {
 "name": "Medion",
 "full_name": "MEDION AG",
-"aliases": [
-"MEDION"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Consumer electronics and computers",
@@ -47553,9 +47437,7 @@
 {
 "name": "Cherry",
 "full_name": "Cherry SE",
-"aliases": [
-"CHERRY"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Keyboards, mice and peripherals",
@@ -47598,7 +47480,7 @@
 "cities": [
 "Paderborn"
 ],
-"listed": "NYSE DBD",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://eeug.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/requisitions?mode=location",
@@ -47686,9 +47568,7 @@
 {
 "name": "Loewe",
 "full_name": "Loewe Technology GmbH",
-"aliases": [
-"Loewe"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Televisions and home entertainment",
@@ -48682,9 +48562,7 @@
 {
 "name": "Phytec",
 "full_name": "PHYTEC Messtechnik GmbH",
-"aliases": [
-"PHYTEC"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Embedded system modules",
@@ -48743,9 +48621,7 @@
 {
 "name": "Data Modul",
 "full_name": "DATA MODUL AG",
-"aliases": [
-"DATA MODUL"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Displays and embedded systems",
@@ -48775,9 +48651,7 @@
 {
 "name": "Glyn",
 "full_name": "GLYN GmbH & Co. KG",
-"aliases": [
-"GLYN"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Electronic components distribution",
@@ -50655,9 +50529,7 @@
 {
 "name": "Agaplesion",
 "full_name": "AGAPLESION gAG",
-"aliases": [
-"AGAPLESION"
-],
+"aliases": [],
 "nature": "de.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Nonprofit hospital group (Christian)",
@@ -51182,9 +51054,7 @@
 {
 "name": "Diakovere",
 "full_name": "DIAKOVERE gGmbH",
-"aliases": [
-"DIAKOVERE"
-],
+"aliases": [],
 "nature": "de.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Nonprofit hospitals and care (Protestant)",
@@ -57454,7 +57324,6 @@
 "full_name": "U.I. Lapp GmbH",
 "aliases": [
 "Lapp Group",
-"LAPP",
 "缆普"
 ],
 "nature": "de.company",
@@ -57619,7 +57488,6 @@
 "name": "Sick",
 "full_name": "SICK AG",
 "aliases": [
-"SICK",
 "西克"
 ],
 "nature": "de.company",
@@ -57930,7 +57798,6 @@
 "name": "Krohne",
 "full_name": "KROHNE Messtechnik GmbH",
 "aliases": [
-"KROHNE",
 "科隆"
 ],
 "nature": "de.company",
@@ -58085,9 +57952,7 @@
 {
 "name": "Samson",
 "full_name": "SAMSON AKTIENGESELLSCHAFT",
-"aliases": [
-"SAMSON"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Control valves",
@@ -58183,7 +58048,6 @@
 "name": "Heidenhain",
 "full_name": "DR. JOHANNES HEIDENHAIN GmbH",
 "aliases": [
-"HEIDENHAIN",
 "海德汉"
 ],
 "nature": "de.company",
@@ -58372,9 +58236,7 @@
 {
 "name": "Jung",
 "full_name": "Albrecht Jung GmbH & Co. KG",
-"aliases": [
-"JUNG"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Electrical installation and building automation",
@@ -58498,9 +58360,7 @@
 {
 "name": "Trilux",
 "full_name": "TRILUX GmbH & Co. KG",
-"aliases": [
-"TRILUX"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Professional lighting",
@@ -58531,9 +58391,7 @@
 {
 "name": "Pfisterer",
 "full_name": "PFISTERER Holding SE",
-"aliases": [
-"PFISTERER"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Grid connection technology",
@@ -58855,7 +58713,6 @@
 "name": "HOMAG",
 "full_name": "HOMAG Group AG",
 "aliases": [
-"Homag",
 "豪迈"
 ],
 "nature": "de.company",
@@ -58982,7 +58839,6 @@
 "name": "Trumpf",
 "full_name": "TRUMPF SE + Co. KG",
 "aliases": [
-"TRUMPF",
 "通快"
 ],
 "nature": "de.company",
@@ -59182,9 +59038,7 @@
 {
 "name": "Heller",
 "full_name": "Gebr. Heller Maschinenfabrik GmbH",
-"aliases": [
-"HELLER"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Machine tools",
@@ -59315,7 +59169,6 @@
 "name": "Arburg",
 "full_name": "ARBURG GmbH + Co KG",
 "aliases": [
-"ARBURG",
 "阿博格"
 ],
 "nature": "de.company",
@@ -59642,7 +59495,6 @@
 "name": "Schunk",
 "full_name": "SCHUNK SE & Co. KG Spanntechnik Greiftechnik Automatisierungstechnik",
 "aliases": [
-"SCHUNK",
 "雄克"
 ],
 "nature": "de.company",
@@ -60045,9 +59897,7 @@
 {
 "name": "MULTIVAC",
 "full_name": "MULTIVAC Sepp Haggenmüller SE & Co. KG",
-"aliases": [
-"Multivac"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Packaging machinery",
@@ -60143,9 +59993,7 @@
 {
 "name": "OPTIMA",
 "full_name": "OPTIMA packaging group GmbH",
-"aliases": [
-"Optima"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Packaging machinery",
@@ -60367,7 +60215,6 @@
 "name": "Rational",
 "full_name": "RATIONAL Aktiengesellschaft",
 "aliases": [
-"RATIONAL",
 "乐信"
 ],
 "nature": "de.company",
@@ -60597,9 +60444,7 @@
 {
 "name": "Weinig",
 "full_name": "Michael Weinig AG",
-"aliases": [
-"WEINIG"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Woodworking machinery",
@@ -60868,7 +60713,6 @@
 "name": "Netzsch",
 "full_name": "NETZSCH Holding GmbH & Co. KG",
 "aliases": [
-"NETZSCH",
 "耐驰"
 ],
 "nature": "de.company",
@@ -61109,7 +60953,6 @@
 "name": "Claas",
 "full_name": "CLAAS KGaA mbH",
 "aliases": [
-"CLAAS",
 "科乐收"
 ],
 "nature": "de.company",
@@ -61215,9 +61058,7 @@
 {
 "name": "Krone",
 "full_name": "Bernard Krone Holding SE & Co. KG",
-"aliases": [
-"KRONE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Agricultural machinery and trailers",
@@ -61278,9 +61119,7 @@
 {
 "name": "Amazone",
 "full_name": "AMAZONEN-WERKE H. Dreyer SE & Co. KG",
-"aliases": [
-"AMAZONE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Agricultural machinery",
@@ -61313,9 +61152,7 @@
 {
 "name": "Grimme",
 "full_name": "Grimme Landmaschinenfabrik GmbH & Co. KG",
-"aliases": [
-"GRIMME"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Agricultural machinery",
@@ -61345,9 +61182,7 @@
 {
 "name": "Horsch",
 "full_name": "HORSCH Maschinen GmbH",
-"aliases": [
-"HORSCH"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Agricultural machinery",
@@ -61411,7 +61246,6 @@
 "name": "Deutz",
 "full_name": "DEUTZ Aktiengesellschaft",
 "aliases": [
-"DEUTZ",
 "道依茨"
 ],
 "nature": "de.company",
@@ -61514,9 +61348,7 @@
 {
 "name": "STILL",
 "full_name": "STILL GmbH",
-"aliases": [
-"Still"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Forklift trucks",
@@ -61684,9 +61516,7 @@
 {
 "name": "Witron",
 "full_name": "WITRON Logistik + Informatik GmbH",
-"aliases": [
-"WITRON"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Automated warehouse systems",
@@ -61814,7 +61644,6 @@
 "name": "Stihl",
 "full_name": "ANDREAS STIHL AG & Co. KG",
 "aliases": [
-"STIHL",
 "斯蒂尔"
 ],
 "nature": "de.company",
@@ -61914,9 +61743,7 @@
 {
 "name": "FEIN",
 "full_name": "C. & E. Fein GmbH",
-"aliases": [
-"Fein"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Power tools",
@@ -62153,7 +61980,6 @@
 "name": "Wilo",
 "full_name": "WILO SE",
 "aliases": [
-"WILO",
 "威乐"
 ],
 "nature": "de.company",
@@ -62345,7 +62171,6 @@
 "name": "HYDAC",
 "full_name": "HYDAC INTERNATIONAL GmbH",
 "aliases": [
-"Hydac",
 "贺德克"
 ],
 "nature": "de.company",
@@ -62617,7 +62442,6 @@
 "name": "TROX",
 "full_name": "TROX GmbH",
 "aliases": [
-"Trox",
 "妥思"
 ],
 "nature": "de.company",
@@ -63586,7 +63410,6 @@
 "name": "Hensoldt",
 "full_name": "HENSOLDT AG",
 "aliases": [
-"HENSOLDT",
 "亨索尔特"
 ],
 "nature": "de.company",
@@ -63761,9 +63584,7 @@
 {
 "name": "Atlas Elektronik",
 "full_name": "ATLAS ELEKTRONIK GmbH",
-"aliases": [
-"ATLAS ELEKTRONIK"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Naval electronics and sonar",
@@ -63797,7 +63618,6 @@
 "name": "RENK",
 "full_name": "RENK Group AG",
 "aliases": [
-"Renk",
 "伦克"
 ],
 "nature": "de.company",
@@ -64304,9 +64124,7 @@
 {
 "name": "Schottel",
 "full_name": "SCHOTTEL GmbH",
-"aliases": [
-"SCHOTTEL"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Marine propulsion systems",
@@ -64471,9 +64289,7 @@
 {
 "name": "Kapp Niles",
 "full_name": "KAPP NILES GmbH & Co. KG",
-"aliases": [
-"KAPP NILES"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Gear grinding machines",
@@ -64660,9 +64476,7 @@
 {
 "name": "Groninger",
 "full_name": "groninger & co. gmbh",
-"aliases": [
-"groninger"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Pharmaceutical filling machinery",
@@ -64724,9 +64538,7 @@
 {
 "name": "Eirich",
 "full_name": "Maschinenfabrik Gustav Eirich GmbH & Co KG",
-"aliases": [
-"EIRICH"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Mixing and preparation machinery",
@@ -65034,9 +64846,7 @@
 {
 "name": "Cloos",
 "full_name": "Carl Cloos Schweißtechnik GmbH",
-"aliases": [
-"CLOOS"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Welding robots",
@@ -65534,9 +65344,7 @@
 {
 "name": "LAUDA",
 "full_name": "LAUDA DR. R. WOBSER GMBH & CO. KG",
-"aliases": [
-"Lauda"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Temperature control equipment",
@@ -65566,9 +65374,7 @@
 {
 "name": "JULABO",
 "full_name": "JULABO GmbH",
-"aliases": [
-"Julabo"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Temperature control equipment",
@@ -65628,9 +65434,7 @@
 {
 "name": "FAULHABER",
 "full_name": "Dr. Fritz Faulhaber GmbH & Co. KG",
-"aliases": [
-"Faulhaber"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Micro drive systems",
@@ -65793,9 +65597,7 @@
 {
 "name": "MEIKO",
 "full_name": "MEIKO Maschinenbau GmbH & Co. KG",
-"aliases": [
-"Meiko"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Commercial dishwashing and cleaning systems",
@@ -65858,9 +65660,7 @@
 {
 "name": "BAUER KOMPRESSOREN",
 "full_name": "BAUER KOMPRESSOREN GmbH",
-"aliases": [
-"Bauer Kompressoren"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "High-pressure compressors",
@@ -66001,9 +65801,7 @@
 {
 "name": "ABOUT YOU",
 "full_name": "ABOUT YOU SE & Co. KG",
-"aliases": [
-"About You"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Fashion e-commerce platform",
@@ -66186,9 +65984,7 @@
 {
 "name": "CHECK24",
 "full_name": "CHECK24 GmbH",
-"aliases": [
-"Check24"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Comparison portal",
@@ -66639,9 +66435,7 @@
 {
 "name": "HomeToGo",
 "full_name": "HomeToGo SE",
-"aliases": [
-"HomeToGo"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Holiday rental search platform",
@@ -68352,9 +68146,7 @@
 {
 "name": "FLYERALARM",
 "full_name": "FLYERALARM GmbH",
-"aliases": [
-"Flyeralarm"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Online printing platform",
@@ -69764,9 +69556,11 @@
 "website": "https://www.awin.com/de"
 },
 {
-"name": "Smaato",
+"name": "Verve",
 "full_name": "Smaato",
-"aliases": [],
+"aliases": [
+"Smaato"
+],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Mobile advertising platform",
@@ -69866,9 +69660,7 @@
 {
 "name": "PAYBACK",
 "full_name": "PAYBACK GmbH",
-"aliases": [
-"Payback"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Loyalty programme and app",
@@ -71137,9 +70929,7 @@
 {
 "name": "Medac",
 "full_name": "medac Gesellschaft für klinische Spezialpräparate mbH",
-"aliases": [
-"medac"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Specialty pharmaceuticals and diagnostics",
@@ -78585,9 +78375,7 @@
 {
 "name": "Congstar",
 "full_name": "congstar GmbH",
-"aliases": [
-"congstar"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Mobile brand",
@@ -80592,9 +80380,7 @@
 {
 "name": "Sport1",
 "full_name": "Sport1 GmbH",
-"aliases": [
-"SPORT1"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Sports TV and digital",
@@ -84174,9 +83960,7 @@
 {
 "name": "Vok Dams",
 "full_name": "Vok Dams Gesellschaft für Kommunikation mbH",
-"aliases": [
-"VOK DAMS"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Event and live marketing agency",
@@ -84691,9 +84475,7 @@
 {
 "name": "Südkurier",
 "full_name": "SÜDKURIER GmbH Medienhaus",
-"aliases": [
-"SÜDKURIER"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional newspapers",
@@ -84887,7 +84669,6 @@
 "name": "Kicker",
 "full_name": "Olympia-Verlag GmbH",
 "aliases": [
-"kicker",
 "Olympia-Verlag"
 ],
 "nature": "de.company",
@@ -85308,15 +85089,16 @@
 },
 {
 "name": "DAZN Germany",
-"full_name": "DAZN Group",
+"full_name": "DAZN DACH GmbH",
 "aliases": [
-"DAZN"
+"DAZN",
+"DAZN Group"
 ],
 "nature": "de.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Sports streaming",
 "parent": "DAZN Group",
-"hq": "Ismaning",
+"hq": "Munich",
 "cities": [
 "Ismaning"
 ],
@@ -88293,9 +88075,7 @@
 {
 "name": "Pro Asyl",
 "full_name": "Förderverein PRO ASYL e.V.",
-"aliases": [
-"PRO ASYL"
-],
+"aliases": [],
 "nature": "de.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Refugee rights organisation",
@@ -88423,9 +88203,7 @@
 {
 "name": "Misereor",
 "full_name": "Bischöfliches Hilfswerk MISEREOR e.V.",
-"aliases": [
-"MISEREOR"
-],
+"aliases": [],
 "nature": "de.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Development aid organisation (Catholic)",
@@ -89893,9 +89671,7 @@
 {
 "name": "CORRECTIV",
 "full_name": "CORRECTIV – Recherchen für die Gesellschaft gGmbH",
-"aliases": [
-"Correctiv"
-],
+"aliases": [],
 "nature": "de.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Nonprofit newsroom",
@@ -98697,9 +98473,7 @@
 {
 "name": "GÖRG",
 "full_name": "GÖRG Partnerschaft von Rechtsanwälten mbB",
-"aliases": [
-"Görg"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (German)",
@@ -99823,9 +99597,7 @@
 {
 "name": "SEITZ",
 "full_name": "SEITZ Partnerschaft von Rechtsanwälten mbB",
-"aliases": [
-"Seitz"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Professional Services",
 "sub": "Law firm (German, employment law)",
@@ -106778,9 +106550,7 @@
 {
 "name": "htw saar",
 "full_name": "Hochschule für Technik und Wirtschaft des Saarlandes",
-"aliases": [
-"HTW Saar"
-],
+"aliases": [],
 "nature": "de.research",
 "industry": "Government & Research",
 "sub": "University of applied sciences",
@@ -123354,7 +123124,6 @@
 "name": "Mahle",
 "full_name": "MAHLE GmbH",
 "aliases": [
-"MAHLE",
 "Behr",
 "马勒"
 ],
@@ -123850,9 +123619,7 @@
 {
 "name": "Kostal",
 "full_name": "Leopold Kostal GmbH & Co. KG",
-"aliases": [
-"KOSTAL"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Automotive electronics and connectors",
@@ -124036,9 +123803,7 @@
 {
 "name": "Mubea",
 "full_name": "Muhr und Bender KG",
-"aliases": [
-"Mubea"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Springs, stabilisers and lightweight parts",
@@ -126745,9 +126510,7 @@
 {
 "name": "ÜSTRA",
 "full_name": "ÜSTRA Hannoversche Verkehrsbetriebe AG",
-"aliases": [
-"Üstra"
-],
+"aliases": [],
 "nature": "de.state",
 "industry": "Transportation & Automotive",
 "sub": "City public transport (light rail, bus)",
@@ -127730,9 +127493,7 @@
 {
 "name": "Eurogate",
 "full_name": "EUROGATE GmbH & Co. KGaA, KG",
-"aliases": [
-"EUROGATE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Container terminals",
@@ -128271,9 +128032,7 @@
 {
 "name": "Fiege",
 "full_name": "Fiege Logistik Holding Stiftung & Co. KG",
-"aliases": [
-"FIEGE"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Contract logistics",
@@ -128838,9 +128597,7 @@
 {
 "name": "Pfenning Logistics",
 "full_name": "Pfenning Logistics GmbH",
-"aliases": [
-"pfenning logistics"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Contract logistics",
@@ -129083,9 +128840,7 @@
 {
 "name": "Woco",
 "full_name": "Woco Group",
-"aliases": [
-"WOCO"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Elastomer and plastic components",
@@ -129206,7 +128961,6 @@
 "name": "Bilstein",
 "full_name": "thyssenkrupp Bilstein GmbH",
 "aliases": [
-"BILSTEIN",
 "倍适登"
 ],
 "nature": "de.company",
@@ -129916,7 +129670,6 @@
 "name": "Brabus",
 "full_name": "BRABUS GmbH",
 "aliases": [
-"BRABUS",
 "巴博斯"
 ],
 "nature": "de.company",
@@ -130046,9 +129799,7 @@
 {
 "name": "Nordfrost",
 "full_name": "NORDFROST GmbH & Co. KG",
-"aliases": [
-"NORDFROST"
-],
+"aliases": [],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
 "sub": "Temperature-controlled logistics",

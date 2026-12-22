@@ -8575,7 +8575,6 @@
 "name": "NIPPO",
 "full_name": "株式会社NIPPO",
 "aliases": [
-"NIPPO",
 "日本鋪道"
 ],
 "nature": "jp.company",
@@ -8618,7 +8617,6 @@
 "full_name": "日本道路株式会社",
 "aliases": [
 "日本道路",
-"NIPPON ROAD",
 "株式会社NIPPON ROAD"
 ],
 "nature": "jp.company",
@@ -9702,8 +9700,7 @@
 "name": "Mirait One",
 "full_name": "株式会社ミライト・ワン",
 "aliases": [
-"ミライト・ワン",
-"MIRAIT ONE"
+"ミライト・ワン"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -10850,8 +10847,7 @@
 "name": "Panasonic Homes",
 "full_name": "パナソニック ホームズ株式会社",
 "aliases": [
-"パナソニック ホームズ",
-"Panasonic Homes"
+"パナソニック ホームズ"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -14102,8 +14098,7 @@
 "name": "ACKG",
 "full_name": "株式会社ACKグループ",
 "aliases": [
-"ACKグループ",
-"ACKG"
+"ACKグループ"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -14340,8 +14335,7 @@
 "name": "Pasco",
 "full_name": "株式会社パスコ",
 "aliases": [
-"パスコ",
-"PASCO"
+"パスコ"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -14453,7 +14447,6 @@
 "name": "NJS",
 "full_name": "株式会社NJS",
 "aliases": [
-"NJS",
 "日本上下水道設計"
 ],
 "nature": "jp.company",
@@ -17672,8 +17665,7 @@
 "full_name": "宝ホールディングス株式会社",
 "aliases": [
 "宝酒造",
-"Takara Shuzo",
-"宝酒造"
+"Takara Shuzo"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -18789,7 +18781,6 @@
 "name": "DHC",
 "full_name": "株式会社ディーエイチシー",
 "aliases": [
-"DHC",
 "蝶翠诗"
 ],
 "nature": "jp.company",
@@ -20105,7 +20096,6 @@
 "full_name": "株式会社アシックス",
 "aliases": [
 "アシックス",
-"ASICS",
 "亚瑟士"
 ],
 "nature": "jp.company",
@@ -20409,8 +20399,7 @@
 "name": "Beams",
 "full_name": "株式会社ビームス",
 "aliases": [
-"ビームス",
-"BEAMS"
+"ビームス"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -21003,7 +20992,6 @@
 "name": "Tasaki",
 "full_name": "株式会社TASAKI",
 "aliases": [
-"TASAKI",
 "田崎真珠"
 ],
 "nature": "jp.company",
@@ -21506,8 +21494,7 @@
 "name": "Parco",
 "full_name": "株式会社パルコ",
 "aliases": [
-"パルコ",
-"PARCO"
+"パルコ"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -21867,8 +21854,7 @@
 "name": "Lumine",
 "full_name": "株式会社ルミネ",
 "aliases": [
-"ルミネ",
-"LUMINE"
+"ルミネ"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -21901,7 +21887,6 @@
 "full_name": "イオン株式会社",
 "aliases": [
 "イオン",
-"AEON",
 "永旺"
 ],
 "nature": "jp.company",
@@ -22139,7 +22124,6 @@
 "full_name": "株式会社ローソン",
 "aliases": [
 "ローソン",
-"LAWSON",
 "罗森"
 ],
 "nature": "jp.company",
@@ -23166,8 +23150,7 @@
 "name": "Cainz",
 "full_name": "株式会社カインズ",
 "aliases": [
-"カインズ",
-"CAINZ"
+"カインズ"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -23781,8 +23764,7 @@
 "name": "Loft",
 "full_name": "株式会社ロフト",
 "aliases": [
-"ロフト",
-"LOFT"
+"ロフト"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -24052,7 +24034,6 @@
 "name": "Food & Life Companies",
 "full_name": "株式会社FOOD & LIFE COMPANIES",
 "aliases": [
-"FOOD & LIFE COMPANIES",
 "スシロー",
 "Sushiro",
 "寿司郎"
@@ -24788,7 +24769,6 @@
 "name": "JTB",
 "full_name": "株式会社JTB",
 "aliases": [
-"JTB",
 "日本交通公社"
 ],
 "nature": "jp.company",
@@ -25096,7 +25076,6 @@
 "full_name": "アパホテル株式会社",
 "aliases": [
 "アパホテル",
-"APA Hotel",
 "阿帕酒店"
 ],
 "nature": "jp.company",
@@ -26083,8 +26062,7 @@
 "name": "Seiyu",
 "full_name": "合同会社西友",
 "aliases": [
-"西友",
-"SEIYU"
+"西友"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -33620,9 +33598,7 @@
 {
 "name": "YKK AP",
 "full_name": "YKK AP株式会社",
-"aliases": [
-"YKK AP"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Windows and building materials",
@@ -33686,7 +33662,6 @@
 "full_name": "DAIKEN株式会社",
 "aliases": [
 "大建工業",
-"DAIKEN",
 "大建工業株式会社"
 ],
 "nature": "jp.company",
@@ -34251,7 +34226,6 @@
 "name": "T&K Toka",
 "full_name": "株式会社T&K TOKA",
 "aliases": [
-"T&K TOKA",
 "東華色素化学工業"
 ],
 "nature": "jp.company",
@@ -38468,9 +38442,7 @@
 {
 "name": "QUICK",
 "full_name": "株式会社QUICK",
-"aliases": [
-"QUICK"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Financial information",
@@ -49249,7 +49221,6 @@
 "name": "TDK",
 "full_name": "TDK株式会社",
 "aliases": [
-"TDK",
 "東京電気化学工業"
 ],
 "nature": "jp.company",
@@ -49283,7 +49254,6 @@
 "name": "Nidec",
 "full_name": "ニデック株式会社",
 "aliases": [
-"Nidec",
 "日本電産",
 "ニデック",
 "尼得科",
@@ -49471,7 +49441,6 @@
 "name": "Rohm",
 "full_name": "ローム株式会社",
 "aliases": [
-"ROHM",
 "ローム",
 "罗姆"
 ],
@@ -49652,7 +49621,6 @@
 "name": "Disco",
 "full_name": "株式会社ディスコ",
 "aliases": [
-"DISCO",
 "ディスコ",
 "迪思科"
 ],
@@ -49688,7 +49656,6 @@
 "name": "Kokusai Electric",
 "full_name": "株式会社KOKUSAI ELECTRIC",
 "aliases": [
-"KOKUSAI ELECTRIC",
 "国際電気",
 "国际电气"
 ],
@@ -49757,7 +49724,6 @@
 "name": "Ulvac",
 "full_name": "株式会社アルバック",
 "aliases": [
-"ULVAC",
 "アルバック",
 "爱发科"
 ],
@@ -49926,7 +49892,6 @@
 "name": "JEOL",
 "full_name": "日本電子株式会社",
 "aliases": [
-"JEOL",
 "日本電子",
 "日本电子"
 ],
@@ -49996,7 +49961,6 @@
 "name": "Horiba",
 "full_name": "株式会社堀場製作所",
 "aliases": [
-"HORIBA",
 "堀場製作所",
 "堀场"
 ],
@@ -50065,9 +50029,7 @@
 {
 "name": "Towa",
 "full_name": "TOWA株式会社",
-"aliases": [
-"TOWA"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Semiconductor molding equipment",
@@ -50130,7 +50092,6 @@
 "name": "Rorze",
 "full_name": "ローツェ株式会社",
 "aliases": [
-"RORZE",
 "ローツェ"
 ],
 "nature": "jp.company",
@@ -50163,7 +50124,6 @@
 "name": "Optorun",
 "full_name": "株式会社オプトラン",
 "aliases": [
-"OPTORUN",
 "オプトラン"
 ],
 "nature": "jp.company",
@@ -50196,7 +50156,6 @@
 "name": "Tazmo",
 "full_name": "タツモ株式会社",
 "aliases": [
-"TAZMO",
 "タツモ"
 ],
 "nature": "jp.company",
@@ -50229,7 +50188,6 @@
 "name": "Samco",
 "full_name": "サムコ株式会社",
 "aliases": [
-"SAMCO",
 "サムコ"
 ],
 "nature": "jp.company",
@@ -50326,7 +50284,6 @@
 "name": "Ushio",
 "full_name": "ウシオ電機株式会社",
 "aliases": [
-"USHIO",
 "ウシオ電機",
 "牛尾电机"
 ],
@@ -50462,7 +50419,6 @@
 "name": "SUMCO",
 "full_name": "株式会社SUMCO",
 "aliases": [
-"SUMCO",
 "胜高"
 ],
 "nature": "jp.company",
@@ -50497,7 +50453,6 @@
 "name": "Ibiden",
 "full_name": "イビデン株式会社",
 "aliases": [
-"IBIDEN",
 "イビデン",
 "揖斐电"
 ],
@@ -50567,7 +50522,6 @@
 "name": "Hoya",
 "full_name": "HOYA株式会社",
 "aliases": [
-"HOYA",
 "ホーヤ",
 "豪雅"
 ],
@@ -50636,9 +50590,7 @@
 {
 "name": "Maruwa",
 "full_name": "株式会社MARUWA",
-"aliases": [
-"MARUWA"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Ceramic substrates",
@@ -50702,7 +50654,6 @@
 "name": "CMK",
 "full_name": "日本シイエムケイ株式会社",
 "aliases": [
-"CMK",
 "日本シイエムケイ"
 ],
 "nature": "jp.company",
@@ -51012,7 +50963,6 @@
 "name": "Ablic",
 "full_name": "エイブリック株式会社",
 "aliases": [
-"ABLIC",
 "SII Semiconductor",
 "エイブリック"
 ],
@@ -51277,7 +51227,6 @@
 "name": "Nichia",
 "full_name": "日亜化学工業株式会社",
 "aliases": [
-"NICHIA",
 "日亜化学",
 "日亚化学"
 ],
@@ -51622,7 +51571,6 @@
 "name": "Enplas",
 "full_name": "株式会社エンプラス",
 "aliases": [
-"ENPLAS",
 "エンプラス"
 ],
 "nature": "jp.company",
@@ -51655,7 +51603,6 @@
 "name": "Yokowo",
 "full_name": "株式会社ヨコオ",
 "aliases": [
-"YOKOWO",
 "ヨコオ"
 ],
 "nature": "jp.company",
@@ -51688,9 +51635,7 @@
 {
 "name": "SMK",
 "full_name": "SMK株式会社",
-"aliases": [
-"SMK"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Connectors, switches & remote controls",
@@ -51884,7 +51829,6 @@
 "name": "KOA",
 "full_name": "KOA株式会社",
 "aliases": [
-"KOA",
 "興亜電工"
 ],
 "nature": "jp.company",
@@ -51952,7 +51896,6 @@
 "name": "Sumida",
 "full_name": "スミダコーポレーション株式会社",
 "aliases": [
-"SUMIDA",
 "スミダ"
 ],
 "nature": "jp.company",
@@ -52082,7 +52025,6 @@
 "name": "Sanyo Denki",
 "full_name": "山洋電気株式会社",
 "aliases": [
-"SANYO DENKI",
 "山洋電気"
 ],
 "nature": "jp.company",
@@ -52146,7 +52088,6 @@
 "name": "Cosel",
 "full_name": "コーセル株式会社",
 "aliases": [
-"COSEL",
 "コーセル"
 ],
 "nature": "jp.company",
@@ -52379,7 +52320,6 @@
 "name": "Nissha",
 "full_name": "NISSHA株式会社",
 "aliases": [
-"NISSHA",
 "Nissha Printing",
 "日本写真印刷"
 ],
@@ -52551,9 +52491,7 @@
 {
 "name": "TOA",
 "full_name": "TOA株式会社",
-"aliases": [
-"TOA"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Public address & security equipment",
@@ -52651,7 +52589,6 @@
 "name": "Sigma",
 "full_name": "株式会社シグマ",
 "aliases": [
-"SIGMA",
 "シグマ",
 "适马"
 ],
@@ -53083,7 +53020,6 @@
 "name": "Glory",
 "full_name": "グローリー株式会社",
 "aliases": [
-"GLORY",
 "グローリー",
 "光荣"
 ],
@@ -53344,7 +53280,6 @@
 "name": "VAIO",
 "full_name": "VAIO株式会社",
 "aliases": [
-"VAIO",
 "バイオ"
 ],
 "nature": "jp.company",
@@ -53477,7 +53412,6 @@
 "name": "Elecom",
 "full_name": "エレコム株式会社",
 "aliases": [
-"ELECOM",
 "エレコム",
 "宜丽客"
 ],
@@ -53509,7 +53443,6 @@
 "name": "Buffalo",
 "full_name": "株式会社バッファロー",
 "aliases": [
-"BUFFALO",
 "Melco",
 "バッファロー",
 "巴法络"
@@ -53706,7 +53639,6 @@
 "name": "Icom",
 "full_name": "アイコム株式会社",
 "aliases": [
-"ICOM",
 "アイコム",
 "艾可慕"
 ],
@@ -54859,7 +54791,6 @@
 "name": "Topcon",
 "full_name": "株式会社トプコン",
 "aliases": [
-"TOPCON",
 "トプコン",
 "拓普康"
 ],
@@ -54925,7 +54856,6 @@
 "name": "Saxa",
 "full_name": "サクサ株式会社",
 "aliases": [
-"SAXA",
 "サクサ"
 ],
 "nature": "jp.company",
@@ -54958,7 +54888,6 @@
 "name": "TEAC",
 "full_name": "ティアック株式会社",
 "aliases": [
-"TEAC",
 "ティアック"
 ],
 "nature": "jp.company",
@@ -55024,7 +54953,6 @@
 "name": "Axell",
 "full_name": "株式会社アクセル",
 "aliases": [
-"AXELL",
 "アクセル"
 ],
 "nature": "jp.company",
@@ -59703,7 +59631,6 @@
 "full_name": "株式会社シーユーシー",
 "aliases": [
 "シーユーシー",
-"CUC",
 "ReHOPE"
 ],
 "nature": "jp.company",
@@ -61598,8 +61525,7 @@
 "full_name": "ファナック株式会社",
 "aliases": [
 "ファナック",
-"发那科",
-"FANUC"
+"发那科"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -61968,8 +61894,7 @@
 "full_name": "株式会社荏原製作所",
 "aliases": [
 "荏原製作所",
-"荏原",
-"EBARA"
+"荏原"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -62290,9 +62215,7 @@
 {
 "name": "THK",
 "full_name": "THK株式会社",
-"aliases": [
-"THK"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Linear motion guides",
@@ -62775,8 +62698,7 @@
 "name": "Iseki",
 "full_name": "井関農機株式会社",
 "aliases": [
-"井関農機",
-"ISEKI"
+"井関農機"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -64248,7 +64170,6 @@
 "name": "Mujin",
 "full_name": "株式会社Mujin",
 "aliases": [
-"MUJIN",
 "ムジン"
 ],
 "nature": "jp.company",
@@ -64718,7 +64639,6 @@
 "name": "Juki",
 "full_name": "JUKI株式会社",
 "aliases": [
-"JUKI",
 "重机"
 ],
 "nature": "jp.company",
@@ -65745,8 +65665,7 @@
 "name": "Nippi",
 "full_name": "日本飛行機株式会社",
 "aliases": [
-"日本飛行機",
-"NIPPI"
+"日本飛行機"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -67453,7 +67372,6 @@
 "name": "MIXI",
 "full_name": "株式会社MIXI",
 "aliases": [
-"mixi",
 "ミクシィ",
 "Monster Strike",
 "モンスト"
@@ -67792,7 +67710,6 @@
 "full_name": "株式会社Gunosy",
 "aliases": [
 "グノシー",
-"Gunosy",
 "ニュースパス"
 ],
 "nature": "jp.company",
@@ -67908,8 +67825,7 @@
 "name": "freee",
 "full_name": "フリー株式会社",
 "aliases": [
-"フリー",
-"freee"
+"フリー"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -68261,7 +68177,6 @@
 "full_name": "ラクスル株式会社",
 "aliases": [
 "ラクスル",
-"RAKSUL",
 "ハコベル"
 ],
 "nature": "jp.company",
@@ -70799,7 +70714,6 @@
 "full_name": "株式会社セガ",
 "aliases": [
 "セガ",
-"SEGA",
 "世嘉",
 "Ryu Ga Gotoku Studio"
 ],
@@ -70839,8 +70753,7 @@
 "name": "Atlus",
 "full_name": "株式会社アトラス",
 "aliases": [
-"アトラス",
-"ATLUS"
+"アトラス"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -70918,8 +70831,7 @@
 "name": "Cygames",
 "full_name": "株式会社Cygames",
 "aliases": [
-"サイゲームス",
-"Cygames"
+"サイゲームス"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -71658,8 +71570,7 @@
 "name": "Taito",
 "full_name": "株式会社タイトー",
 "aliases": [
-"タイトー",
-"TAITO"
+"タイトー"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -71921,7 +71832,6 @@
 "full_name": "株式会社ネクソン",
 "aliases": [
 "ネクソン",
-"NEXON",
 "乐线"
 ],
 "nature": "jp.company",
@@ -79118,9 +79028,7 @@
 {
 "name": "BS-TBS",
 "full_name": "株式会社BS-TBS",
-"aliases": [
-"BS-TBS"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Satellite television",
@@ -79614,7 +79522,6 @@
 "name": "Tokyo MX",
 "full_name": "東京メトロポリタンテレビジョン株式会社",
 "aliases": [
-"TOKYO MX",
 "MXテレビ"
 ],
 "nature": "jp.company",
@@ -81437,7 +81344,6 @@
 "name": "Tokyo FM",
 "full_name": "株式会社エフエム東京",
 "aliases": [
-"TOKYO FM",
 "エフエム東京"
 ],
 "nature": "jp.company",
@@ -81470,7 +81376,6 @@
 "name": "J-WAVE",
 "full_name": "株式会社J-WAVE",
 "aliases": [
-"J-WAVE",
 "ジェイウェイブ"
 ],
 "nature": "jp.company",
@@ -81499,9 +81404,7 @@
 {
 "name": "FM802",
 "full_name": "株式会社FM802",
-"aliases": [
-"FM802"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Radio broadcasting",
@@ -83556,7 +83459,6 @@
 "name": "Kadokawa",
 "full_name": "株式会社KADOKAWA",
 "aliases": [
-"KADOKAWA",
 "角川",
 "角川书店"
 ],
@@ -84830,7 +84732,6 @@
 "full_name": "株式会社電通",
 "aliases": [
 "電通",
-"dentsu",
 "电通"
 ],
 "nature": "jp.company",
@@ -85083,7 +84984,6 @@
 "name": "ADK",
 "full_name": "株式会社ADKマーケティング・ソリューションズ",
 "aliases": [
-"ADK",
 "アサツー ディ・ケイ",
 "Asatsu-DK"
 ],
@@ -85218,10 +85118,11 @@
 "website": "https://www.asakonet.co.jp"
 },
 {
-"name": "Nikkei Advertising",
+"name": "Nikkeisha",
 "full_name": "株式会社日本経済社",
 "aliases": [
-"日本経済社"
+"日本経済社",
+"Nikkei Advertising"
 ],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
@@ -85249,9 +85150,7 @@
 {
 "name": "I&S BBDO",
 "full_name": "株式会社I&S BBDO",
-"aliases": [
-"I&S BBDO"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
@@ -85373,7 +85272,6 @@
 "name": "D2C",
 "full_name": "株式会社D2C",
 "aliases": [
-"D2C",
 "ディーツーシー"
 ],
 "nature": "jp.company",
@@ -85796,8 +85694,7 @@
 "name": "Gaga",
 "full_name": "ギャガ株式会社",
 "aliases": [
-"ギャガ",
-"GAGA"
+"ギャガ"
 ],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
@@ -85989,9 +85886,7 @@
 {
 "name": "MAPPA",
 "full_name": "株式会社MAPPA",
-"aliases": [
-"MAPPA"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Animation studio",
@@ -86120,7 +86015,6 @@
 "name": "Avex",
 "full_name": "エイベックス株式会社",
 "aliases": [
-"avex",
 "エイベックス",
 "爱贝克思"
 ],
@@ -87053,8 +86947,7 @@
 "name": "Dentsu Group",
 "full_name": "株式会社電通グループ",
 "aliases": [
-"電通グループ",
-"dentsu group"
+"電通グループ"
 ],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
@@ -91171,7 +91064,6 @@
 "name": "REALs",
 "full_name": "認定NPO法人Reach Alternatives",
 "aliases": [
-"REALs",
 "旧 日本紛争予防センター",
 "Japan Center for Conflict Prevention"
 ],
@@ -91748,8 +91640,7 @@
 "name": "B.League",
 "full_name": "公益社団法人ジャパン・プロフェッショナル・バスケットボールリーグ",
 "aliases": [
-"Bリーグ",
-"B.LEAGUE"
+"Bリーグ"
 ],
 "nature": "jp.nonprofit",
 "industry": "Nonprofit & Education",
@@ -92120,11 +92011,12 @@
 "website": "https://jwcu.coop"
 },
 {
-"name": "Japan Council of Local Authorities for International Relations",
+"name": "Council of Local Authorities for International Relations (CLAIR)",
 "full_name": "一般財団法人自治体国際化協会",
 "aliases": [
 "CLAIR",
-"自治体国際化協会"
+"自治体国際化協会",
+"Japan Council of Local Authorities for International Relations"
 ],
 "nature": "jp.nonprofit",
 "industry": "Nonprofit & Education",
@@ -92381,13 +92273,15 @@
 "website": "https://www.deloitte.com/jp/ja.html"
 },
 {
-"name": "Deloitte Tohmatsu Consulting",
-"full_name": "デロイト トーマツ コンサルティング合同会社",
+"name": "Deloitte Tohmatsu",
+"full_name": "合同会社デロイト トーマツ",
 "aliases": [
 "DTC",
 "デロイト トーマツ コンサルティング",
 "Monitor Deloitte",
-"德勤咨询"
+"德勤咨询",
+"デロイト トーマツ コンサルティング合同会社",
+"Deloitte Tohmatsu Consulting"
 ],
 "nature": "jp.company",
 "industry": "Professional Services",
@@ -92417,49 +92311,6 @@
 "notes": "",
 "sources": [
 "https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-consulting-students.html"
-],
-"checked": "2026-12",
-"site_candidates": [
-"https://www.deloitte.com/jp/ja/careers/students.html?icid=bn_students",
-"https://www.deloitte.com/jp/ja/careers/students.html?icid=top_students",
-"https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-fb-students.html",
-"https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-tax-students.html",
-"https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-cyber-students.html"
-],
-"website": "https://www.deloitte.com/jp/ja.html"
-},
-{
-"name": "Deloitte Tohmatsu Financial Advisory",
-"full_name": "デロイト トーマツ ファイナンシャルアドバイザリー合同会社",
-"aliases": [
-"DTFA",
-"デロイト トーマツ ファイナンシャルアドバイザリー"
-],
-"nature": "jp.company",
-"industry": "Professional Services",
-"sub": "Financial advisory & M&A",
-"parent": "Deloitte Tohmatsu Group",
-"hq": "Tokyo",
-"cities": [
-"Tokyo",
-"Osaka"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-financial-advisory-students.html",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"M&A advisory analyst",
-"Forensic analyst",
-"Valuation analyst"
-],
-"notes": "",
-"sources": [
-"https://www.deloitte.com/jp/ja/careers/deloitte-tohmatsu-financial-advisory-students.html"
 ],
 "checked": "2026-12",
 "site_candidates": [
@@ -92869,9 +92720,7 @@
 {
 "name": "KPMG FAS",
 "full_name": "株式会社KPMG FAS",
-"aliases": [
-"KPMG FAS"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Professional Services",
 "sub": "Financial advisory & M&A",
@@ -93824,7 +93673,7 @@
 "industry": "Professional Services",
 "sub": "Strategy consulting",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Singapore",
 "cities": [
 "Tokyo"
 ],
@@ -93974,8 +93823,7 @@
 "name": "Sigmaxyz",
 "full_name": "株式会社シグマクシス",
 "aliases": [
-"シグマクシス",
-"SIGMAXYZ"
+"シグマクシス"
 ],
 "nature": "jp.company",
 "industry": "Professional Services",
@@ -95644,7 +95492,7 @@
 "nature": "jp.company",
 "industry": "Professional Services",
 "sub": "Market research",
-"parent": "",
+"parent": "CVC Capital Partners",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -103989,7 +103837,6 @@
 "full_name": "株式会社NTTデータ",
 "aliases": [
 "NTTデータ",
-"NTT DATA",
 "恩梯梯数据"
 ],
 "nature": "jp.company",
@@ -104429,7 +104276,6 @@
 "full_name": "株式会社NTTデータ先端技術",
 "aliases": [
 "NTTデータ先端技術",
-"NTT DATA INTELLILINK",
 "NTTデータ・インテリリンク株式会社"
 ],
 "nature": "jp.company",
@@ -105073,7 +104919,6 @@
 "name": "SCSK",
 "full_name": "SCSK株式会社",
 "aliases": [
-"SCSK",
 "住商情報システム",
 "CSK"
 ],
@@ -105151,9 +104996,7 @@
 {
 "name": "JIEC",
 "full_name": "株式会社JIEC",
-"aliases": [
-"JIEC"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "System integrator",
@@ -105499,10 +105342,12 @@
 "website": "https://www.marubeni-sys.com"
 },
 {
-"name": "Nissho Electronics",
-"full_name": "日商エレクトロニクス株式会社",
+"name": "Sojitz Tech-Innovation",
+"full_name": "双日テックイノベーション株式会社",
 "aliases": [
-"日商エレクトロニクス"
+"日商エレクトロニクス",
+"日商エレクトロニクス株式会社",
+"Nissho Electronics"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -107189,7 +107034,6 @@
 "name": "DTS",
 "full_name": "株式会社DTS",
 "aliases": [
-"DTS",
 "データ通信システム"
 ],
 "nature": "jp.company",
@@ -107262,7 +107106,6 @@
 "name": "NSD",
 "full_name": "株式会社NSD",
 "aliases": [
-"NSD",
 "日本システムディベロップメント"
 ],
 "nature": "jp.company",
@@ -107361,7 +107204,6 @@
 "name": "JBCC",
 "full_name": "JBCC株式会社",
 "aliases": [
-"JBCC",
 "日本ビジネスコンピューター"
 ],
 "nature": "jp.company",
@@ -107396,7 +107238,6 @@
 "name": "SRA",
 "full_name": "株式会社SRA",
 "aliases": [
-"SRA",
 "ソフトウェア・リサーチ・アソシエイツ"
 ],
 "nature": "jp.company",
@@ -107428,7 +107269,6 @@
 "name": "Sky",
 "full_name": "Sky株式会社",
 "aliases": [
-"Sky",
 "スカイ"
 ],
 "nature": "jp.company",
@@ -107466,9 +107306,7 @@
 {
 "name": "TKC",
 "full_name": "株式会社TKC",
-"aliases": [
-"TKC"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Software for accountants and local governments",
@@ -107753,9 +107591,7 @@
 {
 "name": "SHIFT",
 "full_name": "株式会社SHIFT",
-"aliases": [
-"SHIFT"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Software testing & quality assurance",
@@ -107822,13 +107658,12 @@
 "name": "LAC",
 "full_name": "株式会社ラック",
 "aliases": [
-"ラック",
-"LAC"
+"ラック"
 ],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Cybersecurity services",
-"parent": "",
+"parent": "KDDI",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -108504,7 +108339,6 @@
 "name": "HBA",
 "full_name": "株式会社HBA",
 "aliases": [
-"HBA",
 "北海道ビジネスオートメーション"
 ],
 "nature": "jp.company",
@@ -109062,7 +108896,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "System integrator (independent)",
-"parent": "",
+"parent": "SCSK",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -109117,9 +108951,7 @@
 {
 "name": "KSK",
 "full_name": "株式会社KSK",
-"aliases": [
-"KSK"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "System & embedded development",
@@ -109178,9 +109010,7 @@
 {
 "name": "CIJ",
 "full_name": "株式会社CIJ",
-"aliases": [
-"CIJ"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "System integrator (independent)",
@@ -109213,7 +109043,6 @@
 "name": "NCD",
 "full_name": "日本コンピュータ・ダイナミクス株式会社",
 "aliases": [
-"NCD",
 "日本コンピュータ・ダイナミクス"
 ],
 "nature": "jp.company",
@@ -109278,8 +109107,7 @@
 "name": "tdi",
 "full_name": "株式会社情報技術開発",
 "aliases": [
-"情報技術開発",
-"tdi"
+"情報技術開発"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -109316,7 +109144,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Simulation (CAE) software",
-"parent": "",
+"parent": "Fuji Soft",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -109706,7 +109534,6 @@
 "name": "HENNGE",
 "full_name": "HENNGE株式会社",
 "aliases": [
-"HENNGE",
 "ヘンゲ"
 ],
 "nature": "jp.company",
@@ -109775,7 +109602,6 @@
 "name": "Appier",
 "full_name": "Appier Group株式会社",
 "aliases": [
-"Appier",
 "沛星互动"
 ],
 "nature": "jp.company",
@@ -109934,7 +109760,6 @@
 "name": "Andpad",
 "full_name": "株式会社アンドパッド",
 "aliases": [
-"ANDPAD",
 "アンドパッド"
 ],
 "nature": "jp.company",
@@ -110064,8 +109889,7 @@
 "name": "CADDi",
 "full_name": "キャディ株式会社",
 "aliases": [
-"キャディ",
-"CADDi"
+"キャディ"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -110126,7 +109950,6 @@
 "name": "ABEJA",
 "full_name": "株式会社ABEJA",
 "aliases": [
-"ABEJA",
 "アベジャ"
 ],
 "nature": "jp.company",
@@ -110286,8 +110109,7 @@
 "name": "Tier IV",
 "full_name": "株式会社ティアフォー",
 "aliases": [
-"ティアフォー",
-"TIER IV"
+"ティアフォー"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -110630,7 +110452,6 @@
 "name": "RKKCS",
 "full_name": "株式会社RKKCS",
 "aliases": [
-"RKKCS",
 "RKKコンピューターサービス"
 ],
 "nature": "jp.company",
@@ -110664,7 +110485,6 @@
 "name": "JSOL",
 "full_name": "株式会社JSOL",
 "aliases": [
-"JSOL",
 "日本総研ソリューションズ"
 ],
 "nature": "jp.company",
@@ -110703,7 +110523,6 @@
 "full_name": "NTTインテグレーション株式会社",
 "aliases": [
 "日本情報通信",
-"NI+C",
 "日本情報通信株式会社"
 ],
 "nature": "jp.company",
@@ -110955,9 +110774,7 @@
 {
 "name": "JMDC",
 "full_name": "株式会社JMDC",
-"aliases": [
-"JMDC"
-],
+"aliases": [],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Healthcare data & software",
@@ -111150,7 +110967,6 @@
 "name": "ACCESS",
 "full_name": "株式会社ACCESS",
 "aliases": [
-"ACCESS",
 "アクセス"
 ],
 "nature": "jp.company",
@@ -111280,7 +111096,6 @@
 "name": "AI inside",
 "full_name": "AI inside株式会社",
 "aliases": [
-"AI inside",
 "DX Suite"
 ],
 "nature": "jp.company",
@@ -112057,7 +111872,6 @@
 "full_name": "三菱食品株式会社",
 "aliases": [
 "三菱食品",
-"Mitsubishi Shokuhin",
 "Ryoshoku",
 "菱食"
 ],
@@ -112405,12 +112219,13 @@
 "website": "https://www.mitsui-plastics.com"
 },
 {
-"name": "Mitsui & Co. Ryutsu Holdings",
+"name": "Mitsui & Co. Retail Group",
 "full_name": "三井物産流通グループ株式会社",
 "aliases": [
 "三井物産流通グループ",
 "三井食品",
-"Mitsui Foods"
+"Mitsui Foods",
+"Mitsui & Co. Ryutsu Holdings"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -112439,11 +112254,12 @@
 "website": "https://www.mbrg.co.jp"
 },
 {
-"name": "Mitsui Bussan I-Fashion",
+"name": "MN Inter-Fashion",
 "full_name": "三井物産アイ・ファッション株式会社",
 "aliases": [
 "三井物産アイ・ファッション",
-"MIF"
+"MIF",
+"Mitsui Bussan I-Fashion"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -115435,7 +115251,6 @@
 "name": "Paltac",
 "full_name": "株式会社PALTAC",
 "aliases": [
-"PALTAC",
 "パルタック"
 ],
 "nature": "jp.company",
@@ -116392,7 +116207,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Trucks and buses",
-"parent": "Daimler Truck",
+"parent": "ARCHION",
 "hq": "Kawasaki",
 "cities": [
 "Kawasaki",
@@ -116691,7 +116506,6 @@
 "name": "Jatco",
 "full_name": "ジヤトコ株式会社",
 "aliases": [
-"JATCO",
 "ジヤトコ",
 "加特可"
 ],
@@ -116795,7 +116609,6 @@
 "name": "Denso",
 "full_name": "株式会社デンソー",
 "aliases": [
-"DENSO",
 "デンソー",
 "电装"
 ],
@@ -117003,7 +116816,6 @@
 "name": "Advics",
 "full_name": "株式会社アドヴィックス",
 "aliases": [
-"ADVICS",
 "アドヴィックス"
 ],
 "nature": "jp.company",
@@ -117460,16 +117272,18 @@
 "website": "https://www.bosch.co.jp"
 },
 {
-"name": "Continental Automotive Japan",
-"full_name": "コンチネンタル・オートモーティブ株式会社",
+"name": "Aumovio Japan",
+"full_name": "オモビオ株式会社",
 "aliases": [
 "Continental Japan",
-"コンチネンタル"
+"コンチネンタル",
+"コンチネンタル・オートモーティブ株式会社",
+"Continental Automotive Japan"
 ],
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Automotive systems (foreign supplier's local arm)",
-"parent": "Continental",
+"parent": "Aumovio",
 "hq": "Yokohama",
 "cities": [
 "Yokohama"
@@ -117563,7 +117377,6 @@
 "name": "Exedy",
 "full_name": "株式会社エクセディ",
 "aliases": [
-"EXEDY",
 "エクセディ",
 "爱思帝"
 ],
@@ -118713,7 +118526,6 @@
 "name": "Willer",
 "full_name": "WILLER株式会社",
 "aliases": [
-"WILLER",
 "ウィラー"
 ],
 "nature": "jp.company",
@@ -119146,7 +118958,6 @@
 "name": "Osaka Metro",
 "full_name": "大阪市高速電気軌道株式会社",
 "aliases": [
-"Osaka Metro",
 "大阪メトロ",
 "大阪地铁"
 ],
@@ -122209,7 +122020,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Logistics and freight matching",
-"parent": "",
+"parent": "Bain Capital",
 "hq": "Nagoya",
 "cities": [
 "Nagoya",
@@ -122652,7 +122463,6 @@
 "name": "Utoc",
 "full_name": "宇徳株式会社",
 "aliases": [
-"UTOC",
 "宇徳"
 ],
 "nature": "jp.company",
@@ -123279,15 +123089,17 @@
 "website": ""
 },
 {
-"name": "Mitsubishi Electric Logistics",
-"full_name": "三菱電機ロジスティクス株式会社",
+"name": "MD Logis",
+"full_name": "MDロジス株式会社",
 "aliases": [
-"三菱電機ロジスティクス"
+"三菱電機ロジスティクス",
+"三菱電機ロジスティクス株式会社",
+"Mitsubishi Electric Logistics"
 ],
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Logistics",
-"parent": "Mitsubishi Electric",
+"parent": "Seino Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -123321,7 +123133,7 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Cargo airline",
-"parent": "",
+"parent": "ANA Holdings",
 "hq": "Narita",
 "cities": [
 "Narita",

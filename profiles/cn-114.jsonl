@@ -15,9 +15,9 @@
 {"name": "上海空间电源研究所（航天八院811所）", "industries": ["aerospace", "battery", "solar", "research"], "business": "航天器用太阳电池、储能电池与电源系统", "intro": "上海空间电源研究所隶属航天八院，为卫星、飞船、空间站和运载火箭研制太阳电池阵、蓄电池和电源控制设备。"}
 {"name": "上海航天控制技术研究所（航天八院803所）", "industries": ["aerospace", "defense", "research"], "business": "航天控制系统、惯性与伺服产品研制", "intro": "上海航天控制技术研究所隶属航天八院，为运载火箭、卫星和导弹研制制导、导航与控制系统及惯性、伺服部件。"}
 {"name": "上海航天电子技术研究所（航天八院）", "industries": ["aerospace", "telecom_equipment", "research"], "business": "航天测控、通信与星载电子设备研制", "intro": "上海航天电子技术研究所隶属航天八院，为卫星、运载火箭和飞船研制测控、数据传输、综合电子等设备。"}
-{"name": "上海卫星工程研究所（航天八院805所）", "industries": ["aerospace", "research"], "business": "气象、遥感与科学探测卫星的总体研制", "intro": "上海卫星工程研究所隶属航天八院，是卫星总体研制单位，参与风云系列气象卫星和火星探测环绕器等任务。"}
+{"name": "上海卫星工程研究所（航天八院509所）", "industries": ["aerospace", "research"], "business": "气象、遥感与科学探测卫星的总体研制", "intro": "上海卫星工程研究所隶属航天八院，是卫星总体研制单位，参与风云系列气象卫星和火星探测环绕器等任务。"}
 {"name": "上海宇航系统工程研究所（航天八院）", "industries": ["aerospace", "research"], "business": "运载火箭与空间飞行器系统的总体设计", "intro": "上海宇航系统工程研究所隶属航天八院，承担长征系列部分运载火箭的总体设计，并研制航天器对接机构等空间产品。"}
-{"name": "上海机电工程研究所（航天八院802所）", "industries": ["defense", "aerospace", "research"], "business": "防空武器系统的总体设计与研制", "intro": "上海机电工程研究所隶属航天八院，从事防空导弹武器系统的总体设计、集成与试验。"}
+{"name": "上海机电工程研究所（航天八院八部）", "industries": ["defense", "aerospace", "research"], "business": "防空武器系统的总体设计与研制", "intro": "上海机电工程研究所隶属航天八院，从事防空导弹武器系统的总体设计、集成与试验。"}
 {"name": "上海航天动力技术研究所", "industries": ["aerospace", "defense", "research"], "business": "固体火箭发动机的设计与研制", "intro": "上海航天动力技术研究所隶属中国航天科技集团上海航天技术研究院，从事固体火箭发动机的研究、设计与试验。"}
 {"name": "北京遥测技术研究所（航天九院）", "industries": ["aerospace", "telecom_equipment", "instruments", "research"], "business": "航天遥测、测控通信与传感器产品研制", "intro": "北京遥测技术研究所隶属航天九院，为运载火箭和航天器研制遥测、测控、卫星通信设备及传感器。"}
 {"name": "航天科技集团九院十三所（北京航天控制仪器研究所）", "industries": ["aerospace", "instruments", "research"], "business": "陀螺仪、加速度计与惯性导航系统研制", "intro": "北京航天控制仪器研究所隶属航天九院，为运载火箭、飞船等研制惯性仪表和惯性测量装置，并从事光电与微机电产品开发。"}
@@ -35,7 +35,7 @@
 {"name": "航天科工集团第二研究院二十三所", "industries": ["defense", "telecom_equipment", "research"], "business": "雷达系统及微波器件研制", "intro": "航天科工二院二十三所即北京无线电测量研究所，从事防空与预警雷达、相控阵天线研制，民用产品包括气象雷达。"}
 {"name": "航天科工集团第二研究院二十五所", "industries": ["defense", "aerospace", "research"], "business": "精确制导与雷达、光电探测设备研制", "intro": "航天科工二院二十五所即北京遥感设备研究所，从事雷达与红外寻的制导技术研究，曾研制飞船交会对接用微波雷达。"}
 {"name": "航天科工集团第二研究院七〇六所", "industries": ["software", "electronics", "defense", "research"], "business": "专用计算机、信息安全产品与软件研制", "intro": "航天科工二院七〇六所即北京计算机技术及应用研究所，从事航天与防务用计算机、国产化计算机和信息安全产品研制。"}
-{"name": "航天科工集团第二研究院七〇三所", "industries": ["aerospace", "defense", "research"], "business": "航天与防务技术研究"}
+{"name": "航天材料及工艺研究所（航天一院703所）", "industries": ["aerospace", "defense", "research"], "business": "航天与防务技术研究"}
 {"name": "航天科工空间工程发展有限公司", "industries": ["aerospace", "telecom_equipment"], "business": "低轨卫星、卫星通信系统与空间工程", "intro": "航天科工空间工程发展有限公司隶属中国航天科工集团，从事卫星与空间系统研制，承担“虹云工程”低轨宽带通信项目。"}
 {"name": "航天科工惯性技术有限公司", "industries": ["instruments", "aerospace", "defense"], "business": "惯性导航、加速度计与测斜仪器", "intro": "航天科工惯性技术有限公司隶属中国航天科工集团，生产惯性器件与导航系统，并将惯性技术用于石油钻井随钻测量等领域。"}
 {"name": "航天科工微电子系统研究院", "industries": ["semiconductor", "defense", "research"], "business": "微电子系统与射频集成产品研制", "intro": "中国航天科工集团在成都设立的研究单位，从事微电子系统的设计、集成与制造。"}

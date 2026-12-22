@@ -8,7 +8,7 @@
 {"name": "航空工业西安航空计算技术研究所", "industries": ["aerospace", "electronics", "software", "research"], "business": "机载计算机、航空软件与集成电路研制", "intro": "西安航空计算技术研究所隶属航空工业集团，从事机载计算机、弹载计算机、航空操作系统和专用集成电路研制。", "founded": 1958}
 {"name": "航空工业南京机电液压工程研究中心（609所）", "industries": ["aerospace", "machinery", "research"], "business": "航空机电、液压、燃油与环境控制系统研制", "intro": "南京机电液压工程研究中心隶属航空工业集团，从事飞机液压、燃油、环境控制、第二动力等机载机电系统的研制。"}
 {"name": "航空工业中国航空综合技术研究所", "industries": ["aerospace", "testing", "research"], "business": "航空标准化、质量工程与可靠性研究", "intro": "中国航空综合技术研究所又称航空工业综合所，从事航空行业标准制定、适航、质量与可靠性研究及认证检测服务。", "founded": 1970}
-{"name": "中国航空无线电电子研究所（航空工业无线电所，631所）", "industries": ["aerospace", "electronics", "research"], "business": "航空电子综合、显示控制与通信系统研制", "intro": "中国航空无线电电子研究所隶属航空工业集团，从事航空电子系统总体与综合、座舱显示和任务处理设备研制，位于上海。", "founded": 1957}
+{"name": "中国航空无线电电子研究所（航空工业上电所，615所）", "industries": ["aerospace", "electronics", "research"], "business": "航空电子综合、显示控制与通信系统研制", "intro": "中国航空无线电电子研究所隶属航空工业集团，从事航空电子系统总体与综合、座舱显示和任务处理设备研制，位于上海。", "founded": 1957}
 {"name": "中国航发沈阳发动机研究所（606所）", "industries": ["aerospace", "defense", "research"], "business": "大中型涡喷、涡扇发动机与燃气轮机研制", "intro": "沈阳发动机研究所隶属中国航发，是大中型航空发动机设计研究单位，承担“太行”“昆仑”等发动机的设计。", "founded": 1961}
 {"name": "中国航发四川燃气涡轮研究院（624所）", "industries": ["aerospace", "testing", "research"], "business": "航空发动机预研、设计与高空模拟试验", "intro": "四川燃气涡轮研究院隶属中国航发，从事航空发动机设计、部件试验和整机高空模拟试验，在江油建有高空台。", "founded": 1965}
 {"name": "中国航发湖南动力机械研究所（608所）", "industries": ["aerospace", "defense", "research"], "business": "涡轴、涡桨与小型涡扇发动机研制", "intro": "湖南动力机械研究所隶属中国航发，从事中小型航空发动机和直升机传动系统研制，承担“玉龙”涡轴发动机设计。", "founded": 1968}
@@ -19,7 +19,7 @@
 {"name": "中国兵器科学研究院", "industries": ["defense", "research"], "business": "兵器科学技术研究与科研规划管理", "intro": "中国兵器科学研究院隶属中国兵器工业集团，从事兵器科技发展规划、基础与前沿技术研究及科研项目组织。"}
 {"name": "西安近代化学研究所（兵器204所）", "industries": ["defense", "chemicals", "research"], "business": "火炸药、推进剂与含能材料研究", "intro": "西安近代化学研究所隶属中国兵器工业集团，从事火炸药、固体推进剂研究，民用方向包括液晶材料和含氟化学品。"}
 {"name": "中国北方车辆研究所（兵器201所）", "industries": ["defense", "machinery", "research"], "business": "坦克装甲车辆总体与底盘、传动技术研究", "intro": "中国北方车辆研究所隶属中国兵器工业集团，从事坦克装甲车辆总体设计、传动、悬挂和车辆电子系统研制。", "founded": 1959}
-{"name": "西安机电信息技术研究所（兵器205所）", "industries": ["defense", "electronics", "research"], "business": "机电一体化、引信与传感控制技术研究", "intro": "西安机电信息技术研究所隶属中国兵器工业集团，从事引信及机电信息、近程探测技术的研究与产品研制。"}
+{"name": "西安机电信息技术研究所（兵器212所）", "industries": ["defense", "electronics", "research"], "business": "机电一体化、引信与传感控制技术研究", "intro": "西安机电信息技术研究所隶属中国兵器工业集团，从事引信及机电信息、近程探测技术的研究与产品研制。"}
 {"name": "中国兵器工业第二〇八研究所", "industries": ["defense", "machinery", "research"], "business": "轻武器及弹药的研究、设计与试验", "intro": "中国兵器工业第二〇八研究所是轻武器专业研究所，从事枪械、弹药与瞄具研究，出版《轻兵器》杂志。"}
 {"name": "北方信息控制研究院集团有限公司", "industries": ["defense", "software", "research"], "business": "陆军指挥控制与信息系统研制", "intro": "北方信息控制研究院集团有限公司隶属中国兵器工业集团，由南京的兵器自动化研究机构发展而来，从事火控、指控与信息系统研制。"}
 {"name": "中国兵器工业第二一四研究所", "industries": ["semiconductor", "components", "defense", "research"], "business": "混合集成电路、微机电器件与微电子产品研制", "intro": "中国兵器工业第二一四研究所位于安徽蚌埠，从事微电子与微机电技术研究，生产混合集成电路和传感器件。"}

@@ -20,7 +20,7 @@
 {"name": "振东制药", "industries": ["pharma", "agriculture"], "business": "抗肿瘤中药、生发用药等制剂与中药材种植", "intro": "振东制药由李安平创办，位于山西长治，代表产品为用于癌症辅助治疗的复方苦参注射液“岩舒”和米诺地尔类生发产品“达霏欣”，并种植苦参等中药材。"}
 {"name": "泰邦生物", "industries": ["biotech", "pharma"], "business": "人血白蛋白、免疫球蛋白、凝血因子等血液制品", "intro": "泰邦生物是中国的血液制品企业，旗下有山东泰邦、贵州泰邦等生产企业，曾在美国纳斯达克上市后私有化退市，主要产品有人血白蛋白和静注人免疫球蛋白。"}
 {"name": "诺唯赞", "industries": ["biotech", "medical_devices"], "business": "分子试剂、抗原抗体等生物试剂与诊断产品", "intro": "诺唯赞由曹林等人创办，总部位于南京，以酶的定向改造和抗体开发技术为基础，为科研机构、测序和诊断企业提供PCR、建库等试剂，并生产POCT诊断产品。", "founded": 2012}
-{"name": "心通医疗", "industries": ["medical_devices"], "business": "经导管主动脉瓣等结构性心脏病介入器械", "intro": "心通医疗是微创医疗旗下从事结构性心脏病业务的企业，核心产品为经导管主动脉瓣膜系统VitaFlow及其可回收型号VitaFlow Liberty。", "founded": 2015}
+{"name": "微创心通", "industries": ["medical_devices"], "business": "经导管主动脉瓣等结构性心脏病介入器械", "intro": "心通医疗是微创医疗旗下从事结构性心脏病业务的企业，核心产品为经导管主动脉瓣膜系统VitaFlow及其可回收型号VitaFlow Liberty。", "founded": 2015}
 {"name": "启明医疗", "industries": ["medical_devices"], "business": "经导管主动脉瓣、肺动脉瓣置换系统", "intro": "启明医疗由訾振军等人创办，总部位于杭州，其VenusA-Valve是首个在中国获批的经导管主动脉瓣置换产品，另有自膨胀肺动脉瓣VenusP-Valve。", "founded": 2009}
 {"name": "沛嘉医疗", "industries": ["medical_devices"], "business": "经导管瓣膜与神经介入医疗器械", "intro": "沛嘉医疗由张一创办，总部位于苏州，业务分为经导管瓣膜治疗和神经介入两部分，主要产品有TaurusOne、TaurusElite主动脉瓣膜系统及加奇生物的神经介入器械。", "founded": 2012}
 {"name": "归创通桥", "industries": ["medical_devices"], "business": "神经血管、外周血管介入器械", "intro": "归创通桥由赵中等人创办，由归创医疗与通桥医疗组合而成，产品包括颅内取栓支架、弹簧圈、药物洗脱外周球囊和静脉支架等介入器械。", "founded": 2012}

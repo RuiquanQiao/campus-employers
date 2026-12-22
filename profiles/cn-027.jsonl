@@ -42,7 +42,7 @@
 {"name": "全筑股份", "industries": ["construction"], "business": "住宅全装修、公共建筑装饰设计与施工", "intro": "1998年创立于上海，以为房地产开发商提供住宅批量全装修为主要业务，同时承接公共建筑装饰、幕墙和城市更新工程。", "founded": 1998}
 {"name": "瑞和股份", "industries": ["construction", "solar"], "business": "公共建筑装饰、住宅精装修与光伏业务", "intro": "创立于深圳的建筑装饰企业，承接写字楼、酒店、地铁站和住宅批量精装修工程，并投资和承建光伏电站项目。"}
 {"name": "柯利达", "industries": ["construction"], "business": "建筑幕墙与公共建筑装饰设计施工", "intro": "创立于苏州的装饰企业，以幕墙和室内装饰两项工程为主业，承接商业、办公、医院和轨道交通场站等公共建筑项目。"}
-{"name": "中航三鑫", "industries": ["construction", "building_materials"], "business": "建筑幕墙工程、特种玻璃及深加工产品", "intro": "由深圳的三鑫玻璃幕墙企业发展而来，曾隶属中国航空工业集团，后由海南省发展控股入主，证券简称改为“海南发展”，业务为幕墙与玻璃制造。", "ownership": "state"}
+{"name": "海南发展", "industries": ["construction", "building_materials"], "business": "建筑幕墙工程、特种玻璃及深加工产品", "intro": "由深圳的三鑫玻璃幕墙企业发展而来，曾隶属中国航空工业集团，后由海南省发展控股入主，证券简称改为“海南发展”，业务为幕墙与玻璃制造。", "ownership": "state"}
 {"name": "中国建筑装饰", "industries": ["construction"], "business": "公共建筑装饰、幕墙和园林工程设计施工", "intro": "中国建筑集团体系内的装饰专业企业，承接机场、会展中心、酒店、写字楼等公共建筑的室内装饰与幕墙工程，旗下有多家装饰子公司。", "ownership": "state"}
 {"name": "森特士兴", "industries": ["construction", "environment", "solar"], "business": "金属屋面、墙面围护系统与土壤修复工程", "intro": "简称森特股份，为工业厂房、机场、车站和会展场馆提供金属屋面及墙面围护系统，另有土壤修复业务，并与股东隆基绿能合作建筑光伏一体化。", "founded": 2001}
 {"name": "东方园林", "industries": ["environment", "construction"], "business": "水环境治理、园林景观和固体废物处置", "intro": "由何巧女在北京创办，早期从事酒店和地产园林景观，后转向PPP模式的水环境综合治理及危险废物处置，曾由北京市朝阳区国资入主。", "founded": 1992}

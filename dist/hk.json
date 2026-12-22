@@ -200,7 +200,7 @@
 "cities": [
 "Hong Kong"
 ],
-"listed": "SEHK 2356 (Dah Sing Financial Holdings)",
+"listed": "SEHK 2356 (Dah Sing Banking Group)",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -1782,7 +1782,6 @@
 "name": "Tiger Brokers",
 "full_name": "UP Fintech Holding Limited",
 "aliases": [
-"Tiger Brokers",
 "老虎证券",
 "老虎国际"
 ],
@@ -3163,8 +3162,7 @@
 "name": "ZHONGHUI ANDA",
 "full_name": "ZHONGHUI ANDA CPA Limited",
 "aliases": [
-"中汇安达",
-"Zhonghui Anda"
+"中汇安达"
 ],
 "nature": "hk.company",
 "industry": "Professional Services",
@@ -3877,17 +3875,19 @@
 "website": "https://www.bakermckenzie.com"
 },
 {
-"name": "King & Wood Mallesons Hong Kong",
-"full_name": "King & Wood Mallesons",
+"name": "King & Wood Hong Kong",
+"full_name": "King & Wood",
 "aliases": [
 "KWM",
 "金杜",
-"金杜律师事务所"
+"金杜律师事务所",
+"King & Wood Mallesons",
+"King & Wood Mallesons Hong Kong"
 ],
 "nature": "hk.company",
 "industry": "Legal Services",
 "sub": "International law firm",
-"parent": "King & Wood Mallesons",
+"parent": "King & Wood",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -4865,7 +4865,7 @@
 "cities": [
 "Hong Kong"
 ],
-"listed": "SEHK J36 / SGX J36",
+"listed": "SGX J36",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4927,11 +4927,11 @@
 "industry": "Automotive",
 "sub": "Automotive and consumer",
 "parent": "Jardine Matheson",
-"hq": "Hong Kong",
+"hq": "Singapore",
 "cities": [
 "Hong Kong"
 ],
-"listed": "",
+"listed": "SGX C07",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -5749,16 +5749,18 @@
 "website": "https://www.kerryprops.com"
 },
 {
-"name": "Kerry Logistics Network",
-"full_name": "Kerry Logistics Network Limited",
+"name": "KLN Logistics Group",
+"full_name": "KLN Logistics Group Limited",
 "aliases": [
 "嘉里物流",
-"Kerry Logistics"
+"Kerry Logistics",
+"Kerry Logistics Network Limited",
+"Kerry Logistics Network"
 ],
 "nature": "hk.company",
 "industry": "Shipping & Logistics",
 "sub": "Integrated logistics",
-"parent": "Kerry Holdings",
+"parent": "SF Holding",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -5779,7 +5781,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.kerrylogistics.com"
+"website": "https://www.kln.com"
 },
 {
 "name": "Link REIT",
@@ -6476,7 +6478,6 @@
 "name": "Citybus",
 "full_name": "Citybus Limited",
 "aliases": [
-"Citybus",
 "城巴",
 "新巴"
 ],
@@ -7859,7 +7860,6 @@
 "name": "Efficiency Office",
 "full_name": "Efficiency Office, HKSAR Government",
 "aliases": [
-"Efficiency Office",
 "效率促进办公室"
 ],
 "nature": "hk.government",
@@ -7922,7 +7922,6 @@
 "name": "Marine Department",
 "full_name": "Marine Department, HKSAR Government",
 "aliases": [
-"Marine Department",
 "海事处"
 ],
 "nature": "hk.government",
@@ -8419,7 +8418,6 @@
 "name": "InnoHK",
 "full_name": "InnoHK Research Clusters",
 "aliases": [
-"InnoHK",
 "创新香港研发平台"
 ],
 "nature": "hk.research",
@@ -8713,7 +8711,6 @@
 "name": "Wing On",
 "full_name": "Wing On Company International Limited",
 "aliases": [
-"Wing On",
 "永安",
 "永安百货"
 ],
@@ -8841,13 +8838,12 @@
 "name": "Fortress",
 "full_name": "Fortress (Hong Kong)",
 "aliases": [
-"Fortress",
 "丰泽"
 ],
 "nature": "hk.company",
 "industry": "Retail",
 "sub": "Electronics retail",
-"parent": "DFI Retail Group",
+"parent": "A.S. Watson Group",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -9402,7 +9398,6 @@
 "full_name": "Leighton Contractors (Asia) Limited",
 "aliases": [
 "Leighton",
-"Leighton Asia",
 "禧利"
 ],
 "nature": "hk.company",
@@ -9468,7 +9463,7 @@
 "nature": "hk.company",
 "industry": "Construction & Engineering",
 "sub": "Main contractor",
-"parent": "Hsin Chong / Hip Hing",
+"parent": "CTF Services",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -10740,7 +10735,6 @@
 "name": "China Renaissance",
 "full_name": "China Renaissance Securities (Hong Kong) Limited",
 "aliases": [
-"China Renaissance",
 "华兴资本",
 "华兴"
 ],

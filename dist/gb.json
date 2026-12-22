@@ -7721,8 +7721,7 @@
 "name": "Graham",
 "full_name": "Graham Group",
 "aliases": [
-"John Graham",
-"GRAHAM"
+"John Graham"
 ],
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -14272,9 +14271,7 @@
 {
 "name": "tp bennett",
 "full_name": "TP Bennett LLP",
-"aliases": [
-"TP Bennett"
-],
+"aliases": [],
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture & interiors",
@@ -16386,7 +16383,7 @@
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Confectionery, food and pet care",
-"parent": "Mars, Incorporated",
+"parent": "Mars",
 "hq": "Slough",
 "cities": [
 "Slough",
@@ -17828,7 +17825,7 @@
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Chocolate maker and retailer",
-"parent": "Mars, Incorporated",
+"parent": "Mars",
 "hq": "Royston",
 "cities": [
 "Royston",
@@ -18575,9 +18572,7 @@
 {
 "name": "Lush",
 "full_name": "Lush Cosmetics Ltd",
-"aliases": [
-"LUSH"
-],
+"aliases": [],
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Cosmetics maker and retailer",
@@ -19010,9 +19005,7 @@
 {
 "name": "Next",
 "full_name": "Next plc",
-"aliases": [
-"NEXT"
-],
+"aliases": [],
 "nature": "gb.company",
 "industry": "Consumer & Retail",
 "sub": "Fashion and home retailer",
@@ -21125,7 +21118,6 @@
 "name": "The Range",
 "full_name": "CDS (Superstores International) Ltd",
 "aliases": [
-"The Range",
 "Wilko"
 ],
 "nature": "gb.company",
@@ -26438,9 +26430,7 @@
 {
 "name": "Gridserve",
 "full_name": "Gridserve Holdings Limited",
-"aliases": [
-"GRIDSERVE"
-],
+"aliases": [],
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "EV charging and solar",
@@ -34825,9 +34815,7 @@
 {
 "name": "Nest",
 "full_name": "National Employment Savings Trust Corporation",
-"aliases": [
-"NEST"
-],
+"aliases": [],
 "nature": "gb.state",
 "industry": "Banking & Financial Services",
 "sub": "Pension scheme",
@@ -52916,7 +52904,6 @@
 "name": "Arm",
 "full_name": "Arm Holdings plc",
 "aliases": [
-"ARM",
 "Arm Limited",
 "安谋"
 ],
@@ -71355,9 +71342,7 @@
 {
 "name": "Carwow",
 "full_name": "",
-"aliases": [
-"carwow"
-],
+"aliases": [],
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Online car marketplace",
@@ -77149,7 +77134,6 @@
 "name": "Convatec",
 "full_name": "Convatec Group PLC",
 "aliases": [
-"ConvaTec",
 "康维德"
 ],
 "nature": "gb.company",
@@ -87871,7 +87855,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising holding company",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London",
@@ -87904,7 +87888,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -87935,7 +87919,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -87966,7 +87950,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -87997,7 +87981,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London",
@@ -88028,7 +88012,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -88061,7 +88045,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -88093,7 +88077,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London",
@@ -88127,7 +88111,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -88159,7 +88143,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -88549,7 +88533,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -89025,7 +89009,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -89055,7 +89039,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -89231,7 +89215,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Customer marketing agency",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -89362,7 +89346,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London",
@@ -89397,7 +89381,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -89432,7 +89416,7 @@
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Omnicom Group",
+"parent": "Omnicom",
 "hq": "London",
 "cities": [
 "London"
@@ -94925,9 +94909,7 @@
 {
 "name": "ARTICLE 19",
 "full_name": "ARTICLE 19: Global Campaign for Free Expression",
-"aliases": [
-"Article 19"
-],
+"aliases": [],
 "nature": "gb.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Human rights",
@@ -102865,9 +102847,7 @@
 {
 "name": "Thoughtworks",
 "full_name": "Thoughtworks Ltd",
-"aliases": [
-"ThoughtWorks"
-],
+"aliases": [],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Technology consulting",

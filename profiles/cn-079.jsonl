@@ -46,10 +46,10 @@
 {"name": "北京城市副中心投资建设集团", "industries": ["real_estate", "construction", "property_services"], "business": "城市副中心基础设施、公共建筑与园区建设", "intro": "简称“北投集团”，北京市属企业，承担通州城市副中心行政办公、文化设施和综合交通枢纽等工程的投资、建设与运营。"}
 {"name": "首创环保", "industries": ["environment", "utilities"], "business": "城镇供水、污水处理、垃圾处理与环境治理", "intro": "北京首创集团控股的水务环保上市公司，原名首创股份，在全国多个城市投资运营水厂和污水处理厂，并从事固废处理业务。", "founded": 1999}
 {"name": "北京市国有资产经营有限责任公司", "industries": ["asset_management", "sports", "environment", "other_finance"], "business": "国有资本运营、体育场馆、节能环保与金融投资", "intro": "北京市级国有资本投资运营公司，投资运营国家体育场、国家游泳中心等奥运场馆，并控股垃圾焚烧发电企业绿色动力。"}
-{"name": "北京京投交通发展", "industries": ["real_estate"], "business": "轨道交通车辆段上盖与沿线房地产开发", "intro": "股票简称“京投发展”，由京投公司控股的上市房地产企业，以地铁车辆段上盖综合体为主要方向，开发了郭公庄等项目。"}
+{"name": "京投发展", "industries": ["real_estate"], "business": "轨道交通车辆段上盖与沿线房地产开发", "intro": "股票简称“京投发展”，由京投公司控股的上市房地产企业，以地铁车辆段上盖综合体为主要方向，开发了郭公庄等项目。"}
 {"name": "北京市政工程设计研究总院", "industries": ["engineering"], "business": "道路桥梁、给排水、轨道交通等市政工程设计", "intro": "国内成立较早的市政设计院之一，承担北京长安街、环路、地铁和高碑店污水处理厂等工程的规划设计与咨询。", "founded": 1955}
 {"name": "北京旅游集团", "industries": ["travel", "catering"], "business": "旅游、酒店与餐饮等服务业"}
-{"name": "北京城乡商业(集团)", "industries": ["retail", "property_services"], "business": "百货商场、超市与商业物业经营", "intro": "以公主坟城乡贸易中心为代表门店的北京市属商业企业，原上市平台经重大资产重组后主营业务已变更为人力资源服务。"}
+{"name": "北京人力", "industries": ["retail", "property_services"], "business": "百货商场、超市与商业物业经营", "intro": "以公主坟城乡贸易中心为代表门店的北京市属商业企业，原上市平台经重大资产重组后主营业务已变更为人力资源服务。"}
 {"name": "北京京客隆商业集团", "industries": ["retail", "food"], "business": "综合超市、便利店零售与日用消费品批发", "intro": "北京市朝阳区起步的国有连锁零售企业，在香港联合交易所上市，经营京客隆超市，旗下朝批商贸从事食品饮料批发。"}
 {"name": "北京电影集团", "industries": ["entertainment"], "business": "电影投资、制作与发行等影视业务"}
 {"name": "天津城投置业集团", "industries": ["real_estate"], "business": "住宅、商业地产开发与保障性住房建设", "intro": "天津城投集团体系内的房地产企业，在天津从事商品住宅、保障性住房和片区配套项目开发。"}

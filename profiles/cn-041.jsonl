@@ -45,7 +45,7 @@
 {"name": "三星中国", "industries": ["electronics", "semiconductor", "components", "appliances"], "business": "手机、电视、家电的销售及存储芯片、电子元件制造", "intro": "韩国三星集团在中国的业务主体，经营Galaxy手机、电视和家电的销售；集团在西安设有闪存芯片工厂，在苏州、天津等地设有半导体封测和元件制造企业。"}
 {"name": "索尼中国", "industries": ["electronics", "entertainment", "components"], "business": "相机、电视、音频产品的销售及影像传感业务", "intro": "日本索尼集团在中国的统括公司，经营Alpha相机、BRAVIA电视和耳机等产品。索尼同时拥有PlayStation游戏、音乐、影视和图像传感器业务。"}
 {"name": "佳能中国", "industries": ["electronics", "medical_devices"], "business": "相机、打印机、复印机等影像与办公设备的销售与服务", "intro": "日本佳能公司在中国的销售与区域总部机构，以EOS相机及镜头、打印机和数码复合机为主要产品；集团另有医疗影像设备和半导体光刻设备业务。"}
-{"name": "韦尔股份", "industries": ["semiconductor", "components"], "business": "CMOS图像传感器、模拟芯片与显示驱动芯片", "intro": "韦尔股份由虞仁荣创办，以分立器件和芯片分销起家，收购美国豪威科技后成为全球主要的图像传感器供应商，产品用于手机、汽车和安防，后更名为豪威集团。", "founded": 2007}
+{"name": "豪威集团", "industries": ["semiconductor", "components"], "business": "CMOS图像传感器、模拟芯片与显示驱动芯片", "intro": "韦尔股份由虞仁荣创办，以分立器件和芯片分销起家，收购美国豪威科技后成为全球主要的图像传感器供应商，产品用于手机、汽车和安防，后更名为豪威集团。", "founded": 2007}
 {"name": "兆易创新", "industries": ["semiconductor"], "business": "NOR Flash、利基型DRAM、微控制器与传感器芯片", "intro": "兆易创新由朱一明创办，是全球主要的NOR Flash供应商，GD32系列是国内应用较广的通用32位微控制器，另有指纹触控、模拟芯片和DRAM产品。", "founded": 2005}
 {"name": "卓胜微", "industries": ["semiconductor"], "business": "射频开关、低噪声放大器、滤波器等射频前端芯片", "intro": "卓胜微以手机用射频开关和低噪声放大器起家，客户涵盖三星、小米等手机品牌，后在无锡自建芯卓产线生产滤波器，由芯片设计转向自有制造。", "founded": 2012}
 {"name": "澜起科技", "industries": ["semiconductor"], "business": "内存接口芯片、PCIe互连芯片与服务器处理器", "intro": "澜起科技由杨崇和等人创办，是全球少数能供应服务器内存接口芯片的企业，参与DDR4、DDR5内存接口标准制定，另有PCIe Retimer和津逮服务器平台。", "founded": 2004}

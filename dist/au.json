@@ -474,9 +474,7 @@
 {
 "name": "Bank Australia",
 "full_name": "Bank Australia Limited",
-"aliases": [
-"Bank Australia"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Customer-owned bank",
@@ -760,9 +758,7 @@
 {
 "name": "Ubank",
 "full_name": "UBank (a division of National Australia Bank)",
-"aliases": [
-"ubank"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Digital bank",
@@ -3359,13 +3355,13 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Wealth management",
-"parent": "",
+"parent": "CC Capital",
 "hq": "Melbourne",
 "cities": [
 "Melbourne",
 "Sydney"
 ],
-"listed": "ASX IFL",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -4066,9 +4062,7 @@
 {
 "name": "Media Super",
 "full_name": "Media Super Pty Ltd",
-"aliases": [
-"Media Super"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Superannuation fund",
@@ -4992,7 +4986,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Asset manager",
 "parent": "Allan Gray Group",
-"hq": "Perth",
+"hq": "Sydney",
 "cities": [
 "Perth"
 ],
@@ -5624,7 +5618,7 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Exchange and market infrastructure",
-"parent": "Cboe Global Markets",
+"parent": "TMX Group",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -6266,8 +6260,7 @@
 "name": "illion",
 "full_name": "illion Australia Pty Ltd",
 "aliases": [
-"Dun & Bradstreet Australia",
-"Illion"
+"Dun & Bradstreet Australia"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -6813,8 +6806,7 @@
 "name": "Evans Dixon",
 "full_name": "Evans Dixon Limited",
 "aliases": [
-"Evans & Partners",
-"Evans Dixon"
+"Evans & Partners"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -7438,7 +7430,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Investment bonds and life insurer",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney"
 ],
@@ -10078,7 +10070,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "FMCG",
-"parent": "Mars, Incorporated",
+"parent": "Mars",
 "hq": "Ballarat",
 "cities": [
 "Melbourne",
@@ -10488,7 +10480,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Wine & spirits",
-"parent": "Pernod Ricard",
+"parent": "Vinarchy",
 "hq": "Adelaide",
 "cities": [
 "Adelaide",
@@ -10713,7 +10705,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Food manufacturing",
-"parent": "Kellanova",
+"parent": "Mars",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -11365,9 +11357,7 @@
 {
 "name": "Big W",
 "full_name": "BIG W",
-"aliases": [
-"Big W"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Discount department stores",
@@ -11396,7 +11386,6 @@
 "full_name": "Chemist Warehouse Group",
 "aliases": [
 "Sigma Healthcare",
-"Chemist Warehouse",
 "化学家仓库"
 ],
 "nature": "au.company",
@@ -13522,13 +13511,11 @@
 {
 "name": "Sydney Metro",
 "full_name": "Sydney Metro",
-"aliases": [
-"Sydney Metro"
-],
+"aliases": [],
 "nature": "au.government",
-"industry": "Consumer, Health & Transport",
-"sub": "Metro rail",
-"parent": "Transport for NSW",
+"industry": "Government & Research",
+"sub": "State agency - metro rail delivery",
+"parent": "NSW Government",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -13541,7 +13528,10 @@
 "hires": [
 "graduate"
 ],
-"roles": [],
+"roles": [
+"Graduate engineer",
+"Graduate (project controls)"
+],
 "notes": "",
 "sources": [
 "https://www.sydneymetro.info/jobs"
@@ -15493,7 +15483,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Apparel",
-"parent": "Hanesbrands",
+"parent": "BB Retail Capital",
 "hq": "Melbourne",
 "cities": [
 "Melbourne"
@@ -16758,9 +16748,7 @@
 {
 "name": "The Iconic",
 "full_name": "",
-"aliases": [
-"THE ICONIC"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Online fashion retail",
@@ -18180,7 +18168,7 @@
 "cities": [
 "Perth"
 ],
-"listed": "ASX FWG",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -19792,7 +19780,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Pubs and venues",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney",
 "Melbourne"
@@ -20411,7 +20399,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Hotels and property",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -20467,7 +20455,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Retail REIT",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -21993,7 +21981,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Online travel",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney",
 "Melbourne"
@@ -25696,10 +25684,12 @@
 "website": "https://www.macs.vic.edu.au"
 },
 {
-"name": "Catholic Education Commission of Victoria",
-"full_name": "Catholic Education Commission of Victoria Ltd",
+"name": "Victorian Catholic Education Authority",
+"full_name": "Victorian Catholic Education Authority Limited",
 "aliases": [
-"CECV"
+"CECV",
+"Catholic Education Commission of Victoria Ltd",
+"Catholic Education Commission of Victoria"
 ],
 "nature": "au.nonprofit",
 "industry": "Government & Research",
@@ -32240,7 +32230,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Health insurer",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Townsville",
 "cities": [
 "Brisbane"
 ],
@@ -32557,8 +32547,7 @@
 "name": "Police Bank",
 "full_name": "",
 "aliases": [
-"Police Credit Union",
-"Police Bank"
+"Police Credit Union"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -32593,7 +32582,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Mutual bank",
 "parent": "",
-"hq": "Albury",
+"hq": "Canberra",
 "cities": [
 "Albury"
 ],
@@ -32616,14 +32605,13 @@
 "name": "Regional Australia Bank",
 "full_name": "",
 "aliases": [
-"Regional Australia Bank",
 "Northern Inland Credit Union"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Mutual bank",
 "parent": "",
-"hq": "Tamworth",
+"hq": "Armidale",
 "cities": [
 "Tamworth"
 ],
@@ -32672,16 +32660,16 @@
 "website": "https://www.summerlandbank.com.au"
 },
 {
-"name": "Horizon Credit Union",
-"full_name": "",
+"name": "Horizon Bank",
+"full_name": "Horizon Credit Union Ltd",
 "aliases": [
-"Horizon Bank"
+"Horizon Credit Union"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit union",
 "parent": "",
-"hq": "Port Macquarie",
+"hq": "Wollongong",
 "cities": [
 "Port Macquarie"
 ],
@@ -32698,14 +32686,12 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.horizoncu.com.au"
+"website": "https://horizonbank.com.au"
 },
 {
 "name": "Australian Mutual Bank",
 "full_name": "",
-"aliases": [
-"Australian Mutual Bank"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Mutual bank",
@@ -32796,7 +32782,6 @@
 "name": "Nexus Mutual",
 "full_name": "",
 "aliases": [
-"Nexus Mutual",
 "Sydney Credit Union"
 ],
 "nature": "au.company",
@@ -32885,8 +32870,7 @@
 "name": "Bank First",
 "full_name": "",
 "aliases": [
-"Victoria Teachers Mutual Bank",
-"Bank First"
+"Victoria Teachers Mutual Bank"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -36404,9 +36388,7 @@
 {
 "name": "Foster Stockbroking",
 "full_name": "",
-"aliases": [
-"Foster Stockbroking"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Stockbroker",
@@ -41079,9 +41061,7 @@
 {
 "name": "Commonwealth Ombudsman",
 "full_name": "Office of the Commonwealth Ombudsman",
-"aliases": [
-"Commonwealth Ombudsman"
-],
+"aliases": [],
 "nature": "au.government",
 "industry": "Government & Research",
 "sub": "Oversight body - complaints and investigations",
@@ -51647,7 +51627,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Mental health services",
 "parent": "",
-"hq": "Sydney",
+"hq": "Perth",
 "cities": [
 "Sydney"
 ],
@@ -51664,7 +51644,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.richmondwellbeing.org.au"
+"website": "https://www.rw.org.au"
 },
 {
 "name": "Aboriginal Medical Service Redfern",
@@ -52696,7 +52676,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Veterinary group",
-"parent": "",
+"parent": "VetPartners",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -65334,8 +65314,7 @@
 "name": "Daily Mail Australia",
 "full_name": "Associated Newspapers Australia",
 "aliases": [
-"Mail Online Australia",
-"Daily Mail Australia"
+"Mail Online Australia"
 ],
 "nature": "au.company",
 "industry": "Media, Arts & Not-for-profit",
@@ -69845,7 +69824,7 @@
 "industry": "Media, Arts & Not-for-profit",
 "sub": "Children's charity",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney",
 "Melbourne"
@@ -71819,7 +71798,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Sydney",
 "cities": [
 "Brisbane"
 ],
@@ -75047,7 +75026,7 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Town planning and urban design",
-"parent": "",
+"parent": "Hatch",
 "hq": "Melbourne",
 "cities": [
 "Melbourne",
@@ -75315,9 +75294,7 @@
 {
 "name": "Hassell",
 "full_name": "",
-"aliases": [
-"HASSELL"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Architecture practice",
@@ -76943,38 +76920,6 @@
 "website": "https://www.pof.com.au"
 },
 {
-"name": "Cullens Patent and Trade Mark Attorneys",
-"full_name": "",
-"aliases": [
-"Cullens"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Patent and trade mark attorneys",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne",
-"Sydney",
-"Brisbane"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.cullens.com.au"
-},
-{
 "name": "AJ Park Australia",
 "full_name": "",
 "aliases": [
@@ -77070,38 +77015,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.wrays.com.au"
-},
-{
-"name": "Watermark IP",
-"full_name": "",
-"aliases": [
-"Watermark"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Patent and trade mark attorneys",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne",
-"Brisbane"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.watermark.com.au"
 },
 {
 "name": "Madderns",
@@ -83173,7 +83086,7 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Advertising agency",
-"parent": "WPP Australia",
+"parent": "",
 "hq": "Melbourne",
 "cities": [
 "Melbourne",
@@ -83771,7 +83684,7 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Public relations",
-"parent": "Interpublic Group",
+"parent": "Omnicom",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -84462,7 +84375,7 @@
 "industry": "Professional Services",
 "sub": "Insurance law firm",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Brisbane",
 "cities": [
 "Melbourne",
 "Sydney",
@@ -84927,8 +84840,7 @@
 "name": "Pilbara Minerals",
 "full_name": "Pilbara Minerals Limited",
 "aliases": [
-"PLS",
-"Pilbara Minerals"
+"PLS"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -87303,9 +87215,7 @@
 {
 "name": "Programmed",
 "full_name": "Programmed Maintenance Services Limited",
-"aliases": [
-"Programmed"
-],
+"aliases": [],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Maintenance and facilities services",
@@ -89201,12 +89111,12 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Cement and lime",
-"parent": "",
+"parent": "CRH / Barro Group",
 "hq": "Adelaide",
 "cities": [
 "Adelaide"
 ],
-"listed": "ASX ABC",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.adbri.com.au/careers/graduate-program/",
@@ -92059,12 +91969,12 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Copper mining",
-"parent": "",
+"parent": "Harmony Gold",
 "hq": "Cobar",
 "cities": [
 "Cobar"
 ],
-"listed": "NYSE MTAL",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -93409,10 +93319,10 @@
 "website": "https://www.duluxgroup.com.au"
 },
 {
-"name": "Seven Group Holdings",
-"full_name": "",
+"name": "SGH",
+"full_name": "SGH Limited",
 "aliases": [
-"SGH"
+"Seven Group Holdings"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -93422,7 +93332,7 @@
 "cities": [
 "Sydney"
 ],
-"listed": "ASX SVW",
+"listed": "ASX SGH",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -93436,7 +93346,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.sevengroup.com.au"
+"website": "https://www.sghl.com.au"
 },
 {
 "name": "Hastings Deering",
@@ -97465,7 +97375,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Aerospace and defence manufacturing",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Brisbane",
 "cities": [
 "Melbourne"
 ],
@@ -98011,7 +97921,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Air conditioning",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -98425,12 +98335,12 @@
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Talent acquisition software",
-"parent": "",
+"parent": "Humanforce",
 "hq": "Melbourne",
 "cities": [
 "Melbourne"
 ],
-"listed": "ASX LVH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -108948,10 +108858,12 @@
 "website": "https://hipages.com.au"
 },
 {
-"name": "Redbubble Group",
-"full_name": "Redbubble Limited",
+"name": "Articore Group",
+"full_name": "Articore Group Limited",
 "aliases": [
-"Redbubble"
+"Redbubble",
+"Redbubble Limited",
+"Redbubble Group"
 ],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
@@ -108961,7 +108873,7 @@
 "cities": [
 "Melbourne"
 ],
-"listed": "ASX RBL",
+"listed": "ASX ATG",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -109263,7 +109175,7 @@
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Cyber security services",
-"parent": "",
+"parent": "Accenture",
 "hq": "Melbourne",
 "cities": [
 "Melbourne",
@@ -110943,7 +110855,7 @@
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "IT services",
-"parent": "Data#3",
+"parent": "Capgemini",
 "hq": "Perth",
 "cities": [
 "Perth",
@@ -114342,10 +114254,11 @@
 "website": "https://www.transwa.wa.gov.au"
 },
 {
-"name": "Transport Asset Holding Entity",
-"full_name": "Transport Asset Holding Entity",
+"name": "Transport Asset Manager of New South Wales",
+"full_name": "Transport Asset Manager of New South Wales",
 "aliases": [
-"TAHE"
+"TAHE",
+"Transport Asset Holding Entity"
 ],
 "nature": "au.state",
 "industry": "Consumer, Health & Transport",
@@ -114369,7 +114282,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.tahe.nsw.gov.au"
+"website": "https://www.tam.nsw.gov.au"
 },
 {
 "name": "Torrens Connect",
