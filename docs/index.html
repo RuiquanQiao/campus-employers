@@ -68,6 +68,7 @@ a:hover { text-decoration: underline; }
 .ced-name { font-weight: 600; overflow-wrap: anywhere; }
 .ced-who { display: grid; grid-template-columns: 28px minmax(0, 1fr); gap: 0 10px; }
 .ced-logo { width: 28px; height: 28px; border-radius: 6px; background: #fff; box-shadow: 0 0 0 1px var(--line); object-fit: contain; padding: 2px; }
+.ced-intro { margin-top: 3px; color: var(--muted); font-size: var(--fs-s); line-height: 1.55; overflow-wrap: anywhere; }
 .ced-sub { color: var(--muted); font-size: var(--fs-s); overflow-wrap: anywhere; }
 .ced-note { display: inline-block; margin-top: 4px; color: var(--warn); background: var(--warn-soft); font-size: var(--fs-s);
   border-radius: 5px; padding: 1px 7px; overflow-wrap: anywhere; }
@@ -152,7 +153,7 @@ const T = {
     loading: "正在加载数据…", failed: "数据加载失败，请刷新页面重试。",
     d: { full_name: "全称", aliases: "别名", parent: "上级单位", cities: "招聘城市", listed: "上市信息", scale: "规模",
          hires: "招聘类型", roles: "常见岗位", system: "招聘系统", notes: "申请条件" },
-    foot1: "雇主名单由 AI 依据行业知识整理；官网与招聘官网均由程序打开页面核实，未经核实的信息不予显示。招聘系统已识别的招聘官网，可在 Resume Studio 中直接扫描岗位。",
+    foot1: "雇主名单、行业与介绍由 AI 依据行业知识整理，可能存在错漏；官网与招聘官网均由程序打开页面核实，未经核实的网址不予显示。招聘系统已识别的招聘官网，可在 Resume Studio 中直接扫描岗位。",
     foot2: (d) => `数据更新于 ${d}。如发现错漏，请在 <a href="${REPO}/issues">GitHub Issues</a> 提交；完整数据见 <a href="${REPO}/tree/main/dist">dist 目录</a>。`,
     countries: { cn: "中国大陆", au: "澳大利亚", sg: "新加坡", hk: "中国香港", gb: "英国", us: "美国", jp: "日本", de: "德国" },
     nature: { "cn.central_soe": "央企", "cn.local_soe": "地方国企", "cn.state_finance": "国有金融", "cn.private": "民营企业",
@@ -171,7 +172,7 @@ const T = {
     loading: "Loading data…", failed: "The data could not be loaded. Reload the page to try again.",
     d: { full_name: "Registered name", aliases: "Also known as", parent: "Parent", cities: "Hiring cities", listed: "Listing",
          scale: "Size", hires: "Hires", roles: "Typical roles", system: "Recruiting system", notes: "Eligibility" },
-    foot1: "The employer list is compiled by AI from industry knowledge; every homepage and careers site was opened and checked by a script, and nothing unverified is shown. Careers sites whose recruiting system is identified can be scanned directly in Resume Studio.",
+    foot1: "The employer list, industries and introductions are compiled by AI from industry knowledge and may contain mistakes; every homepage and careers site was opened and checked by a script, and no unverified address is shown. Careers sites whose recruiting system is identified can be scanned directly in Resume Studio.",
     foot2: (d) => `Updated ${d}. Report an error in <a href="${REPO}/issues">GitHub Issues</a>; the full data is in the <a href="${REPO}/tree/main/dist">dist folder</a>.`,
     countries: { cn: "Mainland China", au: "Australia", sg: "Singapore", hk: "Hong Kong SAR", gb: "United Kingdom", us: "United States", jp: "Japan", de: "Germany" },
     nature: { "cn.central_soe": "Central SOE", "cn.local_soe": "Local SOE", "cn.state_finance": "State-owned finance",
@@ -222,7 +223,7 @@ async function load(cc) {
     const j = await r.json();
     data[cc] = j.rows.map(a => {
       const o = Object.fromEntries(j.fields.map((f, i) => [f, a[i]]));
-      o._k = [o.name, o.full_name, ...(o.aliases || []), o.industry, o.sub, o.hq, ...(o.cities || []), o.parent]
+      o._k = [o.name, o.full_name, ...(o.aliases || []), o.industry, o.sub, o.business, o.hq, ...(o.cities || []), o.parent]
         .join("\u0001").toLowerCase();
       return o;
     });
@@ -265,8 +266,9 @@ function row(o, i) {
   return `<div class="ced-row" role="listitem" tabindex="0" data-k="${esc(k)}" aria-expanded="${open.has(k)}">
     <div class="ced-who">${o.logo ? `<img class="ced-logo" src="logos/${esc(o.logo)}" alt="" loading="lazy">` : "<span></span>"}<div><div class="ced-name">${esc(o.name)}</div>
       ${o.full_name && o.full_name !== o.name ? `<div class="ced-sub">${esc(o.full_name)}</div>` : ""}
+      ${o.intro ? `<div class="ced-intro">${esc(o.intro)}</div>` : ""}
       ${o.notes ? `<span class="ced-note">${esc(o.notes)}</span>` : ""}</div></div>
-    <div class="ced-c-ind">${esc(o.industry)}${o.sub ? `<div class="ced-sub">${esc(o.sub)}</div>` : ""}</div>
+    <div class="ced-c-ind">${esc(o.industry)}${o.business || o.sub ? `<div class="ced-sub">${esc(o.business || o.sub)}</div>` : ""}</div>
     <div class="ced-c-nat"><span class="ced-tag">${esc(natLabel(o.nature))}</span></div>
     <div class="ced-c-hq">${esc(o.hq)}</div>
     <div class="ced-c-links ced-links">${links.length ? links.join("") : `<span class="ced-none">${esc(t().none)}</span>`}

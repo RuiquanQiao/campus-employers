@@ -147,6 +147,9 @@ mainland China, where most of the rest have no homepage in the list). The logos 
 | `notes` | facts that decide who can apply (只招中国籍, 需本地户口, 硕士起) |
 | `sources` | where each fact was read |
 | `checked` | the month the careers site was last confirmed |
+| `industries` | in `docs/data/` only: 1–4 ids of `data/industries.tsv`, the main one first; `industry` there is the main one's name. Ownership (央企, 地方国企…) is `nature`, never an industry |
+| `business`, `intro` | in `docs/data/` only: what it does in one phrase, and an introduction. Written by a language model from the employer's homepage text and general knowledge (`PROFILE_BRIEF.md`; kept in `profiles/`), not checked line by line: a mistake is worth an issue |
+| `facts` | in `docs/data/` only: `code`, `employees`, `period`, `currency`, `revenue`, `profit`, `assets`, `growth`, `cap` with its currency and date, from listed companies' published filings (`scripts/finance.py`); `founded` and `standing` from the profile; `group`: the figures are its parent group's |
 | `logo` | in `docs/data/` only: its picture's file name in `docs/logos/`, `""` when none was found |
 | `website` | the employer's official homepage, where the careers site is looked for |
 | `site_candidates` | careers addresses found or believed but not yet confirmed, best first |
