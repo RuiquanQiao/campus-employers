@@ -20,7 +20,7 @@
 {"name": "中复神鹰", "industries": ["materials"], "business": "聚丙烯腈基高性能碳纤维的研发与生产", "intro": "中复神鹰隶属中国建材集团，掌握干喷湿纺碳纤维工艺，生产SYT系列碳纤维，在连云港和西宁设有基地，产品用于航空、储氢瓶和体育器材。", "founded": 2006}
 {"name": "金博股份", "industries": ["materials", "solar"], "business": "碳基复合材料热场部件与碳陶制动材料的生产", "intro": "金博股份的主要产品为晶硅拉制炉用碳/碳复合材料坩埚、导流筒等热场部件，客户以光伏硅片企业为主，并将材料应用扩展至制动盘等领域。", "founded": 2005, "standing": ["little_giant"]}
 {"name": "海螺水泥", "industries": ["building_materials"], "business": "水泥、商品熟料、骨料与混凝土的生产销售", "intro": "海螺水泥以“海螺（CONCH）”品牌经营，在长江沿岸布局熟料基地、在沿海设粉磨站，并在印度尼西亚、柬埔寨等国建厂，隶属海螺集团。", "founded": 1997}
-{"name": "华新水泥", "industries": ["building_materials", "environment"], "business": "水泥、混凝土、骨料生产与水泥窑协同处置", "intro": "华新创办于1907年，起源于湖北黄石，业务由水泥扩展至骨料、混凝土和固废协同处置，在中亚、非洲等地设厂，豪瑞集团为其主要股东。", "founded": 1907}
+{"name": "华新建材", "industries": ["building_materials", "environment"], "business": "水泥、混凝土、骨料生产与水泥窑协同处置", "intro": "华新建材原名华新水泥，创办于1907年，起源于湖北黄石，业务由水泥扩展至骨料、混凝土和固废协同处置，在中亚、非洲等地设厂，豪瑞集团为其主要股东。", "founded": 1907}
 {"name": "红狮控股", "industries": ["building_materials", "environment"], "business": "水泥、熟料的生产销售与固废协同处置", "intro": "红狮控股总部位于浙江兰溪，是以水泥为主业的民营企业，生产基地分布于浙江、江西、福建、四川等省，并在老挝、尼泊尔等国投资建厂。", "founded": 1994}
 {"name": "塔牌集团", "industries": ["building_materials"], "business": "硅酸盐水泥与预拌混凝土的生产销售", "intro": "塔牌集团位于广东梅州，生产基地分布在梅州、惠州以及福建龙岩，“塔牌”水泥主要销往粤东和珠三角地区。"}
 {"name": "万年青", "industries": ["building_materials"], "business": "水泥、商品混凝土、骨料与新型墙材的生产", "intro": "万年青始建于1958年，是江西省建材行业首家上市公司，“万年青”牌水泥主要销往江西及周边省份，并配套发展混凝土和骨料业务。", "founded": 1958}
@@ -29,7 +29,7 @@
 {"name": "亚泰集团", "industries": ["building_materials", "real_estate", "pharma"], "business": "水泥建材、房地产与医药的生产经营", "intro": "亚泰集团是长春市国资参与的综合企业，水泥业务使用“鼎鹿”等品牌，主要服务东北市场，同时经营地产、医药，并持有东北证券股权。", "founded": 1986}
 {"name": "西部建设", "industries": ["building_materials"], "business": "预拌混凝土的研发、生产与配送", "intro": "西部建设是中国建筑集团的预拌混凝土专业平台，起步于新疆，后整合中建系统混凝土业务，为超高层建筑和基础设施工程供应商品混凝土。"}
 {"name": "苏博特", "industries": ["chemicals", "building_materials"], "business": "混凝土外加剂、防水修复材料的研发与销售", "intro": "苏博特由江苏省建筑科学研究院的科研团队发展而来，主要产品为聚羧酸减水剂和功能性外加剂，用于桥梁、核电、水利工程，并开展工程检测业务。", "founded": 2004, "standing": ["single_champion"], "ownership": "private"}
-{"name": "垒知集团", "industries": ["chemicals", "testing"], "business": "混凝土外加剂生产与建设工程检测技术服务", "intro": "垒知集团原名建研集团，由厦门市建筑科学研究院改制而来，旗下科之杰从事混凝土外加剂生产，健研检测从事工程检测服务。"}
+{"name": "垒知集团", "industries": ["chemicals", "testing"], "business": "混凝土外加剂生产与建设工程检测技术服务", "intro": "垒知集团原名建研集团，由厦门市建筑科学研究院改制而来，旗下科之杰从事混凝土外加剂生产，健研检测从事工程检测服务。", "founded": 1980}
 {"name": "凯伦股份", "industries": ["building_materials"], "business": "高分子与沥青防水卷材、涂料的研发与生产", "intro": "凯伦股份位于苏州吴江，生产高分子自粘胶膜卷材、沥青基卷材和防水涂料，并提供屋面防水工程服务，客户为建筑施工和地产企业。", "founded": 2011}
 {"name": "泰山玻纤", "industries": ["materials"], "business": "玻璃纤维纱、短切毡及玻纤织物的生产", "intro": "泰山玻纤位于山东泰安，是中材科技的子公司、中国建材集团成员，产品包括无碱玻纤粗纱、细纱和电子布，用于风电叶片、热塑复合材料和电子行业。", "founded": 1997}
 {"name": "重庆国际复合材料", "industries": ["materials"], "business": "玻璃纤维及其制品的研发、生产与销售", "intro": "国际复材总部位于重庆，由云天化集团控股，产品包括风电叶片用高模量玻纤、热塑短切纤维和电子级细纱，并在巴西、巴林设有生产企业。", "founded": 1991}

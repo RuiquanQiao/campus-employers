@@ -25,7 +25,7 @@
 {"name": "日照市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "日照国控投资集团旗下的城市建设企业，承担日照市基础设施和城市开发项目。"}
 {"name": "德州市国有资本投资运营集团", "industries": ["conglomerate"], "business": "国有资本投资运营、产业投资与资产管理", "intro": "德州市的国有资本投资运营平台，从事市属国有股权管理和产业投资。"}
 {"name": "聊城市国有资本投资控股集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "聊城市的国有资本投资平台，从事市属国有资本投资和企业股权管理。"}
-{"name": "滨州市国有资本投资运营集团", "industries": ["conglomerate"], "business": "国有资本投资运营、产业投资与资产管理", "intro": "滨州市的国有资本投资运营平台，从事市属国有股权管理和产业投资。"}
+{"name": "滨州市国有资本投资运营集团", "industries": ["conglomerate"], "business": "国有资本投资运营、产业投资与资产管理", "intro": "滨州市的国有资本投资运营平台，从事市属国有股权管理和产业投资。", "founded": 2002}
 {"name": "枣庄市国有资本运营集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "枣庄市的国有资本运营平台，从事市属国有资产经营和产业投资。"}
 {"name": "菏泽投资发展集团", "industries": ["conglomerate", "construction"], "business": "国有资本投资、基础设施建设与产业投资", "intro": "菏泽市的国有投资企业，从事当地基础设施、公共项目和产业项目的投资。"}
 {"name": "上海交运集团", "industries": ["logistics", "transport", "auto_parts"], "business": "道路客运、货运物流、汽车零部件与汽车销售服务", "intro": "上海市的国有交通运输企业集团，旗下上市公司为交运股份，业务由传统道路运输延伸至汽车零部件制造和汽车后市场服务。"}

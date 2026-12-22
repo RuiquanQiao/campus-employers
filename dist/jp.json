@@ -1097,7 +1097,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.custody-bank.co.jp"
+"website": "https://www.custody.jp/"
 },
 {
 "name": "ORIX Bank",
@@ -4030,7 +4030,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.shimanebank.co.jp"
+"website": "https://www.shimagin.co.jp/"
 },
 {
 "name": "Iyo Bank",
@@ -4684,7 +4684,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.hoyobank.co.jp"
+"website": "http://www.howabank.co.jp/"
 },
 {
 "name": "Miyazaki Bank",
@@ -9016,7 +9016,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.kyudenko.co.jp"
+"website": "https://www.kraftia.co.jp/"
 },
 {
 "name": "Yurtec",
@@ -9229,11 +9229,12 @@
 "website": "https://www.taihei-dengyo.co.jp"
 },
 {
-"name": "Sumitomo Densetsu",
+"name": "Semlinks",
 "full_name": "セムリンクス株式会社",
 "aliases": [
 "住友電設",
-"住友電設株式会社"
+"住友電設株式会社",
+"Sumitomo Densetsu"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -10222,7 +10223,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.tsk-g.co.jp"
+"website": "https://www.tsk-g.co.jp/"
 },
 {
 "name": "Metawater",
@@ -15038,123 +15039,6 @@
 "website": "https://www.water.go.jp"
 },
 {
-"name": "East Nippon Expressway",
-"full_name": "東日本高速道路株式会社",
-"aliases": [
-"NEXCO東日本",
-"NEXCO East"
-],
-"nature": "jp.state",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Expressway construction and maintenance",
-"parent": "",
-"hq": "Tokyo",
-"cities": [
-"Tokyo",
-"Sapporo",
-"Sendai",
-"Niigata"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.e-nexco.co.jp/recruit/e-nexco/",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Civil engineering",
-"Electrical and communications engineering",
-"Administration"
-],
-"notes": "",
-"sources": [
-"https://www.e-nexco.co.jp/recruit/e-nexco/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.e-nexco.co.jp"
-},
-{
-"name": "Central Nippon Expressway",
-"full_name": "中日本高速道路株式会社",
-"aliases": [
-"NEXCO中日本",
-"NEXCO Central"
-],
-"nature": "jp.state",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Expressway construction and maintenance",
-"parent": "",
-"hq": "Nagoya",
-"cities": [
-"Nagoya",
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.c-nexco.co.jp/corporate/employment/new-graduates/internship/",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Civil engineering",
-"Electrical and communications engineering",
-"Administration"
-],
-"notes": "",
-"sources": [
-"https://www.c-nexco.co.jp/corporate/employment/new-graduates/internship/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.c-nexco.co.jp"
-},
-{
-"name": "West Nippon Expressway",
-"full_name": "西日本高速道路株式会社",
-"aliases": [
-"NEXCO西日本",
-"NEXCO West"
-],
-"nature": "jp.state",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Expressway construction and maintenance",
-"parent": "",
-"hq": "Osaka",
-"cities": [
-"Osaka",
-"Hiroshima",
-"Fukuoka"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://corp.w-nexco.co.jp/recruit/w-nexco/",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Civil engineering",
-"Electrical and communications engineering",
-"Administration"
-],
-"notes": "",
-"sources": [
-"https://corp.w-nexco.co.jp/recruit/w-nexco/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.w-nexco.co.jp"
-},
-{
 "name": "Metropolitan Expressway",
 "full_name": "首都高速道路株式会社",
 "aliases": [
@@ -15622,11 +15506,12 @@
 "website": "https://www.komaihaltec.co.jp"
 },
 {
-"name": "IHI Infrastructure Systems",
+"name": "IHI Infra Square",
 "full_name": "株式会社IHIインフラスクエア",
 "aliases": [
 "IHIインフラシステム",
-"株式会社IHIインフラシステム"
+"株式会社IHIインフラシステム",
+"IHI Infrastructure Systems"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -15741,7 +15626,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://www.esr.co.jp/careers/",
+"campus_site": "",
 "system": "",
 "hires": [
 "experienced"
@@ -15753,7 +15638,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.esr.co.jp"
+"website": "https://www.esr.com/jp"
 },
 {
 "name": "Tokyo Tatemono Real Estate Sales",
@@ -16091,13 +15976,13 @@
 "website": "https://www.suntory.co.jp/softdrink/"
 },
 {
-"name": "Sapporo Holdings",
+"name": "Sapporo Breweries",
 "full_name": "サッポロホールディングス株式会社",
 "aliases": [
 "サッポロ",
-"Sapporo Breweries",
 "サッポロビール",
-"札幌啤酒"
+"札幌啤酒",
+"Sapporo Holdings"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -16134,7 +16019,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Soft drinks & foods",
-"parent": "Sapporo Holdings",
+"parent": "Sapporo Breweries",
 "hq": "Nagoya",
 "cities": [
 "Nagoya",
@@ -28355,7 +28240,8 @@
 "cities": [
 "Tokai",
 "Tsuruga",
-"Oarai"
+"Oarai",
+"Fukushima"
 ],
 "listed": "",
 "scale": "",
@@ -28366,7 +28252,11 @@
 "graduate",
 "experienced"
 ],
-"roles": [],
+"roles": [
+"Research scientist",
+"Engineer",
+"Administrative staff"
+],
 "notes": "Applicants without Japanese nationality must obtain a residence status allowing work at JAEA by the start date.",
 "sources": [
 "https://www.jaea.go.jp/saiyou/career/",
@@ -34495,12 +34385,13 @@
 "website": "https://www.nissay.co.jp"
 },
 {
-"name": "Dai-ichi Life Holdings",
+"name": "Daiichi Life Group",
 "full_name": "株式会社第一ライフグループ",
 "aliases": [
 "第一生命HD",
 "第一生命控股",
-"第一生命ホールディングス株式会社"
+"第一生命ホールディングス株式会社",
+"Dai-ichi Life Holdings"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -35250,16 +35141,17 @@
 "website": "https://www.orixlife.co.jp"
 },
 {
-"name": "Neo First Life",
+"name": "Daiichi Neo Life",
 "full_name": "第一ネオ生命保険株式会社",
 "aliases": [
 "ネオファースト生命",
-"ネオファースト生命保険株式会社"
+"ネオファースト生命保険株式会社",
+"Neo First Life"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Life insurance",
-"parent": "Dai-ichi Life Holdings",
+"parent": "Daiichi Life Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -35288,7 +35180,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Life insurance",
-"parent": "Dai-ichi Life Holdings",
+"parent": "Daiichi Life Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -36584,7 +36476,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Insurance brokerage",
-"parent": "WTW",
+"parent": "WTW Germany",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -39414,11 +39306,12 @@
 "website": "https://www.pictet.co.jp"
 },
 {
-"name": "State Street Global Advisors Japan",
+"name": "State Street Investment Management Japan",
 "full_name": "ステート・ストリート・グローバル・アドバイザーズ株式会社",
 "aliases": [
 "SSGA",
-"道富环球投资管理"
+"道富环球投资管理",
+"State Street Global Advisors Japan"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -39474,12 +39367,13 @@
 "website": "https://www.capitalgroup.com"
 },
 {
-"name": "Rheos Capital Works",
+"name": "SBI Rheos Capital Works",
 "full_name": "SBIレオス・キャピタルワークス株式会社",
 "aliases": [
 "レオス",
 "ひふみ投信",
-"レオス・キャピタルワークス株式会社"
+"レオス・キャピタルワークス株式会社",
+"Rheos Capital Works"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -40635,11 +40529,12 @@
 "website": "https://www.s-l.co.jp"
 },
 {
-"name": "Sumitomo Mitsui Trust Panasonic Finance",
+"name": "SMTB Leasing",
 "full_name": "SMTBリース株式会社",
 "aliases": [
 "三井住友トラスト・パナソニックファイナンス",
-"三井住友トラスト・パナソニックファイナンス株式会社"
+"三井住友トラスト・パナソニックファイナンス株式会社",
+"Sumitomo Mitsui Trust Panasonic Finance"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -43401,7 +43296,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.tokyo-23city.or.jp"
+"website": ""
 },
 {
 "name": "Tokyo Metropolitan Government",
@@ -47943,7 +47838,9 @@
 "aliases": [
 "CLAIR",
 "クレア",
-"自治体国際化協会"
+"自治体国際化協会",
+"Japan Council of Local Authorities for International Relations",
+"Council of Local Authorities for International Relations (CLAIR)"
 ],
 "nature": "jp.state",
 "industry": "Government & Research",
@@ -51870,7 +51767,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.koanet.co.jp"
+"website": "https://www.koaglobal.com"
 },
 {
 "name": "Tokin",
@@ -57745,7 +57642,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.keijinkai.or.jp"
+"website": "https://www.keijinkai.com"
 },
 {
 "name": "Kokura Memorial Hospital",
@@ -59640,7 +59537,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://ambis.co.jp"
+"website": "https://www.amvis.com"
 },
 {
 "name": "CUC",
@@ -59825,7 +59722,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://care-service.co.jp/"
+"website": "https://www.care.co.jp"
 },
 {
 "name": "Riei",
@@ -59930,7 +59827,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.n-field.co.jp"
+"website": ""
 },
 {
 "name": "Sophia Medi",
@@ -60047,7 +59944,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://www.bestlife-net.co.jp/recruit.html",
+"campus_site": "",
 "system": "",
 "hires": [
 "graduate"
@@ -60059,7 +59956,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.bestlife-net.co.jp"
+"website": ""
 },
 {
 "name": "Tokio Marine Nichido Better Life Service",
@@ -62437,7 +62334,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.tsubakimoto.co.jp"
+"website": "https://tsubakimoto.com/"
 },
 {
 "name": "Hoshizaki",
@@ -66301,7 +66198,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.dhtd.co.jp"
+"website": "https://www.d-infi.com/"
 },
 {
 "name": "IHI Power Systems",
@@ -81508,7 +81405,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.tbs-sparkle.co.jp"
+"website": "https://www.tbssparkle.co.jp/"
 },
 {
 "name": "Tohokushinsha Film",
@@ -81575,7 +81472,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.imagica-group.co.jp"
+"website": "https://www.imagicagroup.co.jp/"
 },
 {
 "name": "Radio NIKKEI",
@@ -84354,7 +84251,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.impress.co.jp"
+"website": "https://www.impressholdings.com/"
 },
 {
 "name": "Shoeisha",
@@ -85738,7 +85635,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.bandainamcofilmworks.co.jp"
+"website": "https://www.bnfw.co.jp"
 },
 {
 "name": "Bandai Namco Music Live",
@@ -85772,7 +85669,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.bandainamco-musiclive.co.jp"
+"website": "https://www.bandainamcomusiclive.co.jp/"
 },
 {
 "name": "Aniplex",
@@ -87238,7 +87135,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.hidajapan.or.jp"
+"website": "https://www.aots.jp"
 },
 {
 "name": "Japan Platform",
@@ -89042,7 +88939,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.zenkouren.or.jp"
+"website": "http://www.ja-zenkouren.or.jp/"
 },
 {
 "name": "Ie-no-Hikari Association",
@@ -90666,44 +90563,14 @@
 "website": "https://nnn.ed.jp"
 },
 {
-"name": "Asia Pacific Initiative",
-"full_name": "公益財団法人国際文化会館 アジア・パシフィック・イニシアティブ",
-"aliases": [
-"API",
-"アジア・パシフィック・イニシアティブ"
-],
-"nature": "jp.nonprofit",
-"industry": "Nonprofit & Education",
-"sub": "Foreign policy think tank",
-"parent": "International House of Japan",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://ihj.global/recruitment/",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "Japanese at business level required, any nationality; international students need permission for activities outside their status (資格外活動の許可)",
-"sources": [
-"https://ihj.global/recruitment/",
-"https://program.ihj.global/internship/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://apinitiative.org"
-},
-{
 "name": "International House of Japan",
 "full_name": "公益財団法人国際文化会館",
 "aliases": [
 "国際文化会館",
-"I-House"
+"I-House",
+"Asia Pacific Initiative",
+"API",
+"アジア・パシフィック・イニシアティブ"
 ],
 "nature": "jp.nonprofit",
 "industry": "Nonprofit & Education",
@@ -91997,37 +91864,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://jwcu.coop"
-},
-{
-"name": "Council of Local Authorities for International Relations (CLAIR)",
-"full_name": "一般財団法人自治体国際化協会",
-"aliases": [
-"CLAIR",
-"自治体国際化協会",
-"Japan Council of Local Authorities for International Relations"
-],
-"nature": "jp.nonprofit",
-"industry": "Nonprofit & Education",
-"sub": "Local government international exchange body (JET Programme)",
-"parent": "",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.clair.or.jp"
 },
 {
 "name": "Japan Medical Association",
@@ -94672,7 +94508,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.aplaw.jp"
+"website": "https://www.aplawjapan.com/"
 },
 {
 "name": "Oh-Ebashi LPC & Partners",
@@ -96589,7 +96425,7 @@
 "nature": "jp.company",
 "industry": "Professional Services",
 "sub": "Think tank",
-"parent": "Dai-ichi Life Holdings",
+"parent": "Daiichi Life Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -96612,12 +96448,13 @@
 "website": "https://www.dlri.co.jp"
 },
 {
-"name": "Japan Economic Research Institute",
+"name": "DBJ Research Institute",
 "full_name": "株式会社DBJ総合研究所",
 "aliases": [
 "日本経済研究所",
 "JERI",
-"株式会社日本経済研究所"
+"株式会社日本経済研究所",
+"Japan Economic Research Institute"
 ],
 "nature": "jp.company",
 "industry": "Professional Services",
@@ -97354,48 +97191,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.qst.go.jp"
-},
-{
-"name": "JAEA",
-"full_name": "国立研究開発法人日本原子力研究開発機構",
-"aliases": [
-"Japan Atomic Energy Agency",
-"原子力機構",
-"日本原子力研究开发机构"
-],
-"nature": "jp.research",
-"industry": "Government & Research",
-"sub": "Nuclear research agency",
-"parent": "",
-"hq": "Tokai",
-"cities": [
-"Tokai",
-"Oarai",
-"Tsuruga",
-"Fukushima"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.jaea.go.jp/saiyou/career/",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [
-"Research scientist",
-"Engineer",
-"Administrative staff"
-],
-"notes": "",
-"sources": [
-"https://www.jaea.go.jp/saiyou/career/",
-"https://www.jaea.go.jp/saiyou/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.jaea.go.jp"
 },
 {
 "name": "NIES",
@@ -106048,7 +105843,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "In-house IT for Dai-ichi Life",
-"parent": "Dai-ichi Life Holdings",
+"parent": "Daiichi Life Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -106098,7 +105893,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.jpit.co.jp"
+"website": ""
 },
 {
 "name": "MRI DCS",
@@ -106235,10 +106030,11 @@
 "website": "https://www.anasystems.co.jp"
 },
 {
-"name": "JALInfotec",
+"name": "JAL Digital",
 "full_name": "株式会社JALインフォテック",
 "aliases": [
-"JALインフォテック"
+"JALインフォテック",
+"JALInfotec"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -106261,7 +106057,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.jalinfotec.co.jp"
+"website": ""
 },
 {
 "name": "NX Information Systems",
@@ -107865,7 +107661,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.sysj.co.jp"
+"website": "https://www.siac.co.jp/"
 },
 {
 "name": "Solxyz",
@@ -108615,12 +108411,13 @@
 "website": "https://www.wingarc.com"
 },
 {
-"name": "Toyo Business Engineering",
+"name": "Business Engineering",
 "full_name": "ビジネスエンジニアリング株式会社",
 "aliases": [
 "B-EN-G",
 "東洋ビジネスエンジニアリング",
-"東洋ビジネスエンジニアリング株式会社"
+"東洋ビジネスエンジニアリング株式会社",
+"Toyo Business Engineering"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -110510,11 +110307,12 @@
 "website": "https://www.jsol.co.jp"
 },
 {
-"name": "NI+C",
+"name": "NTT Integration",
 "full_name": "NTTインテグレーション株式会社",
 "aliases": [
 "日本情報通信",
-"日本情報通信株式会社"
+"日本情報通信株式会社",
+"NI+C"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -112988,11 +112786,12 @@
 "website": ""
 },
 {
-"name": "Marubeni Tetsugen",
+"name": "Marubeni Tetsugen Metals",
 "full_name": "丸紅テツゲンメタルズ株式会社",
 "aliases": [
 "丸紅テツゲン",
-"丸紅テツゲン株式会社"
+"丸紅テツゲン株式会社",
+"Marubeni Tetsugen"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -115389,7 +115188,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://yagi.co.jp/recruit/",
+"campus_site": "",
 "system": "",
 "hires": [
 "graduate"
@@ -115402,13 +115201,14 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://yagi.co.jp/"
+"website": "https://www.yaginet.co.jp"
 },
 {
-"name": "Takisada-Nagoya",
+"name": "Takisada",
 "full_name": "瀧定名古屋株式会社",
 "aliases": [
-"瀧定名古屋"
+"瀧定名古屋",
+"Takisada-Nagoya"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -117296,7 +117096,7 @@
 "https://www.continental-tires.com/ba/hr/",
 "https://www.continental-tires.com/hr/hr/"
 ],
-"website": "https://www.continental-tires.com/jp/ja/"
+"website": "https://www.aumovio.com"
 },
 {
 "name": "Mitsuba",
@@ -119951,9 +119751,14 @@
 "campus_site": "https://www.e-nexco.co.jp/recruit/e-nexco/",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
-"roles": [],
+"roles": [
+"Civil engineering",
+"Electrical and communications engineering",
+"Administration"
+],
 "notes": "",
 "sources": [
 "https://www.e-nexco.co.jp/recruit/e-nexco/"
@@ -119989,7 +119794,11 @@
 "graduate",
 "internship"
 ],
-"roles": [],
+"roles": [
+"Civil engineering",
+"Electrical and communications engineering",
+"Administration"
+],
 "notes": "",
 "sources": [
 "https://www.c-nexco.co.jp/corporate/employment/new-graduates/internship/"
@@ -120026,7 +119835,11 @@
 "graduate",
 "internship"
 ],
-"roles": [],
+"roles": [
+"Civil engineering",
+"Electrical and communications engineering",
+"Administration"
+],
 "notes": "",
 "sources": [
 "https://corp.w-nexco.co.jp/recruit/"
@@ -120282,7 +120095,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.j-air.co.jp"
+"website": "http://www.jair.co.jp"
 },
 {
 "name": "Japan Transocean Air",
@@ -120812,7 +120625,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.naa.jp"
+"website": "https://www.narita-airport.jp/en/"
 },
 {
 "name": "New Kansai International Airport Company",
@@ -121369,11 +121182,11 @@
 "website": "https://www.taiheiyo-ferry.co.jp"
 },
 {
-"name": "Ferry Sunflower",
+"name": "MOL Sunflower",
 "full_name": "株式会社商船三井さんふらわあ",
 "aliases": [
 "さんふらわあ",
-"MOL Sunflower"
+"Ferry Sunflower"
 ],
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
@@ -122722,7 +122535,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.daiwalogistics.co.jp"
+"website": "https://www.daiwabutsuryu.co.jp"
 },
 {
 "name": "Home Logistics",

@@ -28,7 +28,7 @@
 {"name": "学堂在线", "industries": ["education", "internet", "higher_education"], "business": "高校慕课平台、在线学位与教学工具", "intro": "学堂在线由清华大学发起建立，早期基于edX开源平台开发，提供清华大学等国内外高校的在线课程，同一团队还与清华大学共同研发教学工具“雨课堂”。", "founded": 2013}
 {"name": "金融界", "industries": ["media", "fintech", "internet"], "business": "财经资讯、证券行情与投资者服务", "intro": "金融界是中国较早的财经网站之一，提供股票、基金、银行、保险等领域的新闻和行情数据，曾以“中国金融在线”在纳斯达克上市。", "founded": 1999}
 {"name": "和讯网", "industries": ["media", "fintech", "internet"], "business": "财经新闻、行情数据与投资者服务", "intro": "和讯网是中国较早的财经门户网站，源于中国证券市场研究设计中心（联办），提供股票、期货、基金、外汇等资讯与行情软件。", "founded": 1996}
-{"name": "格上财富", "industries": ["asset_management", "other_finance"], "business": "公募及私募证券投资基金代销与研究", "intro": "格上从事私募和公募基金代销，设有私募基金研究和评价业务，主要服务于高净值个人投资者，持牌主体为北京格上富信基金销售有限公司。"}
+{"name": "格上基金", "industries": ["asset_management", "other_finance"], "business": "公募及私募证券投资基金代销与研究", "intro": "格上基金原名格上财富，从事私募和公募基金代销，设有私募基金研究和评价业务，主要服务于高净值个人投资者，持牌主体为北京格上富信基金销售有限公司。", "founded": 2015}
 {"name": "首钢集团", "industries": ["steel", "real_estate", "property_services"], "business": "钢铁生产、园区开发与城市服务", "intro": "首钢集团前身为石景山炼铁厂，北京主厂区因城市环保及筹办奥运搬迁至河北曹妃甸，原址改造为首钢园；旗下有首钢股份、京唐公司等钢铁企业。", "founded": 1919, "standing": ["global500"]}
 {"name": "北京控股集团", "industries": ["utilities", "environment", "food", "conglomerate"], "business": "燃气、水务、固废处理与啤酒等业务投资运营", "intro": "北京控股集团是北京市属国有企业，旗下有北京控股、北控水务、燕京啤酒、北京市燃气集团等，业务集中于城市公用事业。"}
 {"name": "北京首都创业集团", "industries": ["environment", "transport", "real_estate", "other_finance"], "business": "生态环保、城市基础设施、房地产与金融服务", "intro": "首创集团是北京市属国有企业，旗下有从事水务和固废处理的首创环保、首创置业、首创证券等，并投资北京地铁4号线等轨道交通项目。", "founded": 1995}

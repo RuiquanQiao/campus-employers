@@ -2386,7 +2386,9 @@
 "name": "UMB Financial",
 "full_name": "UMB Financial Corporation",
 "aliases": [
-"UMB Bank"
+"UMB Bank",
+"Heartland Financial",
+"Heartland Bank"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -2704,7 +2706,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.ubsi-wv.com"
+"website": "https://www.bankwithunited.com/"
 },
 {
 "name": "Atlantic Union Bank",
@@ -3070,11 +3072,11 @@
 "website": "https://www.cathaybank.com"
 },
 {
-"name": "Hope Bank",
+"name": "Bank of Hope",
 "full_name": "Hope Bancorp, Inc.",
 "aliases": [
-"Bank of Hope",
-"Hope Bancorp"
+"Hope Bancorp",
+"Hope Bank"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -5825,7 +5827,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Private bank",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "New York",
 "cities": [
 "New York",
@@ -6029,7 +6031,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment bank",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "New York",
 "cities": [
 "New York",
@@ -7826,39 +7828,6 @@
 "website": "https://www.parknationalbank.com"
 },
 {
-"name": "Heartland Financial",
-"full_name": "Heartland Financial USA, Inc.",
-"aliases": [
-"Heartland Bank"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "UMB Financial",
-"hq": "Dubuque",
-"cities": [
-"Dubuque",
-"Denver"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://umb.wd1.myworkdayjobs.com/UMBExternal",
-"system": "Workday",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://umb.wd1.myworkdayjobs.com/UMBExternal",
-"https://www.umb.com/careers/banker-development-program"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.htlf.com"
-},
-{
 "name": "Independent Bank Corporation",
 "full_name": "Independent Bank Corporation",
 "aliases": [
@@ -8882,7 +8851,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.columbiabank.com"
+"website": "https://www.columbiabankonline.com"
 },
 {
 "name": "First Commonwealth Financial",
@@ -10392,7 +10361,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.dycom.com"
+"website": "https://dycomind.com"
 },
 {
 "name": "MYR Group",
@@ -10650,7 +10619,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
 "parent": "",
-"hq": "Rockville",
+"hq": "Arlington",
 "cities": [
 "Rockville"
 ],
@@ -15016,38 +14985,6 @@
 "website": "https://www.mithun.com"
 },
 {
-"name": "Callison RTKL",
-"full_name": "",
-"aliases": [
-"Callison",
-"RTKL"
-],
-"nature": "us.company",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Architecture and design",
-"parent": "Arcadis",
-"hq": "Seattle",
-"cities": [
-"Seattle"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://careers.arcadis.com/graduates-and-students",
-"https://careers.arcadis.com/graduates-and-students/",
-"https://careers.arcadis.com/"
-],
-"website": "https://www.callisonrtkl.com"
-},
-{
 "name": "Holabird & Root",
 "full_name": "",
 "aliases": [
@@ -16925,7 +16862,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
 "parent": "",
-"hq": "Calabasas",
+"hq": "Las Vegas",
 "cities": [
 "Calabasas"
 ],
@@ -17439,7 +17376,10 @@
 {
 "name": "Rayonier",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"PotlatchDeltic",
+"Potlatch"
+],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -19345,7 +19285,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.hovnanian.com"
+"website": "https://www.khov.com/"
 },
 {
 "name": "Green Brick Partners",
@@ -21145,35 +21085,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.atkore.com"
-},
-{
-"name": "AZEK Company",
-"full_name": "",
-"aliases": [
-"AZEK"
-],
-"nature": "us.company",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Building products and materials",
-"parent": "James Hardie",
-"hq": "Chicago",
-"cities": [
-"Chicago"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.jameshardie.com/all-about-james-hardie/careers-james-hardie/",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.jameshardie.com/all-about-james-hardie/careers-james-hardie/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.azekco.com"
 },
 {
 "name": "Tecta America",
@@ -28080,7 +27991,7 @@
 "industry": "Consumer & Retail",
 "sub": "Spirits",
 "parent": "Suntory",
-"hq": "Chicago",
+"hq": "New York",
 "cities": [
 "Chicago"
 ],
@@ -28640,7 +28551,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.theodpcorp.com"
+"website": "https://www.officedepot.com/"
 },
 {
 "name": "Petco",
@@ -30565,36 +30476,6 @@
 "website": "https://www.bimbobakeriesusa.com"
 },
 {
-"name": "Sovos Brands",
-"full_name": "Sovos Brands, Inc.",
-"aliases": [
-"Rao's"
-],
-"nature": "us.company",
-"industry": "Consumer & Retail",
-"sub": "Packaged food",
-"parent": "Campbell's",
-"hq": "Louisville",
-"cities": [
-"Louisville"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.sovosbrands.com"
-},
-{
 "name": "Hain Celestial Group",
 "full_name": "The Hain Celestial Group, Inc.",
 "aliases": [
@@ -30604,7 +30485,7 @@
 "industry": "Consumer & Retail",
 "sub": "Natural foods",
 "parent": "",
-"hq": "Lake Success",
+"hq": "Hoboken",
 "cities": [
 "Lake Success"
 ],
@@ -30838,7 +30719,7 @@
 "site_candidates": [
 "https://bitly.com/pages/careers/"
 ],
-"website": "https://www.wayne-sanderson.com"
+"website": "https://waynesandersonfarms.com"
 },
 {
 "name": "National Beef Packing",
@@ -33719,7 +33600,9 @@
 "name": "Devon Energy",
 "full_name": "",
 "aliases": [
-"Devon"
+"Devon",
+"Coterra Energy",
+"Cabot Oil & Gas"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -34195,37 +34078,6 @@
 "website": "https://www.cheniere.com"
 },
 {
-"name": "Coterra Energy",
-"full_name": "",
-"aliases": [
-"Cabot Oil & Gas"
-],
-"nature": "us.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Exploration & production",
-"parent": "Devon Energy",
-"hq": "Houston",
-"cities": [
-"Houston"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://wellsaidcoterra.com/?p=17013",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://wellsaidcoterra.com/?p=17013"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.coterra.com"
-},
-{
 "name": "APA Corporation",
 "full_name": "",
 "aliases": [
@@ -34348,39 +34200,6 @@
 "website": "https://www.chordenergy.com"
 },
 {
-"name": "Civitas Resources",
-"full_name": "",
-"aliases": [
-"Civitas"
-],
-"nature": "us.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Exploration & production",
-"parent": "SM Energy",
-"hq": "Denver",
-"cities": [
-"Denver"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.sm-energy.com/careers",
-"https://www.sm-energy.com/careers/college-recruiting",
-"https://www.sm-energy.com/careers/career-opportunities",
-"https://www.sm-energy.com/careers/talent-development",
-"https://www.sm-energy.com/careers/culture-and-inclusion"
-],
-"website": "https://www.civitasresources.com"
-},
-{
 "name": "Matador Resources",
 "full_name": "",
 "aliases": [
@@ -34413,7 +34232,9 @@
 "name": "SM Energy",
 "full_name": "",
 "aliases": [
-"St. Mary Land"
+"St. Mary Land",
+"Civitas Resources",
+"Civitas"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -36165,7 +35986,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.cactusway.com"
+"website": "https://cactuswhd.com/"
 },
 {
 "name": "Select Water Solutions",
@@ -36635,33 +36456,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.nineenergyservice.com"
-},
-{
-"name": "Valaris",
-"full_name": "",
-"aliases": [
-"Valaris Limited"
-],
-"nature": "us.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Offshore drilling",
-"parent": "Transocean",
-"hq": "Houston",
-"cities": [
-"Houston"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.valaris.com"
 },
 {
 "name": "Noble Corporation",
@@ -43466,10 +43260,11 @@
 "website": "https://www.apexcleanenergy.com"
 },
 {
-"name": "EDF Renewables North America",
+"name": "EDF power solutions North America",
 "full_name": "",
 "aliases": [
-"EDF Renewables"
+"EDF Renewables",
+"EDF Renewables North America"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -43624,10 +43419,10 @@
 "website": "https://lightsourcebp.com"
 },
 {
-"name": "Intersect Power",
+"name": "Intersect",
 "full_name": "",
 "aliases": [
-"Intersect"
+"Intersect Power"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -48016,38 +47811,6 @@
 "website": "https://www.gp.com"
 },
 {
-"name": "PotlatchDeltic",
-"full_name": "",
-"aliases": [
-"Potlatch"
-],
-"nature": "us.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Timberlands & wood products",
-"parent": "Rayonier",
-"hq": "Spokane",
-"cities": [
-"Spokane"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://rayonier.wd501.myworkdayjobs.com/Rayonier_Careers",
-"system": "Workday",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://rayonier.wd501.myworkdayjobs.com/Rayonier_Careers",
-"https://www.rayonier.com/careers/internships/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.potlatchdeltic.com"
-},
-{
 "name": "Pactiv Evergreen",
 "full_name": "",
 "aliases": [
@@ -48596,10 +48359,11 @@
 "website": "https://www.cmc.com"
 },
 {
-"name": "Reliance Steel & Aluminum",
+"name": "Reliance, Inc.",
 "full_name": "",
 "aliases": [
-"Reliance"
+"Reliance",
+"Reliance Steel & Aluminum"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -51112,9 +50876,11 @@
 "website": "https://creativeplanning.com"
 },
 {
-"name": "Mariner Wealth Advisors",
+"name": "Mariner",
 "full_name": "Mariner Wealth Advisors",
-"aliases": [],
+"aliases": [
+"Mariner Wealth Advisors"
+],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Wealth management",
@@ -52753,7 +52519,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://radixuni.com"
+"website": "https://radixtrading.co"
 },
 {
 "name": "Headlands Technologies",
@@ -57269,14 +57035,20 @@
 {
 "name": "Guidewire Software",
 "full_name": "Guidewire Software",
-"aliases": [],
+"aliases": [
+"GWRE",
+"Guidewire"
+],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Insurance software",
 "parent": "",
 "hq": "San Mateo",
 "cities": [
-"San Mateo"
+"San Mateo",
+"Foster City",
+"Denver",
+"Philadelphia"
 ],
 "listed": "NYSE GWRE",
 "scale": "",
@@ -57287,7 +57059,10 @@
 "internship",
 "graduate"
 ],
-"roles": [],
+"roles": [
+"Software engineer",
+"Associate consultant"
+],
 "notes": "",
 "sources": [
 "https://www.guidewire.com/about/careers/jobs/api-engineering-intern-jr_13058"
@@ -57336,9 +57111,11 @@
 "website": "https://www.marshmclennan.com"
 },
 {
-"name": "Guy Carpenter",
+"name": "Marsh Re",
 "full_name": "Guy Carpenter",
-"aliases": [],
+"aliases": [
+"Guy Carpenter"
+],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Reinsurance broking",
@@ -72804,7 +72581,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Cryogenic instruments",
-"parent": "",
+"parent": "DwyerOmega",
 "hq": "Westerville",
 "cities": [
 "Westerville"
@@ -81371,8 +81148,12 @@
 },
 {
 "name": "UT Southwestern Medical Center",
-"full_name": "",
-"aliases": [],
+"full_name": "The University of Texas Southwestern Medical Center",
+"aliases": [
+"UT Southwestern research",
+"UTSW",
+"University of Texas Southwestern Medical Center Research"
+],
 "nature": "us.research",
 "industry": "Healthcare & Life Sciences",
 "sub": "Academic medical centre",
@@ -84088,9 +83869,11 @@
 },
 {
 "name": "Oregon Health & Science University",
-"full_name": "",
+"full_name": "Oregon Health & Science University",
 "aliases": [
-"OHSU"
+"OHSU",
+"OHSU research",
+"Oregon Health & Science University Research"
 ],
 "nature": "us.research",
 "industry": "Healthcare & Life Sciences",
@@ -86252,7 +86035,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.ensemblehealth.com"
+"website": "https://www.ensemblehp.com"
 },
 {
 "name": "Waystar",
@@ -89795,7 +89578,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.internationalmotors.com"
+"website": "https://www.international.com/"
 },
 {
 "name": "Oshkosh Corporation",
@@ -92855,7 +92638,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Satellite manufacturing",
 "parent": "",
-"hq": "Westminster",
+"hq": "Palo Alto",
 "cities": [
 "Westminster",
 "Palo Alto"
@@ -92873,7 +92656,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.maxar.com"
+"website": ""
 },
 {
 "name": "Terran Orbital",
@@ -103008,7 +102791,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.hangar13.com"
+"website": "https://2k.com/studios/hangar-13/"
 },
 {
 "name": "Cloud Chamber",
@@ -107070,11 +106853,12 @@
 "website": "https://www.lonza.com"
 },
 {
-"name": "Fujifilm Diosynth Biotechnologies US",
+"name": "Fujifilm Biotechnologies US",
 "full_name": "Fujifilm Diosynth Biotechnologies U.S.A., Inc.",
 "aliases": [
 "Fujifilm Biotechnologies",
-"富士胶片"
+"富士胶片",
+"Fujifilm Diosynth Biotechnologies US"
 ],
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
@@ -108314,7 +108098,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.ginkgobioworks.com"
+"website": "https://www.ginkgo.bio/"
 },
 {
 "name": "BioMarin Pharmaceutical",
@@ -111152,35 +110936,6 @@
 "website": "https://primemedicine.com"
 },
 {
-"name": "Sage Therapeutics",
-"full_name": "Sage Therapeutics, Inc.",
-"aliases": [],
-"nature": "us.company",
-"industry": "Healthcare & Life Sciences",
-"sub": "Neuroscience biopharmaceuticals",
-"parent": "Supernus Pharmaceuticals",
-"hq": "Cambridge",
-"cities": [
-"Cambridge"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.supernus.com/careers-with-supernus"
-],
-"website": "https://www.sagerx.com"
-},
-{
 "name": "Ironwood Pharmaceuticals",
 "full_name": "Ironwood Pharmaceuticals, Inc.",
 "aliases": [],
@@ -111700,7 +111455,7 @@
 "site_candidates": [
 "https://www.sumitomo-pharma.com/careers"
 ],
-"website": "https://www.sumitomo-pharma.com/us"
+"website": "https://www.us.sumitomo-pharma.com/"
 },
 {
 "name": "Kyowa Kirin North America",
@@ -112346,7 +112101,9 @@
 {
 "name": "Supernus Pharmaceuticals",
 "full_name": "Supernus Pharmaceuticals, Inc.",
-"aliases": [],
+"aliases": [
+"Sage Therapeutics"
+],
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Neuroscience pharmaceuticals",
@@ -112519,9 +112276,11 @@
 "website": "https://www.travere.com"
 },
 {
-"name": "Coherus BioSciences",
+"name": "Coherus Oncology",
 "full_name": "Coherus BioSciences, Inc.",
-"aliases": [],
+"aliases": [
+"Coherus BioSciences"
+],
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Oncology biopharmaceuticals",
@@ -112853,7 +112612,7 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Neuromodulation devices",
-"parent": "",
+"parent": "Globus Medical",
 "hq": "Redwood City",
 "cities": [
 "Redwood City"
@@ -114689,7 +114448,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://impact.disney.com"
+"website": "https://disneyexperiences.com/"
 },
 {
 "name": "Pixar Animation Studios",
@@ -120645,7 +120404,9 @@
 "full_name": "",
 "aliases": [
 "BBDO Worldwide",
-"天联"
+"天联",
+"FCB",
+"Foote, Cone & Belding"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -120807,33 +120568,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.mccann.com"
-},
-{
-"name": "FCB",
-"full_name": "",
-"aliases": [
-"Foote, Cone & Belding"
-],
-"nature": "us.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Advertising agency",
-"parent": "Omnicom",
-"hq": "New York",
-"cities": [
-"New York"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.fcb.com"
 },
 {
 "name": "Mediabrands",
@@ -129841,7 +129575,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Life sciences strategy consulting",
-"parent": "",
+"parent": "Inizio",
 "hq": "Boston",
 "cities": [
 "Boston",
@@ -147705,39 +147439,6 @@
 "website": "https://www.uta.edu"
 },
 {
-"name": "University of Texas Southwestern Medical Center Research",
-"full_name": "The University of Texas Southwestern Medical Center",
-"aliases": [
-"UT Southwestern research",
-"UTSW"
-],
-"nature": "us.research",
-"industry": "Government & Research",
-"sub": "Medical research university",
-"parent": "",
-"hq": "Dallas",
-"cities": [
-"Dallas"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://utsw.taleo.net/careersection/1/jobsearch.ftl",
-"system": "Taleo",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://utsw.taleo.net/careersection/1/jobsearch.ftl",
-"https://www.utsouthwestern.edu/education/nondegree-programs/graduate-internship/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.utsouthwestern.edu"
-},
-{
 "name": "Baylor College of Medicine",
 "full_name": "Baylor College of Medicine",
 "aliases": [
@@ -147801,38 +147502,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://icahn.mssm.edu"
-},
-{
-"name": "Oregon Health & Science University Research",
-"full_name": "Oregon Health & Science University",
-"aliases": [
-"OHSU research"
-],
-"nature": "us.research",
-"industry": "Government & Research",
-"sub": "Medical research university",
-"parent": "",
-"hq": "Portland",
-"cities": [
-"Portland"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://facultycareers-ohsu.icims.com/jobs/search?ss=1&hashed=-435594533",
-"system": "iCIMS",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://facultycareers-ohsu.icims.com/jobs/search?ss=1&hashed=-435594533",
-"https://ohsu.edu/school-of-medicine/cell-developmental-and-cancer-biology/biomedical-bioinformatics-research"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.ohsu.edu"
 },
 {
 "name": "University of Massachusetts Chan Medical School",
@@ -152750,44 +152419,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://hexagon.com"
-},
-{
-"name": "Guidewire",
-"full_name": "Guidewire Software, Inc.",
-"aliases": [
-"GWRE"
-],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Insurance software",
-"parent": "",
-"hq": "San Mateo",
-"cities": [
-"San Mateo",
-"Foster City",
-"Denver",
-"Philadelphia"
-],
-"listed": "NYSE GWRE",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.guidewire.com/about/careers/students-and-graduates",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Software engineer",
-"Associate consultant"
-],
-"notes": "",
-"sources": [
-"https://www.guidewire.com/about/careers/students-and-graduates"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.guidewire.com"
 },
 {
 "name": "Duck Creek Technologies",
@@ -159409,12 +159040,13 @@
 "website": "https://www.zf.com/na/en"
 },
 {
-"name": "Continental Automotive USA",
+"name": "AUMOVIO USA",
 "full_name": "Continental Automotive Systems, Inc.",
 "aliases": [
 "Continental",
 "Continental Tire",
-"大陆集团"
+"大陆集团",
+"Continental Automotive USA"
 ],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
@@ -159428,7 +159060,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://www.continental.com/en-us/career/teams/internships-1/",
+"campus_site": "",
 "system": "",
 "hires": [
 "internship"
@@ -159440,7 +159072,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.continental.com/en-us"
+"website": "https://www.aumovio.com"
 },
 {
 "name": "Dana Incorporated",
@@ -160149,10 +159781,11 @@
 "website": "https://www.mahle.com/en"
 },
 {
-"name": "Hitachi Astemo Americas",
+"name": "Astemo Americas",
 "full_name": "Hitachi Astemo Americas, Inc.",
 "aliases": [
-"Hitachi Astemo"
+"Hitachi Astemo",
+"Hitachi Astemo Americas"
 ],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
@@ -165506,33 +165139,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.radiantdelivers.com"
-},
-{
-"name": "Pilot Freight Services",
-"full_name": "Pilot Freight Services",
-"aliases": [
-"Pilot"
-],
-"nature": "us.company",
-"industry": "Transportation & Automotive",
-"sub": "Freight forwarding",
-"parent": "A.P. Moller-Maersk",
-"hq": "Lima",
-"cities": [
-"Lima"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.pilotdelivers.com"
 },
 {
 "name": "OnTrac",

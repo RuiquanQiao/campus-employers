@@ -12,7 +12,7 @@
 {"name": "泛微网络", "industries": ["software"], "business": "协同办公、流程管理与移动办公软件", "intro": "泛微网络由韦利东创办，产品包括面向大型组织的e-cology、面向中型企业的e-office和云端办公平台eteams。", "founded": 2001}
 {"name": "致远互联", "industries": ["software"], "business": "协同办公、业务流程与政务协同软件", "intro": "致远互联主营协同管理软件，产品有面向中小企业的A6、面向集团企业的A8和面向政府机构的G6，在科创板上市。", "founded": 2002}
 {"name": "蓝凌软件", "industries": ["software"], "business": "协同办公、知识管理与流程管理软件", "intro": "蓝凌软件以知识管理咨询和软件起家，产品包括EKP协同办公平台、企业门户和面向中小组织的移动办公产品。", "founded": 2001}
-{"name": "通达信息", "industries": ["software"], "business": "办公自动化与协同办公软件", "intro": "通达信科以“通达OA”办公自动化软件为主要产品，向政府机关、企事业单位提供公文、流程和日程管理功能。"}
+{"name": "通达信科", "industries": ["software"], "business": "办公自动化与协同办公软件", "intro": "通达信科以“通达OA”办公自动化软件为主要产品，向政府机关、企事业单位提供公文、流程和日程管理功能。"}
 {"name": "管家婆", "industries": ["software"], "business": "中小企业进销存、财务与客户管理软件", "intro": "“管家婆”是任我行软件旗下的中小企业管理软件品牌，产品以进销存与财务一体化管理为主，另有客户关系管理软件。"}
 {"name": "远光软件", "industries": ["software", "power"], "business": "电力企业集团财务、资产与能源管理软件", "intro": "远光软件主要为电网、发电等能源企业提供集团财务和经营管理软件，由国家电网下属企业控股。", "ownership": "state"}
 {"name": "朗新科技", "industries": ["software", "power", "internet"], "business": "电力营销系统、充电聚合与能源互联网平台", "intro": "朗新科技为电网企业建设用电营销系统，并运营“新电途”充电聚合平台，与支付宝合作提供生活缴费服务。"}
@@ -51,7 +51,7 @@
 {"name": "达梦数据", "industries": ["software"], "business": "关系型数据库、集群与数据工具软件", "intro": "达梦数据源自华中科技大学冯裕才团队的数据库研究，主要产品为DM8数据库管理系统，用于金融、能源、党政等领域。", "founded": 2000}
 {"name": "OceanBase", "industries": ["software", "cloud"], "business": "分布式关系型数据库与云数据库", "intro": "OceanBase由阳振坤团队在阿里巴巴启动研发，曾支撑支付宝核心系统，在TPC-C基准测试中取得过纪录，现以开源和商业版提供。", "founded": 2010}
 {"name": "PingCAP", "industries": ["software", "cloud"], "business": "开源分布式SQL数据库与云数据库服务", "intro": "PingCAP由刘奇、黄东旭、崔秋创办，开发开源数据库TiDB和分布式键值存储TiKV，并提供TiDB Cloud云服务。", "founded": 2015}
-{"name": "人大金仓", "industries": ["software"], "business": "关系型数据库管理系统与数据库工具", "intro": "人大金仓由中国人民大学数据库研究团队创办，主要产品为KingbaseES数据库，现属中国电子科技集团体系。", "founded": 1999, "ownership": "state"}
+{"name": "电科金仓", "industries": ["software"], "business": "关系型数据库管理系统与数据库工具", "intro": "电科金仓原名人大金仓，由中国人民大学数据库研究团队创办，主要产品为KingbaseES数据库，现属中国电子科技集团体系。", "ownership": "state", "founded": 1999}
 {"name": "南大通用", "industries": ["software"], "business": "分析型、交易型与分布式数据库软件", "intro": "南大通用以“GBase”为品牌，产品包括分析型数据库GBase 8a、交易型数据库GBase 8s和分布式数据库GBase 8c。", "founded": 2004}
 {"name": "神舟通用", "industries": ["software", "aerospace"], "business": "关系型数据库与海量数据管理软件", "intro": "神舟通用隶属中国航天科技集团，主要产品为神通数据库，用于航天、政府、电信等领域的信息系统。"}
 {"name": "巨杉数据库", "industries": ["software"], "business": "分布式文档与多模数据库软件", "intro": "巨杉数据库即SequoiaDB，自主开发分布式数据库引擎，主要用于银行影像内容管理和历史数据存储。"}

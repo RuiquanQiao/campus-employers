@@ -24,7 +24,7 @@
 {"name": "大金重工", "industries": ["wind", "shipbuilding"], "business": "海上风电单桩、塔筒与导管架的制造和运输", "intro": "大金重工起步于辽宁阜新，主要制造基地位于山东蓬莱，以海上风电单桩等管桩产品出口欧洲，并自建甲板运输船。"}
 {"name": "泰胜风能", "industries": ["wind", "shipbuilding"], "business": "陆上、海上风电塔筒、管桩与导管架", "intro": "泰胜风能总部位于上海金山，是国内较早专业从事风机塔架制造的企业，旗下蓝岛海工位于南通启东，控股股东为广州开发区国资企业。", "founded": 2001, "ownership": "state"}
 {"name": "东方电缆", "industries": ["power_equipment", "wind", "engineering"], "business": "海底电缆、脐带缆、陆地电缆与海洋工程", "intro": "东方电缆位于宁波北仑，由夏崇耀创办，主要产品为高压交直流海缆，用于海上风电、跨海输电和油气开发，并提供敷设安装服务。", "founded": 1998}
-{"name": "日月股份", "industries": ["machinery", "wind"], "business": "风电轮毂、底座等大型球墨铸铁件与注塑机铸件", "intro": "日月股份位于宁波鄞州，由傅明康创办，主要产品为大型风电铸件，也为注塑机、柴油机和核废料储运容器提供铸件。"}
+{"name": "日月股份", "industries": ["machinery", "wind"], "business": "风电轮毂、底座等大型球墨铸铁件与注塑机铸件", "intro": "日月股份位于宁波鄞州，由傅明康创办，主要产品为大型风电铸件，也为注塑机、柴油机和核废料储运容器提供铸件。", "founded": 1984}
 {"name": "海力风电", "industries": ["wind", "shipbuilding"], "business": "海上风电塔筒、单桩、导管架与升压站", "intro": "海力风电位于江苏如东，由许世俊等人创办，以海上风电桩基和塔筒为主要产品，主要服务江苏等沿海省份的海上风电项目。", "founded": 2009}
 {"name": "金雷股份", "industries": ["machinery", "wind"], "business": "风电主轴、轴承座等大型铸锻件", "intro": "金雷股份位于济南，由伊廷雷创办，以锻造和铸造风电主轴为主要产品，客户包括国内外风电整机企业，并生产船用、矿山等用途的锻件。", "founded": 2006}
 {"name": "亿华通", "industries": ["auto_parts", "power_equipment"], "business": "氢燃料电池发动机系统与电堆", "intro": "亿华通位于北京，由张国强创办，技术源自清华大学，主要为商用车提供燃料电池系统，与丰田汽车设有合资公司，产品曾用于北京冬奥会车辆。", "founded": 2012}

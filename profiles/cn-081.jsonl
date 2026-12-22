@@ -1,6 +1,6 @@
 {"name": "绍兴文化旅游集团", "industries": ["travel", "culture"], "business": "景区运营、文化旅游项目投资与酒店服务", "intro": "绍兴市属国有文化旅游企业，经营鲁迅故里、兰亭、沈园等当地历史文化景区，并从事旅游项目的投资开发。"}
 {"name": "金华市金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、融资担保与基金管理", "intro": "金华市属国有金融控股企业，从事金融股权投资和面向当地企业的金融服务。"}
-{"name": "金华市交通投资集团", "industries": ["transport", "logistics", "construction"], "business": "交通基础设施投资建设与陆港物流", "intro": "金华市属国有交通企业，承担公路等交通基础设施的投资建设，现以金华市国际陆港集团的名称开展陆港与物流业务。"}
+{"name": "金华市国际陆港集团", "industries": ["transport", "logistics", "construction"], "business": "交通基础设施投资建设与陆港物流", "intro": "金华市属国有交通企业，原名金华市交通投资集团，现名金华市国际陆港集团，承担公路等交通基础设施的投资建设，并开展陆港与物流业务。"}
 {"name": "台州市国有资本运营集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "台州市的国有资本运营平台，持有并管理交通等领域的市属企业股权，台州市交通投资集团为其成员企业。"}
 {"name": "台州市交通投资集团", "industries": ["transport", "construction"], "business": "公路、铁路等交通设施的投资、建设与运营", "intro": "台州市国有资本运营集团旗下的交通企业，负责当地交通基础设施的投融资、建设和经营。"}
 {"name": "衢州工业控股集团", "industries": ["private_equity", "conglomerate"], "business": "工业领域国有资本投资与资产经营", "intro": "衢州市属国有产业投资企业，以工业项目投资、国有工业资产经营和产业平台建设为主要业务。"}

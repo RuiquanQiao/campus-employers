@@ -9,7 +9,7 @@
 {"name": "崇达技术", "industries": ["components"], "business": "高多层板、HDI板与柔性板等印制电路板", "intro": "崇达技术以小批量印制电路板出口起家，后进入中大批量市场，子公司普诺威从事封装基板，三德冠从事柔性板，产品用于通信、服务器、工控和汽车领域。", "founded": 1995}
 {"name": "胜宏科技", "industries": ["components"], "business": "高多层板、高密度互连（HDI）板等印制电路板", "intro": "胜宏科技由陈涛创办，早期以显卡和LED用电路板为主，后以高阶HDI和高多层板进入AI服务器与显卡供应链，并收购MFS集团增加柔性板业务。", "founded": 2006}
 {"name": "生益科技", "industries": ["components", "materials"], "business": "覆铜板、粘结片与印制电路板", "intro": "生益科技位于东莞，是全球主要的刚性覆铜板制造商之一，产品是制造印制电路板的基础材料，旗下生益电子从事高多层电路板制造。", "founded": 1985}
-{"name": "世运电路", "industries": ["components", "auto_parts"], "business": "汽车、消费电子等领域的印制电路板", "intro": "世运电路位于江门鹤山，产品以出口为主，在汽车用印制电路板方面有较长积累，是特斯拉的电路板供应商，后由顺德国资旗下公司入主。", "ownership": "state"}
+{"name": "世运电路", "industries": ["components", "auto_parts"], "business": "汽车、消费电子等领域的印制电路板", "intro": "世运电路位于江门鹤山，产品以出口为主，在汽车用印制电路板方面有较长积累，是特斯拉的电路板供应商，后由顺德国资旗下公司入主。", "ownership": "state", "founded": 1985}
 {"name": "广合科技", "industries": ["components"], "business": "服务器、通信等领域的多高层印制电路板", "intro": "广合科技以服务器主板等数据中心用印制电路板为主要产品，客户多为国内外服务器品牌及代工厂，生产基地位于广州和湖北黄石，并在泰国设厂。", "founded": 2002}
 {"name": "依顿电子", "industries": ["components", "auto_parts"], "business": "高精度双层及多层印制线路板", "intro": "依顿电子位于中山，产品以汽车电子用电路板为主，客户多为国际汽车零部件供应商，原由李氏家族控制，后由四川九洲投资控股集团入主。", "founded": 2000, "ownership": "state"}
 {"name": "顺络电子", "industries": ["components"], "business": "片式电感、磁珠、射频与功率电子元件", "intro": "顺络电子是国内主要的片式电感制造商，产品包括叠层电感、绕线功率电感、共模扼流器和变压器，用于手机、通信、汽车电子和储能，与日本村田、TDK等同业竞争。", "founded": 2000}

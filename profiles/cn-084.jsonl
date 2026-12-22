@@ -51,7 +51,7 @@
 {"name": "河南豫能控股", "industries": ["power"], "business": "火力发电、新能源、抽水蓄能与煤炭物流", "intro": "河南投资集团控股的电力上市公司，在省内拥有多家燃煤电厂，兼营煤炭贸易物流，并开发光伏和抽水蓄能项目。", "founded": 1997}
 {"name": "河南省文化旅游投资集团", "industries": ["travel", "culture"], "business": "文旅项目投资、景区与酒店经营", "intro": "河南省属国有文化旅游投资企业，从事省内文化旅游资源的开发、投资与运营。"}
 {"name": "河南铁路投资集团", "industries": ["transport", "construction"], "business": "铁路项目投融资、建设管理与城际铁路运营", "intro": "代表河南省出资参与铁路建设的国有企业，参与省内米字形高速铁路网和城际铁路的投资，并从事沿线土地开发。"}
-{"name": "郑州地铁集团", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与资源开发", "intro": "负责郑州市地铁建设和运营的国有企业，现以郑州交通发展投资集团的名称开展业务，兼营地铁商业与沿线物业。", "founded": 2008}
+{"name": "郑州地铁集团", "industries": ["transport", "construction"], "business": "城市轨道交通的投资、建设、运营与资源开发", "intro": "负责郑州市地铁建设和运营的国有企业，原名郑州地铁集团，现名郑州交通发展投资集团，兼营地铁商业与沿线物业。", "founded": 2008}
 {"name": "郑州发展投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "郑州市属国有投资企业，从事国有资本投资和城市建设相关项目。"}
 {"name": "郑州城市发展集团", "industries": ["construction", "real_estate"], "business": "城市更新、住房建设与片区开发", "intro": "郑州市属国有城市建设企业，承担城市更新、安置房与保障性租赁住房项目的投资和运营。"}
 {"name": "郑州水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水务工程", "intro": "郑州市属国有水务企业，负责城区供水、排水与污水处理设施的投资、建设和运营。"}

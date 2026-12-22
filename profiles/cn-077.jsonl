@@ -7,7 +7,7 @@
 {"name": "国元证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营与资产管理", "intro": "安徽省属证券公司，由原省国际信托和省信托的证券业务合并组建，控股国元期货并设有国元国际，参股长盛基金。", "founded": 2001}
 {"name": "合肥建设投资控股(集团)", "industries": ["construction", "private_equity", "semiconductor"], "business": "城市重大项目投融资与战略性产业投资", "intro": "合肥市属国有资本投资平台，因投资京东方、蔚来等项目而受到关注，为晶圆代工企业晶合集成的控股股东，并承担城市基础设施建设。"}
 {"name": "合肥产业投资控股(集团)", "industries": ["private_equity", "semiconductor", "materials"], "business": "集成电路等产业投资、创业投资与园区运营", "intro": "合肥市属产业投资平台，参与发起长鑫存储项目，控股薄膜材料上市公司国风新材，并管理创业投资引导基金。"}
-{"name": "合肥兴泰金融控股(集团)", "industries": ["other_finance", "asset_management"], "business": "担保、租赁、典当、基金管理与金融股权投资", "intro": "合肥市属金融控股平台，经营融资担保、融资租赁和小额贷款等业务，参股建信信托、徽商银行等金融机构。"}
+{"name": "合肥兴泰金融控股(集团)", "industries": ["other_finance", "asset_management"], "business": "担保、租赁、典当、基金管理与金融股权投资", "intro": "合肥市属金融控股平台，经营融资担保、融资租赁和小额贷款等业务，参股建信信托、徽商银行等金融机构。", "founded": 2002}
 {"name": "合肥轨道交通集团", "industries": ["transport"], "business": "合肥城市轨道交通的投资、建设与运营", "intro": "负责合肥地铁网络建设和运营的市属企业，1号线于2016年开通，并从事站点广告、商业与沿线物业开发。"}
 {"name": "合肥高新建设投资集团", "industries": ["real_estate", "construction", "private_equity"], "business": "高新区基础设施建设、产业园开发与投资", "intro": "合肥高新技术产业开发区的国有开发主体，建设运营区内产业园区和配套设施，并通过基金投资科技企业。"}
 {"name": "合肥百货大楼集团", "industries": ["retail"], "business": "百货、超市、家电零售与农产品批发市场", "intro": "安徽省第一家商业上市公司，股票简称“合百集团”，经营合肥百货大楼、鼓楼商厦、合家福超市以及周谷堆农产品批发市场。", "founded": 1959}

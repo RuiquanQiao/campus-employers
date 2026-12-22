@@ -34,7 +34,7 @@
 {"name": "爱建证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "爱建证券总部位于上海，由爱建系企业发起组建，名称源于上海工商界人士创办的爱国建设公司，从事综合类证券业务。", "founded": 2002}
 {"name": "华龙证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "华龙证券总部位于兰州，是甘肃省属国有证券公司，营业网点以甘肃为主，旗下设有华龙期货，并为华商基金第一大股东。", "founded": 2001}
 {"name": "国融证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "国融证券原名日信证券，注册于呼和浩特，后由西部证券收购控股，营业网点以内蒙古为主，旗下有首创京都期货等子公司。", "founded": 2002, "ownership": "state"}
-{"name": "九州证券", "industries": ["securities"], "business": "投资银行、固定收益、研究与证券经纪", "intro": "九州证券已更名为华源证券，前身为青海的天源证券，武汉金融控股集团成为主要股东后，业务重心迁往武汉。", "ownership": "state"}
+{"name": "华源证券", "industries": ["securities"], "business": "投资银行、固定收益、研究与证券经纪", "intro": "华源证券原名九州证券，前身为青海的天源证券，武汉金融控股集团成为主要股东后，业务重心迁往武汉，以投资银行和固定收益为主要业务。", "ownership": "state"}
 {"name": "万和证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "万和证券由深圳市属国有资本设立，注册于海口，主要经营地为深圳，后由国信证券收购控股。", "founded": 2002, "ownership": "state"}
 {"name": "国新证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "国新证券原名华融证券，由中国华融发起设立，后转由中国国新控股并更为现名，总部位于北京，旗下设有国新国证期货与基金公司。", "founded": 2007}
 {"name": "诚通证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "诚通证券原名新时代证券，后由中国诚通控股并更为现名，总部位于北京，为融通基金的控股股东。", "founded": 2003}

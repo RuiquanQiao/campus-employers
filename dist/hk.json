@@ -553,7 +553,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.shacom.com.hk"
+"website": "https://www.shacombank.com.hk/"
 },
 {
 "name": "Fubon Bank (Hong Kong)",
@@ -813,11 +813,12 @@
 "website": "https://www.livibank.com"
 },
 {
-"name": "Airstar Bank",
+"name": "EleBank",
 "full_name": "Airstar Bank Limited",
 "aliases": [
 "天箭银行",
-"Airstar"
+"Airstar",
+"Airstar Bank"
 ],
 "nature": "hk.company",
 "industry": "Banking & Financial Services",
@@ -1060,7 +1061,7 @@
 "nature": "hk.company",
 "industry": "Investment Banking",
 "sub": "Bulge-bracket bank",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -1840,7 +1841,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.bocam.com"
+"website": "https://www.boci-pru.com.hk"
 },
 {
 "name": "Hang Seng Investment Management",
@@ -3430,11 +3431,12 @@
 "website": "https://www.rolandberger.com"
 },
 {
-"name": "Mercer Hong Kong",
+"name": "Marsh People and Investments Hong Kong",
 "full_name": "Mercer (Hong Kong) Limited",
 "aliases": [
 "Mercer",
-"美世"
+"美世",
+"Mercer Hong Kong"
 ],
 "nature": "hk.company",
 "industry": "Management Consulting",
@@ -3663,13 +3665,14 @@
 "website": "https://www.cliffordchance.com"
 },
 {
-"name": "Allen & Overy Shearman Hong Kong",
+"name": "A&O Shearman Hong Kong",
 "full_name": "A&O Shearman",
 "aliases": [
 "Allen & Overy",
 "A&O",
 "安理国际",
-"安理"
+"安理",
+"Allen & Overy Shearman Hong Kong"
 ],
 "nature": "hk.company",
 "industry": "Legal Services",
@@ -4794,8 +4797,8 @@
 "nature": "hk.company",
 "industry": "Shipping & Logistics",
 "sub": "Container shipping",
-"parent": "Swire Pacific",
-"hq": "Hong Kong",
+"parent": "Swire Group",
+"hq": "Singapore",
 "cities": [
 "Hong Kong"
 ],
@@ -5507,7 +5510,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.miramar-hotel.com"
+"website": "https://www.miramar-group.com"
 },
 {
 "name": "New World Development",
@@ -5680,7 +5683,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.wharftimes.com"
+"website": "https://www.wharfholdings.com/en/"
 },
 {
 "name": "Wharf Real Estate Investment",
@@ -6406,7 +6409,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.hkas.com"
+"website": "https://www.has.com.hk"
 },
 {
 "name": "Hong Kong Air Cargo Terminal",
@@ -6812,15 +6815,16 @@
 "website": "https://www.hkt.com"
 },
 {
-"name": "PCCW Solutions",
+"name": "Lenovo PCCW Solutions",
 "full_name": "PCCW Solutions Limited",
 "aliases": [
-"电讯盈科企业方案"
+"电讯盈科企业方案",
+"PCCW Solutions"
 ],
 "nature": "hk.company",
 "industry": "Information Technology",
 "sub": "IT services",
-"parent": "PCCW",
+"parent": "Lenovo",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -11433,18 +11437,19 @@
 "website": "https://www.manulifeim.com.hk"
 },
 {
-"name": "abrdn Hong Kong",
+"name": "Aberdeen Investments Hong Kong",
 "full_name": "abrdn Hong Kong Limited",
 "aliases": [
 "abrdn",
 "Aberdeen",
 "安本标准",
-"安本"
+"安本",
+"abrdn Hong Kong"
 ],
 "nature": "hk.company",
 "industry": "Asset Management",
 "sub": "Global asset manager",
-"parent": "abrdn plc",
+"parent": "Aberdeen Group",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -11477,7 +11482,7 @@
 "nature": "hk.company",
 "industry": "Asset Management",
 "sub": "Global asset manager",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -12217,16 +12222,17 @@
 "website": "https://www.dlapiper.com"
 },
 {
-"name": "Ashurst Hong Kong",
+"name": "Ashurst Perkins Coie Hong Kong",
 "full_name": "Ashurst Hong Kong",
 "aliases": [
 "Ashurst",
-"艾诗黛"
+"艾诗黛",
+"Ashurst Hong Kong"
 ],
 "nature": "hk.company",
 "industry": "Legal Services",
 "sub": "International law firm",
-"parent": "Ashurst",
+"parent": "Ashurst Perkins Coie",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"

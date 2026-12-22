@@ -8,7 +8,7 @@
 {"name": "国信期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货交易咨询与资产管理", "intro": "国信期货是国信证券的全资子公司，2007年由国信证券收购设立，在全国设有营业网点，并通过子公司经营风险管理业务。"}
 {"name": "光大期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "光大期货是光大证券的全资子公司，隶属中国光大集团体系，总部位于上海，提供期货与期权经纪、投资研究和资产管理服务。", "founded": 1993}
 {"name": "五矿期货", "industries": ["securities", "asset_management"], "business": "金属等商品期货经纪、金融期货经纪与风险管理", "intro": "五矿期货是中国五矿集团旗下五矿资本控股的期货公司，总部位于深圳，依托集团的矿业与金属贸易背景，在有色和黑色金属品种上有所侧重。", "founded": 1993}
-{"name": "兴业期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货交易咨询与资产管理", "intro": "兴业期货由兴业信托控股，属兴业银行集团成员，前身为宁波杉立期货，为集团客户及产业企业提供期货与衍生品服务。"}
+{"name": "兴业期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货交易咨询与资产管理", "intro": "兴业期货是兴业银行集团成员，前身为宁波杉立期货，2014年重组后以现名经营，为集团客户及产业企业提供期货与衍生品服务，并设有风险管理子公司。"}
 {"name": "平安期货", "industries": ["securities"], "business": "商品与金融期货经纪、期货交易咨询与风险管理", "intro": "平安期货是平安证券控股的期货公司，属中国平安保险集团成员，总部位于深圳，业务涵盖期货经纪、资产管理和做市等风险管理服务。"}
 {"name": "格林大华期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "格林大华期货是山西证券的全资子公司，由原格林期货与大华期货合并而成，总部位于北京，子公司格林大华资本从事风险管理业务。", "ownership": "state"}
 {"name": "瑞达期货", "industries": ["securities", "asset_management"], "business": "期货经纪、期货资产管理、风险管理与公募基金", "intro": "瑞达期货总部位于厦门，是深圳证券交易所首家上市的期货公司，以商品交易顾问（CTA）类资产管理为特色，并持有公募基金业务子公司。", "founded": 1993}
@@ -16,7 +16,7 @@
 {"name": "新湖期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "新湖期货是民营企业新湖集团旗下的期货公司，提供商品期货、金融期货和期权经纪，并通过子公司开展场外衍生品业务。", "founded": 1995}
 {"name": "中金财富期货", "industries": ["securities"], "business": "商品与金融期货经纪、期货交易咨询", "intro": "中金财富期货是中国国际金融股份有限公司旗下中金财富证券的期货子公司，前身为中投天琪期货，提供期货与期权经纪服务。"}
 {"name": "国投期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "国投期货原名国投安信期货，隶属国家开发投资集团旗下的国投资本，为产业和机构客户提供期货经纪与衍生品服务。", "founded": 1993}
-{"name": "弘业期货", "industries": ["securities", "asset_management"], "business": "期货经纪、期货资产管理、风险管理与境外期货", "intro": "弘业期货是江苏省属国有企业苏豪控股集团旗下的期货公司，现名苏豪弘业期货，总部位于南京，先后在香港联交所和深圳证券交易所上市。", "founded": 1995}
+{"name": "苏豪弘业期货", "industries": ["securities", "asset_management"], "business": "期货经纪、期货资产管理、风险管理与境外期货", "intro": "弘业期货是江苏省属国有企业苏豪控股集团旗下的期货公司，现名苏豪弘业期货，总部位于南京，先后在香港联交所和深圳证券交易所上市。", "founded": 1995}
 {"name": "徽商期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货交易咨询与资产管理", "intro": "徽商期货1996年成立于合肥，是安徽省第一家经中国证监会批准设立的期货公司，业务以商品期货经纪和投资者服务为主。", "founded": 1996}
 {"name": "长江期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货资产管理与风险管理", "intro": "长江期货是长江证券控股的期货公司，总部位于武汉，在棉花等农产品和工业品期货领域服务产业客户，并开展“保险+期货”业务。", "founded": 1996}
 {"name": "东海期货", "industries": ["securities", "asset_management"], "business": "商品与金融期货经纪、期货交易咨询与基金销售", "intro": "东海期货是东海证券控股的期货公司，具有期货经纪、投资咨询、资产管理和基金销售等业务资格，提供互联网开户与交易服务。"}

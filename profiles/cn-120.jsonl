@@ -23,7 +23,7 @@
 {"name": "新点软件", "industries": ["software"], "business": "电子招投标、政务服务与数字建筑软件", "intro": "新点软件位于张家港，原为江苏国泰旗下企业，为各地公共资源交易中心建设电子招投标系统，并提供工程造价软件。", "founded": 1998}
 {"name": "榕基软件", "industries": ["software"], "business": "电子政务、质检口岸与协同办公系统", "intro": "榕基软件由鲁峰创办，总部位于福州，以质检信息系统和电子政务起家，客户包括海关、司法和国家电网等单位。", "founded": 1993}
 {"name": "新中大", "industries": ["software"], "business": "集团管理与工程项目管理软件", "intro": "新中大总部位于杭州，早期以财务软件知名，现以工程建设企业的项目管理与集团管控软件为主要产品。", "founded": 1993}
-{"name": "九州云", "industries": ["cloud", "software"], "business": "开放式云平台与边缘计算软件", "intro": "九州云即99Cloud，长期参与OpenStack社区，为制造、交通和运营商客户提供私有云、容器平台与边缘计算方案。", "founded": 2012}
+{"name": "九州未来", "industries": ["cloud", "software"], "business": "开放式云平台与边缘计算软件", "intro": "九州云即99Cloud，长期参与OpenStack社区，为制造、交通和运营商客户提供私有云、容器平台与边缘计算方案。", "founded": 2012}
 {"name": "DaoCloud", "industries": ["cloud", "software", "ai"], "business": "云原生操作系统与算力管理平台", "intro": "DaoCloud由陈齐彦等人创办，是Kubernetes开源社区的活跃贡献者，提供DCE企业级容器平台，客户涉及金融与汽车企业。", "founded": 2014}
 {"name": "谐云科技", "industries": ["cloud", "software"], "business": "容器云平台、可观测与边缘计算软件", "intro": "谐云源自浙江大学SEL实验室的云计算研究团队，为金融、运营商和制造企业提供容器云平台与DevOps工具。", "founded": 2016}
 {"name": "青藤云安全", "industries": ["cybersecurity", "cloud"], "business": "主机安全、容器安全与微隔离产品", "intro": "青藤云安全由张福创办，以服务器主机入侵检测产品“青藤万相”和容器安全产品“青藤蜂巢”为主，客户涉及金融与运营商。", "founded": 2014}

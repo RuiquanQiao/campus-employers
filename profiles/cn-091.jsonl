@@ -44,7 +44,7 @@
 {"name": "华曙高科", "industries": ["machinery", "materials"], "business": "金属、高分子激光3D打印设备与粉末材料", "intro": "位于长沙的工业级增材制造企业，由许小曙创办，英文名为Farsoon，研制激光粉末床熔融设备与配套材料，用于航空航天、模具和医疗领域。", "founded": 2009}
 {"name": "杰普特", "industries": ["machinery", "semiconductor"], "business": "脉冲光纤激光器、固体激光器与检测微加工设备", "intro": "位于深圳的激光器企业，以MOPA脉冲光纤激光器为代表产品，并向消费电子、半导体和被动元件厂商提供激光调阻、检测等装备。", "founded": 2006}
 {"name": "柏楚电子", "industries": ["software", "robotics"], "business": "激光切割控制系统、智能切割头与套料软件", "intro": "位于上海的工业软件与控制企业，由上海交通大学校友创办，为激光切割设备制造商提供控制软件、板卡和总线系统，并开发智能焊接机器人系统。", "founded": 2007}
-{"name": "日月重工", "industries": ["machinery", "wind"], "business": "风电轮毂、底座与注塑机、柴油机大型铸件", "intro": "位于宁波的球墨铸铁件制造商，由傅明康创办，主要为风力发电机组提供轮毂、底座和齿轮箱铸件，并为注塑机厂商配套。"}
+{"name": "日月重工", "industries": ["machinery", "wind"], "business": "风电轮毂、底座与注塑机、柴油机大型铸件", "intro": "位于宁波的球墨铸铁件制造商，由傅明康创办，主要为风力发电机组提供轮毂、底座和齿轮箱铸件，并为注塑机厂商配套。", "founded": 1984}
 {"name": "通裕重工", "industries": ["machinery", "wind"], "business": "风电主轴、大型锻件、铸件与管模", "intro": "位于山东禹城的铸锻件企业，以风力发电机主轴为代表产品，并生产球墨铸铁管模、压力容器锻件和结构件，现由珠海市国资控股。", "ownership": "state"}
 {"name": "纽威股份", "industries": ["machinery"], "business": "球阀、闸阀、截止阀、止回阀与核电阀门", "intro": "位于苏州的工业阀门制造商，英文品牌为Neway，产品用于石油天然气、炼化、海工和核电等领域，向国内外能源企业与工程公司供货。"}
 {"name": "江苏神通", "industries": ["machinery", "nuclear"], "business": "冶金特种阀门、核级蝶阀、球阀与法兰锻件", "intro": "位于江苏启东的特种阀门企业，由吴建新创办，产品用于高炉煤气除尘系统和核电站，核级蝶阀与球阀供应国内多座核电机组。", "founded": 2001}

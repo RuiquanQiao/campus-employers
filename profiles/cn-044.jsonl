@@ -10,7 +10,7 @@
 {"name": "明阳电路", "industries": ["components"], "business": "小批量印制电路板的研发、生产与销售", "intro": "明阳电路由张佩珂创办，专注多品种、小批量的印制电路板，销售以欧美市场为主，应用于工业控制、医疗和汽车电子，在深圳、九江和德国设有工厂。", "founded": 2001}
 {"name": "骏亚科技", "industries": ["components"], "business": "印制电路板制造与表面贴装服务", "intro": "骏亚科技由叶晓彬创办，由惠州起步，收购深圳、长沙两地的牧泰莱公司后增加样板和小批量业务，覆盖从研发样板到批量生产的电路板需求，并提供贴片组装。", "founded": 2005}
 {"name": "金百泽", "industries": ["components", "electronics", "engineering"], "business": "印制电路板设计、样板制造与电子装联服务", "intro": "金百泽由武守坤创办，为硬件研发企业提供电路板设计、样板快件、元器件采购和贴片组装，工厂位于惠州等地，并经营面向硬件创业者的造物工场平台。", "founded": 1997}
-{"name": "本川智能", "industries": ["components"], "business": "小批量印制电路板的研发、生产与销售", "intro": "本川智能位于南京溧水，专注多品种、小批量的印制电路板，产品包括高频高速板和多功能金属基板，用于通信基站、工业控制和汽车电子。", "founded": 2006}
+{"name": "本川智能", "industries": ["components"], "business": "小批量印制电路板的研发、生产与销售", "intro": "本川智能位于南京溧水，专注多品种、小批量的印制电路板，产品包括高频高速板和多功能金属基板，用于通信基站、工业控制和汽车电子。", "founded": 2005}
 {"name": "四会富仕", "industries": ["components"], "business": "工业控制、汽车电子用小批量印制电路板", "intro": "四会富仕由刘天明等人创办，专注小批量、高可靠电路板，日本客户占比较高，产品用于工业控制和汽车电子设备，包括厚铜板、金属基板和刚挠结合板。", "founded": 2009}
 {"name": "满坤科技", "industries": ["components"], "business": "双面、多层高精密印制电路板", "intro": "满坤科技由洪氏家族创办，工厂位于江西吉安，产品以刚性单双面板和多层板为主，用于通信电子、消费电子、工控安防和汽车电子。", "founded": 2008}
 {"name": "华正新材", "industries": ["components", "materials", "battery"], "business": "覆铜板、复合材料、导热材料与铝塑膜", "intro": "华正新材隶属华立集团，以环氧玻纤覆铜板为主业，开发高频高速覆铜板，另生产交通物流用复合材料板和锂电池软包用铝塑膜，总部位于杭州。", "founded": 2003}
@@ -21,7 +21,7 @@
 {"name": "瑞可达", "industries": ["components", "auto_parts", "telecom_equipment"], "business": "新能源汽车高压连接器、充换电与通信连接器", "intro": "瑞可达由吴世均创办，以通信基站连接器起家，后以新能源汽车高压连接器和换电连接器为主业，产品还包括储能连接器和线束组件，总部位于苏州。", "founded": 2006}
 {"name": "电连技术", "industries": ["components", "auto_parts"], "business": "射频连接器、汽车高速连接器、天线弹片与软板", "intro": "电连技术由陈育宣创办，以手机用微型射频连接器和同轴线缆组件起家，为国内主要手机品牌供货，后开发车载FAKRA和以太网等高频高速连接器。", "founded": 2006}
 {"name": "徕木股份", "industries": ["components", "auto_parts"], "business": "汽车电子与手机用连接器、屏蔽罩及精密结构件", "intro": "徕木股份由方培教等人创办，总部位于上海，以精密模具为基础生产连接器和屏蔽罩，早期以手机客户为主，后以汽车电子连接器为主要业务。", "founded": 2003}
-{"name": "得润电子", "industries": ["components", "auto_parts"], "business": "家电、消费电子连接器与汽车线束", "intro": "得润电子由邱建民创办，以家电连接器和线束起家，后进入手机与电脑连接器市场，收购意大利Meta System后进入新能源汽车车载充电机领域。"}
+{"name": "得润电子", "industries": ["components", "auto_parts"], "business": "家电、消费电子连接器与汽车线束", "intro": "得润电子由邱建民创办，以家电连接器和线束起家，后进入手机与电脑连接器市场，收购意大利Meta System后进入新能源汽车车载充电机领域。", "founded": 1989}
 {"name": "伯恩光学", "industries": ["components"], "business": "手机、穿戴设备用玻璃盖板与触控屏", "intro": "伯恩光学由杨建文创办，总部位于香港，在惠州等地设有大型工厂，是全球主要的手机防护玻璃制造商，长期为苹果、三星等品牌供货，与蓝思科技同业竞争。"}
 {"name": "长信科技", "industries": ["components", "auto_parts"], "business": "车载显示触控模组、超薄液晶玻璃减薄与柔性盖板", "intro": "长信科技以ITO导电玻璃起家，后从事液晶面板减薄、车载触控显示模组和超薄柔性玻璃（UTG），总部位于芜湖，由安徽省国有资本控股。", "founded": 2000, "ownership": "state"}
 {"name": "合力泰", "industries": ["components"], "business": "液晶显示模组、触控产品与电子纸显示模组", "intro": "合力泰以触控显示模组为主业，由文开福创办，后由福建省电子信息集团入主，经司法重整后保留通用显示和电子纸业务，产品用于电子价签、家电和工控设备。", "founded": 2003, "ownership": "state"}

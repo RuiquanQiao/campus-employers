@@ -51,7 +51,7 @@
 {"name": "凯捷中国", "industries": ["consulting", "software"], "business": "信息技术咨询、系统集成、工程研发与外包服务", "intro": "凯捷中国是法国凯捷集团的中国业务，凯捷1967年创立，提供咨询、应用实施、云与数据以及工程研发服务，在国内设有交付中心。"}
 {"name": "IBM咨询中国", "industries": ["consulting", "software"], "business": "企业系统实施、数据与人工智能、云转型咨询", "intro": "IBM咨询中国是美国IBM公司的咨询业务单元，前身为IBM全球企业咨询服务部，承接ERP实施、流程再造和人工智能应用等项目。"}
 {"name": "艾意凯咨询", "industries": ["consulting"], "business": "企业战略、并购交易支持与市场进入咨询", "intro": "艾意凯咨询1983年创立于伦敦，为国际战略咨询公司，在生命科学与医疗、消费品等行业及投资尽职调查方面开展较多项目。"}
-{"name": "美世咨询", "industries": ["hr", "consulting"], "business": "薪酬调研、员工福利、养老金与组织人才咨询", "intro": "美世（Mercer）是美国威达信集团旗下的人力资源咨询公司，以薪酬福利数据、养老金与投资咨询为主要业务，在中国开展企业福利经纪与咨询。"}
+{"name": "Marsh（美世）", "industries": ["hr", "consulting"], "business": "薪酬调研、员工福利、养老金与组织人才咨询", "intro": "美世（Mercer）是美国威达信集团旗下的人力资源咨询业务，现已更名为Marsh，以薪酬福利数据、养老金与投资咨询为主要业务，在中国开展企业福利经纪与咨询。"}
 {"name": "韦莱韬悦", "industries": ["hr", "insurance", "consulting"], "business": "保险经纪、薪酬福利咨询与人才管理咨询", "intro": "韦莱韬悦（WTW）由保险经纪公司韦莱与人力资源咨询公司韬睿惠悦于2016年合并而成，在中国提供风险、薪酬与福利咨询。"}
 {"name": "怡安", "industries": ["hr", "consulting"], "business": "薪酬调研、绩效管理、人才测评与组织咨询", "intro": "怡安是全球性的保险经纪与咨询集团，收购翰威特后以“怡安翰威特”为品牌经营人力资源咨询，曾以“最佳雇主”研究为人所知，后统一使用怡安（Aon）品牌。"}
 {"name": "合益集团", "industries": ["hr", "consulting"], "business": "岗位评估、薪酬体系、领导力与组织咨询", "intro": "合益集团（Hay Group）以海氏岗位评估法和素质模型研究为人所知，2015年被光辉国际（Korn Ferry）收购，业务并入后者。"}

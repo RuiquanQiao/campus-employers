@@ -25,7 +25,7 @@
 {"name": "通宇通讯", "industries": ["telecom_equipment"], "business": "基站天线、微波天线、射频器件及光模块", "intro": "通宇通讯以移动通信基站天线为核心产品，向国内外电信运营商和设备集成商供货，并从事微波天线、射频器件和光模块业务。", "founded": 1996}
 {"name": "武汉凡谷", "industries": ["telecom_equipment", "components"], "business": "基站双工器、滤波器等射频器件与子系统", "intro": "武汉凡谷主要为通信主设备商配套移动通信基站所用的滤波器和双工器，具备从结构件加工、表面处理到装配测试的制造环节。", "founded": 1989}
 {"name": "盛路通信", "industries": ["telecom_equipment", "defense"], "business": "通信天线、射频器件及微波电子组件", "intro": "盛路通信由通信天线制造起家，民用业务供应基站天线、微波天线和室内分布设备，另设面向国防装备的微波电子业务。", "founded": 1998}
-{"name": "世嘉科技", "industries": ["telecom_equipment", "machinery"], "business": "基站滤波器、天线及电梯轿厢等精密箱体", "intro": "世嘉科技原以电梯轿厢和专用设备箱体制造为主，后通过收购波发特进入移动通信领域，生产基站滤波器和天线。", "founded": 1990}
+{"name": "世嘉科技", "industries": ["telecom_equipment", "machinery"], "business": "基站滤波器、天线及电梯轿厢等精密箱体", "intro": "世嘉科技原以电梯轿厢和专用设备箱体制造为主，后通过收购波发特进入移动通信领域，生产基站滤波器和天线。", "founded": 1995}
 {"name": "华为数字能源", "industries": ["power_equipment", "solar", "battery"], "business": "光伏逆变器、储能、站点与数据中心能源、充电设施", "intro": "华为数字能源是华为旗下从事数字能源业务的子公司，由通信电源业务发展而来，产品包括智能光伏逆变器、数据中心供配电与温控、电动汽车充电设备。", "founded": 2021}
 {"name": "华脉科技", "industries": ["telecom_equipment"], "business": "光通信网络设备、光缆、配线架及无源器件", "intro": "华脉科技为电信运营商等客户提供通信网络物理连接设备，产品包括光纤配线、光缆交接箱、光缆和无线网络配套设备。"}
 {"name": "星宸科技", "industries": ["semiconductor"], "business": "网络摄像机、行车记录仪等视频影像SoC芯片", "intro": "星宸科技的英文品牌为SigmaStar，专注端侧视觉SoC设计，芯片用于安防摄像机、视频会议、行车记录仪和智能机器人等设备。", "founded": 2017}
@@ -36,7 +36,7 @@
 {"name": "安凯微", "industries": ["semiconductor", "iot"], "business": "物联网摄像机芯片与音频应用处理器芯片", "intro": "安凯微以家用网络摄像机的主控芯片为主要产品，另有用于楼宇门禁、智能门锁和生物识别的应用处理器芯片，自身从事设计而不设晶圆厂。", "founded": 2001}
 {"name": "思科瑞", "industries": ["testing", "defense"], "business": "军用电子元器件筛选、破坏性物理分析与可靠性试验", "intro": "思科瑞为军工集团及其配套单位检测电子元器件，服务包括可靠性检测筛选、破坏性物理分析、失效分析以及设备环境试验。", "founded": 2014}
 {"name": "苏州固锝", "industries": ["semiconductor", "solar", "materials"], "business": "二极管、整流桥等分立器件封测及光伏银浆", "intro": "苏州固锝以整流二极管制造起步，形成分立器件和集成电路封装测试业务，并通过子公司晶银新材生产太阳能电池用导电银浆。", "founded": 1990}
-{"name": "台基股份", "industries": ["semiconductor"], "business": "大功率晶闸管、整流管、模块及固态脉冲开关", "intro": "台基股份位于湖北襄阳，采用从芯片制造到封装测试的IDM模式，大功率晶闸管及模块用于冶金铸造、电机驱动、电源和电力系统。"}
+{"name": "台基股份", "industries": ["semiconductor"], "business": "大功率晶闸管、整流管、模块及固态脉冲开关", "intro": "台基股份位于湖北襄阳，采用从芯片制造到封装测试的IDM模式，大功率晶闸管及模块用于冶金铸造、电机驱动、电源和电力系统。", "founded": 1966}
 {"name": "银河微电", "industries": ["semiconductor"], "business": "二极管、三极管、桥式整流器等分立器件", "intro": "银河微电以IDM模式生产小信号器件、功率二极管、MOSFET和光电耦合器等，用于计算机、家电、通信、工业控制和汽车电子。"}
 {"name": "蓝箭电子", "industries": ["semiconductor"], "business": "分立器件制造与集成电路封装测试", "intro": "蓝箭电子前身可追溯至佛山的国营无线电厂，既生产自有品牌的三极管、场效应管等器件，也为芯片设计公司提供封装测试服务。"}
 {"name": "创耀科技", "industries": ["semiconductor"], "business": "接入网与电力线通信芯片、芯片版图设计服务", "intro": "创耀科技的业务包括宽带接入网芯片、电力线载波通信芯片，以及为集成电路企业提供的物理层版图设计服务。", "founded": 2006}

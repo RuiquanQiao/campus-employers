@@ -37,7 +37,7 @@
 {"name": "汉缆股份", "industries": ["power_equipment"], "business": "高压、超高压电缆及附件，海底电缆和输变电工程", "intro": "汉缆股份位于青岛崂山，主要产品为电力电缆、电缆附件和海缆，客户以电网、发电和石化企业为主，并提供电缆状态检测与工程总包。"}
 {"name": "思源电气", "industries": ["power_equipment"], "business": "GIS、断路器、互感器、变压器和继电保护设备", "intro": "思源电气总部位于上海，产品涵盖开关设备、线圈类设备、无功补偿和变电站自动化系统，供应国内外电网企业，并收购烯晶碳能进入超级电容领域。", "founded": 1993}
 {"name": "良信股份", "industries": ["power_equipment"], "business": "断路器、接触器等低压电器及智能配电产品", "intro": "良信股份总部位于上海，以“Nader”为品牌，定位于低压电器中高端市场，产品用于新能源、数据中心、通信、建筑和电动汽车等领域。", "founded": 1999}
-{"name": "北京科锐", "industries": ["power_equipment"], "business": "环网柜、箱式变电站、柱上开关等配电设备", "intro": "北京科锐位于北京，源自中国电力科学研究院体系，主要产品为12kV及以下的配电开关、箱变和配电自动化设备，客户以电网企业为主。"}
+{"name": "北京科锐", "industries": ["power_equipment"], "business": "环网柜、箱式变电站、柱上开关等配电设备", "intro": "北京科锐位于北京，源自中国电力科学研究院体系，主要产品为12kV及以下的配电开关、箱变和配电自动化设备，客户以电网企业为主。", "founded": 1988}
 {"name": "中恒电气", "industries": ["power_equipment", "telecom_equipment", "software"], "business": "通信电源、数据中心高压直流电源和电力操作电源", "intro": "中恒电气位于杭州，主要产品包括通信电源、数据中心HVDC电源、充换电设备，旗下中恒博瑞从事电力软件和能源云平台业务。", "founded": 1996}
 {"name": "金智科技", "industries": ["power_equipment", "software"], "business": "发电、变电、配电自动化系统与智慧城市集成", "intro": "金智科技源自东南大学的校办企业，位于南京江宁，主要产品为发电厂电气自动化和变电站保护测控系统，并承接建筑智能化等工程。", "founded": 1995}
 {"name": "四方股份", "industries": ["power_equipment", "software"], "business": "继电保护、变电站自动化与电力电子产品", "intro": "四方股份由继电保护专家杨奇逊院士创办，源自华北电力大学的科研成果，以微机继电保护装置为基础，业务涵盖智能电网、新能源并网与调相机等领域。", "founded": 1994}

@@ -45,11 +45,11 @@
 {"name": "时趣互动", "industries": ["advertising", "software"], "business": "社交媒体营销、整合营销与创意服务", "intro": "2011年由张锐创办的营销公司，从社交媒体营销软件起步，后转向整合营销与创意业务，并开发人工智能创意工具。", "founded": 2011}
 {"name": "新意互动", "industries": ["advertising", "auto"], "business": "汽车品牌数字营销、媒介投放与创意服务", "intro": "英文名CIG，专注汽车行业的数字营销代理公司，出自易车体系，向汽车厂商提供媒介策略、创意和线上活动等服务。"}
 {"name": "奥美中国", "industries": ["advertising"], "business": "品牌策略、广告创意、公关与数字体验服务", "intro": "WPP集团旗下奥美（Ogilvy）在中国的业务机构。奥美由大卫·奥格威于1948年在纽约创立，在华业务涵盖广告、公关、客户关系和咨询。"}
-{"name": "群邑中国", "industries": ["advertising"], "business": "媒介策划购买、数据分析与数字营销", "intro": "WPP集团旗下的媒介投资管理机构，旗下曾有传立、竞立、尚扬等媒介代理公司，2025年群邑全球更名为WPP Media。"}
+{"name": "WPP Media 中国", "industries": ["advertising"], "business": "媒介策划购买、数据分析与数字营销", "intro": "WPP集团旗下的媒介投资管理机构，旗下曾有传立、竞立、尚扬等媒介代理公司，2025年群邑全球更名为WPP Media。"}
 {"name": "电通中国", "industries": ["advertising"], "business": "广告创意、媒介策划购买与数字营销", "intro": "日本电通集团在中国的业务机构，提供创意、媒介和客户体验服务。电通于1901年创立，日资品牌是其在华重要客户群。"}
 {"name": "电通安吉斯中国", "industries": ["advertising"], "business": "媒介策划购买、效果营销与客户体验管理", "intro": "电通集团收购安吉斯媒体后在中国形成的业务网络，旗下有凯络、伟视捷、安索帕等代理品牌，后统一使用电通（dentsu）名称。"}
 {"name": "阳狮集团中国", "industries": ["advertising", "consulting"], "business": "广告创意、媒介代理与数字化转型咨询", "intro": "法国阳狮集团在中国的业务机构，旗下有阳狮广告、李奥贝纳、盛世长城等创意公司，以及星传媒体、实力传播等媒介代理公司。"}
-{"name": "宏盟集团中国", "industries": ["advertising"], "business": "广告创意、媒介代理、公关与品牌咨询", "intro": "美国宏盟集团在中国的业务机构，旗下有天联（BBDO）、恒美（DDB）、李岱艾（TBWA）等创意公司，以及浩腾媒体等媒介代理公司。"}
+{"name": "宏盟集团中国", "industries": ["advertising"], "business": "广告创意、媒介代理、公关与品牌咨询", "intro": "美国宏盟集团在中国的业务机构，旗下有天联（BBDO）、李岱艾（TBWA）、麦肯（McCann）等创意公司，以及浩腾媒体等媒介代理公司。"}
 {"name": "埃培智中国", "industries": ["advertising"], "business": "广告创意、媒介代理、公关与活动营销", "intro": "美国广告集团埃培智（IPG）在中国的业务机构，旗下有麦肯世界集团、盟博、万博宣伟等公司；埃培智于2025年并入宏盟集团。"}
 {"name": "迪士尼中国", "industries": ["entertainment", "retail", "travel"], "business": "影视发行、消费品授权与主题乐园相关业务", "intro": "美国华特迪士尼公司在中国的业务机构，经营迪士尼、漫威、皮克斯、星球大战等品牌的影视内容与商品授权，上海迪士尼度假区亦属其在华项目。"}
 {"name": "培生中国", "industries": ["education", "media"], "business": "英语考试测评、教材与学习产品", "intro": "英国培生集团在中国的业务机构，主要产品有PTE学术英语考试、朗文等英语学习出版物，以及爱德思（Edexcel）国际学历资格。"}

@@ -42,7 +42,7 @@
 {"name": "湖畔实验室", "industries": ["research", "ai", "software"], "business": "数据科学、机器学习与芯片等应用基础研究", "intro": "湖畔实验室又称数据科学与应用浙江省实验室，由阿里巴巴达摩院牵头建设，位于杭州，是由企业主导建设的省实验室。", "founded": 2020}
 {"name": "良渚实验室", "industries": ["research", "biotech", "healthcare"], "business": "系统医学、精准诊断与疾病治疗研究", "intro": "良渚实验室又称系统医学与精准诊治浙江省实验室，由浙江大学牵头建设，位于杭州余杭，面向重大疾病开展基础与转化研究。", "founded": 2020}
 {"name": "崂山实验室", "industries": ["research", "environment", "shipbuilding"], "business": "海洋动力过程、海洋资源与深海技术装备研究", "intro": "崂山实验室前身为青岛海洋科学与技术试点国家实验室，位于青岛，汇集中国海洋大学、中国科学院海洋研究所等单位的科研力量。"}
-{"name": "黄河实验室", "industries": ["research", "environment", "engineering"], "business": "黄河水沙调控、流域治理与水资源利用研究", "intro": "黄河实验室（河南）2023年获批为河南省公益二类研究机构，是河南省科学院重建重振计划的一部分，研究黄河流域治理与水工程安全。"}
+{"name": "黄河实验室", "industries": ["research", "environment", "engineering"], "business": "黄河水沙调控、流域治理与水资源利用研究", "intro": "黄河实验室（河南）2023年获批为河南省公益二类研究机构，是河南省科学院重建重振计划的一部分，研究黄河流域治理与水工程安全。", "founded": 2023}
 {"name": "嵩山实验室", "industries": ["research", "cybersecurity", "software"], "business": "新一代信息技术与网络空间安全研究", "intro": "嵩山实验室是河南省重建省实验室体系后首批揭牌的省实验室，位于郑州，面向网络安全和信息技术领域开展研究。", "founded": 2021}
 {"name": "龙门实验室", "industries": ["research", "materials", "machinery"], "business": "新材料与智能装备领域应用基础研究", "intro": "龙门实验室位于洛阳，是河南省组建的省实验室，结合当地装备制造与新材料产业，联合河南科技大学等高校和企业开展研究。"}
 {"name": "神农种业实验室", "industries": ["research", "agriculture", "biotech"], "business": "小麦、玉米等作物与畜禽的种业技术研究", "intro": "神农种业实验室是河南省组建的种业领域省实验室，依托河南省农业科学院等单位，面向农作物和畜禽育种开展研究。"}

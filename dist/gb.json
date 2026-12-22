@@ -987,7 +987,7 @@
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
 "sub": "Digital bank",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "London",
 "cities": [
 "London"
@@ -3205,7 +3205,8 @@
 "full_name": "National Savings and Investments",
 "aliases": [
 "National Savings",
-"NS and I"
+"NS and I",
+"National Savings and Investments"
 ],
 "nature": "gb.government",
 "industry": "Banking & Financial Services",
@@ -3213,7 +3214,8 @@
 "parent": "HM Treasury",
 "hq": "London",
 "cities": [
-"London"
+"London",
+"Blackpool"
 ],
 "listed": "",
 "scale": "",
@@ -3221,7 +3223,8 @@
 "campus_site": "https://www.nsandi.com/careers",
 "system": "",
 "hires": [
-"experienced"
+"experienced",
+"graduate"
 ],
 "roles": [],
 "notes": "Civil Service nationality rules apply",
@@ -4207,7 +4210,9 @@
 "full_name": "Equals Group",
 "aliases": [
 "Equals Money",
-"FairFX"
+"FairFX",
+"Railsr",
+"Railsbank"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -4411,47 +4416,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.remitly.com/gb/en"
-},
-{
-"name": "JPMorgan Chase",
-"full_name": "J.P. Morgan Securities plc",
-"aliases": [
-"J.P. Morgan",
-"JPMorgan",
-"摩根大通"
-],
-"nature": "gb.company",
-"industry": "Banking & Financial Services",
-"sub": "Global universal bank",
-"parent": "JPMorgan Chase & Co.",
-"hq": "London",
-"cities": [
-"London",
-"Glasgow",
-"Bournemouth"
-],
-"listed": "NYSE JPM",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.jpmorganchase.com/careers/explore-opportunities/programs",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [
-"Investment Banking analyst",
-"Markets analyst",
-"Software Engineer programme",
-"Corporate Analyst Development Programme"
-],
-"notes": "Graduating between July 2026 and August 2028",
-"sources": [
-"https://www.jpmorganchase.com/careers/explore-opportunities/programs",
-"https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210802065"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.jpmorganchase.com"
 },
 {
 "name": "Citi",
@@ -5329,7 +5293,9 @@
 "name": "Julius Baer",
 "full_name": "Julius Baer International Limited",
 "aliases": [
-"宝盛银行"
+"宝盛银行",
+"宝盛",
+"Julius Baer International"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -5345,7 +5311,8 @@
 "campus_site": "",
 "system": "",
 "hires": [
-"experienced"
+"experienced",
+"graduate"
 ],
 "roles": [],
 "notes": "",
@@ -6720,10 +6687,11 @@
 "website": "https://www.vidabank.co.uk"
 },
 {
-"name": "JN Bank UK",
+"name": "thisbank",
 "full_name": "JN Bank UK Limited",
 "aliases": [
-"JN Bank"
+"JN Bank",
+"JN Bank UK"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -6939,10 +6907,10 @@
 "website": "https://aibgb.co.uk"
 },
 {
-"name": "Hampden & Co",
+"name": "Hampden Bank",
 "full_name": "Hampden & Co plc",
 "aliases": [
-"Hampden Bank"
+"Hampden & Co"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -6969,37 +6937,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.hampdenandco.com"
-},
-{
-"name": "Railsr",
-"full_name": "Railsr Limited",
-"aliases": [
-"Railsbank"
-],
-"nature": "gb.company",
-"industry": "Banking & Financial Services",
-"sub": "Embedded finance and payments",
-"parent": "Equals",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.railsr.com/careers",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.railsr.com/careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.railsr.com"
 },
 {
 "name": "Currencycloud",
@@ -12814,16 +12751,17 @@
 "website": "https://www.whitbywood.com"
 },
 {
-"name": "Royal HaskoningDHV UK",
+"name": "Haskoning UK",
 "full_name": "Royal HaskoningDHV UK Ltd",
 "aliases": [
 "Royal HaskoningDHV",
-"RHDHV"
+"RHDHV",
+"Royal HaskoningDHV UK"
 ],
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy",
-"parent": "Royal HaskoningDHV",
+"parent": "Haskoning",
 "hq": "Peterborough",
 "cities": [],
 "listed": "",
@@ -12970,7 +12908,8 @@
 "name": "SLR Consulting",
 "full_name": "SLR Consulting Ltd",
 "aliases": [
-"SLR"
+"SLR",
+"Wardell Armstrong"
 ],
 "nature": "gb.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -13026,34 +12965,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.rsk.co.uk"
-},
-{
-"name": "Wardell Armstrong",
-"full_name": "Wardell Armstrong LLP",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Engineering & environmental consultancy",
-"parent": "SLR Consulting",
-"hq": "Stoke-on-Trent",
-"cities": [],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers",
-"system": "Workday",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers",
-"https://slrconsulting.wd103.myworkdayjobs.com/SLRCareers/job/Nottingham-UK/Graduate-Project-Tailings-Engineer_JR102384"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.wardell-armstrong.com"
 },
 {
 "name": "Atelier Ten",
@@ -22108,40 +22019,6 @@
 "website": "https://www.wagamama.com"
 },
 {
-"name": "The Rank Group",
-"full_name": "The Rank Group Plc",
-"aliases": [
-"Rank",
-"Grosvenor Casinos",
-"Mecca Bingo"
-],
-"nature": "gb.company",
-"industry": "Consumer & Retail",
-"sub": "Gaming and leisure",
-"parent": "",
-"hq": "Maidenhead",
-"cities": [
-"Maidenhead",
-"London"
-],
-"listed": "LSE RNK",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.rank.com/careers/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.rank.com/careers/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.rank.com"
-},
-{
 "name": "Entain",
 "full_name": "Entain plc",
 "aliases": [
@@ -23162,12 +23039,12 @@
 "website": "https://www.jdepeets.com"
 },
 {
-"name": "Pilgrim's UK",
+"name": "Pilgrim's Europe",
 "full_name": "Pilgrim's UK Ltd",
 "aliases": [
-"Pilgrim's Europe",
 "Richmond",
-"Fridge Raiders"
+"Fridge Raiders",
+"Pilgrim's UK"
 ],
 "nature": "gb.company",
 "industry": "Consumer & Retail",
@@ -24275,7 +24152,7 @@
 "website": "https://www.serica-energy.com"
 },
 {
-"name": "NEO NEXT Energy",
+"name": "NEO NEXT+ Energy",
 "full_name": "NEO NEXT Energy Limited",
 "aliases": [
 "NEO Energy",
@@ -24283,13 +24160,14 @@
 "Repsol Sinopec Resources UK",
 "Talisman Sinopec",
 "雷普索尔",
-"Repsol Resources UK Limited"
+"Repsol Resources UK Limited",
+"NEO NEXT Energy"
 ],
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Oil & gas exploration and production",
 "parent": "",
-"hq": "Aberdeen",
+"hq": "Westhill",
 "cities": [
 "Aberdeen"
 ],
@@ -26436,35 +26314,6 @@
 "website": "https://www.banksgroup.co.uk"
 },
 {
-"name": "Corio Generation",
-"full_name": "Corio Generation Limited",
-"aliases": [
-"Corio"
-],
-"nature": "gb.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Offshore wind developer",
-"parent": "",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.coriogeneration.com"
-},
-{
 "name": "Flotation Energy",
 "full_name": "Flotation Energy Limited",
 "aliases": [],
@@ -26557,15 +26406,16 @@
 "website": "https://www.intergen.com"
 },
 {
-"name": "EP UK Investments",
+"name": "TTEP UK&I",
 "full_name": "EP UK Investments Limited",
 "aliases": [
-"EPUKI"
+"EPUKI",
+"EP UK Investments"
 ],
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Power generation",
-"parent": "Energetický a průmyslový holding (EPH)",
+"parent": "TTEP",
 "hq": "London",
 "cities": [],
 "listed": "",
@@ -28502,7 +28352,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.icl-group.com"
+"website": "https://uk.icl-group.com/"
 },
 {
 "name": "Imerys UK",
@@ -30002,9 +29852,11 @@
 "website": "https://www.genuitgroup.com"
 },
 {
-"name": "Encirc",
+"name": "Vidrala UK & Ireland",
 "full_name": "Encirc Limited",
-"aliases": [],
+"aliases": [
+"Encirc"
+],
 "nature": "gb.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Glass containers",
@@ -30266,9 +30118,11 @@
 "Markets analyst",
 "Software Engineer",
 "Asset Management analyst",
-"Operations analyst"
+"Operations analyst",
+"Software Engineer programme",
+"Corporate Analyst Development Programme"
 ],
-"notes": "",
+"notes": "Graduating between July 2026 and August 2028",
 "sources": [
 "https://www.jpmorganchase.com/careers/explore-opportunities/students-and-graduates",
 "https://www.jpmorganchase.com/careers/explore-opportunities/programs/uk-work-experience"
@@ -35136,36 +34990,6 @@
 "https://www.jmfinn.com/careers-page/"
 ],
 "website": "https://www.jmfinn.com"
-},
-{
-"name": "Julius Baer International",
-"full_name": "Julius Baer International Limited",
-"aliases": [
-"Julius Baer",
-"宝盛"
-],
-"nature": "gb.company",
-"industry": "Banking & Financial Services",
-"sub": "Wealth manager",
-"parent": "Julius Baer Group",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.juliusbaer.com"
 },
 {
 "name": "Killik & Co",
@@ -40444,7 +40268,8 @@
 "name": "Experian",
 "full_name": "Experian Limited",
 "aliases": [
-"益博睿"
+"益博睿",
+"Experian UK"
 ],
 "nature": "gb.company",
 "industry": "Banking & Financial Services",
@@ -40464,7 +40289,10 @@
 "graduate",
 "internship"
 ],
-"roles": [],
+"roles": [
+"Software engineer",
+"Data analyst"
+],
 "notes": "",
 "sources": [
 "https://join.smartrecruiters.com/Experian/59c50259-c707-4a95-9934-cc6d622b99d1-join-our-community",
@@ -41148,33 +40976,6 @@
 "website": "https://complyadvantage.com"
 },
 {
-"name": "PrimaryBid",
-"full_name": "PrimaryBid Limited",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Banking & Financial Services",
-"sub": "Fintech: retail capital markets access",
-"parent": "",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://primarybid.com"
-},
-{
 "name": "Thought Machine",
 "full_name": "Thought Machine Group Limited",
 "aliases": [],
@@ -41410,41 +41211,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.wealthify.com"
-},
-{
-"name": "Moneysupermarket Group",
-"full_name": "MONY Group plc",
-"aliases": [
-"MoneySuperMarket",
-"MONY Group",
-"MoneySavingExpert"
-],
-"nature": "gb.company",
-"industry": "Banking & Financial Services",
-"sub": "Fintech: price comparison",
-"parent": "",
-"hq": "Ewloe",
-"cities": [
-"Ewloe",
-"Manchester",
-"London"
-],
-"listed": "LSE MONY",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.jobs.monygroup.com/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.jobs.monygroup.com/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.monygroup.com"
 },
 {
 "name": "LGPS Central",
@@ -44173,38 +43939,6 @@
 "website": "https://www.gov.uk/government/organisations/land-registry"
 },
 {
-"name": "National Savings and Investments",
-"full_name": "National Savings and Investments",
-"aliases": [
-"NS&I"
-],
-"nature": "gb.government",
-"industry": "Government & Research",
-"sub": "Non-ministerial department",
-"parent": "",
-"hq": "London",
-"cities": [
-"London",
-"Blackpool"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.nsandi.com/careers",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "Civil Service nationality rules apply",
-"sources": [
-"https://www.nsandi.com/careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.nsandi.com"
-},
-{
 "name": "The National Archives",
 "full_name": "The National Archives",
 "aliases": [
@@ -45625,7 +45359,8 @@
 "full_name": "Defence Science and Technology Laboratory",
 "aliases": [
 "Defence Science and Technology Laboratory",
-"国防科学技术实验室"
+"国防科学技术实验室",
+"英国国防科学技术实验室"
 ],
 "nature": "gb.government",
 "industry": "Government & Research",
@@ -45635,7 +45370,9 @@
 "cities": [
 "Porton Down",
 "Portsdown West",
-"Fort Halstead"
+"Fort Halstead",
+"Salisbury",
+"Fareham"
 ],
 "listed": "",
 "scale": "",
@@ -45651,7 +45388,10 @@
 "Graduate Engineer",
 "Data Scientist",
 "Cyber Security Analyst",
-"Industrial placement"
+"Industrial placement",
+"Graduate scientist",
+"Graduate engineer",
+"Graduate analyst"
 ],
 "notes": "UK nationals only (security vetting, SC/DV)",
 "sources": [
@@ -54350,35 +54090,6 @@
 "website": "https://www.flexenable.com"
 },
 {
-"name": "Envisics",
-"full_name": "Envisics Ltd",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Technology",
-"sub": "Holographic displays",
-"parent": "",
-"hq": "Milton Keynes",
-"cities": [
-"Milton Keynes"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://envisics.com/careers/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://envisics.com/careers/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://envisics.com"
-},
-{
 "name": "VividQ",
 "full_name": "VividQ Limited",
 "aliases": [],
@@ -58593,7 +58304,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.hertfordshirecommunity.nhs.uk"
+"website": "https://www.hct.nhs.uk/"
 },
 {
 "name": "East of England Community Health and Care",
@@ -59297,7 +59008,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.leicesterhospitals.nhs.uk"
+"website": "https://www.uhleicester.nhs.uk/"
 },
 {
 "name": "Kettering General Hospital",
@@ -64404,7 +64115,11 @@
 {
 "name": "Nuffield Health",
 "full_name": "Nuffield Health",
-"aliases": [],
+"aliases": [
+"Aspen Healthcare",
+"Parkside Hospital",
+"Highgate Hospital"
+],
 "nature": "gb.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Private hospital and fitness group (charity)",
@@ -64597,41 +64312,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://clevelandcliniclondon.uk"
-},
-{
-"name": "Aspen Healthcare",
-"full_name": "Aspen Healthcare Ltd",
-"aliases": [
-"Parkside Hospital",
-"Highgate Hospital"
-],
-"nature": "gb.company",
-"industry": "Healthcare & Life Sciences",
-"sub": "Private hospital group",
-"parent": "",
-"hq": "London",
-"cities": [
-"London",
-"Edinburgh",
-"Taunton"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://nuffield.avature.net/JoinOurTalentCommunity?projectId=1&source=NH+Careers+Website&tags=careerspage%7Ccareerswebsite",
-"system": "Avature",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://nuffield.avature.net/JoinOurTalentCommunity?projectId=1&source=NH+Careers+Website&tags=careerspage%7Ccareerswebsite",
-"https://www.nuffieldhealthcareers.com/early-careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.aspen-healthcare.co.uk"
 },
 {
 "name": "Practice Plus Group",
@@ -65424,10 +65104,11 @@
 "website": "https://www.mydentist.co.uk"
 },
 {
-"name": "Portman Dental Care",
+"name": "PortmanDentex",
 "full_name": "Portman Healthcare Ltd",
 "aliases": [
-"Portman"
+"Portman",
+"Portman Dental Care"
 ],
 "nature": "gb.company",
 "industry": "Healthcare & Life Sciences",
@@ -69078,10 +68759,11 @@
 "website": "https://www.invertekdrives.com"
 },
 {
-"name": "Control Techniques",
+"name": "Nidec Drives",
 "full_name": "Nidec Control Techniques Ltd",
 "aliases": [
-"Nidec Control Techniques"
+"Nidec Control Techniques",
+"Control Techniques"
 ],
 "nature": "gb.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -69806,7 +69488,11 @@
 "name": "AMRC",
 "full_name": "University of Sheffield Advanced Manufacturing Research Centre",
 "aliases": [
-"Advanced Manufacturing Research Centre"
+"Advanced Manufacturing Research Centre",
+"Nuclear AMRC",
+"Nuclear Advanced Manufacturing Research Centre",
+"University of Sheffield Nuclear Advanced Manufacturing Research Centre",
+"University of Sheffield Advanced Manufacturing Research Centre"
 ],
 "nature": "gb.research",
 "industry": "Industrials, Aerospace & Defense",
@@ -69815,7 +69501,9 @@
 "hq": "Sheffield",
 "cities": [
 "Sheffield",
-"Rotherham"
+"Rotherham",
+"Preston",
+"Broughton"
 ],
 "listed": "",
 "scale": "",
@@ -70508,12 +70196,12 @@
 "website": "https://www.asos.com"
 },
 {
-"name": "Boohoo Group",
+"name": "Debenhams Group",
 "full_name": "boohoo group plc",
 "aliases": [
 "boohoo",
-"Debenhams Group",
-"PrettyLittleThing"
+"PrettyLittleThing",
+"Boohoo Group"
 ],
 "nature": "gb.company",
 "industry": "Technology",
@@ -71183,7 +70871,11 @@
 {
 "name": "Carwow",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Autovia",
+"Auto Express",
+"Carbuyer"
+],
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Online car marketplace",
@@ -71924,7 +71616,9 @@
 "full_name": "The Rank Group Plc",
 "aliases": [
 "Grosvenor Casinos",
-"Mecca Bingo"
+"Mecca Bingo",
+"Rank",
+"The Rank Group"
 ],
 "nature": "gb.company",
 "industry": "Technology",
@@ -72310,10 +72004,11 @@
 "website": "https://www.mrandmrssmith.com"
 },
 {
-"name": "Sykes Holiday Cottages",
+"name": "Sykes Holidays",
 "full_name": "",
 "aliases": [
-"Sykes Cottages"
+"Sykes Cottages",
+"Sykes Holiday Cottages"
 ],
 "nature": "gb.company",
 "industry": "Technology",
@@ -76017,7 +75712,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
 "parent": "LEO Pharma",
-"hq": "Hurley",
+"hq": "Maidenhead",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -79120,10 +78815,11 @@
 "website": "https://www.worldwide.com"
 },
 {
-"name": "Simbec-Orion",
+"name": "Caidya",
 "full_name": "Simbec-Orion Group Limited",
 "aliases": [
-"Simbec Research"
+"Simbec Research",
+"Simbec-Orion"
 ],
 "nature": "gb.company",
 "industry": "Healthcare & Life Sciences",
@@ -79409,7 +79105,10 @@
 {
 "name": "Concept Life Sciences",
 "full_name": "Concept Life Sciences Limited",
-"aliases": [],
+"aliases": [
+"Charnwood Discovery",
+"Charnwood Molecular"
+],
 "nature": "gb.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Contract research (drug discovery)",
@@ -81892,35 +81591,6 @@
 "website": "https://abzena.com"
 },
 {
-"name": "Charnwood Discovery",
-"full_name": "Charnwood Molecular Limited",
-"aliases": [
-"Charnwood Molecular"
-],
-"nature": "gb.company",
-"industry": "Healthcare & Life Sciences",
-"sub": "Contract research (drug discovery)",
-"parent": "Concept Life Sciences",
-"hq": "Loughborough",
-"cities": [
-"Loughborough"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.charnwooddiscovery.com"
-},
-{
 "name": "Purespring Therapeutics",
 "full_name": "Purespring Therapeutics Limited",
 "aliases": [
@@ -82015,7 +81685,7 @@
 "nature": "gb.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Biotechnology",
-"parent": "",
+"parent": "Novartis",
 "hq": "London",
 "cities": [
 "London"
@@ -83248,7 +82918,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://daisyco.com/"
+"website": ""
 },
 {
 "name": "BBC",
@@ -85176,12 +84846,13 @@
 "website": "https://www.livenation.co.uk"
 },
 {
-"name": "AEG Europe",
+"name": "AEG International",
 "full_name": "AEG Europe",
 "aliases": [
 "The O2",
 "AEG Presents UK",
-"Anschutz Entertainment Group"
+"Anschutz Entertainment Group",
+"AEG Europe"
 ],
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
@@ -87103,36 +86774,6 @@
 "website": "https://www.kelsey.co.uk"
 },
 {
-"name": "Autovia",
-"full_name": "Autovia Limited",
-"aliases": [
-"Auto Express",
-"Carbuyer"
-],
-"nature": "gb.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Motoring media",
-"parent": "Carwow",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.autovia.co.uk"
-},
-{
 "name": "WPP",
 "full_name": "WPP plc",
 "aliases": [
@@ -87396,10 +87037,11 @@
 "website": "https://www.akqa.com"
 },
 {
-"name": "Hogarth",
+"name": "WPP Production",
 "full_name": "Hogarth Worldwide Limited",
 "aliases": [
-"Hogarth Worldwide"
+"Hogarth Worldwide",
+"Hogarth"
 ],
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
@@ -87663,7 +87305,9 @@
 "aliases": [
 "Omnicom",
 "Omnicom Media UK",
-"宏盟"
+"宏盟",
+"MullenLowe UK",
+"MullenLowe"
 ],
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
@@ -87696,7 +87340,10 @@
 "aliases": [
 "Abbott Mead Vickers",
 "BBDO",
-"天联"
+"天联",
+"FCB London",
+"FCB",
+"FCB Inferno"
 ],
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
@@ -87723,40 +87370,13 @@
 "website": "https://www.amvbbdo.com"
 },
 {
-"name": "adam&eve",
+"name": "adam&eve\\TBWA",
 "full_name": "adam&eveDDB",
 "aliases": [
 "DDB",
-"adam&eveDDB"
-],
-"nature": "gb.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Advertising agency",
-"parent": "Omnicom",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.adamandeveddb.com"
-},
-{
-"name": "TBWA\\London",
-"full_name": "TBWA\\London",
-"aliases": [
+"adam&eveDDB",
+"adam&eve",
+"TBWA\\London",
 "TBWA",
 "李岱艾"
 ],
@@ -87782,7 +87402,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.tbwa.com"
+"website": "https://www.adamandeveddb.com"
 },
 {
 "name": "OMD UK",
@@ -88813,67 +88433,6 @@
 "website": "https://anomaly.com"
 },
 {
-"name": "FCB London",
-"full_name": "FCB London",
-"aliases": [
-"FCB",
-"FCB Inferno"
-],
-"nature": "gb.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Advertising agency",
-"parent": "Omnicom",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.fcb.com"
-},
-{
-"name": "MullenLowe UK",
-"full_name": "MullenLowe Group UK",
-"aliases": [
-"MullenLowe"
-],
-"nature": "gb.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Advertising agency",
-"parent": "Omnicom",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.mullenlowe.com"
-},
-{
 "name": "Ebiquity",
 "full_name": "Ebiquity plc",
 "aliases": [],
@@ -89858,10 +89417,11 @@
 "website": "https://www.pagefield.co.uk"
 },
 {
-"name": "Citigate Dewe Rogerson",
+"name": "CDR Consultancy",
 "full_name": "Citigate Dewe Rogerson Limited",
 "aliases": [
-"CDR"
+"CDR",
+"Citigate Dewe Rogerson"
 ],
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
@@ -90255,9 +89815,11 @@
 "website": "https://www.studiocanal.co.uk"
 },
 {
-"name": "dock10",
+"name": "MediaCity Studios",
 "full_name": "dock10 Limited",
-"aliases": [],
+"aliases": [
+"dock10"
+],
 "nature": "gb.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "TV studios and post-production",
@@ -91730,7 +91292,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.academiesenterprisetrust.org"
+"website": "https://www.liftschools.org/"
 },
 {
 "name": "Dixons Academies Trust",
@@ -91838,9 +91400,11 @@
 "website": "https://www.deltatrust.org.uk"
 },
 {
-"name": "Speakers for Schools",
+"name": "Futures For All",
 "full_name": "Speakers for Schools",
-"aliases": [],
+"aliases": [
+"Speakers for Schools"
+],
 "nature": "gb.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Education charity",
@@ -99666,7 +99230,8 @@
 "aliases": [
 "Baldwins",
 "Campbell Dallas",
-"Wilkins Kennedy"
+"Wilkins Kennedy",
+"Ensors"
 ],
 "nature": "gb.company",
 "industry": "Professional Services",
@@ -100605,7 +100170,8 @@
 "name": "AAB",
 "full_name": "Anderson Anderson & Brown LLP",
 "aliases": [
-"Anderson Anderson & Brown"
+"Anderson Anderson & Brown",
+"French Duncan"
 ],
 "nature": "gb.company",
 "industry": "Professional Services",
@@ -100921,42 +100487,6 @@
 "website": "https://www.monahans.co.uk"
 },
 {
-"name": "Ensors",
-"full_name": "Ensors Chartered Accountants",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Professional Services",
-"sub": "Accounting and audit (mid-tier)",
-"parent": "Azets",
-"hq": "Ipswich",
-"cities": [
-"Ipswich",
-"Cambridge",
-"Bury St Edmunds",
-"Saxmundham"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.azets.com/en-uk/careers/early-careers/early-careers-faq",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.azets.com/en-uk/careers/early-careers/early-careers-faq"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.azets.com/en-uk/careers/early-careers/",
-"https://www.azets.com/en-uk/careers",
-"https://www.azets.com/en-uk/careers/"
-],
-"website": "https://www.ensors.co.uk"
-},
-{
 "name": "Andersen UK",
 "full_name": "Andersen LLP",
 "aliases": [
@@ -101123,9 +100653,11 @@
 "website": "https://www.interpath.com"
 },
 {
-"name": "Quantuma",
+"name": "KR8 Advisory",
 "full_name": "Quantuma Advisory Limited",
-"aliases": [],
+"aliases": [
+"Quantuma"
+],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Restructuring and advisory",
@@ -102015,7 +101547,8 @@
 "full_name": "Capgemini UK plc",
 "aliases": [
 "Capgemini Invent",
-"凯捷"
+"凯捷",
+"Capgemini UK"
 ],
 "nature": "gb.company",
 "industry": "Professional Services",
@@ -102030,7 +101563,7 @@
 "Telford",
 "Woking"
 ],
-"listed": "",
+"listed": "Euronext CAP",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.capgemini.com/gb-en/careers/join-capgemini/job-search/?page=1&size=11&experience_level=Students%2FGraduates%E2%80%8B&country_code=gb-en",
@@ -102038,7 +101571,11 @@
 "hires": [
 "graduate"
 ],
-"roles": [],
+"roles": [
+"Software engineer",
+"Consultant",
+"Data engineer"
+],
 "notes": "Security clearance required for some roles (five years of UK residency)",
 "sources": [
 "https://www.capgemini.com/gb-en/careers/join-capgemini/job-search/?page=1&size=11&experience_level=Students%2FGraduates%E2%80%8B&country_code=gb-en",
@@ -102606,7 +102143,9 @@
 {
 "name": "Avanade",
 "full_name": "Avanade UK Limited",
-"aliases": [],
+"aliases": [
+"Avanade UK"
+],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Microsoft technology consulting",
@@ -102637,11 +102176,13 @@
 {
 "name": "Slalom",
 "full_name": "Slalom Consulting Limited",
-"aliases": [],
+"aliases": [
+"Slalom UK"
+],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Technology and business consulting",
-"parent": "",
+"parent": "Slalom, LLC",
 "hq": "London",
 "cities": [
 "London"
@@ -102666,11 +102207,14 @@
 {
 "name": "Thoughtworks",
 "full_name": "Thoughtworks Ltd",
-"aliases": [],
+"aliases": [
+"思特沃克",
+"Thoughtworks UK"
+],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Technology consulting",
-"parent": "",
+"parent": "Thoughtworks Holding, Inc.",
 "hq": "London",
 "cities": [
 "London",
@@ -102684,7 +102228,9 @@
 "hires": [
 "graduate"
 ],
-"roles": [],
+"roles": [
+"Developer"
+],
 "notes": "Graduates and career changers with up to 12 months of relevant tech industry experience",
 "sources": [
 "https://www.thoughtworks.com/careers/graduates",
@@ -102730,7 +102276,8 @@
 "name": "Publicis Sapient",
 "full_name": "Publicis Sapient UK",
 "aliases": [
-"Sapient"
+"Sapient",
+"Publicis Sapient UK"
 ],
 "nature": "gb.company",
 "industry": "Professional Services",
@@ -102823,9 +102370,11 @@
 "website": "https://www.sagentia.com"
 },
 {
-"name": "42 Technology",
+"name": "42T",
 "full_name": "42 Technology Limited",
-"aliases": [],
+"aliases": [
+"42 Technology"
+],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Technology and product development consulting",
@@ -108841,7 +108390,9 @@
 "full_name": "Knights Group Holdings plc",
 "aliases": [
 "Shulmans",
-"Shulmans LLP"
+"Shulmans LLP",
+"Moore Barlow",
+"Coffin Mew"
 ],
 "nature": "gb.company",
 "industry": "Professional Services",
@@ -110827,41 +110378,6 @@
 "website": "https://www.trethowans.com"
 },
 {
-"name": "Moore Barlow",
-"full_name": "Moore Barlow LLP",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "Knights",
-"hq": "Southampton",
-"cities": [
-"Southampton",
-"London",
-"Guildford",
-"Richmond",
-"Lymington"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Trainee solicitor"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.knightsplc.com/careers/"
-],
-"website": "https://www.moorebarlow.com"
-},
-{
 "name": "Blandy & Blandy",
 "full_name": "Blandy & Blandy LLP",
 "aliases": [],
@@ -111850,40 +111366,6 @@
 "website": "https://www.furleypage.co.uk"
 },
 {
-"name": "Coffin Mew",
-"full_name": "Coffin Mew LLP",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "Knights",
-"hq": "Southampton",
-"cities": [
-"Southampton",
-"Portsmouth",
-"Brighton",
-"Fareham"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Trainee solicitor"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.knightsplc.com/careers/"
-],
-"website": "https://www.coffinmew.co.uk"
-},
-{
 "name": "Paris Smith",
 "full_name": "Paris Smith LLP",
 "aliases": [],
@@ -112749,44 +112231,6 @@
 "website": "https://www.burgesshodgson.co.uk"
 },
 {
-"name": "French Duncan",
-"full_name": "French Duncan LLP",
-"aliases": [],
-"nature": "gb.company",
-"industry": "Professional Services",
-"sub": "Accounting and audit (mid-tier)",
-"parent": "AAB",
-"hq": "Glasgow",
-"cities": [
-"Glasgow",
-"Edinburgh",
-"Stirling",
-"Hamilton"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://aab.uk/about/careers/early-careers/graduates/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "Right to work in the UK required",
-"sources": [
-"https://aab.uk/about/careers/early-careers/graduates/"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://aab.uk/about/careers/early-careers/",
-"https://aab.uk/about/careers/early-careers/graduates/",
-"https://aab.uk/about/careers/early-careers/internships/",
-"https://aab.uk/about/careers/early-careers/apprenticeship/",
-"https://aab.uk/careers/"
-],
-"website": "https://www.frenchduncan.co.uk"
-},
-{
 "name": "PKF Smith Cooper",
 "full_name": "PKF Smith Cooper",
 "aliases": [
@@ -113240,9 +112684,11 @@
 "website": "https://www.girlings.com"
 },
 {
-"name": "Spratt Endicott",
+"name": "SE-Solicitors",
 "full_name": "Spratt Endicott Solicitors",
-"aliases": [],
+"aliases": [
+"Spratt Endicott"
+],
 "nature": "gb.company",
 "industry": "Professional Services",
 "sub": "Law firm",
@@ -117399,45 +116845,6 @@
 "website": "https://www.nnl.co.uk"
 },
 {
-"name": "Defence Science and Technology Laboratory",
-"full_name": "Defence Science and Technology Laboratory",
-"aliases": [
-"Dstl",
-"英国国防科学技术实验室"
-],
-"nature": "gb.research",
-"industry": "Government & Research",
-"sub": "Defence research laboratory",
-"parent": "Ministry of Defence",
-"hq": "Salisbury",
-"cities": [
-"Salisbury",
-"Fareham"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory/about/recruitment",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Graduate scientist",
-"Graduate engineer",
-"Graduate analyst"
-],
-"notes": "UK nationals only (security vetting, SC/DV)",
-"sources": [
-"https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory/about/recruitment",
-"https://www.gov.uk/guidance/become-a-dstl-graduate-or-student"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.gov.uk/government/organisations/defence-science-and-technology-laboratory"
-},
-{
 "name": "Francis Crick Institute",
 "full_name": "The Francis Crick Institute Limited",
 "aliases": [
@@ -117770,11 +117177,12 @@
 "website": "https://lms.mrc.ac.uk"
 },
 {
-"name": "MRC Harwell",
+"name": "Mary Lyon Centre at MRC Harwell",
 "full_name": "MRC Harwell Institute",
 "aliases": [
 "MRC Harwell Institute",
-"Mary Lyon Centre"
+"Mary Lyon Centre",
+"MRC Harwell"
 ],
 "nature": "gb.research",
 "industry": "Government & Research",
@@ -118368,45 +117776,6 @@
 "website": "https://hvm.catapult.org.uk"
 },
 {
-"name": "University of Sheffield Advanced Manufacturing Research Centre",
-"full_name": "University of Sheffield Advanced Manufacturing Research Centre",
-"aliases": [
-"AMRC",
-"Advanced Manufacturing Research Centre",
-"Nuclear AMRC",
-"Nuclear Advanced Manufacturing Research Centre",
-"University of Sheffield Nuclear Advanced Manufacturing Research Centre"
-],
-"nature": "gb.research",
-"industry": "Government & Research",
-"sub": "Catapult centre (manufacturing)",
-"parent": "University of Sheffield",
-"hq": "Rotherham",
-"cities": [
-"Rotherham",
-"Sheffield",
-"Preston",
-"Broughton"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.amrc.co.uk/pages/careers",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.amrc.co.uk/pages/careers",
-"https://www.amrc.co.uk/pages/amrc-cymru-graduate-development-programme"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.amrc.co.uk"
-},
-{
 "name": "Advanced Forming Research Centre",
 "full_name": "Advanced Forming Research Centre",
 "aliases": [
@@ -118612,10 +117981,11 @@
 "website": "https://ore.catapult.org.uk"
 },
 {
-"name": "Compound Semiconductor Applications Catapult",
+"name": "Semiconductor Catapult",
 "full_name": "Compound Semiconductor Applications Catapult",
 "aliases": [
-"CSA Catapult"
+"CSA Catapult",
+"Compound Semiconductor Applications Catapult"
 ],
 "nature": "gb.research",
 "industry": "Government & Research",
@@ -120468,47 +119838,6 @@
 "website": "https://www.cgi.com/uk/en-gb"
 },
 {
-"name": "Capgemini UK",
-"full_name": "Capgemini UK plc",
-"aliases": [
-"Capgemini",
-"凯捷"
-],
-"nature": "gb.company",
-"industry": "Technology",
-"sub": "IT services & consulting",
-"parent": "Capgemini SE",
-"hq": "London",
-"cities": [
-"London",
-"Birmingham",
-"Manchester",
-"Glasgow",
-"Telford"
-],
-"listed": "Euronext CAP",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.capgemini.com/gb-en/careers/join-capgemini/job-search/?page=1&size=11&experience_level=Students%2FGraduates%E2%80%8B&country_code=gb-en",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Software engineer",
-"Consultant",
-"Data engineer"
-],
-"notes": "Some roles need security clearance, which requires five years of UK residency.",
-"sources": [
-"https://www.capgemini.com/gb-en/careers/join-capgemini/job-search/?page=1&size=11&experience_level=Students%2FGraduates%E2%80%8B&country_code=gb-en",
-"https://www.capgemini.com/gb-en/careers/career-paths/graduates-and-apprenticeships/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.capgemini.com/gb-en/"
-},
-{
 "name": "Sopra Steria UK",
 "full_name": "Sopra Steria Limited",
 "aliases": [
@@ -121060,42 +120389,6 @@
 "website": "https://www.equalexperts.com"
 },
 {
-"name": "Thoughtworks UK",
-"full_name": "Thoughtworks Limited",
-"aliases": [
-"Thoughtworks",
-"思特沃克"
-],
-"nature": "gb.company",
-"industry": "Technology",
-"sub": "Software consultancy",
-"parent": "Thoughtworks Holding, Inc.",
-"hq": "London",
-"cities": [
-"London",
-"Manchester"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.thoughtworks.com/careers/graduates",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Developer"
-],
-"notes": "Candidates with up to 12 months of relevant tech industry experience only.",
-"sources": [
-"https://www.thoughtworks.com/careers/graduates",
-"https://www.thoughtworks.com/en-gb/careers/graduates"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.thoughtworks.com"
-},
-{
 "name": "Endava",
 "full_name": "Endava plc",
 "aliases": [],
@@ -121233,9 +120526,11 @@
 "website": "https://www.zuehlke.com"
 },
 {
-"name": "Ten10",
+"name": "Scale Factory",
 "full_name": "Ten10 Solutions Limited",
-"aliases": [],
+"aliases": [
+"Ten10"
+],
 "nature": "gb.company",
 "industry": "Technology",
 "sub": "Software testing consultancy",
@@ -122218,10 +121513,10 @@
 "website": "https://arqit.uk"
 },
 {
-"name": "Immersive Labs",
+"name": "Immersive",
 "full_name": "Immersive Labs Limited",
 "aliases": [
-"Immersive"
+"Immersive Labs"
 ],
 "nature": "gb.company",
 "industry": "Technology",
@@ -122370,43 +121665,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.gbgplc.com"
-},
-{
-"name": "Experian UK",
-"full_name": "Experian Limited",
-"aliases": [
-"Experian",
-"益博睿"
-],
-"nature": "gb.company",
-"industry": "Technology",
-"sub": "Data & analytics software",
-"parent": "Experian plc",
-"hq": "Nottingham",
-"cities": [
-"Nottingham",
-"London"
-],
-"listed": "LSE EXPN",
-"scale": "",
-"funding": "",
-"campus_site": "https://join.smartrecruiters.com/Experian/59c50259-c707-4a95-9934-cc6d622b99d1-join-our-community",
-"system": "SmartRecruiters",
-"hires": [
-"graduate"
-],
-"roles": [
-"Software engineer",
-"Data analyst"
-],
-"notes": "",
-"sources": [
-"https://join.smartrecruiters.com/Experian/59c50259-c707-4a95-9934-cc6d622b99d1-join-our-community",
-"https://www.experian.com/careers/locations-teams/uk---ireland/uk-i-early-careers/graduate-schemes"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.experian.co.uk"
 },
 {
 "name": "dunnhumby",
@@ -122902,39 +122160,6 @@
 "website": "https://www.valtech.com"
 },
 {
-"name": "Publicis Sapient UK",
-"full_name": "Publicis Sapient UK",
-"aliases": [
-"Publicis Sapient",
-"Sapient"
-],
-"nature": "gb.company",
-"industry": "Technology",
-"sub": "Digital transformation consultancy",
-"parent": "Publicis Groupe",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.publicissapient.com/early-career",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://careers.publicissapient.com/early-career"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.publicissapient.com"
-},
-{
 "name": "AND Digital",
 "full_name": "AND Digital Limited",
 "aliases": [],
@@ -123059,37 +122284,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://hippodigital.co.uk"
-},
-{
-"name": "Avanade UK",
-"full_name": "Avanade UK Limited",
-"aliases": [
-"Avanade"
-],
-"nature": "gb.company",
-"industry": "Technology",
-"sub": "Microsoft technology consultancy",
-"parent": "Accenture / Microsoft joint venture",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.avanade.com/en/career",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.avanade.com/en/career"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.avanade.com"
 },
 {
 "name": "Kyndryl UK",
@@ -124371,37 +123565,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://codeplay.com"
-},
-{
-"name": "Slalom UK",
-"full_name": "Slalom Consulting Limited",
-"aliases": [
-"Slalom"
-],
-"nature": "gb.company",
-"industry": "Technology",
-"sub": "Technology consultancy",
-"parent": "Slalom, LLC",
-"hq": "London",
-"cities": [
-"London"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://jobs.slalom.com/en_US/careersmarketplace",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://jobs.slalom.com/en_US/careersmarketplace"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.slalom.com"
 },
 {
 "name": "Datatonic",
@@ -127962,7 +127125,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.thameslinkrailway.com"
+"website": "https://gtrailway.com/"
 },
 {
 "name": "Avanti West Coast",
@@ -130831,7 +129994,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://www.ratpdev.com/en/join-us/",
+"campus_site": "",
 "system": "",
 "hires": [
 "graduate"
@@ -130843,7 +130006,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.ratpdev.com"
+"website": "https://www.firstbus.co.uk/london"
 },
 {
 "name": "Stena Line UK",

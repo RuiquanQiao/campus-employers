@@ -338,7 +338,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Investment bank",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -1934,18 +1934,19 @@
 "website": "https://www.franklintempleton.com.sg"
 },
 {
-"name": "abrdn Singapore",
+"name": "Aberdeen Investments Singapore",
 "full_name": "abrdn Asia Limited",
 "aliases": [
 "abrdn",
 "Aberdeen",
 "Aberdeen Standard Investments",
-"安本"
+"安本",
+"abrdn Singapore"
 ],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Asset management",
-"parent": "abrdn plc",
+"parent": "Aberdeen Group",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -4839,7 +4840,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Insurance broking and HR consulting",
-"parent": "WTW",
+"parent": "WTW Germany",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -4861,11 +4862,12 @@
 "website": "https://www.wtwco.com"
 },
 {
-"name": "Mercer Singapore",
+"name": "Marsh People and Investments Singapore",
 "full_name": "Mercer (Singapore) Pte Ltd",
 "aliases": [
 "Mercer",
-"美世"
+"美世",
+"Mercer Singapore"
 ],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
@@ -5513,16 +5515,17 @@
 "website": "https://www.freshfields.com"
 },
 {
-"name": "Ashurst Singapore",
+"name": "Ashurst Perkins Coie Singapore",
 "full_name": "Ashurst LLP, Singapore",
 "aliases": [
 "Ashurst",
-"艾诗"
+"艾诗",
+"Ashurst Singapore"
 ],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Law firm (international)",
-"parent": "Ashurst",
+"parent": "Ashurst Perkins Coie",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -5814,7 +5817,7 @@
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
 "sub": "Brokerage",
-"parent": "China Galaxy Securities / CIMB",
+"parent": "China Galaxy Securities",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -6287,10 +6290,11 @@
 "website": "https://www.lockton.com"
 },
 {
-"name": "Guy Carpenter Singapore",
+"name": "Marsh Re Singapore",
 "full_name": "Guy Carpenter & Company Pte. Ltd.",
 "aliases": [
-"Guy Carpenter"
+"Guy Carpenter",
+"Guy Carpenter Singapore"
 ],
 "nature": "sg.company",
 "industry": "Finance & Professional Services",
@@ -9209,35 +9213,6 @@
 "website": "https://www.foodpanda.sg"
 },
 {
-"name": "Deliveroo Singapore",
-"full_name": "Deliveroo Singapore Pte. Ltd.",
-"aliases": [
-"Deliveroo"
-],
-"nature": "sg.company",
-"industry": "Technology, Industry & Government",
-"sub": "Food delivery",
-"parent": "Deliveroo",
-"hq": "Singapore",
-"cities": [
-"Singapore"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://deliveroo.com.sg"
-},
-{
 "name": "Klook",
 "full_name": "Klook Travel Technology",
 "aliases": [
@@ -11151,11 +11126,12 @@
 "website": "https://www.venture.com.sg"
 },
 {
-"name": "UMS Holdings",
+"name": "UMS Integration",
 "full_name": "UMS Holdings Limited",
 "aliases": [
 "UMS",
-"Ultra Mechatronic Systems"
+"Ultra Mechatronic Systems",
+"UMS Holdings"
 ],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
@@ -11509,7 +11485,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.nxera.io"
+"website": ""
 },
 {
 "name": "Equinix Singapore",
@@ -12338,7 +12314,8 @@
 "full_name": "Shell Eastern Petroleum (Pte) Ltd",
 "aliases": [
 "Shell",
-"壳牌"
+"壳牌",
+"Pavilion Energy"
 ],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
@@ -15130,11 +15107,14 @@
 "website": "https://www1.bca.gov.sg"
 },
 {
-"name": "Workforce Singapore",
+"name": "Skills and Workforce Development Agency",
 "full_name": "Workforce Singapore",
 "aliases": [
 "WSG",
-"新加坡劳动力发展局"
+"新加坡劳动力发展局",
+"Workforce Singapore",
+"SkillsFuture Singapore",
+"SSG"
 ],
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
@@ -15161,38 +15141,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.wsg.gov.sg"
-},
-{
-"name": "SkillsFuture Singapore",
-"full_name": "SkillsFuture Singapore Agency",
-"aliases": [
-"SSG"
-],
-"nature": "sg.government",
-"industry": "Technology, Industry & Government",
-"sub": "Statutory board",
-"parent": "Ministry of Education",
-"hq": "Singapore",
-"cities": [
-"Singapore"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.swda.gov.sg/home/campaigns/current-state-of-singapore-job-market-for-fresh-graduates",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.swda.gov.sg/home/campaigns/current-state-of-singapore-job-market-for-fresh-graduates"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.skillsfuture.gov.sg"
 },
 {
 "name": "Sport Singapore",
@@ -15398,34 +15346,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.jp.com.sg"
-},
-{
-"name": "Pavilion Energy",
-"full_name": "Pavilion Energy Pte. Ltd.",
-"aliases": [],
-"nature": "sg.state",
-"industry": "Technology, Industry & Government",
-"sub": "LNG and energy",
-"parent": "Temasek",
-"hq": "Singapore",
-"cities": [
-"Singapore"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.pavilionenergy.com"
 },
 {
 "name": "Grab Financial Group",
@@ -15834,43 +15754,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://sg.kuehne-nagel.com"
-},
-{
-"name": "DB Schenker Singapore",
-"full_name": "DB Schenker Singapore",
-"aliases": [
-"DB Schenker",
-"德铁信可"
-],
-"nature": "sg.company",
-"industry": "Technology, Industry & Government",
-"sub": "Logistics",
-"parent": "DSV",
-"hq": "Singapore",
-"cities": [
-"Singapore"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.dsv.com/en/careers/job-areas/trainee-programmes",
-"https://www.dsv.com/en/careers/dsv-trainee-academy",
-"https://www.dsv.com/en/careers",
-"https://www.dsv.com/en/careers/job-areas",
-"https://www.dsv.com/en/careers/job-openings"
-],
-"website": "https://www.dbschenker.com/sg-en"
 },
 {
 "name": "Maersk Singapore",
@@ -16285,7 +16168,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.nanofilm.com"
+"website": "https://www.nti-nanofilm.com"
 },
 {
 "name": "Sunningdale Tech",
@@ -17012,15 +16895,16 @@
 "website": "https://www.entegris.com"
 },
 {
-"name": "MKS Instruments Singapore",
+"name": "MKS Singapore",
 "full_name": "MKS Instruments Singapore",
 "aliases": [
-"MKS"
+"MKS",
+"MKS Instruments Singapore"
 ],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Semiconductor equipment components",
-"parent": "MKS Instruments",
+"parent": "MKS Inc.",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -17755,15 +17639,16 @@
 "website": "https://www.sinopec.com"
 },
 {
-"name": "Gunvor Singapore",
+"name": "Centalion Singapore",
 "full_name": "Gunvor Singapore",
 "aliases": [
-"Gunvor"
+"Gunvor",
+"Gunvor Singapore"
 ],
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Commodity trading",
-"parent": "Gunvor",
+"parent": "Centalion Group",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -18210,7 +18095,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.heinekenasiapacific.com"
+"website": "https://www.apbsingapore.com.sg/"
 },
 {
 "name": "Carlsberg Singapore",
@@ -18813,7 +18698,7 @@
 "nature": "sg.state",
 "industry": "Technology, Industry & Government",
 "sub": "Leisure and tourism",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"

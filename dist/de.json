@@ -300,7 +300,8 @@
 "BNP Paribas",
 "Consorsbank",
 "DAB BNP Paribas",
-"法国巴黎银行"
+"法国巴黎银行",
+"BNP Paribas Germany"
 ],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
@@ -1211,7 +1212,8 @@
 "aliases": [
 "Deka",
 "Deka-Gruppe",
-"德卡银行"
+"德卡银行",
+"Deka Immobilien"
 ],
 "nature": "de.state",
 "industry": "Banking & Financial Services",
@@ -1221,7 +1223,8 @@
 "cities": [
 "Frankfurt",
 "Berlin",
-"Düsseldorf"
+"Düsseldorf",
+"Luxembourg"
 ],
 "listed": "",
 "scale": "",
@@ -1232,7 +1235,9 @@
 "graduate",
 "internship"
 ],
-"roles": [],
+"roles": [
+"Trainee programme"
+],
 "notes": "",
 "sources": [
 "https://karriere.deka.de/"
@@ -2947,7 +2952,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.sparkasse-mainz.de"
+"website": "https://www.rheinhessen-sparkasse.de/"
 },
 {
 "name": "Stadtsparkasse Wuppertal",
@@ -3009,7 +3014,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.sparkasse-augsburg.de"
+"website": "http://www.sska.de/"
 },
 {
 "name": "Sparkasse Regensburg",
@@ -3343,7 +3348,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.ksk-heilbronn.de"
+"website": "http://www.sparkasse-heilbronn.de/"
 },
 {
 "name": "Sparkasse Osnabrück",
@@ -3977,7 +3982,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.voba-koeln-bonn.de"
+"website": "https://www.volksbank-koeln-bonn.de/"
 },
 {
 "name": "Dortmunder Volksbank",
@@ -4672,7 +4677,7 @@
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment bank",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt"
@@ -5006,7 +5011,8 @@
 "full_name": "State Street Bank International GmbH",
 "aliases": [
 "State Street",
-"道富"
+"道富",
+"State Street Germany"
 ],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
@@ -5123,7 +5129,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://www.ccb.de/karriere/jobs/",
+"campus_site": "",
 "system": "",
 "hires": [
 "graduate",
@@ -5136,7 +5142,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.ccb.de"
+"website": ""
 },
 {
 "name": "Agricultural Bank of China Frankfurt",
@@ -5236,7 +5242,8 @@
 "full_name": "Mizuho Bank Europe N.V. / Mizuho Securities Europe GmbH (Frankfurt)",
 "aliases": [
 "Mizuho",
-"瑞穗"
+"瑞穗",
+"Mizuho Germany"
 ],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
@@ -5270,7 +5277,9 @@
 "full_name": "SMBC Bank EU AG",
 "aliases": [
 "SMBC",
-"三井住友银行"
+"三井住友银行",
+"Sumitomo Mitsui Banking Corporation",
+"SMBC Germany"
 ],
 "nature": "de.company",
 "industry": "Banking & Financial Services",
@@ -5285,7 +5294,7 @@
 "scale": "",
 "funding": "",
 "campus_site": "https://www.smbcgroup.com/emea/Careers",
-"system": "",
+"system": "北森",
 "hires": [
 "internship"
 ],
@@ -6469,7 +6478,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.sparkasse-goettingen.de"
+"website": "https://www.spk-goettingen.de/"
 },
 {
 "name": "Sparkasse Lüneburg",
@@ -6525,7 +6534,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.sparkasse-jena.de"
+"website": "https://www.s-jena.de"
 },
 {
 "name": "Hochtief",
@@ -8018,7 +8027,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.epple.de"
+"website": "https://www.eppleimmobilien.de"
 },
 {
 "name": "Peri",
@@ -8324,11 +8333,12 @@
 "website": "https://www.rom-technik.de"
 },
 {
-"name": "SPIE Deutschland & Zentraleuropa",
+"name": "SPIE Germany Switzerland Austria",
 "full_name": "SPIE Deutschland & Zentraleuropa GmbH",
 "aliases": [
 "SPIE Germany",
-"SPIE"
+"SPIE",
+"SPIE Deutschland & Zentraleuropa"
 ],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -8892,7 +8902,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.alstria.com"
+"website": "https://alstria.de/"
 },
 {
 "name": "Branicks",
@@ -9000,9 +9010,11 @@
 "website": "https://www.bonava.de"
 },
 {
-"name": "Interboden",
+"name": "Arrow Global Germany",
 "full_name": "INTERBODEN GmbH & Co. KG",
-"aliases": [],
+"aliases": [
+"Interboden"
+],
 "nature": "de.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Project development",
@@ -13520,7 +13532,7 @@
 "https://www.gloeckle-direct.de/karriere",
 "https://www.gloeckle-direct.de/karriere/"
 ],
-"website": "https://www.gloeckle.de"
+"website": "https://www.gloeckle-bau.de"
 },
 {
 "name": "Schachtbau Nordhausen",
@@ -14301,7 +14313,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.dfh.de"
+"website": "https://dfh-gruppe.de/"
 },
 {
 "name": "J. MAYER H.",
@@ -32348,13 +32360,14 @@
 "nature": "de.company",
 "industry": "Banking & Financial Services",
 "sub": "Insurance broking and risk advisory",
-"parent": "WTW",
+"parent": "",
 "hq": "Frankfurt",
 "cities": [
 "Frankfurt",
 "Munich",
 "Hamburg",
-"Cologne"
+"Cologne",
+"Wiesbaden"
 ],
 "listed": "",
 "scale": "",
@@ -33060,42 +33073,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.union-investment.de"
-},
-{
-"name": "Deka",
-"full_name": "DekaBank Deutsche Girozentrale",
-"aliases": [
-"DekaBank",
-"Deka-Gruppe",
-"Deka Immobilien"
-],
-"nature": "de.state",
-"industry": "Banking & Financial Services",
-"sub": "Asset management (Sparkassen group)",
-"parent": "",
-"hq": "Frankfurt",
-"cities": [
-"Frankfurt",
-"Luxembourg"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://karriere.deka.de/de/en/berufseinsteigerinnen-berufseinsteiger",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Trainee programme"
-],
-"notes": "",
-"sources": [
-"https://karriere.deka.de/de/en/berufseinsteigerinnen-berufseinsteiger"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": "https://www.deka.de"
 },
 {
 "name": "Allianz Global Investors",
@@ -34019,42 +33996,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.barclays.de"
-},
-{
-"name": "BNP Paribas Germany",
-"full_name": "BNP Paribas S.A. Niederlassung Deutschland",
-"aliases": [
-"BNP Paribas",
-"法国巴黎银行"
-],
-"nature": "de.company",
-"industry": "Banking & Financial Services",
-"sub": "Investment bank",
-"parent": "BNP Paribas",
-"hq": "Frankfurt",
-"cities": [
-"Frankfurt",
-"Nuremberg",
-"Munich"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.bnpparibas.de/en/career/whom-we-are-looking-for/graduates/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.bnpparibas.de/en/career/whom-we-are-looking-for/graduates/",
-"https://www.bnpparibas.de/de/karriere/wen-wir-suchen/berufseinsteigerinnen/"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": "https://www.bnpparibas.de"
+"website": "https://home.barclays/"
 },
 {
 "name": "Nomura Germany",
@@ -34300,73 +34242,6 @@
 "website": "https://www.lincolninternational.com"
 },
 {
-"name": "Mizuho Germany",
-"full_name": "Mizuho Securities Europe GmbH",
-"aliases": [
-"Mizuho",
-"瑞穗"
-],
-"nature": "de.company",
-"industry": "Banking & Financial Services",
-"sub": "Investment bank",
-"parent": "Mizuho Financial Group",
-"hq": "Frankfurt",
-"cities": [
-"Frankfurt",
-"Düsseldorf"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas",
-"system": "Workday",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://mizuho.wd1.myworkdayjobs.com/mizuhoamericas"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.mizuhogroup.com"
-},
-{
-"name": "SMBC Germany",
-"full_name": "SMBC Bank EU AG",
-"aliases": [
-"SMBC",
-"Sumitomo Mitsui Banking Corporation",
-"三井住友银行"
-],
-"nature": "de.company",
-"industry": "Banking & Financial Services",
-"sub": "Corporate and investment bank",
-"parent": "Sumitomo Mitsui Financial Group",
-"hq": "Frankfurt",
-"cities": [
-"Frankfurt",
-"Düsseldorf"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://smbccn.zhiye.com/social/jobs",
-"system": "北森",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://smbccn.zhiye.com/social/jobs"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.smbcgroup.com"
-},
-{
 "name": "ODDO BHF",
 "full_name": "ODDO BHF SE",
 "aliases": [
@@ -34429,41 +34304,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.keplercheuvreux.com"
-},
-{
-"name": "Hauck Aufhäuser Lampe",
-"full_name": "Hauck Aufhäuser Lampe Privatbank AG",
-"aliases": [
-"HAL",
-"Bankhaus Lampe",
-"Hauck & Aufhäuser"
-],
-"nature": "de.company",
-"industry": "Banking & Financial Services",
-"sub": "Private and investment bank",
-"parent": "Fosun",
-"hq": "Frankfurt",
-"cities": [
-"Frankfurt",
-"Munich",
-"Düsseldorf",
-"Hamburg"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.hal-privatbank.com"
 },
 {
 "name": "Fortlane Partners",
@@ -36165,38 +36005,6 @@
 "website": "https://www.fitchratings.com"
 },
 {
-"name": "State Street Germany",
-"full_name": "State Street Bank International GmbH",
-"aliases": [
-"State Street",
-"道富"
-],
-"nature": "de.company",
-"industry": "Banking & Financial Services",
-"sub": "Custody and fund services",
-"parent": "State Street Corporation",
-"hq": "Munich",
-"cities": [
-"Munich",
-"Frankfurt"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.statestreet.com"
-},
-{
 "name": "FNZ Germany",
 "full_name": "FNZ Bank SE",
 "aliases": [
@@ -36696,7 +36504,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.finleap.com"
+"website": ""
 },
 {
 "name": "PAIR Finance",
@@ -38133,7 +37941,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.baainbw.de"
+"website": "https://www.bundeswehr.de/de/organisation/ausruestung-baainbw"
 },
 {
 "name": "BAIUDBw",
@@ -40035,7 +39843,8 @@
 "full_name": "PD – Berater der öffentlichen Hand GmbH",
 "aliases": [
 "PD Berater der öffentlichen Hand",
-"Partnerschaft Deutschland"
+"Partnerschaft Deutschland",
+"PD – Berater der öffentlichen Hand"
 ],
 "nature": "de.state",
 "industry": "Government & Research",
@@ -47216,7 +47025,7 @@
 "nature": "de.company",
 "industry": "Technology",
 "sub": "Rugged embedded computers",
-"parent": "",
+"parent": "duagon",
 "hq": "Nuremberg",
 "cities": [
 "Nuremberg"
@@ -49162,40 +48971,6 @@
 "website": "https://www.uksh.de"
 },
 {
-"name": "Medizinische Hochschule Hannover",
-"full_name": "Medizinische Hochschule Hannover",
-"aliases": [
-"MHH",
-"Hannover Medical School",
-"汉诺威医学院"
-],
-"nature": "de.research",
-"industry": "Healthcare & Life Sciences",
-"sub": "University hospital",
-"parent": "",
-"hq": "Hanover",
-"cities": [
-"Hanover"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.mhh.de/campusleben",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.mhh.de/campusleben",
-"https://karriere.mhh.de/go/Berufseinsteiger/9518855/"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": "https://www.mhh.de"
-},
-{
 "name": "Universitätsmedizin Göttingen",
 "full_name": "Universitätsmedizin Göttingen",
 "aliases": [
@@ -49778,7 +49553,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.medizin.uni-greifswald.de"
+"website": "https://www.unimedizin-greifswald.de"
 },
 {
 "name": "Medizinische Universität Lausitz – Carl Thiem",
@@ -50547,19 +50322,22 @@
 "full_name": "Malteser Deutschland gGmbH",
 "aliases": [
 "Malteser Hilfsdienst",
-"Malteser Krankenhäuser"
+"Malteser Krankenhäuser",
+"马耳他骑士团救援服务"
 ],
 "nature": "de.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Nonprofit hospitals, care and emergency services",
-"parent": "",
+"parent": "Malteser in Deutschland",
 "hq": "Cologne",
 "cities": [
 "Cologne",
 "Bonn",
 "Duisburg",
 "Berlin",
-"Hamburg"
+"Hamburg",
+"Munich",
+"Frankfurt"
 ],
 "listed": "",
 "scale": "",
@@ -50567,7 +50345,8 @@
 "campus_site": "https://www.malteser.de/karriere/traineeprogramm.html",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "Completed bachelor's or master's degree in social sciences or economics (or comparable) required",
@@ -50716,7 +50495,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.cellitinnen.de"
+"website": "https://www.cellitinnenhaeuser.de/stiftung/"
 },
 {
 "name": "Bethel",
@@ -51112,40 +50891,6 @@
 "checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.srh.de"
-},
-{
-"name": "Deutsches Rotes Kreuz",
-"full_name": "Deutsches Rotes Kreuz e.V.",
-"aliases": [
-"DRK",
-"German Red Cross",
-"德国红十字会"
-],
-"nature": "de.nonprofit",
-"industry": "Healthcare & Life Sciences",
-"sub": "Welfare, care and emergency services",
-"parent": "",
-"hq": "Berlin",
-"cities": [
-"Berlin"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://jobs.drk.de/international-job-postings",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://jobs.drk.de/international-job-postings"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.drk.de"
 },
 {
 "name": "DRK Kliniken Berlin",
@@ -51712,7 +51457,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://luftrettung.adac.de"
+"website": "https://luftrettung.adac.de/"
 },
 {
 "name": "Vivantes",
@@ -54537,7 +54282,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.dhm.mri.tum.de"
+"website": "https://www.deutsches-herzzentrum-muenchen.de"
 },
 {
 "name": "Techniker Krankenkasse",
@@ -56714,7 +56459,9 @@
 "full_name": "Siemens Energy AG",
 "aliases": [
 "西门子能源",
-"Siemens Energy"
+"Siemens Energy",
+"Siemens Gamesa",
+"西门子歌美飒"
 ],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -56746,39 +56493,6 @@
 "checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.siemens-energy.com"
-},
-{
-"name": "Siemens Gamesa",
-"full_name": "Siemens Gamesa Renewable Energy GmbH & Co. KG",
-"aliases": [
-"西门子歌美飒"
-],
-"nature": "de.company",
-"industry": "Industrials, Aerospace & Defense",
-"sub": "Wind turbines",
-"parent": "Omterra",
-"hq": "Hamburg",
-"cities": [
-"Hamburg",
-"Cuxhaven"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://jobs.siemens-energy.com/en_US/jobs",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://jobs.siemens-energy.com/en_US/jobs",
-"https://jobs.omterra.com/en_US/jobs/FolderDetail/Working-Student-f-m-d-Project-Engineering-Management/308319"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": "https://www.siemensgamesa.com"
 },
 {
 "name": "ABB Germany",
@@ -59325,7 +59039,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.slm-solutions.com"
+"website": "https://nikon-slm-solutions.com/"
 },
 {
 "name": "Aumann",
@@ -63277,7 +62991,8 @@
 "name": "Hensoldt",
 "full_name": "HENSOLDT AG",
 "aliases": [
-"亨索尔特"
+"亨索尔特",
+"ESG"
 ],
 "nature": "de.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -63309,37 +63024,6 @@
 "checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.hensoldt.net"
-},
-{
-"name": "ESG",
-"full_name": "ESG Elektroniksystem- und Logistik-GmbH",
-"aliases": [],
-"nature": "de.company",
-"industry": "Industrials, Aerospace & Defense",
-"sub": "Defence electronics and systems integration",
-"parent": "Hensoldt",
-"hq": "Fürstenfeldbruck",
-"cities": [
-"Fürstenfeldbruck",
-"Munich"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.hensoldt.net/career/professionals",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.hensoldt.net/career/professionals",
-"https://www.hensoldt.net/career/students"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": "https://esg.de"
 },
 {
 "name": "Diehl Defence",
@@ -63733,7 +63417,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.dynamitnobel-defence.com"
+"website": "https://dn-defence.com/"
 },
 {
 "name": "NVL Group",
@@ -66396,7 +66080,7 @@
 "site_candidates": [
 "https://www.omio.com/careers"
 ],
-"website": "https://www.omio.de"
+"website": "https://www.omio.com"
 },
 {
 "name": "Tourlane",
@@ -67161,7 +66845,7 @@
 "industry": "Technology",
 "sub": "Mobile games publisher",
 "parent": "",
-"hq": "Karlsruhe",
+"hq": "Berlin",
 "cities": [
 "Karlsruhe"
 ],
@@ -71263,7 +70947,7 @@
 "site_candidates": [
 "https://www.lilly.de/wir-uber-uns/jobs"
 ],
-"website": "https://www.lilly.de"
+"website": "https://www.lilly.com/de"
 },
 {
 "name": "Novo Nordisk Germany",
@@ -71359,7 +71043,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.gilead.de"
+"website": "https://www.gilead.com/de-de"
 },
 {
 "name": "Takeda Germany",
@@ -73203,7 +72887,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.glycotope.com"
+"website": ""
 },
 {
 "name": "T-knife Therapeutics",
@@ -76364,7 +76048,7 @@
 "https://klocke.de/jobs",
 "https://klocke.de/jobs/"
 ],
-"website": "https://www.klocke.de"
+"website": ""
 },
 {
 "name": "ProBioGen",
@@ -76611,7 +76295,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.bausch.de"
+"website": "https://www.bausch.com"
 },
 {
 "name": "Krewel Meuselbach",
@@ -76641,7 +76325,7 @@
 "site_candidates": [
 "https://caxinocasino.net/hr/"
 ],
-"website": "https://www.krewel-meuselbach.de"
+"website": ""
 },
 {
 "name": "Hennig Arzneimittel",
@@ -77920,13 +77604,15 @@
 "website": "https://www.tib-molbiol.de"
 },
 {
-"name": "PharmaLex",
+"name": "Cencora",
 "full_name": "PharmaLex GmbH",
-"aliases": [],
+"aliases": [
+"PharmaLex"
+],
 "nature": "de.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Regulatory affairs and pharmacovigilance services",
-"parent": "Cencora",
+"parent": "",
 "hq": "Friedrichsdorf",
 "cities": [
 "Friedrichsdorf",
@@ -79718,7 +79404,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.constantin-film.de"
+"website": "https://constantin.film/"
 },
 {
 "name": "Leonine Studios",
@@ -82578,7 +82264,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.havas.de"
+"website": "https://de.havas.com"
 },
 {
 "name": "Dentsu Germany",
@@ -87350,7 +87036,8 @@
 "campus_site": "https://jobs.drk.de/international-job-postings",
 "system": "",
 "hires": [
-"internship"
+"internship",
+"graduate"
 ],
 "roles": [],
 "notes": "Internships in Berlin only as a mandatory internship (Pflichtpraktikum) within the applicant's studies or training",
@@ -87423,50 +87110,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.johanniter.de/johanniter-unfall-hilfe/johanniter-international-assistance/"
-},
-{
-"name": "Malteser Hilfsdienst",
-"full_name": "Malteser Hilfsdienst e.V.",
-"aliases": [
-"Malteser",
-"马耳他骑士团救援服务"
-],
-"nature": "de.nonprofit",
-"industry": "Nonprofit & Education",
-"sub": "Aid and rescue organisation (Catholic)",
-"parent": "Malteser in Deutschland",
-"hq": "Cologne",
-"cities": [
-"Cologne",
-"Berlin",
-"Munich",
-"Hamburg",
-"Frankfurt"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.malteser.de/karriere/berufseinstieg-ausbildung-und-quereinstieg.html",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.malteser.de/karriere/berufseinstieg-ausbildung-und-quereinstieg.html"
-],
-"checked": "2026-12",
-"site_candidates": [
-"https://jobs.malteser.de/de/de/job-offer-list/job-detail/Minijob-Studentische-Aushilfe-als-Mitarbeiter-m-w-d-Hausnotruf-Malteser-Stadt-Osnabrueck-14539.html",
-"https://jobs.malteser.de/de/de/job-offer-list/job-detail/Trainee-m-w-d-im-Sozialmanagement-10725.html",
-"https://jobs.malteser.de/de/de/job-offer-list/job-detail/Notfallsanitaeter-m-w-d-als-studentische-Hilfskraft-13175.html",
-"https://jobs.malteser.de/de/de/job-offer-list/job-detail/Helfer-Mitarbeiter-Studenten-m-w-d-Malteser-Hausnotruf-14553.html",
-"https://jobs.malteser.de/de/de/job-offer-list/job-detail/Werkstudent-m-w-d-im-sozialen-Hintergrunddienst-des-Hausnotrufes-6786.html",
-"https://www.malteser.de/karriere.html"
-],
-"website": "https://www.malteser.de"
 },
 {
 "name": "Malteser International",
@@ -94821,38 +94464,6 @@
 "website": "https://www.struktur-management-partner.com"
 },
 {
-"name": "Homburg & Partner",
-"full_name": "Homburg & Partner GmbH",
-"aliases": [],
-"nature": "de.company",
-"industry": "Professional Services",
-"sub": "Marketing, sales and pricing consulting",
-"parent": "Accenture",
-"hq": "Mannheim",
-"cities": [
-"Mannheim",
-"Munich",
-"Düsseldorf"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome",
-"system": "Workday",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.homburg-partner.com"
-},
-{
 "name": "Dr. Wieselhuber & Partner",
 "full_name": "Dr. Wieselhuber & Partner GmbH",
 "aliases": [
@@ -95085,7 +94696,9 @@
 "name": "Accenture",
 "full_name": "Accenture GmbH",
 "aliases": [
-"埃森哲"
+"埃森哲",
+"Homburg & Partner",
+"Vocatus"
 ],
 "nature": "de.company",
 "industry": "Professional Services",
@@ -95539,7 +95152,7 @@
 ],
 "checked": "2026-12",
 "site_candidates": [],
-"website": "https://www.ifb-group.com"
+"website": ""
 },
 {
 "name": "FINCON",
@@ -96154,36 +95767,6 @@
 "website": "https://www.schickler.de"
 },
 {
-"name": "Vocatus",
-"full_name": "Vocatus AG",
-"aliases": [],
-"nature": "de.company",
-"industry": "Professional Services",
-"sub": "Pricing consulting and market research",
-"parent": "Accenture",
-"hq": "Gröbenzell",
-"cities": [
-"Gröbenzell"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome",
-"system": "Workday",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://accenture.wd103.myworkdayjobs.com/AccentureCareers/userHome"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.vocatus.de"
-},
-{
 "name": "Miebach Consulting",
 "full_name": "Miebach Consulting GmbH",
 "aliases": [
@@ -96461,43 +96044,6 @@
 "checked": "2026-12",
 "site_candidates": [],
 "website": "https://www.ctcon.de"
-},
-{
-"name": "Partnerschaft Deutschland",
-"full_name": "PD – Berater der öffentlichen Hand GmbH",
-"aliases": [
-"PD",
-"PD – Berater der öffentlichen Hand"
-],
-"nature": "de.state",
-"industry": "Professional Services",
-"sub": "Public sector consulting (in-house consultancy of the public sector)",
-"parent": "",
-"hq": "Berlin",
-"cities": [
-"Berlin",
-"Düsseldorf",
-"Hamburg",
-"Munich",
-"Frankfurt"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://karriere.pd-g.de/",
-"system": "",
-"hires": [
-"internship",
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://karriere.pd-g.de/"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": "https://www.pd-g.de"
 },
 {
 "name": "Cassini Consulting",
@@ -97045,41 +96591,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.mercer.com/de-de"
-},
-{
-"name": "WTW",
-"full_name": "Willis Towers Watson (Germany)",
-"aliases": [
-"Willis Towers Watson",
-"韦莱韬悦"
-],
-"nature": "de.company",
-"industry": "Professional Services",
-"sub": "HR, pensions and actuarial consulting",
-"parent": "",
-"hq": "Frankfurt",
-"cities": [
-"Frankfurt",
-"Munich",
-"Cologne",
-"Hamburg",
-"Wiesbaden"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.wtwco.com/de-de"
 },
 {
 "name": "Heubeck",
@@ -105140,7 +104651,8 @@
 "full_name": "Medizinische Hochschule Hannover",
 "aliases": [
 "MHH",
-"汉诺威医学院"
+"汉诺威医学院",
+"Medizinische Hochschule Hannover"
 ],
 "nature": "de.research",
 "industry": "Government & Research",
@@ -113713,10 +113225,11 @@
 "website": "https://www.iamo.de"
 },
 {
-"name": "Leibniz Institute of Vegetable and Ornamental Crops",
+"name": "Leibniz Institute of Horticultural Sciences",
 "full_name": "Leibniz-Institut für Gemüse- und Zierpflanzenbau e.V.",
 "aliases": [
-"IGZ"
+"IGZ",
+"Leibniz Institute of Vegetable and Ornamental Crops"
 ],
 "nature": "de.research",
 "industry": "Government & Research",
@@ -124407,10 +123920,11 @@
 "website": "https://www.arrk-engineering.com"
 },
 {
-"name": "hofer powertrain",
+"name": "hofer technology",
 "full_name": "hofer powertrain GmbH",
 "aliases": [
-"hofer"
+"hofer",
+"hofer powertrain"
 ],
 "nature": "de.company",
 "industry": "Transportation & Automotive",
@@ -125827,7 +125341,7 @@
 "https://experience.db.jobs",
 "https://db.jobs/de-de/dein-einstieg/absolventen"
 ],
-"website": "https://www.deutschebahn.com"
+"website": "https://www.db-fzi.com/"
 },
 {
 "name": "DB Schenker",

@@ -34,7 +34,7 @@
 {"name": "广田集团", "industries": ["construction"], "business": "公共建筑与住宅精装修工程的设计施工", "intro": "1995年由叶远西创办于深圳，以酒店、写字楼和住宅批量精装修业务为主，经司法重整后，控股股东变更为深圳市特区建工集团。", "founded": 1995, "ownership": "state"}
 {"name": "亚厦股份", "industries": ["construction"], "business": "公共建筑装饰、住宅精装修和幕墙工程", "intro": "发源于绍兴上虞的装饰企业，承接酒店、写字楼、会展场馆的室内装饰及住宅精装修，旗下有亚厦幕墙，并开发装配式内装产品。"}
 {"name": "洪涛股份", "industries": ["construction"], "business": "酒店、剧院等公共建筑装饰设计与施工", "intro": "创立于深圳的建筑装饰企业，以剧院会场、星级酒店和写字楼大堂的装饰工程见长，后来还曾投资职业教育业务。"}
-{"name": "中装建设", "industries": ["construction", "property_services"], "business": "公共建筑装饰、幕墙、园林和物业服务", "intro": "创立于深圳的建筑装饰企业，承接办公楼、酒店、交通场站和医院等项目的室内装饰，业务还包括机电安装、园林绿化与物业管理。"}
+{"name": "中装建设", "industries": ["construction", "property_services"], "business": "公共建筑装饰、幕墙、园林和物业服务", "intro": "创立于深圳的建筑装饰企业，承接办公楼、酒店、交通场站和医院等项目的室内装饰，业务还包括机电安装、园林绿化与物业管理。", "founded": 1994}
 {"name": "宝鹰股份", "industries": ["construction"], "business": "公共建筑装饰工程设计与施工", "intro": "由古少明在深圳创立的建筑装饰企业，承接酒店、场馆和写字楼装饰工程，曾在印度尼西亚等海外市场开展业务，后引入珠海国资控股。"}
 {"name": "江河集团", "industries": ["construction", "healthcare"], "business": "建筑幕墙、室内装饰工程和眼科医疗服务", "intro": "以幕墙工程起家，由刘载望创办，旗下有江河幕墙、承达集团、港源装饰等品牌，并通过收购澳大利亚Vision眼科进入医疗服务领域。", "founded": 1999}
 {"name": "方大集团", "industries": ["construction", "rail_equipment", "building_materials"], "business": "建筑幕墙、铝复合板和地铁屏蔽门系统", "intro": "由熊建明创办于深圳，是国内较早研制地铁屏蔽门的企业，产品用于多个城市的轨道交通，另有幕墙工程、新材料和商业地产业务。", "founded": 1991}

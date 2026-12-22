@@ -208,7 +208,8 @@
 "aliases": [
 "Bendigo Bank",
 "Bendigo",
-"班迪戈银行"
+"班迪戈银行",
+"Rural Bank"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -1024,7 +1025,7 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment bank",
-"parent": "JPMorgan Chase",
+"parent": "J.P. Morgan",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -1637,38 +1638,6 @@
 "website": "https://www.gresham.com.au"
 },
 {
-"name": "Moelis Australia",
-"full_name": "Moelis Australia Limited",
-"aliases": [
-"Moelis"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Corporate advisory",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "ASX MOE",
-"scale": "",
-"funding": "",
-"campus_site": "https://mafinancial.com/careers",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://mafinancial.com/careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.moelis.com.au"
-},
-{
 "name": "Rothschild & Co Australia",
 "full_name": "Rothschild & Co Australia Limited",
 "aliases": [
@@ -1875,7 +1844,7 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Stockbroker",
-"parent": "",
+"parent": "Canaccord Genuity",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -2891,7 +2860,9 @@
 "Marsh McLennan",
 "Marsh",
 "Guy Carpenter",
-"威达信"
+"威达信",
+"Honan Insurance Group",
+"Honan"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -3628,7 +3599,9 @@
 "aliases": [
 "ART",
 "QSuper",
-"Sunsuper"
+"Sunsuper",
+"Qantas Super",
+"AvSuper"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -3849,7 +3822,11 @@
 {
 "name": "CareSuper",
 "full_name": "Care Super Pty Ltd",
-"aliases": [],
+"aliases": [
+"Spirit Super",
+"Tasplan",
+"Quadrant Super"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Superannuation fund",
@@ -3874,11 +3851,12 @@
 "website": "https://www.caresuper.com.au"
 },
 {
-"name": "Mine Super",
+"name": "Team Super",
 "full_name": "Mine Super Pty Ltd",
 "aliases": [
 "Mine Wealth + Wellbeing",
-"Mine Superannuation Fund"
+"Mine Superannuation Fund",
+"Mine Super"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -4032,7 +4010,8 @@
 "name": "Brighter Super",
 "full_name": "Brighter Super Pty Ltd",
 "aliases": [
-"Local Government Super (Qld)"
+"Local Government Super (Qld)",
+"Energy Super"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -4639,12 +4618,13 @@
 "website": "https://www.janushenderson.com/en-au"
 },
 {
-"name": "abrdn Australia",
+"name": "Aberdeen Investments Australia",
 "full_name": "abrdn Australia Limited",
 "aliases": [
 "Aberdeen Standard Investments",
 "Aberdeen",
-"Aberdeen Asset Management"
+"Aberdeen Asset Management",
+"abrdn Australia"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -4767,11 +4747,12 @@
 "website": "https://www.invesco.com/au"
 },
 {
-"name": "State Street Global Advisors Australia",
+"name": "State Street Investment Management Australia",
 "full_name": "State Street Global Advisors, Australia, Limited",
 "aliases": [
 "SSGA",
-"道富环球投资管理"
+"道富环球投资管理",
+"State Street Global Advisors Australia"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -5062,7 +5043,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.mapl.com.au"
+"website": "https://maple-brownabbott.com/"
 },
 {
 "name": "Ellerston Capital",
@@ -5540,7 +5521,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.morrisonco.com"
+"website": "https://morrisonglobal.com/"
 },
 {
 "name": "IFM Investors",
@@ -5740,7 +5721,7 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Payments infrastructure",
-"parent": "",
+"parent": "Cuscal",
 "hq": "Brisbane",
 "cities": [
 "Brisbane"
@@ -6227,7 +6208,9 @@
 "full_name": "Experian Australia Pty Ltd",
 "aliases": [
 "Experian",
-"益博睿"
+"益博睿",
+"illion",
+"Dun & Bradstreet Australia"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -6256,39 +6239,6 @@
 "https://www.experian.com/careers/locations-teams/emea-apac"
 ],
 "website": "https://www.experian.com.au"
-},
-{
-"name": "illion",
-"full_name": "illion Australia Pty Ltd",
-"aliases": [
-"Dun & Bradstreet Australia"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Credit bureau",
-"parent": "Experian",
-"hq": "Melbourne",
-"cities": [
-"Melbourne",
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.experian.com/careers/locations/asia-pacific"
-],
-"website": "https://www.illion.com.au"
 },
 {
 "name": "CreditorWatch",
@@ -6460,7 +6410,9 @@
 "aliases": [
 "Link Group",
 "Link Market Services",
-"MUFG Corporate Markets"
+"MUFG Corporate Markets",
+"Australian Administration Services",
+"AAS"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -6801,13 +6753,14 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.shadforth.com.au"
+"website": "https://www.sfg.com.au"
 },
 {
-"name": "Evans Dixon",
+"name": "E&P Financial Group",
 "full_name": "Evans Dixon Limited",
 "aliases": [
-"Evans & Partners"
+"Evans & Partners",
+"Evans Dixon"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -6924,7 +6877,7 @@
 "listed": "",
 "scale": "",
 "funding": "",
-"campus_site": "https://jobs.pepper.money/search/",
+"campus_site": "",
 "system": "",
 "hires": [
 "graduate",
@@ -6937,7 +6890,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.pepper.money"
+"website": "https://www.peppermoney.com.au"
 },
 {
 "name": "Liberty Financial",
@@ -7307,7 +7260,10 @@
 {
 "name": "MA Financial Group",
 "full_name": "MA Financial Group Limited",
-"aliases": [],
+"aliases": [
+"Moelis Australia",
+"Moelis"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Alternative asset manager",
@@ -8063,36 +8019,6 @@
 "website": "https://www.guildinsurance.com.au"
 },
 {
-"name": "Honan Insurance Group",
-"full_name": "Honan Insurance Group Pty Ltd",
-"aliases": [
-"Honan"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Insurance broker",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.honan.com.au"
-},
-{
 "name": "CBHS Health Fund",
 "full_name": "CBHS Corporate Health Pty Ltd",
 "aliases": [
@@ -8240,33 +8166,6 @@
 "website": "https://www.westfund.com.au"
 },
 {
-"name": "Energy Super",
-"full_name": "Energy Super",
-"aliases": [],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Superannuation fund",
-"parent": "",
-"hq": "Brisbane",
-"cities": [
-"Brisbane"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.energysuper.com.au"
-},
-{
 "name": "StatewideSuper",
 "full_name": "Statewide Superannuation Pty Ltd",
 "aliases": [],
@@ -8292,36 +8191,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.statewide.com.au"
-},
-{
-"name": "Spirit Super",
-"full_name": "Spirit Super",
-"aliases": [
-"Tasplan",
-"Quadrant Super"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Superannuation fund",
-"parent": "",
-"hq": "Hobart",
-"cities": [
-"Hobart"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.spiritsuper.com.au"
 },
 {
 "name": "Colonial First State",
@@ -8445,7 +8314,9 @@
 {
 "name": "Canstar",
 "full_name": "Canstar Pty Ltd",
-"aliases": [],
+"aliases": [
+"RateCity"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Financial ratings and comparison",
@@ -8867,7 +8738,11 @@
 {
 "name": "Unity Bank",
 "full_name": "Unity Bank Limited",
-"aliases": [],
+"aliases": [
+"G&C Mutual Bank",
+"G&C Mutual",
+"Goldfields Credit Union"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Customer-owned bank",
@@ -10956,15 +10831,16 @@
 "website": "https://www.graincorp.com.au"
 },
 {
-"name": "Viterra Australia",
+"name": "Bunge Australia",
 "full_name": "Viterra Australia Pty Ltd",
 "aliases": [
-"Viterra"
+"Viterra",
+"Viterra Australia"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Grain & agribusiness",
-"parent": "Viterra",
+"parent": "Bunge",
 "hq": "Adelaide",
 "cities": [
 "Adelaide"
@@ -11166,7 +11042,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.websters.com.au"
+"website": ""
 },
 {
 "name": "Ridley Corporation",
@@ -13156,7 +13032,8 @@
 "full_name": "Port Authority of New South Wales",
 "aliases": [
 "NSW Ports",
-"Port Authority NSW"
+"Port Authority NSW",
+"Port Authority of NSW"
 ],
 "nature": "au.state",
 "industry": "Consumer, Health & Transport",
@@ -13383,11 +13260,12 @@
 "website": "https://www.metrotrains.com.au"
 },
 {
-"name": "Keolis Downer",
+"name": "Keolis Australia",
 "full_name": "Keolis Downer Pty Ltd",
 "aliases": [
 "Yarra Trams",
-"Keolis Downer Gold Coast"
+"Keolis Downer Gold Coast",
+"Keolis Downer"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
@@ -13817,7 +13695,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Towage & marine services",
-"parent": "A.P. Moller-Maersk",
+"parent": "A.P. Moller Holding",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -14843,7 +14721,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.yum.com.au"
+"website": "https://www.yum.com"
 },
 {
 "name": "Compass Group Australia",
@@ -15473,7 +15351,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.spotlightgroup.com.au"
+"website": "https://spotlightgroup.com/"
 },
 {
 "name": "Hanesbrands Australia",
@@ -16218,7 +16096,9 @@
 "full_name": "Philips Electronics Australia Limited",
 "aliases": [
 "Philips",
-"飞利浦"
+"飞利浦",
+"Philips Healthcare Australia",
+"Philips Australia and New Zealand"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
@@ -17943,10 +17823,11 @@
 "website": "https://www.brown-forman.com"
 },
 {
-"name": "Beam Suntory Australia",
+"name": "Suntory Global Spirits Australia",
 "full_name": "",
 "aliases": [
-"Beam Suntory"
+"Beam Suntory",
+"Beam Suntory Australia"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
@@ -18225,8 +18106,8 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Winery",
-"parent": "",
-"hq": "Sydney",
+"parent": "Calabria Family Wine Group",
+"hq": "Hanwood",
 "cities": [
 "Sydney",
 "Griffith"
@@ -18366,16 +18247,18 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.vittoria.com.au"
+"website": "https://www.vittoriacoffee.com"
 },
 {
-"name": "Allied Mills",
+"name": "Allied Pinnacle",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Allied Mills"
+],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Flour milling",
-"parent": "",
+"parent": "Nisshin Seifun Group",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -18559,15 +18442,16 @@
 "website": "https://www.baiada.com.au"
 },
 {
-"name": "Rivalea Australia",
+"name": "JBS Pork Australia",
 "full_name": "",
 "aliases": [
-"Rivalea"
+"Rivalea",
+"Rivalea Australia"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Pork production",
-"parent": "",
+"parent": "JBS",
 "hq": "Corowa",
 "cities": [
 "Corowa"
@@ -19055,7 +18939,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.emeraldgrain.com"
+"website": ""
 },
 {
 "name": "Nutrien Ag Solutions",
@@ -19441,7 +19325,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Fruit and vegetable processing",
-"parent": "Coca-Cola Europacific Partners",
+"parent": "SPC Global",
 "hq": "Shepparton",
 "cities": [
 "Shepparton"
@@ -19995,7 +19879,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Wagering",
-"parent": "",
+"parent": "MIXI",
 "hq": "Melbourne",
 "cities": [
 "Melbourne"
@@ -20591,9 +20475,11 @@
 "website": "https://www.abacusstorageking.com.au"
 },
 {
-"name": "Elanor Investors Group",
+"name": "Kyron Capital Group",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Elanor Investors Group"
+],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Property fund management",
@@ -20723,7 +20609,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Residential land development",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney",
 "Melbourne",
@@ -20777,42 +20663,12 @@
 "website": "https://www.peet.com.au"
 },
 {
-"name": "Logos Property Group",
-"full_name": "",
-"aliases": [
-"Logos"
-],
-"nature": "au.company",
-"industry": "Consumer, Health & Transport",
-"sub": "Industrial property",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://apply.workable.com/esr-group/",
-"system": "Workable",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://apply.workable.com/esr-group/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.logosproperty.com"
-},
-{
 "name": "ESR Australia",
 "full_name": "",
 "aliases": [
-"ESR"
+"ESR",
+"Logos Property Group",
+"Logos"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
@@ -21533,7 +21389,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Recreational vehicles",
-"parent": "Thor Industries",
+"parent": "",
 "hq": "Dandenong",
 "cities": [
 "Dandenong",
@@ -21566,8 +21422,8 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Fashion retail",
-"parent": "Country Road Group",
-"hq": "Sydney",
+"parent": "",
+"hq": "Melbourne",
 "cities": [
 "Sydney"
 ],
@@ -22242,35 +22098,6 @@
 "website": "https://www.thebodyshop.com.au"
 },
 {
-"name": "Hino Motors Australia",
-"full_name": "",
-"aliases": [
-"Hino"
-],
-"nature": "au.company",
-"industry": "Consumer, Health & Transport",
-"sub": "Trucks",
-"parent": "Toyota Motor Corporation",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.hino.com.au"
-},
-{
 "name": "Yamaha Motor Australia",
 "full_name": "",
 "aliases": [
@@ -22301,15 +22128,16 @@
 "website": "https://www.yamaha-motor.com.au"
 },
 {
-"name": "Trivett Automotive",
+"name": "Inchcape Automotive Retail Australia",
 "full_name": "",
 "aliases": [
-"Trivett"
+"Trivett",
+"Trivett Automotive"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Automotive dealer group",
-"parent": "",
+"parent": "Inchcape",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -22461,7 +22289,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Property",
-"parent": "ASX APZ",
+"parent": "",
 "hq": "Perth",
 "cities": [
 "Perth"
@@ -22493,7 +22321,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Property development",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney"
 ],
@@ -25091,10 +24919,11 @@
 "website": "https://www.aim.edu.au"
 },
 {
-"name": "SAE Institute Australia",
+"name": "SAE University College",
 "full_name": "",
 "aliases": [
-"SAE"
+"SAE",
+"SAE Institute Australia"
 ],
 "nature": "au.research",
 "industry": "Government & Research",
@@ -28713,9 +28542,11 @@
 "website": "https://www.amgc.org.au"
 },
 {
-"name": "MTPConnect",
+"name": "AUScelerate",
 "full_name": "MTPConnect",
-"aliases": [],
+"aliases": [
+"MTPConnect"
+],
 "nature": "au.nonprofit",
 "industry": "Government & Research",
 "sub": "Industry growth centre",
@@ -28770,34 +28601,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.nera.org.au"
-},
-{
-"name": "METS Ignited",
-"full_name": "METS Ignited Australia Limited",
-"aliases": [],
-"nature": "au.nonprofit",
-"industry": "Government & Research",
-"sub": "Industry growth centre",
-"parent": "",
-"hq": "Brisbane",
-"cities": [
-"Brisbane"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.metsignited.org"
 },
 {
 "name": "Cooperative Research Australia",
@@ -28860,36 +28663,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://cybersecuritycrc.org.au"
-},
-{
-"name": "Digital Health CRC",
-"full_name": "Digital Health Cooperative Research Centre Limited",
-"aliases": [
-"Digital Health Cooperative Research Centre"
-],
-"nature": "au.research",
-"industry": "Government & Research",
-"sub": "Cooperative research centre",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://digitalhealthcrc.com"
 },
 {
 "name": "iMOVE CRC",
@@ -28986,10 +28759,11 @@
 "website": "https://www.futurefuelscrc.com"
 },
 {
-"name": "Fight Food Waste CRC",
+"name": "End Food Waste Australia",
 "full_name": "Fight Food Waste Limited",
 "aliases": [
-"Fight Food Waste Cooperative Research Centre"
+"Fight Food Waste Cooperative Research Centre",
+"Fight Food Waste CRC"
 ],
 "nature": "au.research",
 "industry": "Government & Research",
@@ -29043,7 +28817,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://tasdcrc.com.au"
+"website": ""
 },
 {
 "name": "Blue Economy CRC",
@@ -29710,10 +29484,10 @@
 "website": "https://www.monashcollege.edu.au"
 },
 {
-"name": "UNSW Global",
+"name": "UNSW College",
 "full_name": "",
 "aliases": [
-"UNSW College"
+"UNSW Global"
 ],
 "nature": "au.company",
 "industry": "Government & Research",
@@ -29993,9 +29767,11 @@
 "website": "https://www.sentral.com.au"
 },
 {
-"name": "Grok Learning",
+"name": "Grok Academy",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Grok Learning"
+],
 "nature": "au.company",
 "industry": "Government & Research",
 "sub": "Edtech",
@@ -30600,7 +30376,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.busybeeschildcare.com.au"
+"website": "https://www.busybees.edu.au"
 },
 {
 "name": "Sparrow Early Learning",
@@ -30749,33 +30525,6 @@
 "website": "https://www.futuresuper.com.au"
 },
 {
-"name": "Qantas Super",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Corporate superannuation fund",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.qantassuper.com.au"
-},
-{
 "name": "Maritime Super",
 "full_name": "",
 "aliases": [],
@@ -30918,35 +30667,6 @@
 "website": "https://www.supersa.sa.gov.au"
 },
 {
-"name": "AvSuper",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Public-sector superannuation",
-"parent": "",
-"hq": "Canberra",
-"cities": [
-"Canberra"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://hcgh.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001",
-"system": "Oracle",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://hcgh.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.avsuper.com.au"
-},
-{
 "name": "Smartsuper",
 "full_name": "",
 "aliases": [],
@@ -30972,69 +30692,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.smartsuper.com.au"
-},
-{
-"name": "Australian Administration Services",
-"full_name": "",
-"aliases": [
-"AAS"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Superannuation administration",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/tc-join",
-"system": "Oracle",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://hcmn.fa.ap1.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/tc-join"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.aas.com.au"
-},
-{
-"name": "PSC Insurance Group",
-"full_name": "",
-"aliases": [
-"PSC"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Insurance broking",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "ASX PSI",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.envest.com.au/jobs/",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.envest.com.au/jobs/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.pscinsurancegroup.com.au"
 },
 {
 "name": "Insurance Advisernet",
@@ -32177,7 +31834,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Health insurer",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Adelaide",
 "cities": [
 "Melbourne"
 ],
@@ -32264,7 +31921,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Health insurer",
 "parent": "",
-"hq": "Sydney",
+"hq": "Brisbane",
 "cities": [
 "Sydney"
 ],
@@ -32463,7 +32120,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.integritylife.com.au"
+"website": ""
 },
 {
 "name": "Hallmark Life",
@@ -32794,7 +32451,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Credit union",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Murwillumbah",
 "cities": [
 "Brisbane"
 ],
@@ -32811,7 +32468,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.scu.com.au"
+"website": "https://www.sccu.com.au"
 },
 {
 "name": "Bank First",
@@ -32841,36 +32498,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.bankfirst.com.au"
-},
-{
-"name": "G&C Mutual Bank",
-"full_name": "",
-"aliases": [
-"G&C Mutual",
-"Goldfields Credit Union"
-],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Mutual bank",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.gcmutualbank.com.au"
 },
 {
 "name": "Select Credit Union",
@@ -32930,14 +32557,16 @@
 "website": "https://woolworthsteambank.com.au"
 },
 {
-"name": "Coastline Credit Union",
+"name": "Coastline Bank",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Coastline Credit Union"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit union",
 "parent": "",
-"hq": "Newcastle",
+"hq": "Kempsey",
 "cities": [
 "Newcastle"
 ],
@@ -33013,9 +32642,11 @@
 "website": "https://www.cpscu.com.au"
 },
 {
-"name": "First Option Credit Union",
+"name": "First Option Bank",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"First Option Credit Union"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit union",
@@ -33094,35 +32725,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.easystreet.com.au"
-},
-{
-"name": "Rural Bank",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Rural bank",
-"parent": "",
-"hq": "Bendigo",
-"cities": [
-"Bendigo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://career10.successfactors.com/portalcareer?company=bendigoand",
-"system": "SuccessFactors",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://career10.successfactors.com/portalcareer?company=bendigoand"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.ruralbank.com.au"
 },
 {
 "name": "Sandhurst Trustees",
@@ -33803,7 +33405,8 @@
 "name": "SS&C Australia",
 "full_name": "",
 "aliases": [
-"SS&C"
+"SS&C",
+"SS&C Technologies Australia"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -33811,7 +33414,8 @@
 "parent": "",
 "hq": "Sydney",
 "cities": [
-"Sydney"
+"Sydney",
+"Melbourne"
 ],
 "listed": "",
 "scale": "",
@@ -33820,7 +33424,8 @@
 "system": "Workday",
 "hires": [
 "graduate",
-"experienced"
+"experienced",
+"internship"
 ],
 "roles": [],
 "notes": "",
@@ -33872,7 +33477,7 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Trustee and estate services",
-"parent": "",
+"parent": "Equity Trustees",
 "hq": "Adelaide",
 "cities": [
 "Adelaide"
@@ -34099,7 +33704,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Fund manager",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney"
 ],
@@ -34856,10 +34461,11 @@
 "website": "https://www.dimensional.com"
 },
 {
-"name": "Ironbark Asset Management",
+"name": "Ironbark Investment Solutions",
 "full_name": "",
 "aliases": [
-"Ironbark"
+"Ironbark",
+"Ironbark Asset Management"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -34894,7 +34500,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Fund manager",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Melbourne",
 "cities": [
 "Brisbane"
 ],
@@ -35008,39 +34614,6 @@
 "website": "https://www.partnersgroup.com"
 },
 {
-"name": "Whitehelm Capital",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Infrastructure fund manager",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.patrizia.ag/en/careers/early-careers/",
-"https://www.patrizia.ag/en/careers/early-careers",
-"https://www.patrizia.ag/de/karriere/early-careers/",
-"https://www.patrizia.ag/en/real-insights/real-assets/signed-sealed-delivered-historic-postal-hub-finds-new-lease-of-life-as-prime-office-campus",
-"https://www.patrizia.ag/en/careers"
-],
-"website": "https://www.whitehelmcapital.com"
-},
-{
 "name": "Palisade Investment Partners",
 "full_name": "",
 "aliases": [
@@ -35094,7 +34667,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.igneo.com"
+"website": "https://www.igneoip.com"
 },
 {
 "name": "Bronte Capital",
@@ -35727,7 +35300,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.potentia.com.au"
+"website": ""
 },
 {
 "name": "Five V Capital",
@@ -35884,7 +35457,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Venture capital",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -35942,7 +35515,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Venture capital",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -36083,7 +35656,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Venture capital",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -36131,7 +35704,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.starfishventures.com"
+"website": "https://www.starfishvc.com"
 },
 {
 "name": "Southern Cross Venture Partners",
@@ -36170,7 +35743,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Venture capital",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -36187,7 +35760,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.evp.vc"
+"website": "https://www.evp.com.au"
 },
 {
 "name": "Grant Samuel",
@@ -36370,7 +35943,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Stockbroker",
 "parent": "",
-"hq": "Sydney",
+"hq": "Adelaide",
 "cities": [
 "Sydney"
 ],
@@ -36428,7 +36001,7 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Online broker",
-"parent": "",
+"parent": "Syfe",
 "hq": "Melbourne",
 "cities": [
 "Melbourne"
@@ -36538,10 +36111,11 @@
 "website": "https://www.itigerup.com"
 },
 {
-"name": "Saxo Capital Markets Australia",
+"name": "Totality",
 "full_name": "",
 "aliases": [
-"Saxo"
+"Saxo",
+"Saxo Capital Markets Australia"
 ],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
@@ -36798,9 +36372,11 @@
 "website": "https://sqmresearch.com.au"
 },
 {
-"name": "Atchison Consultants",
+"name": "Atchison",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Atchison Consultants"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment consulting",
@@ -37172,42 +36748,15 @@
 "website": "https://www.klarna.com/au"
 },
 {
-"name": "Openpay",
+"name": "Shift4 Australia",
 "full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Buy now pay later",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
+"aliases": [
+"Smartpay Australia"
 ],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://pay.com.au/careers/"
-],
-"website": "https://www.openpay.com.au"
-},
-{
-"name": "Smartpay Australia",
-"full_name": "",
-"aliases": [],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Payments",
-"parent": "",
+"parent": "Shift4",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -37319,13 +36868,15 @@
 "website": "https://azupay.com.au"
 },
 {
-"name": "Till Payments",
+"name": "Nuvei Australia",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Till Payments"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Payments",
-"parent": "",
+"parent": "Nuvei",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -37402,13 +36953,15 @@
 "website": "https://www.beforepay.com.au"
 },
 {
-"name": "Limepay",
+"name": "April",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Limepay"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Buy now pay later",
-"parent": "",
+"parent": "Spenda",
 "hq": "Melbourne",
 "cities": [
 "Melbourne"
@@ -37607,9 +37160,11 @@
 "website": "https://www.remitly.com/au"
 },
 {
-"name": "Tic:Toc Home Loans",
+"name": "Tiimely",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Tic:Toc Home Loans"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Digital mortgage lender",
@@ -37694,9 +37249,11 @@
 "website": "https://www.bluestone.com.au"
 },
 {
-"name": "Columbus Capital",
+"name": "ColCap Financial Group",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Columbus Capital"
+],
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Non-bank lender",
@@ -37756,7 +37313,7 @@
 "nature": "au.company",
 "industry": "Banking & Financial Services",
 "sub": "Online lender",
-"parent": "",
+"parent": "MoneyMe",
 "hq": "Sydney",
 "cities": [
 "Sydney"
@@ -38250,35 +37807,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.iselect.com.au"
-},
-{
-"name": "RateCity",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Banking & Financial Services",
-"sub": "Financial comparison",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.canstar.com.au/canstar-careers/"
-],
-"website": "https://www.ratecity.com.au"
 },
 {
 "name": "Yieldbroker",
@@ -43209,7 +42737,8 @@
 "full_name": "Greater Western Water Corporation",
 "aliases": [
 "GWW",
-"City West Water"
+"City West Water",
+"Western Water"
 ],
 "nature": "au.state",
 "industry": "Government & Research",
@@ -47179,39 +46708,6 @@
 "website": "https://www.shdh.org.au"
 },
 {
-"name": "Bass Coast Health",
-"full_name": "Bass Coast Health",
-"aliases": [],
-"nature": "au.government",
-"industry": "Consumer, Health & Transport",
-"sub": "Public health service",
-"parent": "",
-"hq": "Wonthaggi",
-"cities": [
-"Wonthaggi"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.baysidehealth.org.au/careers/your-international-healthcare-career-starts-here",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Graduate registered nurse",
-"New graduate allied health"
-],
-"notes": "Clinical graduate roles require AHPRA registration",
-"sources": [
-"https://www.baysidehealth.org.au/careers/your-international-healthcare-career-starts-here",
-"https://www.baysidehealth.org.au/careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.basscoasthealth.org.au"
-},
-{
 "name": "Mildura Base Public Hospital",
 "full_name": "Mildura Base Public Hospital",
 "aliases": [],
@@ -49590,7 +49086,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.unitingcare.org.au"
+"website": "https://www.unitingcareqld.com.au"
 },
 {
 "name": "GenesisCare",
@@ -49661,16 +49157,17 @@
 "website": "https://www.icongroup.global"
 },
 {
-"name": "Montserrat Day Hospitals",
+"name": "Montserrat Medical Services",
 "full_name": "",
 "aliases": [
-"Montserrat"
+"Montserrat",
+"Montserrat Day Hospitals"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Day hospital group",
 "parent": "",
-"hq": "Sydney",
+"hq": "Brisbane",
 "cities": [
 "Sydney",
 "Melbourne",
@@ -50560,11 +50057,11 @@
 "website": "https://www.benetas.com.au"
 },
 {
-"name": "Illawarra Retirement Trust",
+"name": "IRT",
 "full_name": "",
 "aliases": [
-"IRT",
-"IRT Group"
+"IRT Group",
+"Illawarra Retirement Trust"
 ],
 "nature": "au.nonprofit",
 "industry": "Consumer, Health & Transport",
@@ -51015,7 +50512,9 @@
 "name": "Aruma",
 "full_name": "",
 "aliases": [
-"Aruma Services"
+"Aruma Services",
+"The House with No Steps",
+"HWNS"
 ],
 "nature": "au.nonprofit",
 "industry": "Consumer, Health & Transport",
@@ -51232,43 +50731,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.guidedogs.com.au"
-},
-{
-"name": "The House with No Steps",
-"full_name": "",
-"aliases": [
-"HWNS"
-],
-"nature": "au.nonprofit",
-"industry": "Consumer, Health & Transport",
-"sub": "Disability services",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.aruma.com.au/careers/therapy-graduate-program/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.aruma.com.au/careers/therapy-graduate-program/"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.aruma.com.au/careers/therapy-graduate-program/",
-"https://www.aruma.com.au/?s=jobs",
-"https://www.aruma.com.au/careers/",
-"https://www.aruma.com.au/careers/love-your-work/",
-"https://www.aruma.com.au/services/disability-employment/"
-],
-"website": "https://hwns.com.au"
 },
 {
 "name": "Sunnyfield",
@@ -51571,9 +51033,11 @@
 "website": "https://www.wellways.org"
 },
 {
-"name": "Richmond Wellbeing",
+"name": "Richmind WA",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Richmond Wellbeing"
+],
 "nature": "au.nonprofit",
 "industry": "Consumer, Health & Transport",
 "sub": "Mental health services",
@@ -52232,43 +51696,6 @@
 "website": "https://www.wizardpharmacy.com.au"
 },
 {
-"name": "Dental Corporation",
-"full_name": "",
-"aliases": [
-"My Dentist"
-],
-"nature": "au.company",
-"industry": "Consumer, Health & Transport",
-"sub": "Dental group",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne",
-"Brisbane",
-"Perth"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.bupa.com.au/graduatedentistohtprograms",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"New graduate dentist",
-"New graduate oral health therapist"
-],
-"notes": "Dentist roles require AHPRA registration",
-"sources": [
-"https://careers.bupa.com.au/graduatedentistohtprograms"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.dentalcorporation.com.au"
-},
-{
 "name": "Lumino The Dentists",
 "full_name": "",
 "aliases": [
@@ -52448,7 +51875,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Hearing care",
-"parent": "Sonova",
+"parent": "Demant",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -53441,9 +52868,11 @@
 "website": "https://www.immutep.com"
 },
 {
-"name": "Opthea",
+"name": "Ceryvyn",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Opthea"
+],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Biotechnology",
@@ -53675,9 +53104,11 @@
 "website": "https://www.compumedics.com"
 },
 {
-"name": "Universal Biosensors",
+"name": "Triton Biosensors",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Universal Biosensors"
+],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Medical diagnostics",
@@ -53795,38 +53226,6 @@
 "https://careers.fphcare.com/viewalljobs/"
 ],
 "website": "https://www.fphcare.com"
-},
-{
-"name": "Philips Australia and New Zealand",
-"full_name": "",
-"aliases": [
-"Philips Healthcare Australia"
-],
-"nature": "au.company",
-"industry": "Consumer, Health & Transport",
-"sub": "Health technology",
-"parent": "Philips",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.careers.philips.com/aun/en",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.careers.philips.com/aun/en",
-"https://www.careers.philips.com/student/aun/en/graduate"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.philips.com.au"
 },
 {
 "name": "B. Braun Australia",
@@ -53991,7 +53390,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Medical indemnity",
 "parent": "",
-"hq": "Sydney",
+"hq": "Perth",
 "cities": [
 "Sydney"
 ],
@@ -54023,7 +53422,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Medical indemnity",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Adelaide",
 "cities": [
 "Melbourne"
 ],
@@ -59427,41 +58826,6 @@
 "website": "https://www.nswlrs.com.au"
 },
 {
-"name": "NSW Land and Housing Corporation",
-"full_name": "NSW Land and Housing Corporation",
-"aliases": [
-"LAHC"
-],
-"nature": "au.government",
-"industry": "Government & Research",
-"sub": "Social housing",
-"parent": "",
-"hq": "Parramatta",
-"cities": [
-"Parramatta"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.nsw.gov.au/careers/grow-with-us",
-"https://iworkfor.nsw.gov.au/",
-"https://www.nsw.gov.au/departments-and-agencies/customer-service/careers",
-"https://www.nsw.gov.au/departments-and-agencies/customer-service/careers/grow-us",
-"https://www.nsw.gov.au/departments-and-agencies/customer-service/careers/benefits"
-],
-"website": "https://www.dpie.nsw.gov.au"
-},
-{
 "name": "Audit Office of New South Wales",
 "full_name": "Audit Office of New South Wales",
 "aliases": [
@@ -59967,9 +59331,11 @@
 "website": "https://www.sopa.nsw.gov.au"
 },
 {
-"name": "Western Parkland City Authority",
+"name": "Bradfield Development Authority",
 "full_name": "Western Parkland City Authority",
-"aliases": [],
+"aliases": [
+"Western Parkland City Authority"
+],
 "nature": "au.government",
 "industry": "Government & Research",
 "sub": "Planning and delivery",
@@ -60936,35 +60302,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.gippswater.com.au"
-},
-{
-"name": "Western Water",
-"full_name": "Western Water",
-"aliases": [],
-"nature": "au.state",
-"industry": "Government & Research",
-"sub": "Water utility",
-"parent": "",
-"hq": "Sunbury",
-"cities": [
-"Sunbury"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.gww.com.au/about/careers/early-career-development",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.gww.com.au/about/careers/early-career-development"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.westernwater.com.au"
 },
 {
 "name": "Victorian Public Sector Commission",
@@ -62241,7 +61578,9 @@
 "name": "Economic Regulation Authority Western Australia",
 "full_name": "Economic Regulation Authority Western Australia",
 "aliases": [
-"ERA"
+"ERA",
+"ERA WA",
+"Economic Regulation Authority"
 ],
 "nature": "au.government",
 "industry": "Government & Research",
@@ -62604,9 +61943,11 @@
 "website": "https://www.rtwsa.com"
 },
 {
-"name": "South Australian Housing Authority",
+"name": "SA Housing Trust",
 "full_name": "South Australian Housing Authority",
-"aliases": [],
+"aliases": [
+"South Australian Housing Authority"
+],
 "nature": "au.government",
 "industry": "Government & Research",
 "sub": "Social housing",
@@ -62639,9 +61980,11 @@
 "website": "https://www.housing.sa.gov.au"
 },
 {
-"name": "Auditor-General's Department South Australia",
+"name": "Audit Office of South Australia",
 "full_name": "Auditor-General's Department South Australia",
-"aliases": [],
+"aliases": [
+"Auditor-General's Department South Australia"
+],
 "nature": "au.government",
 "industry": "Government & Research",
 "sub": "Auditor-General",
@@ -62845,33 +62188,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.escosa.sa.gov.au"
-},
-{
-"name": "South Australian Department for Trade and Investment",
-"full_name": "South Australian Department for Trade and Investment",
-"aliases": [],
-"nature": "au.government",
-"industry": "Government & Research",
-"sub": "State department",
-"parent": "",
-"hq": "Adelaide",
-"cities": [
-"Adelaide"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.dti.sa.gov.au"
 },
 {
 "name": "South Australian Department of the Premier and Cabinet",
@@ -63197,9 +62513,11 @@
 "website": "https://www.treasury.tas.gov.au"
 },
 {
-"name": "Tasmanian Audit Office",
+"name": "Audit Tasmania",
 "full_name": "Tasmanian Audit Office",
-"aliases": [],
+"aliases": [
+"Tasmanian Audit Office"
+],
 "nature": "au.government",
 "industry": "Government & Research",
 "sub": "Auditor-General",
@@ -64360,37 +63678,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.aasb.gov.au"
-},
-{
-"name": "Auditing and Assurance Standards Board",
-"full_name": "Auditing and Assurance Standards Board",
-"aliases": [
-"AUASB"
-],
-"nature": "au.government",
-"industry": "Government & Research",
-"sub": "Standard setter",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.auasb.gov.au/careers/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "Australian citizens only (APS requirement)",
-"sources": [
-"https://www.auasb.gov.au/careers/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.auasb.gov.au"
 },
 {
 "name": "Registered Organisations Commission",
@@ -69802,7 +69089,7 @@
 "site_candidates": [
 "https://wish.org.au/about-us/careers"
 ],
-"website": "https://wish.org.au"
+"website": "https://www.makeawish.org.au/"
 },
 {
 "name": "Leukaemia Foundation",
@@ -70872,70 +70159,6 @@
 "website": "https://www.bhf.com.au"
 },
 {
-"name": "Truman Hoyle Lawyers",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.twobirds.com/en/careers"
-],
-"website": "https://www.trumanhoyle.com.au"
-},
-{
-"name": "Abbott Tout",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://hwlebsworth.com.au/graduate-centre/",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "Australian or New Zealand citizens or permanent residents only; Australian citizens only in Canberra, with Baseline clearance",
-"sources": [
-"https://hwlebsworth.com.au/graduate-centre/"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://hwlebsworth.com.au/graduate-centre/",
-"https://hwlebsworth.com.au/careers",
-"https://hwlebsworth.com.au/careers/"
-],
-"website": "https://www.abbotttout.com.au"
-},
-{
 "name": "Brown Wright Stein Lawyers",
 "full_name": "",
 "aliases": [
@@ -71367,7 +70590,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -71428,7 +70651,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Geelong",
 "cities": [
 "Melbourne"
 ],
@@ -71459,7 +70682,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -71542,9 +70765,11 @@
 "website": "https://www.shg.com.au"
 },
 {
-"name": "Meyer Vandenberg Lawyers",
+"name": "MV Law",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Meyer Vandenberg Lawyers"
+],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Law firm",
@@ -71812,7 +71037,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Gold Coast",
 "cities": [
 "Brisbane"
 ],
@@ -71901,7 +71126,7 @@
 "industry": "Professional Services",
 "sub": "Law firm",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Townsville",
 "cities": [
 "Brisbane"
 ],
@@ -72036,9 +71261,11 @@
 "website": "https://www.williamshughes.com.au"
 },
 {
-"name": "Bennett + Co",
+"name": "Bennett",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Bennett + Co"
+],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Law firm",
@@ -72688,10 +71915,11 @@
 "website": "https://www.lsc.sa.gov.au"
 },
 {
-"name": "Tasmania Legal Aid Commission",
+"name": "Tasmania Legal Aid",
 "full_name": "",
 "aliases": [
-"Legal Aid Tasmania"
+"Legal Aid Tasmania",
+"Tasmania Legal Aid Commission"
 ],
 "nature": "au.government",
 "industry": "Professional Services",
@@ -73352,10 +72580,11 @@
 "website": "https://justiceconnect.org.au"
 },
 {
-"name": "Public Interest Advocacy Centre",
+"name": "Justice and Equity Centre",
 "full_name": "",
 "aliases": [
-"PIAC"
+"PIAC",
+"Public Interest Advocacy Centre"
 ],
 "nature": "au.nonprofit",
 "industry": "Professional Services",
@@ -73518,7 +72747,7 @@
 "industry": "Professional Services",
 "sub": "Accounting and advisory firm",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Mareeba",
 "cities": [
 "Melbourne"
 ],
@@ -73539,9 +72768,11 @@
 "website": "https://www.duesburys.com.au"
 },
 {
-"name": "ShineWing Australia",
+"name": "SW Accountants & Advisors",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"ShineWing Australia"
+],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Accounting and advisory firm",
@@ -73673,7 +72904,7 @@
 "industry": "Professional Services",
 "sub": "Accounting and advisory firm",
 "parent": "",
-"hq": "Sydney",
+"hq": "Brisbane",
 "cities": [
 "Sydney"
 ],
@@ -73879,9 +73110,11 @@
 "website": "https://www.lowelippmann.com.au"
 },
 {
-"name": "Jirsch Sutherland",
+"name": "JS Insolvency",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Jirsch Sutherland"
+],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Restructuring and corporate advisory",
@@ -74265,38 +73498,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.capire.com.au"
-},
-{
-"name": "Elton Consulting",
-"full_name": "",
-"aliases": [
-"Elton"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Management consulting boutique",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97563",
-"system": "Oracle",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97563"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.elton.com.au"
 },
 {
 "name": "Fifth Quadrant",
@@ -74822,7 +74023,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.hillpda.com"
+"website": ""
 },
 {
 "name": "Planisphere",
@@ -75092,10 +74293,11 @@
 "website": "https://www.rowegroup.com.au"
 },
 {
-"name": "Taylor Burrell Barnett",
+"name": "TBB Planning",
 "full_name": "",
 "aliases": [
-"TBB"
+"TBB",
+"Taylor Burrell Barnett"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -75666,7 +74868,7 @@
 "industry": "Professional Services",
 "sub": "Architecture practice",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Brisbane",
 "cities": [
 "Melbourne",
 "Sydney"
@@ -75926,10 +75128,11 @@
 "website": "https://www.graypuksand.com.au"
 },
 {
-"name": "fjmt",
+"name": "fjcstudio",
 "full_name": "",
 "aliases": [
-"Francis-Jones Morehen Thorp"
+"Francis-Jones Morehen Thorp",
+"fjmt"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -76076,7 +75279,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.ccn.com.au"
+"website": "https://ccnwa.com.au/"
 },
 {
 "name": "Woodhead",
@@ -76147,7 +75350,7 @@
 "industry": "Professional Services",
 "sub": "Architecture practice",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Adelaide",
 "cities": [
 "Melbourne"
 ],
@@ -76628,7 +75831,9 @@
 "name": "Spruson & Ferguson",
 "full_name": "",
 "aliases": [
-"Spruson"
+"Spruson",
+"Shelston IP",
+"Shelston"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -76750,39 +75955,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.dcc.com"
-},
-{
-"name": "Shelston IP",
-"full_name": "",
-"aliases": [
-"Shelston"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Patent and trade mark attorneys",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://careers.iphlimited.com/",
-"https://www.iphlimited.com/careers/"
-],
-"website": "https://www.shelstonip.com"
 },
 {
 "name": "Phillips Ormonde Fitzpatrick",
@@ -78370,7 +77542,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.stantons.com"
+"website": "https://stantons.com.au/"
 },
 {
 "name": "Bentleys",
@@ -79235,38 +78407,6 @@
 "website": "https://www.thoughtworks.com/en-au"
 },
 {
-"name": "Port Jackson Partners",
-"full_name": "Port Jackson Partners Limited",
-"aliases": [
-"PJP"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Strategy consulting",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Associate"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.pjp.com.au"
-},
-{
 "name": "Venture Consulting",
 "full_name": "Venture Consulting",
 "aliases": [],
@@ -79395,9 +78535,11 @@
 "website": "https://ankura.com"
 },
 {
-"name": "ThinkPlace",
+"name": "ThinkPlaceX",
 "full_name": "ThinkPlace",
-"aliases": [],
+"aliases": [
+"ThinkPlace"
+],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Design consulting",
@@ -79432,7 +78574,8 @@
 "name": "Mantel Group",
 "full_name": "Mantel Group Limited",
 "aliases": [
-"Mantel"
+"Mantel",
+"Eliiza"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -80658,7 +79801,10 @@
 "full_name": "HWL Ebsworth Lawyers",
 "aliases": [
 "HWLE",
-"HWL Ebsworth"
+"HWL Ebsworth",
+"Abbott Tout",
+"Tress Cox Lawyers",
+"Tress Cox"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -81498,7 +80644,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.normanwaterhouse.com"
+"website": "https://www.normans.com.au"
 },
 {
 "name": "Madgwicks",
@@ -82475,9 +81621,11 @@
 "website": "https://www.roymorgan.com"
 },
 {
-"name": "Newgate Research",
+"name": "SEC Newgate Research",
 "full_name": "Newgate Research",
-"aliases": [],
+"aliases": [
+"Newgate Research"
+],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Market and social research",
@@ -82832,45 +81980,14 @@
 "website": "https://www.clemenger.com.au"
 },
 {
-"name": "DDB Australia",
-"full_name": "DDB Group",
-"aliases": [
-"DDB",
-"Adelphi DDB"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Advertising agency",
-"parent": "Omnicom",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Graduate"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.ddb.com"
-},
-{
 "name": "TBWA Australia",
 "full_name": "TBWA Worldwide",
 "aliases": [
 "TBWA",
-"Whybin\\TBWA"
+"Whybin\\TBWA",
+"DDB Australia",
+"DDB",
+"Adelphi DDB"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -83008,9 +82125,11 @@
 "website": "https://www.cummins.partners"
 },
 {
-"name": "The Monkeys",
+"name": "Droga5 Australia",
 "full_name": "The Monkeys",
-"aliases": [],
+"aliases": [
+"The Monkeys"
+],
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Advertising agency",
@@ -83353,10 +82472,11 @@
 "website": "https://www.artd.com.au"
 },
 {
-"name": "Grosvenor Management Consulting",
+"name": "Grosvenor Performance Group",
 "full_name": "Grosvenor Management Consulting Pty Ltd",
 "aliases": [
-"Grosvenor"
+"Grosvenor",
+"Grosvenor Management Consulting"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -83649,7 +82769,9 @@
 "full_name": "FleishmanHillard",
 "aliases": [
 "FleishmanHillard",
-"Fleishman Hillard"
+"Fleishman Hillard",
+"Porter Novelli Australia",
+"Porter Novelli"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -83681,44 +82803,11 @@
 "website": "https://fleishmanhillard.com"
 },
 {
-"name": "Porter Novelli Australia",
-"full_name": "Porter Novelli",
-"aliases": [
-"Porter Novelli"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Public relations",
-"parent": "Omnicom",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://fleishmanhillard.com.au/culture_and_careers",
-"https://fleishmanhillard.com.au/culture_and_careers/"
-],
-"website": "https://www.porternovelli.com.au"
-},
-{
-"name": "Newgate Communications",
+"name": "SEC Newgate Australia",
 "full_name": "Newgate Communications Pty Ltd",
 "aliases": [
-"Newgate"
+"Newgate",
+"Newgate Communications"
 ],
 "nature": "au.company",
 "industry": "Professional Services",
@@ -83815,40 +82904,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.mccannworldgroup.com.au"
-},
-{
-"name": "FCB Australia",
-"full_name": "FCB",
-"aliases": [
-"FCB",
-"Foote Cone & Belding"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Advertising agency",
-"parent": "Omnicom",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Graduate"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.fcb.com"
 },
 {
 "name": "AKQA Australia",
@@ -84164,43 +83219,6 @@
 "website": "https://www.hunthunt.com.au"
 },
 {
-"name": "Tress Cox Lawyers",
-"full_name": "Tress Cox Lawyers",
-"aliases": [
-"Tress Cox"
-],
-"nature": "au.company",
-"industry": "Professional Services",
-"sub": "Mid-tier law firm",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Clerk",
-"Graduate lawyer"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://hwlebsworth.com.au/graduate-centre/",
-"https://hwlebsworth.com.au/careers",
-"https://hwlebsworth.com.au/careers/"
-],
-"website": "https://www.tresscox.com.au"
-},
-{
 "name": "Webb Henderson",
 "full_name": "Webb Henderson",
 "aliases": [],
@@ -84367,7 +83385,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.gcsolicitors.com.au"
+"website": "https://www.gclegal.com.au"
 },
 {
 "name": "Legal Aid NSW",
@@ -84872,7 +83890,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.whitehaven.com.au"
+"website": "https://whitehavencoal.com.au/"
 },
 {
 "name": "Yancoal Australia",
@@ -86840,7 +85858,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.crookes.com.au"
+"website": "https://www.richardcrookes.com.au"
 },
 {
 "name": "Mirvac Construction",
@@ -87361,7 +86379,13 @@
 "aliases": [
 "WSP",
 "Opus",
-"Parsons Brinckerhoff"
+"Parsons Brinckerhoff",
+"Elton Consulting",
+"Elton",
+"Golder",
+"WSP Golder",
+"Calibre Group",
+"Calibre"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -87704,43 +86728,6 @@
 "website": "https://www.atkinsrealis.com"
 },
 {
-"name": "Golder",
-"full_name": "Golder Associates Pty Ltd",
-"aliases": [
-"WSP Golder"
-],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Geotechnical and environmental consultancy",
-"parent": "WSP Global",
-"hq": "Perth",
-"cities": [
-"Perth",
-"Brisbane",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97563",
-"system": "Oracle",
-"hires": [
-"graduate"
-],
-"roles": [
-"Graduate geotechnical engineer",
-"Graduate environmental scientist"
-],
-"notes": "",
-"sources": [
-"https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97563",
-"https://www.wsp.com/en-au/careers/early-career"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.wsp.com/en-au"
-},
-{
 "name": "Hatch Australia",
 "full_name": "Hatch Pty Ltd",
 "aliases": [
@@ -87904,37 +86891,6 @@
 "website": "https://www.advisian.com"
 },
 {
-"name": "Calibre Group",
-"full_name": "Calibre Group Pty Ltd",
-"aliases": [
-"Calibre"
-],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Engineering consultancy",
-"parent": "",
-"hq": "Perth",
-"cities": [
-"Perth"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97563",
-"system": "Oracle",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97563"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.calibregroup.com"
-},
-{
 "name": "Cox Architecture",
 "full_name": "Cox Architecture Pty Ltd",
 "aliases": [
@@ -88000,7 +86956,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.bonacci.com.au"
+"website": ""
 },
 {
 "name": "Cundall Australia",
@@ -88049,7 +87005,7 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Building services engineering",
-"parent": "Sidara",
+"parent": "Tetra Tech",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -88228,7 +87184,8 @@
 "full_name": "Thales Australia Limited",
 "aliases": [
 "Thales",
-"泰雷兹"
+"泰雷兹",
+"Tesserent"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -88414,7 +87371,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.rtx.com/raytheon/what-we-do/australia"
+"website": "https://www.raytheonaustralia.com.au/"
 },
 {
 "name": "Austal",
@@ -88707,36 +87664,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.ceaaustralia.com"
-},
-{
-"name": "EOS Defence Systems",
-"full_name": "Electro Optic Systems Holdings Limited",
-"aliases": [
-"EOS"
-],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Defence",
-"parent": "",
-"hq": "Canberra",
-"cities": [
-"Canberra"
-],
-"listed": "ASX EOS",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.eos-aus.com"
+"website": "http://www.cea.com.au/"
 },
 {
 "name": "Ultra Electronics Australia",
@@ -89200,9 +88128,11 @@
 "website": "https://lynasrareearths.com"
 },
 {
-"name": "Liontown Resources",
+"name": "Liontown",
 "full_name": "Liontown Resources Limited",
-"aliases": [],
+"aliases": [
+"Liontown Resources"
+],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Lithium",
@@ -89324,10 +88254,11 @@
 "website": "https://www.iluka.com"
 },
 {
-"name": "Roy Hill",
+"name": "Hancock Iron Ore",
 "full_name": "Hancock Prospecting - Roy Hill",
 "aliases": [
-"Roy Hill Holdings"
+"Roy Hill Holdings",
+"Roy Hill"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -89489,7 +88420,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Mining equipment",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Perth",
 "cities": [
 "Brisbane",
 "Perth"
@@ -89998,11 +88929,12 @@
 "website": "https://www.cleanaway.com.au"
 },
 {
-"name": "Schlumberger Australia",
+"name": "SLB Australia",
 "full_name": "Schlumberger Australia Pty Ltd",
 "aliases": [
 "SLB",
-"斯伦贝谢"
+"斯伦贝谢",
+"Schlumberger Australia"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -90359,7 +89291,9 @@
 "name": "Visy",
 "full_name": "Visy Industries Australia Pty Ltd",
 "aliases": [
-"Visy Industries"
+"Visy Industries",
+"O-I Australia",
+"ACI Glass Packaging"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -90670,7 +89604,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne",
 "Sydney",
@@ -90727,7 +89661,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.icon.com.au"
+"website": "https://icon.co/"
 },
 {
 "name": "Taylor Construction Group",
@@ -90767,7 +89701,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "Sydney",
+"hq": "Melbourne",
 "cities": [
 "Sydney",
 "Melbourne",
@@ -90860,7 +89794,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.adco.com.au"
+"website": "https://www.adcoconstruct.com.au"
 },
 {
 "name": "Abergeldie",
@@ -90900,7 +89834,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Melbourne",
 "cities": [
 "Brisbane",
 "Sydney",
@@ -91279,7 +90213,9 @@
 {
 "name": "ENGIE Australia",
 "full_name": "ENGIE Australia & New Zealand",
-"aliases": [],
+"aliases": [
+"Simply Energy"
+],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Energy generation and retail",
@@ -91857,11 +90793,11 @@
 "website": "https://www.maccopper.com"
 },
 {
-"name": "Greatland Gold",
+"name": "Greatland Resources",
 "full_name": "",
 "aliases": [
 "Telfer",
-"Greatland Resources"
+"Greatland Gold"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -92372,9 +91308,11 @@
 "website": "https://www.jellinbah.com.au"
 },
 {
-"name": "Bowen Coking Coal",
+"name": "Argo Natural Resources",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Bowen Coking Coal"
+],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Metallurgical coal",
@@ -92491,9 +91429,11 @@
 "website": "https://www.grangeresources.com.au"
 },
 {
-"name": "Mount Gibson Iron",
+"name": "MGX Resources",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Mount Gibson Iron"
+],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Iron ore",
@@ -93313,37 +92253,6 @@
 "website": "https://www.scania.com.au"
 },
 {
-"name": "Iveco Group Australia",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Trucks and powertrains",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.ivecogroup.com/careers",
-"https://www.seek.com.au/Iveco-Trucks-jobs/at-this-company"
-],
-"website": "https://www.iveco.com.au"
-},
-{
 "name": "John Deere Australia",
 "full_name": "",
 "aliases": [],
@@ -93460,8 +92369,12 @@
 },
 {
 "name": "Cummins Australia",
-"full_name": "",
-"aliases": [],
+"full_name": "Cummins South Pacific",
+"aliases": [
+"Cummins",
+"康明斯",
+"Cummins South Pacific"
+],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Engines and power systems",
@@ -94200,7 +93113,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.entech.com.au"
+"website": ""
 },
 {
 "name": "Cube Consulting",
@@ -94353,7 +93266,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.intertek.com.au"
+"website": "https://www.intertek.com"
 },
 {
 "name": "Fugro Australia",
@@ -94717,9 +93630,11 @@
 "website": "https://www.karoonenergy.com"
 },
 {
-"name": "Cooper Energy",
+"name": "Amplitude Energy",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Cooper Energy"
+],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Oil and gas production",
@@ -95256,10 +94171,11 @@
 "website": "https://www.ororagroup.com"
 },
 {
-"name": "Opal Australian Paper",
+"name": "Opal",
 "full_name": "",
 "aliases": [
-"Australian Paper"
+"Australian Paper",
+"Opal Australian Paper"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -95316,38 +94232,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.detmold.com.au"
-},
-{
-"name": "O-I Australia",
-"full_name": "",
-"aliases": [
-"ACI Glass Packaging"
-],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Glass packaging",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne",
-"Adelaide"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.smartrecruiters.com/O-I/early-careers",
-"system": "SmartRecruiters",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://careers.smartrecruiters.com/O-I/early-careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.o-i.com"
 },
 {
 "name": "Pact Group",
@@ -96894,7 +95778,8 @@
 "name": "ERM Australia",
 "full_name": "",
 "aliases": [
-"ERM"
+"ERM",
+"CSA Global"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -97169,7 +96054,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.gekko.com.au"
+"website": ""
 },
 {
 "name": "Pacific Energy",
@@ -97626,37 +96511,6 @@
 "website": "https://www.nordex-online.com"
 },
 {
-"name": "Siemens Gamesa Australia",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Wind turbines",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.siemensgamesa.com/global/en/home/career.html",
-"https://jobs.siemens-energy.com/en_US/jobs/Jobs/siemens%20gamesa?listFilterMode=1&folderRecordsPerPage=20&",
-"https://jobs.siemens-energy.com/en_US/jobs/Jobs/siemens%20energy?listFilterMode=1&folderRecordsPerPage=20&"
-],
-"website": "https://www.siemensgamesa.com"
-},
-{
 "name": "Danfoss Australia",
 "full_name": "",
 "aliases": [],
@@ -97931,38 +96785,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.temenos.com"
-},
-{
-"name": "SS&C Technologies Australia",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Technology & Telecommunications",
-"sub": "Financial software",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://wd1.myworkdaysite.com/recruiting/ssctech/SSCTechnologies",
-"system": "Workday",
-"hires": [
-"graduate",
-"internship",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://wd1.myworkdaysite.com/recruiting/ssctech/SSCTechnologies"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.ssctech.com"
 },
 {
 "name": "Hansen Technologies",
@@ -98568,37 +97390,6 @@
 "website": "https://bpsoftware.net"
 },
 {
-"name": "Genie Solutions",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Technology & Telecommunications",
-"sub": "Medical software",
-"parent": "",
-"hq": "Brisbane",
-"cities": [
-"Brisbane"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.magentus.com/careers/"
-],
-"website": "https://www.geniesolutions.com.au"
-},
-{
 "name": "Nintex",
 "full_name": "",
 "aliases": [],
@@ -99129,10 +97920,11 @@
 "website": "https://www.orro.group"
 },
 {
-"name": "AUCloud",
+"name": "AUCyber",
 "full_name": "",
 "aliases": [
-"Australian Cloud"
+"Australian Cloud",
+"AUCloud"
 ],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
@@ -99189,9 +97981,11 @@
 "website": "https://www.vaultcloud.com.au"
 },
 {
-"name": "Penten",
+"name": "PentenAmio",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Penten"
+],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Cybersecurity for government",
@@ -102028,11 +100822,12 @@
 "website": "https://www.techmahindra.com"
 },
 {
-"name": "LTIMindtree Australia",
+"name": "LTM Australia",
 "full_name": "",
 "aliases": [
 "LTIMindtree",
-"Mindtree"
+"Mindtree",
+"LTIMindtree Australia"
 ],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
@@ -102619,14 +101414,16 @@
 "website": "https://www.atturra.com"
 },
 {
-"name": "ASG Group",
+"name": "NRI ANZ",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"ASG Group"
+],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "IT consulting and services",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Perth",
 "cities": [
 "Melbourne",
 "Sydney",
@@ -102809,42 +101606,6 @@
 "website": "https://www.planit.com"
 },
 {
-"name": "Eliiza",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Technology & Telecommunications",
-"sub": "AI and data consulting",
-"parent": "Mantel Group",
-"hq": "Melbourne",
-"cities": [
-"Melbourne",
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.teamtailor.com/",
-"https://careers.mantelgroup.com.au/",
-"https://careers.mantelgroup.com.au/jobs",
-"https://careers.mantelgroup.com.au/pages/recruitment-team-process",
-"https://careers.mantelgroup.com.au/?_gl=1*tqyutt*_gcl_aw*R0NMLjE3NzkwNjc5MjIuQ2owS0NRand6cVhRQmhEMkFSSXNBS3JJZVU5UExPTFBWc2pTRGVFeUlKYWJtLUgxYTY3eWpHQ0tQbzdPblg0NjhzMVFGU2RMZGc4ZEEzNGFBc21kRUFMd193Y0I.*_gcl_au*MTQ0ODQzMzY1My4xNzc2OTIwMTIzLjE1NTI4Nzk0MjUuMTc3ODgwODkzOC4xNzc4ODA4OTk0"
-],
-"website": "https://www.eliiza.com.au"
-},
-{
 "name": "Max Kelsen",
 "full_name": "",
 "aliases": [],
@@ -102931,7 +101692,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://presagen.com"
+"website": ""
 },
 {
 "name": "Fivecast",
@@ -103243,8 +102004,11 @@
 },
 {
 "name": "Electro Optic Systems",
-"full_name": "",
-"aliases": [],
+"full_name": "Electro Optic Systems Holdings Limited",
+"aliases": [
+"EOS",
+"EOS Defence Systems"
+],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Space and defence technology",
@@ -103520,39 +102284,6 @@
 "website": "https://www.exetel.com.au"
 },
 {
-"name": "Over the Wire",
-"full_name": "",
-"aliases": [
-"OTW"
-],
-"nature": "au.company",
-"industry": "Technology & Telecommunications",
-"sub": "Business telecommunications",
-"parent": "",
-"hq": "Brisbane",
-"cities": [
-"Brisbane"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://aussiebroadband.wd3.myworkdayjobs.com/External",
-"system": "Workday",
-"hires": [
-"graduate",
-"internship",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://aussiebroadband.wd3.myworkdayjobs.com/External"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.overthewire.com.au"
-},
-{
 "name": "Vonex",
 "full_name": "",
 "aliases": [],
@@ -103637,7 +102368,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.indara.com.au"
+"website": "https://www.indara.com/"
 },
 {
 "name": "Amplitel",
@@ -104921,9 +103652,11 @@
 "website": "https://sitemate.com"
 },
 {
-"name": "Locomote",
+"name": "Webjet Business Travel",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Locomote"
+],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Travel management software",
@@ -107620,7 +106353,10 @@
 {
 "name": "Aussie Broadband",
 "full_name": "Aussie Broadband Limited",
-"aliases": [],
+"aliases": [
+"Over the Wire",
+"OTW"
+],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Telecommunications",
@@ -107678,7 +106414,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://macquariegovernment.com"
+"website": "https://www.macquarietechnologygroup.com/"
 },
 {
 "name": "Infosys Australia",
@@ -107756,7 +106492,8 @@
 "name": "Cognizant Australia",
 "full_name": "",
 "aliases": [
-"Cognizant"
+"Cognizant",
+"Servian"
 ],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
@@ -108678,7 +107415,7 @@
 "listed": "ASX RDY",
 "scale": "",
 "funding": "",
-"campus_site": "https://www.readytech.com/resources/careers",
+"campus_site": "",
 "system": "",
 "hires": [
 "graduate",
@@ -108691,7 +107428,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.readytech.com"
+"website": "https://readytech.io/"
 },
 {
 "name": "Data#3",
@@ -108980,36 +107717,6 @@
 "website": "https://cybercx.com.au"
 },
 {
-"name": "Tesserent",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Technology & Telecommunications",
-"sub": "Cyber security services",
-"parent": "Thales",
-"hq": "Melbourne",
-"cities": [
-"Melbourne",
-"Canberra",
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.tesserent.com"
-},
-{
 "name": "Bugcrowd",
 "full_name": "",
 "aliases": [],
@@ -109166,7 +107873,7 @@
 "industry": "Technology & Telecommunications",
 "sub": "Automotive software",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -109412,9 +108119,11 @@
 "website": "https://www.finder.com.au"
 },
 {
-"name": "Mr Yum",
+"name": "me&u",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Mr Yum"
+],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Hospitality software",
@@ -109497,33 +108206,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.reckon.com"
-},
-{
-"name": "Damstra Technology",
-"full_name": "Damstra Holdings Limited",
-"aliases": [],
-"nature": "au.company",
-"industry": "Technology & Telecommunications",
-"sub": "Workforce safety software",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.damstratech.com"
 },
 {
 "name": "Pushpay",
@@ -109792,42 +108474,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://versent.com.au"
-},
-{
-"name": "Servian",
-"full_name": "Servian Pty Ltd",
-"aliases": [],
-"nature": "au.company",
-"industry": "Technology & Telecommunications",
-"sub": "Data and cloud consulting",
-"parent": "Cognizant",
-"hq": "Sydney",
-"cities": [
-"Sydney",
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.cognizant.com/studentandinterns/au/en/graduate-programs",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "Australian or New Zealand citizens and Australian permanent residents only; temporary visa holders cannot apply",
-"sources": [
-"https://careers.cognizant.com/studentandinterns/au/en/graduate-programs"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://careers.cognizant.com/global-en/pathways-and-programs/students-and-emerging-talent/",
-"https://www.cognizant.com/us/en/careers",
-"https://www.cognizant.com/anz/en/careers",
-"https://www.cognizant.com/anz/en/cognizant-careers",
-"https://www.cognizant.com/us/en/aem-i/gen-ai-impact-on-jobs"
-],
-"website": "https://www.servian.com"
 },
 {
 "name": "Leidos Australia",
@@ -110423,12 +109069,13 @@
 "website": "https://www.sbs.com.au"
 },
 {
-"name": "Southern Cross Austereo",
+"name": "Seven Media Group",
 "full_name": "Southern Cross Austereo Pty Ltd",
 "aliases": [
 "SCA",
 "Triple M",
-"Hit Network"
+"Hit Network",
+"Southern Cross Austereo"
 ],
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
@@ -110773,8 +109420,8 @@
 "nature": "au.company",
 "industry": "Technology & Telecommunications",
 "sub": "Telecommunications software",
-"parent": "Superloop",
-"hq": "Melbourne",
+"parent": "Aussie Broadband",
+"hq": "Sydney",
 "cities": [
 "Melbourne",
 "Sydney"
@@ -112313,7 +110960,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.qantasfreight.com"
+"website": "https://freight.qantas.com/en-au"
 },
 {
 "name": "Express Freighters Australia",
@@ -114067,7 +112714,7 @@
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
 "sub": "Passenger rail",
-"parent": "Keolis Downer",
+"parent": "Keolis Australia",
 "hq": "Adelaide",
 "cities": [
 "Adelaide"
@@ -114566,7 +113213,7 @@
 "industry": "Consumer, Health & Transport",
 "sub": "Couriers",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -115369,45 +114016,11 @@
 "website": "https://www.sekologistics.com"
 },
 {
-"name": "Wridgways Australia",
-"full_name": "Wridgways Australia",
-"aliases": [
-"Wridgways"
-],
-"nature": "au.company",
-"industry": "Consumer, Health & Transport",
-"sub": "Removals and relocation",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.grace.com.au/careers",
-"https://www.grace.com.au/careers/",
-"https://www.seek.com.au/Grace-Worldwide-jobs/at-this-company",
-"https://www.seek.com.au/Grace-Worldwide-jobs-in-manufacturing-transport-logistics/at-this-company",
-"https://www.seek.com.au/Grace-Worldwide-jobs/at-this-company?classification=6281%2C7019&subclassification=6292"
-],
-"website": "https://www.wridgways.com.au"
-},
-{
-"name": "Allied Pickfords",
+"name": "Allied Moving Services",
 "full_name": "Allied Pickfords",
 "aliases": [
-"Pickfords"
+"Pickfords",
+"Allied Pickfords"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
@@ -116472,7 +115085,8 @@
 "full_name": "Iveco Australia Pty Ltd",
 "aliases": [
 "Iveco",
-"依维柯"
+"依维柯",
+"Iveco Group Australia"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
@@ -116488,7 +115102,8 @@
 "campus_site": "https://www.ivecogroup.com/careers",
 "system": "",
 "hires": [
-"graduate"
+"graduate",
+"internship"
 ],
 "roles": [],
 "notes": "",
@@ -116496,7 +115111,10 @@
 "https://www.ivecogroup.com/careers"
 ],
 "checked": "2026-11",
-"site_candidates": [],
+"site_candidates": [
+"https://www.ivecogroup.com/careers",
+"https://www.seek.com.au/Iveco-Trucks-jobs/at-this-company"
+],
 "website": "https://www.iveco.com.au"
 },
 {
@@ -116504,7 +115122,9 @@
 "full_name": "Hino Australia",
 "aliases": [
 "Hino Motors",
-"日野"
+"日野",
+"Hino",
+"Hino Motors Australia"
 ],
 "nature": "au.company",
 "industry": "Consumer, Health & Transport",
@@ -116561,37 +115181,6 @@
 "checked": "",
 "site_candidates": [],
 "website": ""
-},
-{
-"name": "Cummins South Pacific",
-"full_name": "Cummins South Pacific",
-"aliases": [
-"Cummins",
-"康明斯"
-],
-"nature": "au.company",
-"industry": "Consumer, Health & Transport",
-"sub": "Engine maker",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.cummins.com"
 },
 {
 "name": "Autosports Group",
@@ -117327,37 +115916,6 @@
 "website": "https://www.alluvium.com.au"
 },
 {
-"name": "Engeny Water Management",
-"full_name": "",
-"aliases": [
-"Engeny"
-],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Water engineering consultancy",
-"parent": "",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://jobs.smartrecruiters.com/my-applications/EgisGroup?dcr_ci=EgisGroup",
-"system": "SmartRecruiters",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://jobs.smartrecruiters.com/my-applications/EgisGroup?dcr_ci=EgisGroup"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.engeny.com.au"
-},
-{
 "name": "BMT Australia",
 "full_name": "",
 "aliases": [
@@ -117695,7 +116253,7 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Electricity retailer",
-"parent": "",
+"parent": "AGL Energy",
 "hq": "Perth",
 "cities": [
 "Perth"
@@ -118111,35 +116669,6 @@
 "website": "https://www.lumoenergy.com.au"
 },
 {
-"name": "Simply Energy",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Electricity and gas retailer",
-"parent": "ENGIE Australia",
-"hq": "Melbourne",
-"cities": [
-"Melbourne"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://engie.com.au/about-us/careers"
-],
-"website": "https://www.simplyenergy.com.au"
-},
-{
 "name": "Momentum Energy",
 "full_name": "",
 "aliases": [],
@@ -118177,7 +116706,7 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Electricity retailer",
-"parent": "Meridian Energy",
+"parent": "Shell Energy Australia",
 "hq": "Melbourne",
 "cities": [
 "Melbourne"
@@ -118397,35 +116926,6 @@
 "https://diamondenergy.com.au/switch-4-good/"
 ],
 "website": "https://www.diamondenergy.com.au"
-},
-{
-"name": "Mojo Power",
-"full_name": "",
-"aliases": [
-"Mojo"
-],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Electricity retailer",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.mojopower.com.au"
 },
 {
 "name": "OVO Energy Australia",
@@ -118728,37 +117228,6 @@
 "website": "https://www.ewov.com.au"
 },
 {
-"name": "Economic Regulation Authority",
-"full_name": "",
-"aliases": [
-"ERA WA"
-],
-"nature": "au.government",
-"industry": "Resources, Energy & Engineering",
-"sub": "Utilities regulator",
-"parent": "",
-"hq": "Perth",
-"cities": [
-"Perth"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.erawa.com.au/careers",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.erawa.com.au/careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.erawa.com.au"
-},
-{
 "name": "Australian Gas Infrastructure Group",
 "full_name": "",
 "aliases": [
@@ -118944,7 +117413,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "Brisbane",
+"hq": "Melbourne",
 "cities": [
 "Brisbane"
 ],
@@ -118961,7 +117430,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.cockram.com.au"
+"website": "https://cockram.com/"
 },
 {
 "name": "Lipman",
@@ -118971,7 +117440,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Building contractor",
 "parent": "",
-"hq": "Melbourne",
+"hq": "Sydney",
 "cities": [
 "Melbourne"
 ],
@@ -119174,35 +117643,6 @@
 "website": "https://www.gamuda.com.my"
 },
 {
-"name": "CSA Global",
-"full_name": "",
-"aliases": [],
-"nature": "au.company",
-"industry": "Resources, Energy & Engineering",
-"sub": "Mining and geology consultancy",
-"parent": "ERM",
-"hq": "Perth",
-"cities": [
-"Perth"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://erm.wd3.myworkdayjobs.com/ERM_Careers",
-"system": "Workday",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://erm.wd3.myworkdayjobs.com/ERM_Careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.csaglobal.com"
-},
-{
 "name": "Atlas Arteria",
 "full_name": "",
 "aliases": [],
@@ -119230,35 +117670,6 @@
 "website": "https://www.atlasarteria.com"
 },
 {
-"name": "Port Authority of NSW",
-"full_name": "",
-"aliases": [],
-"nature": "au.state",
-"industry": "Resources, Energy & Engineering",
-"sub": "Port authority",
-"parent": "",
-"hq": "Sydney",
-"cities": [
-"Sydney"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.portauthoritynsw.com.au/careers",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.portauthoritynsw.com.au/careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.portauthoritynsw.com.au"
-},
-{
 "name": "Spatial Services NSW",
 "full_name": "",
 "aliases": [],
@@ -119266,7 +117677,7 @@
 "industry": "Resources, Energy & Engineering",
 "sub": "Land mapping and surveying",
 "parent": "",
-"hq": "Sydney",
+"hq": "Bathurst",
 "cities": [
 "Sydney"
 ],
@@ -119543,7 +117954,9 @@
 "name": "Egis Australia",
 "full_name": "",
 "aliases": [
-"Egis"
+"Egis",
+"Engeny Water Management",
+"Engeny"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
@@ -119931,7 +118344,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.reeds.com.au"
+"website": "https://www.reedsconsulting.com.au"
 },
 {
 "name": "Craig & Rhodes",
@@ -119961,10 +118374,11 @@
 "website": "https://www.craigrhodes.com.au"
 },
 {
-"name": "AAM Group",
+"name": "Woolpert",
 "full_name": "",
 "aliases": [
-"AAM"
+"AAM",
+"AAM Group"
 ],
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",

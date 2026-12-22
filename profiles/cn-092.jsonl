@@ -35,13 +35,13 @@
 {"name": "彤程新材", "industries": ["chemicals", "semiconductor", "materials"], "business": "轮胎用酚醛树脂、光刻胶与可降解材料", "intro": "彤程新材总部位于上海，以橡胶用酚醛树脂为传统主业，控股半导体光刻胶企业北京科华，产品还包括显示面板光刻胶和PBAT可降解材料。", "founded": 1999}
 {"name": "圣泉集团", "industries": ["chemicals", "materials", "battery"], "business": "酚醛树脂、呋喃树脂、电子级树脂与生物质材料", "intro": "圣泉集团位于济南章丘，以铸造用呋喃树脂和酚醛树脂起步，产品延伸到电子树脂、多孔碳等电子与电池材料，并从秸秆中提取木质素、纤维素等生物质产品。", "founded": 1979, "standing": ["single_champion"]}
 {"name": "道恩股份", "industries": ["materials", "chemicals"], "business": "改性塑料、热塑性弹性体与色母粒的生产", "intro": "道恩股份位于山东龙口，属于道恩集团，主要产品包括动态硫化热塑性弹性体TPV、增强增韧改性塑料和色母粒，用于汽车、家电等行业。", "founded": 2002}
-{"name": "红宝丽", "industries": ["chemicals", "materials"], "business": "聚氨酯硬泡组合聚醚、异丙醇胺和环氧丙烷", "intro": "红宝丽位于南京高淳，主要产品为冰箱冷柜保温用硬泡组合聚醚，以及用于水泥外加剂、医药等领域的异丙醇胺，并向上游环氧丙烷延伸。"}
+{"name": "红宝丽", "industries": ["chemicals", "materials"], "business": "聚氨酯硬泡组合聚醚、异丙醇胺和环氧丙烷", "intro": "红宝丽位于南京高淳，主要产品为冰箱冷柜保温用硬泡组合聚醚，以及用于水泥外加剂、医药等领域的异丙醇胺，并向上游环氧丙烷延伸。", "founded": 1987}
 {"name": "建龙微纳", "industries": ["materials", "chemicals"], "business": "分子筛吸附剂与催化剂的研发、生产和销售", "intro": "建龙微纳位于洛阳，主要产品为制氧、制氢等气体分离用分子筛原粉、活化粉和成型分子筛，应用于工业气体、医疗制氧和尾气脱硝等领域。", "founded": 1998, "standing": ["little_giant"]}
 {"name": "凯赛生物", "industries": ["biotech", "materials", "chemicals"], "business": "长链二元酸、生物基戊二胺和生物基聚酰胺", "intro": "凯赛生物总部位于上海，以生物法生产长链二元酸而为业内所知，并开发生物基戊二胺和生物基聚酰胺，产品用于尼龙、香料、涂料和复合材料等。", "founded": 2000, "standing": ["single_champion"]}
 {"name": "华恒生物", "industries": ["biotech", "chemicals"], "business": "丙氨酸、缬氨酸等氨基酸及生物基产品的发酵生产", "intro": "华恒生物总部位于合肥，以微生物发酵和酶法生产氨基酸，主要产品为L-丙氨酸、L-缬氨酸和泛酸钙，用于日化、饲料营养和医药等领域。", "founded": 2005, "standing": ["single_champion"]}
 {"name": "蓝晓科技", "industries": ["materials", "chemicals", "environment"], "business": "吸附分离树脂及配套系统装置、技术服务", "intro": "蓝晓科技位于西安，主要产品为吸附与离子交换树脂，应用于生物医药、盐湖提锂、金属提取、超纯水制备和食品加工等领域。", "founded": 2001}
 {"name": "万盛股份", "industries": ["chemicals", "materials"], "business": "磷系阻燃剂、胺助剂等功能性精细化学品", "intro": "万盛股份位于浙江临海，主要产品为有机磷系阻燃剂，用于工程塑料和聚氨酯泡沫，并生产特种胺、涂料助剂等精细化学品。"}
-{"name": "皇马科技", "industries": ["chemicals"], "business": "特种表面活性剂与高性能聚醚的研发和生产", "intro": "皇马科技位于绍兴上虞，以环氧乙烷、环氧丙烷衍生的特种表面活性剂为主业，产品用于有机硅、印染、涂料、水处理和农化等行业。"}
+{"name": "皇马科技", "industries": ["chemicals"], "business": "特种表面活性剂与高性能聚醚的研发和生产", "intro": "皇马科技位于绍兴上虞，以环氧乙烷、环氧丙烷衍生的特种表面活性剂为主业，产品用于有机硅、印染、涂料、水处理和农化等行业。", "founded": 2003}
 {"name": "赞宇科技", "industries": ["chemicals", "beauty"], "business": "表面活性剂、油脂化学品及洗护用品代工", "intro": "赞宇科技总部位于杭州，由科研院所转制而来，主要产品包括AES、磺酸等日化用表面活性剂和硬脂酸等油脂化学品，供应洗涤与个人护理用品企业。", "founded": 2000}
 {"name": "联化科技", "industries": ["chemicals", "pharma", "cro"], "business": "农药、医药原料药及中间体的定制研发与生产", "intro": "联化科技位于台州黄岩，以为国际植保和制药企业提供中间体与原药的定制生产为主要业务模式，并经营功能化学品和设备与工程服务。", "founded": 1985}
 {"name": "利尔化学", "industries": ["chemicals"], "business": "草铵膦、毕克草、毒莠定等除草剂原药与制剂", "intro": "利尔化学总部位于四川绵阳，由中国工程物理研究院所属单位控股，以氯代吡啶类除草剂和草铵膦为主要产品，并经营农药制剂和化工中间体。", "founded": 1993, "ownership": "state"}

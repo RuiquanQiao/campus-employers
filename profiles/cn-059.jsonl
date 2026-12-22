@@ -57,4 +57,4 @@
 {"name": "江森自控中国", "industries": ["machinery", "robotics", "iot"], "business": "楼宇自控、中央空调、消防与安防系统", "intro": "江森自控的中国业务。公司1885年由电动室温控制器发明人沃伦·约翰逊创立，中央空调品牌为约克，2016年与泰科合并后增加了消防安防业务。", "founded": 1885}
 {"name": "三菱重工中国", "industries": ["machinery", "power_equipment", "aerospace", "shipbuilding"], "business": "燃气轮机、工业机械、空调与物流设备", "intro": "日本三菱重工业的中国子公司。公司始于1884年的长崎造船业务，产品有燃气轮机、压缩机、叉车、空调、船舶和航空航天装备。", "founded": 1884}
 {"name": "奥的斯中国", "industries": ["machinery"], "business": "电梯、自动扶梯的制造、安装与维保", "intro": "美国奥的斯公司的中国业务。公司1853年由安全电梯发明人伊莱沙·奥的斯创立，2020年从联合技术公司分拆独立，在中国另有西子奥的斯等企业。", "founded": 1853}
-{"name": "蒂森克虏伯电梯中国", "industries": ["machinery"], "business": "电梯、自动扶梯、登机桥的制造与维保", "intro": "原德国蒂森克虏伯集团的电梯业务，2020年售予安宏资本与Cinven牵头的财团后独立，现名蒂升电梯（TK Elevator），在上海松江、中山设有工厂。"}
+{"name": "蒂升电梯", "industries": ["machinery"], "business": "电梯、自动扶梯、登机桥的制造与维保", "intro": "原德国蒂森克虏伯集团的电梯业务，2020年售予安宏资本与Cinven牵头的财团后独立，现名蒂升电梯（TK Elevator），在上海松江、中山设有工厂。"}

@@ -36,7 +36,7 @@
 {"name": "道达尔能源中国", "industries": ["oil_gas", "power", "solar"], "business": "润滑油、液化天然气、成品油与新能源发电", "intro": "法国能源公司道达尔能源的中国业务。公司始于1924年，2021年由道达尔更为现名，在中国经营润滑油、加油站、天然气和分布式光伏等业务。", "founded": 1924}
 {"name": "bp中国", "industries": ["oil_gas", "chemicals"], "business": "成品油零售、润滑油、天然气与电动汽车充电", "intro": "英国能源公司bp的中国业务。bp始于1909年的英波石油公司，旗下润滑油品牌为嘉实多，在中国与中国石油合资经营加油站，与滴滴合资经营充电业务。", "founded": 1909}
 {"name": "日立能源中国", "industries": ["power_equipment"], "business": "变压器、高压开关、直流输电与电网自动化", "intro": "日立集团的电网业务公司，由ABB电网业务转入日立后成立，2021年由日立ABB电网更为现名，产品有电力变压器、高压开关和高压直流输电设备。"}
-{"name": "西门子歌美飒", "industries": ["wind", "power_equipment"], "business": "陆上与海上风电机组的制造、安装与运维", "intro": "西门子能源旗下的风电企业，2017年由西门子风电业务与西班牙歌美飒合并而成，生产陆上和海上风力发电机组，在天津设有生产基地。", "founded": 2017}
+{"name": "西门子歌美飒", "industries": ["wind", "power_equipment"], "business": "陆上与海上风电机组的制造、安装与运维", "intro": "西门子能源（现名Omterra）旗下的风电企业，2017年由西门子风电业务与西班牙歌美飒合并而成，生产陆上和海上风力发电机组，在天津设有生产基地。", "founded": 2017}
 {"name": "维斯塔斯中国", "industries": ["wind", "power_equipment"], "business": "风力发电机组的设计、制造、安装与运维", "intro": "丹麦风电设备制造商维斯塔斯的中国业务。公司创立于1945年，1979年开始生产风力发电机，在天津设有风机制造基地。", "founded": 1945}
 {"name": "罗格朗中国", "industries": ["power_equipment", "iot"], "business": "开关插座、低压配电、综合布线与智能家居系统", "intro": "法国罗格朗集团的中国业务，总部位于法国利摩日，专营建筑电气与数字基础设施产品，在中国经营罗格朗、BTicino、卡博菲、视得安等品牌。"}
 {"name": "泰科电子中国", "industries": ["components", "auto_parts"], "business": "连接器、传感器、继电器与线缆组件", "intro": "泰科电子（TE Connectivity）的中国业务，2007年从泰科国际分拆独立，前身包括连接器企业AMP，产品用于汽车、工业设备、数据通信和医疗。"}

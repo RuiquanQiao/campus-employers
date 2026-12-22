@@ -30,7 +30,7 @@
 {"name": "星宇股份", "industries": ["auto_parts"], "business": "汽车前照灯、后组合灯等车灯总成", "intro": "星宇股份由周晓萍创立，自主生产 LED、矩阵式和 DLP 前大灯及尾灯，为德系、日系合资车企和自主新能源品牌配套，并在塞尔维亚设厂。", "founded": 1993}
 {"name": "科博达", "industries": ["auto_parts", "electronics"], "business": "车灯控制器、电机控制器与车载电子电器", "intro": "科博达由柯桂华创立，以汽车灯光控制器为代表产品，长期为大众集团旗下品牌供货，并扩展至底盘控制器和域控制器。", "founded": 2003}
 {"name": "保隆科技", "industries": ["auto_parts"], "business": "轮胎气压监测系统、气门嘴、传感器与空气悬架", "intro": "保隆科技由陈洪凌、张祖秋创立，以气门嘴起家，与德国霍富合资设立 TPMS 企业保富电子，并向整车企业供应空气弹簧和车用传感器。", "founded": 1997}
-{"name": "继峰股份", "industries": ["auto_parts"], "business": "乘用车座椅总成、头枕扶手与商用车座椅系统", "intro": "继峰股份由王义平家族创立，以座椅头枕、扶手为传统产品，收购德国座椅企业格拉默（Grammer）后，扩展至商用车座椅和乘用车座椅总成。"}
+{"name": "继峰股份", "industries": ["auto_parts"], "business": "乘用车座椅总成、头枕扶手与商用车座椅系统", "intro": "继峰股份由王义平家族创立，以座椅头枕、扶手为传统产品，收购德国座椅企业格拉默（Grammer）后，扩展至商用车座椅和乘用车座椅总成。", "founded": 1996}
 {"name": "文灿股份", "industries": ["auto_parts", "metals"], "business": "铝合金高压、低压与重力铸造汽车结构件", "intro": "文灿集团由唐杰雄、唐杰邦兄弟控制，以车身结构件高压铸造见长，收购法国百炼集团后增加制动系统铸件业务，并采用大型一体化压铸工艺。", "founded": 1998}
 {"name": "旭升集团", "industries": ["auto_parts", "metals"], "business": "新能源汽车铝合金压铸、锻造与挤压零部件", "intro": "旭升集团由徐旭东创立，较早成为特斯拉的铝合金零部件供应商，产品包括传动系统壳体、电池系统部件和底盘件。", "founded": 2003}
 {"name": "中鼎股份", "industries": ["auto_parts", "chemicals"], "business": "汽车橡胶密封件、减震件、空气悬架与流体管路", "intro": "中鼎股份位于安徽宁国，以橡胶密封件起家，先后收购德国 KACO、AMK 和 TFH 等企业，业务扩展至空气悬架与热管理管路。", "founded": 1980}
@@ -38,8 +38,8 @@
 {"name": "凌云股份", "industries": ["auto_parts"], "business": "车身安全结构件、热成形件与汽车管路", "intro": "凌云股份位于河北涿州，隶属中国兵器工业集团，生产辊压与热成形车身件、电池壳和流体管路，旗下有德国企业 WAG，另有市政塑料管道业务。"}
 {"name": "华阳集团", "industries": ["auto_parts", "electronics"], "business": "车载中控屏、抬头显示、无线充电与精密压铸", "intro": "华阳集团以影音光盘机芯等精密电子部件起家，后转向汽车电子，产品包括抬头显示（HUD）、数字仪表、屏显示和座舱域控制器。", "founded": 1993}
 {"name": "岱美股份", "industries": ["auto_parts"], "business": "汽车遮阳板、头枕、顶棚与内饰面料", "intro": "岱美股份由姜银台家族创立，以遮阳板为代表产品，曾收购法国 Motus 的遮阳板业务，主要为通用、福特等整车企业配套。"}
-{"name": "常熟汽饰", "industries": ["auto_parts"], "business": "汽车门内护板、仪表板与天窗遮阳板", "intro": "常熟汽饰由罗小春创立，专营乘用车内饰总成，并与国外内饰企业合资设厂，主要客户包括一汽-大众、北京奔驰和奇瑞。"}
-{"name": "双林股份", "industries": ["auto_parts", "robotics"], "business": "座椅水平驱动器、轮毂轴承、内外饰与丝杠", "intro": "双林股份由邬建斌家族控制，座椅调节用水平驱动器和轮毂轴承为主要产品，并依托传动技术研发人形机器人用滚柱丝杠。"}
+{"name": "常熟汽饰", "industries": ["auto_parts"], "business": "汽车门内护板、仪表板与天窗遮阳板", "intro": "常熟汽饰由罗小春创立，专营乘用车内饰总成，并与国外内饰企业合资设厂，主要客户包括一汽-大众、北京奔驰和奇瑞。", "founded": 1996}
+{"name": "双林股份", "industries": ["auto_parts", "robotics"], "business": "座椅水平驱动器、轮毂轴承、内外饰与丝杠", "intro": "双林股份由邬建斌家族控制，座椅调节用水平驱动器和轮毂轴承为主要产品，并依托传动技术研发人形机器人用滚柱丝杠。", "founded": 1987}
 {"name": "精锻科技", "industries": ["auto_parts", "machinery"], "business": "差速器锥齿轮、结合齿齿轮与电机轴等精锻件", "intro": "精锻科技由夏汉关领导创办，以冷温热精密锻造工艺生产汽车差速器锥齿轮，为大众、GKN、博格华纳等整车和零部件企业供货。", "founded": 1992, "standing": ["single_champion"]}
 {"name": "万里扬", "industries": ["auto_parts", "battery"], "business": "商用车与乘用车变速器及储能电站运营", "intro": "万里扬由黄河清创立，以中轻型卡车变速器起家，收购奇瑞变速箱资产后进入乘用车 CVT 领域，另经营电网侧独立储能电站。"}
 {"name": "法士特", "industries": ["auto_parts", "machinery"], "business": "重型汽车变速器、缓速器与齿轮", "intro": "法士特总部位于西安，前身为陕西汽车齿轮厂，以“法士特”品牌重型卡车变速器为国内主要重卡企业配套，主要经营实体由其与潍柴动力合资持有。", "founded": 1968, "standing": ["single_champion"]}

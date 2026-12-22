@@ -45,7 +45,7 @@
 {"name": "四川省机场集团", "industries": ["aviation"], "business": "机场运营、航空地面服务与机场商业", "intro": "四川省属国有机场企业，管理成都双流、成都天府两座国际机场和省内多个支线机场。"}
 {"name": "四川文化产业投资集团", "industries": ["culture", "private_equity", "entertainment"], "business": "文化产业投资、文化项目开发与运营", "intro": "四川省属国有文化投资企业，从事文化产业投资、文化园区与文化项目的开发经营。"}
 {"name": "四川省交通建设集团", "industries": ["construction"], "business": "公路、桥梁、隧道与市政工程施工", "intro": "蜀道投资集团体系内的交通工程施工企业，主要承担四川省内高速公路、桥梁和隧道等项目的建设。"}
-{"name": "四川省盐业总公司", "industries": ["food", "retail"], "business": "食盐生产、配送与调味品销售", "intro": "前身为1950年设立的中国盐业公司西南区公司，现为四川省盐业集团，承担省内食盐供应和应急储备。", "founded": 1950}
+{"name": "四川省盐业集团", "industries": ["food", "retail"], "business": "食盐生产、配送与调味品销售", "intro": "四川省盐业集团原名四川省盐业总公司，前身为1950年设立的中国盐业公司西南区公司，承担省内食盐供应和应急储备。", "founded": 1950}
 {"name": "四川省商业投资集团", "industries": ["retail", "food", "logistics"], "business": "粮油、食品、医药等商品的流通与供应链", "intro": "四川省属国有商贸流通企业，由省内商业系统的国有企业整合组建，从事粮油食品、冷链物流和大宗商品供应链业务。"}
 {"name": "四川省旅游投资集团", "industries": ["travel", "culture"], "business": "酒店、景区经营与文旅项目投资", "intro": "四川省属国有旅游投资企业，从事省内旅游资源的整合开发，经营成都锦江宾馆等酒店和旅游项目。"}
 {"name": "四川省金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、融资担保与产业基金", "intro": "四川省属国有金融控股企业，从事金融机构股权投资与管理，并为省内企业提供融资担保、基金等服务。"}
