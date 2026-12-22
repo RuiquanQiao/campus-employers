@@ -663,7 +663,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 8303",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sbigroup.co.jp/company/recruit/fresh/guideline.html",
@@ -876,16 +876,18 @@
 "website": "https://www.jibunbank.co.jp"
 },
 {
-"name": "SBI Sumishin Net Bank",
-"full_name": "住信SBIネット銀行株式会社",
+"name": "Docomo SMTB Net Bank",
+"full_name": "株式会社ドコモSMTBネット銀行",
 "aliases": [
 "住信SBIネット銀行",
-"NEOBANK"
+"NEOBANK",
+"住信SBIネット銀行株式会社",
+"SBI Sumishin Net Bank"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Online bank",
-"parent": "",
+"parent": "NTT Docomo",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -1790,7 +1792,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Consumer finance",
-"parent": "",
+"parent": "Mitsubishi UFJ Financial Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -2027,7 +2029,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Procrea Holdings",
 "hq": "Aomori",
 "cities": [
 "Aomori",
@@ -3120,12 +3122,14 @@
 "website": "https://www.taikobank.jp"
 },
 {
-"name": "Hachijuni Bank",
-"full_name": "株式会社八十二銀行",
+"name": "Hachijuni Nagano Bank",
+"full_name": "株式会社八十二長野銀行",
 "aliases": [
 "八十二銀行",
 "Nagano Bank",
-"長野銀行"
+"長野銀行",
+"株式会社八十二銀行",
+"Hachijuni Bank"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -4496,7 +4500,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Second-tier regional bank",
-"parent": "",
+"parent": "Fukuoka Financial Group",
 "hq": "Fukuoka",
 "cities": [
 "Fukuoka"
@@ -7485,16 +7489,17 @@
 },
 {
 "name": "Sumitomo Mitsui Construction",
-"full_name": "三井住友建設株式会社",
+"full_name": "アルソシア建設株式会社",
 "aliases": [
 "三井住友建設",
 "SMCC",
-"三井住友建设"
+"三井住友建设",
+"三井住友建設株式会社"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor (mid-tier)",
-"parent": "",
+"parent": "Infroneer Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -7504,7 +7509,7 @@
 "Sendai",
 "Sapporo"
 ],
-"listed": "TSE 1821",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.arsocia-recruit.jp/",
@@ -7693,7 +7698,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor (mid-tier)",
-"parent": "",
+"parent": "Sekisui House",
 "hq": "Osaka",
 "cities": [
 "Osaka",
@@ -7851,7 +7856,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor (marine civil)",
-"parent": "",
+"parent": "Taisei",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -8069,7 +8074,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor (mid-tier)",
-"parent": "",
+"parent": "Tobishima Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -8610,15 +8615,16 @@
 },
 {
 "name": "Nippon Road",
-"full_name": "株式会社NIPPON ROAD",
+"full_name": "日本道路株式会社",
 "aliases": [
 "日本道路",
-"NIPPON ROAD"
+"NIPPON ROAD",
+"株式会社NIPPON ROAD"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Road paving contractor",
-"parent": "",
+"parent": "Shimizu",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -8626,7 +8632,7 @@
 "Nagoya",
 "Fukuoka"
 ],
-"listed": "TSE 1884",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.nipponroad.co.jp/recruit/fresh/internship/",
@@ -8974,10 +8980,12 @@
 "website": "https://www.kandenko.co.jp"
 },
 {
-"name": "Kyudenko",
-"full_name": "株式会社九電工",
+"name": "Kraftia",
+"full_name": "株式会社クラフティア",
 "aliases": [
-"九電工"
+"九電工",
+"株式会社九電工",
+"Kyudenko"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -9221,20 +9229,21 @@
 },
 {
 "name": "Sumitomo Densetsu",
-"full_name": "住友電設株式会社",
+"full_name": "セムリンクス株式会社",
 "aliases": [
-"住友電設"
+"住友電設",
+"住友電設株式会社"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Electrical installation contractor",
-"parent": "",
+"parent": "Daiwa House Industry",
 "hq": "Osaka",
 "cities": [
 "Osaka",
 "Tokyo"
 ],
-"listed": "TSE 1949",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sem.co.jp/recruit/info/fresh/",
@@ -9798,15 +9807,17 @@
 "website": "https://www.takada.co.jp"
 },
 {
-"name": "Fuji Furukawa Engineering & Construction",
-"full_name": "富士古河E&C株式会社",
+"name": "Fuji Electric E&C",
+"full_name": "富士電機E&C株式会社",
 "aliases": [
-"富士古河E&C"
+"富士古河E&C",
+"富士古河E&C株式会社",
+"Fuji Furukawa Engineering & Construction"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Electrical and mechanical installation contractor",
-"parent": "",
+"parent": "Fuji Electric",
 "hq": "Kawasaki",
 "cities": [
 "Kawasaki",
@@ -10354,10 +10365,12 @@
 "website": "https://www.kakoki.co.jp"
 },
 {
-"name": "Shinko Plantech",
-"full_name": "新興プランテック株式会社",
+"name": "Raiznext",
+"full_name": "レイズネクスト株式会社",
 "aliases": [
-"新興プランテック"
+"新興プランテック",
+"新興プランテック株式会社",
+"Shinko Plantech"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -10367,7 +10380,7 @@
 "cities": [
 "Yokohama"
 ],
-"listed": "",
+"listed": "TSE 6379",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -13900,12 +13913,12 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering consultancy holding company",
-"parent": "",
+"parent": "Tokio Marine Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 9161",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.nccnet.co.jp/recruit/graduate.html",
@@ -14163,14 +14176,14 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering consultancy (bridges)",
-"parent": "",
+"parent": "People, Dreams & Technologies Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
 "Osaka",
 "Nagoya"
 ],
-"listed": "TSE 9624",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.chodai.co.jp/recruit/graduate/",
@@ -14199,7 +14212,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Civil engineering consultancy",
-"parent": "",
+"parent": "E・J Holdings",
 "hq": "Okayama",
 "cities": [
 "Okayama",
@@ -14298,7 +14311,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Surveying, geospatial and environmental consultancy",
-"parent": "",
+"parent": "Mirait One",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -14723,7 +14736,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Transport planning and civil engineering consultancy",
-"parent": "",
+"parent": "FC Holdings",
 "hq": "Fukuoka",
 "cities": [
 "Fukuoka",
@@ -14825,7 +14838,7 @@
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Geotechnical consultancy",
-"parent": "",
+"parent": "People, Dreams & Technologies Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -15614,9 +15627,10 @@
 },
 {
 "name": "IHI Infrastructure Systems",
-"full_name": "株式会社IHIインフラシステム",
+"full_name": "株式会社IHIインフラスクエア",
 "aliases": [
-"IHIインフラシステム"
+"IHIインフラシステム",
+"株式会社IHIインフラシステム"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -17315,11 +17329,11 @@
 "website": "https://www.tablemark.co.jp"
 },
 {
-"name": "Maruha Nichiro",
+"name": "Umios",
 "full_name": "マルハニチロ株式会社",
 "aliases": [
 "マルハニチロ",
-"Umios"
+"Maruha Nichiro"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -17784,12 +17798,14 @@
 "website": "https://www.hakutsuru.co.jp"
 },
 {
-"name": "Asahi Shuzo (Dassai)",
-"full_name": "旭酒造株式会社",
+"name": "Dassai",
+"full_name": "株式会社獺祭",
 "aliases": [
 "旭酒造",
 "獺祭",
-"獭祭"
+"獭祭",
+"旭酒造株式会社",
+"Asahi Shuzo (Dassai)"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -18705,10 +18721,11 @@
 },
 {
 "name": "Mitsui DM Sugar",
-"full_name": "三井DM製糖株式会社",
+"full_name": "DM三井製糖株式会社",
 "aliases": [
 "三井DM製糖",
-"三井製糖"
+"三井製糖",
+"三井DM製糖株式会社"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -19020,7 +19037,7 @@
 "Kobe",
 "Tokyo"
 ],
-"listed": "TSE 4928",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://recruit.noevirholdings.co.jp/recruit/newgraduate",
@@ -20799,7 +20816,7 @@
 "Kyoto",
 "Tokyo"
 ],
-"listed": "TSE 3591",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://career.wacoal.co.jp/",
@@ -21390,7 +21407,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Interior goods retail",
-"parent": "",
+"parent": "Ain Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -22093,7 +22110,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Baby goods retail",
-"parent": "",
+"parent": "York Holdings",
 "hq": "Osaka",
 "cities": [
 "Osaka",
@@ -22128,7 +22145,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Convenience stores",
-"parent": "",
+"parent": "Mitsubishi Corporation and KDDI",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -22930,7 +22947,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Drugstores",
-"parent": "",
+"parent": "Tsuruha Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -22964,7 +22981,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Drugstores",
-"parent": "",
+"parent": "Aeon",
 "hq": "Sapporo",
 "cities": [
 "Sapporo"
@@ -24150,7 +24167,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 2702",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://fc-career.mcdonalds-online.com/",
@@ -24540,10 +24557,12 @@
 "website": "https://www.ringerhut.co.jp"
 },
 {
-"name": "Torikizoku Holdings",
-"full_name": "株式会社トリキバーズ",
+"name": "Eternal Hospitality Group",
+"full_name": "株式会社エターナルホスピタリティグループ",
 "aliases": [
-"鳥貴族"
+"鳥貴族",
+"株式会社トリキバーズ",
+"Torikizoku Holdings"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -24667,39 +24686,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.greenhouse.co.jp"
-},
-{
-"name": "Nippon Restaurant Enterprise",
-"full_name": "株式会社日本レストランエンタプライズ",
-"aliases": [
-"NRE",
-"日本レストランエンタプライズ",
-"駅弁"
-],
-"nature": "jp.company",
-"industry": "Consumer & Retail",
-"sub": "Station restaurants & ekiben",
-"parent": "East Japan Railway",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.jr-cross.co.jp/recruit/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.jr-cross.co.jp/recruit/"
-],
-"checked": "2026-12",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "Gourmet Kineya",
@@ -25979,7 +25965,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 4331",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.tgn.co.jp/recruit/",
@@ -26103,7 +26089,7 @@
 "nature": "jp.company",
 "industry": "Consumer & Retail",
 "sub": "Supermarkets",
-"parent": "",
+"parent": "Trial Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -26509,10 +26495,11 @@
 },
 {
 "name": "Sato Foods",
-"full_name": "佐藤食品工業株式会社",
+"full_name": "サトウ食品株式会社",
 "aliases": [
 "サトウ食品",
-"サトウのごはん"
+"サトウのごはん",
+"佐藤食品工業株式会社"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -26522,7 +26509,7 @@
 "cities": [
 "Niigata"
 ],
-"listed": "",
+"listed": "TSE 2923",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.satosyokuhin.co.jp/recruit/",
@@ -26669,43 +26656,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.naris.co.jp"
-},
-{
-"name": "Daio Paper (Elleair)",
-"full_name": "大王製紙株式会社",
-"aliases": [
-"大王製紙",
-"エリエール",
-"Elleair",
-"大王制纸"
-],
-"nature": "jp.company",
-"industry": "Consumer & Retail",
-"sub": "Tissue & hygiene products",
-"parent": "",
-"hq": "Shikokuchuo",
-"cities": [
-"Tokyo",
-"Shikokuchuo"
-],
-"listed": "TSE 3880",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.daio-paper.co.jp/recruit/",
-"system": "",
-"hires": [
-"graduate",
-"experienced"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.daio-paper.co.jp/recruit/",
-"https://recruit.daio-paper.co.jp/saiyou/information/index.html"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.daio-paper.co.jp"
 },
 {
 "name": "Seiko Watch",
@@ -29463,7 +29413,7 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Semiconductor materials and specialty chemicals",
-"parent": "",
+"parent": "Japan Investment Corporation",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -31576,7 +31526,7 @@
 "Osaka",
 "Tokyo"
 ],
-"listed": "TSE 4215",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.takiron-ci.co.jp/recruit/",
@@ -32182,37 +32132,6 @@
 "website": "https://www.kyoeisteel.co.jp"
 },
 {
-"name": "Nippon Steel Stainless Steel",
-"full_name": "日鉄ステンレス株式会社",
-"aliases": [
-"日鉄ステンレス"
-],
-"nature": "jp.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Stainless steel",
-"parent": "Nippon Steel",
-"hq": "Tokyo",
-"cities": [
-"Tokyo",
-"Hikari",
-"Yawata"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "Nippon Yakin Kogyo",
 "full_name": "日本冶金工業株式会社",
 "aliases": [
@@ -32379,13 +32298,13 @@
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Specialty steel",
-"parent": "Kobe Steel",
+"parent": "Daido Steel",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
 "Toyama"
 ],
-"listed": "TSE 5476",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.koshuha.co.jp/recruit/",
@@ -32607,11 +32526,12 @@
 },
 {
 "name": "Mitsui Kinzoku",
-"full_name": "三井金属鉱業株式会社",
+"full_name": "三井金属株式会社",
 "aliases": [
 "Mitsui Mining & Smelting",
 "三井金属",
-"三井金属矿业"
+"三井金属矿业",
+"三井金属鉱業株式会社"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -33053,10 +32973,12 @@
 "website": "https://www.swcc.co.jp"
 },
 {
-"name": "Asahi Holdings",
-"full_name": "アサヒホールディングス株式会社",
+"name": "ARE Holdings",
+"full_name": "AREホールディングス株式会社",
 "aliases": [
-"アサヒプリテック"
+"アサヒプリテック",
+"アサヒホールディングス株式会社",
+"Asahi Holdings"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -33422,11 +33344,12 @@
 },
 {
 "name": "NGK Insulators",
-"full_name": "日本碍子株式会社",
+"full_name": "NGK株式会社",
 "aliases": [
 "NGK",
 "日本ガイシ",
-"日本碍子"
+"日本碍子",
+"日本碍子株式会社"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -33492,10 +33415,11 @@
 },
 {
 "name": "Shinagawa Refractories",
-"full_name": "品川リフラクトリーズ株式会社",
+"full_name": "品川リフラ株式会社",
 "aliases": [
 "品川リフラクトリーズ",
-"品川白煉瓦"
+"品川白煉瓦",
+"品川リフラクトリーズ株式会社"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -33759,21 +33683,22 @@
 },
 {
 "name": "Daiken",
-"full_name": "大建工業株式会社",
+"full_name": "DAIKEN株式会社",
 "aliases": [
 "大建工業",
-"DAIKEN"
+"DAIKEN",
+"大建工業株式会社"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Building materials",
-"parent": "",
+"parent": "Itochu",
 "hq": "Osaka",
 "cities": [
 "Osaka",
 "Tokyo"
 ],
-"listed": "TSE 7905",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.daiken.jp/recruit/internship/",
@@ -33934,7 +33859,10 @@
 "aliases": [
 "大王製紙",
 "エリエール",
-"大王制纸"
+"大王制纸",
+"Daio Paper (Elleair)",
+"Elleair",
+"大王製紙株式会社"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -34384,10 +34312,11 @@
 },
 {
 "name": "Moriroku",
-"full_name": "MORIROKUホールディングス株式会社",
+"full_name": "森六株式会社",
 "aliases": [
 "森六",
-"森六ホールディングス"
+"森六ホールディングス",
+"MORIROKUホールディングス株式会社"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -34449,10 +34378,11 @@
 },
 {
 "name": "Yodogawa Steel Works",
-"full_name": "株式会社淀川製鋼所",
+"full_name": "株式会社ヨドコウ",
 "aliases": [
 "淀川製鋼所",
-"ヨドコウ"
+"ヨドコウ",
+"株式会社淀川製鋼所"
 ],
 "nature": "jp.company",
 "industry": "Energy, Utilities & Materials",
@@ -34581,10 +34511,11 @@
 },
 {
 "name": "Dai-ichi Life Holdings",
-"full_name": "第一生命ホールディングス株式会社",
+"full_name": "株式会社第一ライフグループ",
 "aliases": [
 "第一生命HD",
-"第一生命控股"
+"第一生命控股",
+"第一生命ホールディングス株式会社"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -34990,7 +34921,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 8729",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sonyfg.co.jp/ja/recruit.html",
@@ -35334,9 +35265,10 @@
 },
 {
 "name": "Neo First Life",
-"full_name": "ネオファースト生命保険株式会社",
+"full_name": "第一ネオ生命保険株式会社",
 "aliases": [
-"ネオファースト生命"
+"ネオファースト生命",
+"ネオファースト生命保険株式会社"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -36033,9 +35965,10 @@
 },
 {
 "name": "E.design Insurance",
-"full_name": "イーデザイン損害保険株式会社",
+"full_name": "東京海上ダイレクト",
 "aliases": [
-"イーデザイン損保"
+"イーデザイン損保",
+"イーデザイン損害保険株式会社"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -36693,7 +36626,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Insurance agency",
-"parent": "",
+"parent": "Itochu",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -36726,7 +36659,7 @@
 "industry": "Banking & Financial Services",
 "sub": "Insurance agency",
 "parent": "",
-"hq": "Fukuoka",
+"hq": "Tokyo",
 "cities": [],
 "listed": "",
 "scale": "",
@@ -37283,12 +37216,12 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Securities",
-"parent": "",
+"parent": "Aizawa Securities Group",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 8708",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.aizawa.co.jp/recruit/",
@@ -38344,7 +38277,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "M&A advisory",
-"parent": "",
+"parent": "M&A Capital Partners",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -39110,15 +39043,17 @@
 "website": "https://www.tdasset.co.jp"
 },
 {
-"name": "Okasan Asset Management",
-"full_name": "岡三アセットマネジメント株式会社",
+"name": "SBI Okasan Asset Management",
+"full_name": "SBI岡三アセットマネジメント株式会社",
 "aliases": [
-"岡三アセット"
+"岡三アセット",
+"岡三アセットマネジメント株式会社",
+"Okasan Asset Management"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "Okasan Securities Group",
+"parent": "SBI Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -39555,10 +39490,11 @@
 },
 {
 "name": "Rheos Capital Works",
-"full_name": "レオス・キャピタルワークス株式会社",
+"full_name": "SBIレオス・キャピタルワークス株式会社",
 "aliases": [
 "レオス",
-"ひふみ投信"
+"ひふみ投信",
+"レオス・キャピタルワークス株式会社"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -39744,7 +39680,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Real estate asset management",
-"parent": "",
+"parent": "Sumitomo Mitsui Finance and Leasing",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -40650,9 +40586,10 @@
 },
 {
 "name": "Ricoh Leasing",
-"full_name": "リコーリース株式会社",
+"full_name": "リトレス株式会社",
 "aliases": [
-"リコーリース"
+"リコーリース",
+"リコーリース株式会社"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -40713,9 +40650,10 @@
 },
 {
 "name": "Sumitomo Mitsui Trust Panasonic Finance",
-"full_name": "三井住友トラスト・パナソニックファイナンス株式会社",
+"full_name": "SMTBリース株式会社",
 "aliases": [
-"三井住友トラスト・パナソニックファイナンス"
+"三井住友トラスト・パナソニックファイナンス",
+"三井住友トラスト・パナソニックファイナンス株式会社"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -40870,21 +40808,22 @@
 "website": "https://www.jt-corp.co.jp"
 },
 {
-"name": "ARUHI",
-"full_name": "アルヒ株式会社",
+"name": "SBI ARUHI",
+"full_name": "SBIアルヒ株式会社",
 "aliases": [
 "ARUHI",
-"アルヒ"
+"アルヒ",
+"アルヒ株式会社"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Mortgage lending",
-"parent": "",
+"parent": "SBI Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 7198",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sbiaruhi-group.jp/recruit",
@@ -41257,7 +41196,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Fintech",
-"parent": "",
+"parent": "SBI Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -41320,7 +41259,7 @@
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
 "sub": "Online brokerage",
-"parent": "Monex Group",
+"parent": "NTT Docomo",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -47306,7 +47245,7 @@
 },
 {
 "name": "Health Insurance Claims Review & Reimbursement Services",
-"full_name": "社会保険診療報酬支払基金",
+"full_name": "医療情報基盤・診療報酬審査支払機構",
 "aliases": [
 "支払基金",
 "社会保険診療報酬支払基金"
@@ -49564,38 +49503,6 @@
 "website": "https://www.rohm.co.jp"
 },
 {
-"name": "Lapis Technology",
-"full_name": "ラピステクノロジー株式会社",
-"aliases": [
-"LAPIS",
-"ラピス",
-"Lapis Semiconductor"
-],
-"nature": "jp.company",
-"industry": "Technology",
-"sub": "LSIs & microcontrollers",
-"parent": "Rohm",
-"hq": "Yokohama",
-"cities": [
-"Yokohama",
-"Miyazaki"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.lapis-tech.com/jp/"
-},
-{
 "name": "Tokyo Electron",
 "full_name": "東京エレクトロン株式会社",
 "aliases": [
@@ -50486,12 +50393,13 @@
 "website": "https://www.jem-net.co.jp"
 },
 {
-"name": "Ferrotec Holdings",
-"full_name": "株式会社フェローテックホールディングス",
+"name": "Ferrotec",
+"full_name": "株式会社フェローテック",
 "aliases": [
-"Ferrotec",
 "フェローテック",
-"磁控"
+"磁控",
+"株式会社フェローテックホールディングス",
+"Ferrotec Holdings"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -50824,11 +50732,13 @@
 "website": "https://www.cmk-corp.com"
 },
 {
-"name": "Nippon Mektron",
-"full_name": "日本メクトロン株式会社",
+"name": "Mektec",
+"full_name": "メクテック株式会社",
 "aliases": [
 "Mektron",
-"日本メクトロン"
+"日本メクトロン",
+"日本メクトロン株式会社",
+"Nippon Mektron"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -51523,7 +51433,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Connectors & aerospace electronics",
-"parent": "NEC",
+"parent": "",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -51627,7 +51537,7 @@
 "cities": [
 "Kyoto"
 ],
-"listed": "TSE 6640",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://corp.i-pex.com/ja/recruit/fresh/data",
@@ -52307,12 +52217,12 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Thermistors & temperature sensors",
-"parent": "",
+"parent": "Yageo",
 "hq": "Saitama",
 "cities": [
 "Saitama"
 ],
-"listed": "TSE 6957",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.shibaura-e.co.jp/recruit/",
@@ -52846,7 +52756,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Batteries & electronic components",
-"parent": "Fujitsu",
+"parent": "Silitech",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -53607,13 +53517,13 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Network & storage peripherals",
-"parent": "Melco Holdings",
+"parent": "",
 "hq": "Nagoya",
 "cities": [
 "Nagoya",
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 6676",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.buffalo.jp/recruit/fresh/internship.html",
@@ -53647,7 +53557,7 @@
 "cities": [
 "Kanazawa"
 ],
-"listed": "TSE 6916",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.iodata.jp/recruit/students/",
@@ -54956,12 +54866,12 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Optical instruments & positioning systems",
-"parent": "",
+"parent": "KKR & Co.",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 7732",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.topcon.co.jp/recruit/information/new-graduate/",
@@ -55917,11 +55827,12 @@
 },
 {
 "name": "Saitama Prefectural Hospitals",
-"full_name": "埼玉県病院局",
+"full_name": "地方独立行政法人埼玉県立病院機構",
 "aliases": [
 "埼玉県立病院",
 "埼玉県立がんセンター",
-"埼玉県立小児医療センター"
+"埼玉県立小児医療センター",
+"埼玉県病院局"
 ],
 "nature": "jp.government",
 "industry": "Healthcare & Life Sciences",
@@ -59877,7 +59788,7 @@
 "Saitama",
 "Chiba"
 ],
-"listed": "TSE 9707",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.unimat.co.jp/recruit/",
@@ -60060,7 +59971,7 @@
 "Osaka",
 "Tokyo"
 ],
-"listed": "TSE 6077",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -60602,40 +60513,6 @@
 "website": "https://www.msnw.co.jp"
 },
 {
-"name": "I&H",
-"full_name": "I&H株式会社",
-"aliases": [
-"阪神調剤薬局",
-"阪神調剤ホールディング"
-],
-"nature": "jp.company",
-"industry": "Healthcare & Life Sciences",
-"sub": "Dispensing pharmacy chain",
-"parent": "",
-"hq": "Ashiya",
-"cities": [
-"Kobe",
-"Osaka",
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Pharmacist"
-],
-"notes": "Pharmacist roles require a Japanese pharmacist licence",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "Kraft",
 "full_name": "クラフト株式会社",
 "aliases": [
@@ -60645,7 +60522,7 @@
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Dispensing pharmacy chain",
-"parent": "",
+"parent": "Ain Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -60682,7 +60559,7 @@
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Dispensing pharmacy chain",
-"parent": "",
+"parent": "Tokai Corp.",
 "hq": "Gifu",
 "cities": [
 "Gifu",
@@ -63152,7 +63029,7 @@
 "cities": [
 "Kyoto"
 ],
-"listed": "TSE 6641",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "http://nissin.jp/recruit/newgrads/",
@@ -63366,11 +63243,12 @@
 "website": "https://www.mirai.co.jp"
 },
 {
-"name": "Toshiba Mitsubishi-Electric Industrial Systems",
-"full_name": "東芝三菱電機産業システム株式会社",
+"name": "TMEIC",
+"full_name": "株式会社TMEIC",
 "aliases": [
-"TMEIC",
-"東芝三菱電機産業システム"
+"東芝三菱電機産業システム",
+"東芝三菱電機産業システム株式会社",
+"Toshiba Mitsubishi-Electric Industrial Systems"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -63768,11 +63646,13 @@
 "website": "https://www.otis.com/ja/jp/"
 },
 {
-"name": "Toshiba Carrier",
-"full_name": "東芝キヤリア株式会社",
+"name": "Nippon Carrier",
+"full_name": "日本キヤリア株式会社",
 "aliases": [
 "東芝キヤリア",
-"东芝开利"
+"东芝开利",
+"東芝キヤリア株式会社",
+"Toshiba Carrier"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -64665,20 +64545,19 @@
 "丰田自动织机"
 ],
 "nature": "jp.company",
-"industry": "Industrials, Aerospace & Defense",
-"sub": "Forklifts, textile machinery and compressors",
+"industry": "Transportation & Automotive",
+"sub": "Engines, compressors, forklifts and vehicle assembly",
 "parent": "Toyota Group",
 "hq": "Kariya",
 "cities": [
 "Kariya",
-"Takahama",
 "Obu",
 "Hekinan"
 ],
-"listed": "",
+"listed": "TSE 6201",
 "scale": "",
 "funding": "",
-"campus_site": "https://careersaiyo.toyota-shokki.co.jp/",
+"campus_site": "https://www.toyota-industries.com/careers/index.html",
 "system": "",
 "hires": [
 "graduate",
@@ -64687,12 +64566,11 @@
 "roles": [],
 "notes": "",
 "sources": [
-"https://careersaiyo.toyota-shokki.co.jp/",
-"https://saiyo.toyota-shokki.co.jp/recruit/index"
+"https://www.toyota-industries.com/careers/index.html"
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.toyota-shokki.co.jp"
+"website": "https://www.toyota-industries.com"
 },
 {
 "name": "Murata Machinery",
@@ -64933,10 +64811,12 @@
 "website": "https://www.nisseijushi.co.jp"
 },
 {
-"name": "Toyo Machinery & Metal",
-"full_name": "東洋機械金属株式会社",
+"name": "Toyo Innovex",
+"full_name": "TOYOイノベックス株式会社",
 "aliases": [
-"東洋機械金属"
+"東洋機械金属",
+"東洋機械金属株式会社",
+"Toyo Machinery & Metal"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -65703,14 +65583,14 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aircraft interiors and maintenance",
-"parent": "",
+"parent": "Bain Capital",
 "hq": "Tachikawa",
 "cities": [
 "Tachikawa",
 "Mitaka",
 "Murayama"
 ],
-"listed": "TSE 7408",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.jamco.co.jp/ja/recruit.html",
@@ -65739,12 +65619,12 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aircraft landing gear and heat exchangers",
-"parent": "",
+"parent": "Sumitomo Corporation",
 "hq": "Amagasaki",
 "cities": [
 "Amagasaki"
 ],
-"listed": "TSE 6355",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.spp.co.jp/employment/newgrad/index.html",
@@ -66066,7 +65946,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 290A",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.synspective.com/",
@@ -66129,7 +66009,7 @@
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Small satellites",
-"parent": "",
+"parent": "Axelspace Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -66451,10 +66331,12 @@
 "website": "https://www.j-eng.co.jp"
 },
 {
-"name": "Daihatsu Diesel",
-"full_name": "ダイハツディーゼル株式会社",
+"name": "Daihatsu Infinearth",
+"full_name": "ダイハツインフィニアース株式会社",
 "aliases": [
-"ダイハツディーゼル"
+"ダイハツディーゼル",
+"ダイハツディーゼル株式会社",
+"Daihatsu Diesel"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -66484,10 +66366,12 @@
 "website": "https://www.dhtd.co.jp"
 },
 {
-"name": "Niigata Power Systems",
-"full_name": "株式会社新潟原動機",
+"name": "IHI Power Systems",
+"full_name": "株式会社IHI原動機",
 "aliases": [
-"新潟原動機"
+"新潟原動機",
+"株式会社新潟原動機",
+"Niigata Power Systems"
 ],
 "nature": "jp.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -66862,7 +66746,7 @@
 "cities": [
 "Osaka"
 ],
-"listed": "",
+"listed": "TSE 6637",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.terasaki.co.jp/tj/saiyo/recruit/highschool/",
@@ -66895,7 +66779,7 @@
 "cities": [
 "Himeji"
 ],
-"listed": "TSE 6591",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.nishishiba.co.jp/nsdk/saiyo/info.htm",
@@ -67156,36 +67040,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.nidec.com/jp/nidec-machinetool/"
-},
-{
-"name": "Mitsubishi Mahindra Agricultural Machinery",
-"full_name": "三菱マヒンドラ農機株式会社",
-"aliases": [
-"三菱マヒンドラ農機",
-"三菱農機"
-],
-"nature": "jp.company",
-"industry": "Industrials, Aerospace & Defense",
-"sub": "Agricultural machinery",
-"parent": "Mahindra & Mahindra",
-"hq": "Matsue",
-"cities": [
-"Matsue"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
 },
 {
 "name": "Kitagawa Corporation",
@@ -68280,12 +68134,14 @@
 "website": "https://lifull.com"
 },
 {
-"name": "en Japan",
-"full_name": "エン・ジャパン株式会社",
+"name": "en Inc.",
+"full_name": "エン株式会社",
 "aliases": [
 "エン・ジャパン",
 "エン転職",
-"engage"
+"engage",
+"エン・ジャパン株式会社",
+"en Japan"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -69545,12 +69401,13 @@
 "website": "https://www.mynavi.jp"
 },
 {
-"name": "dely",
-"full_name": "dely株式会社",
+"name": "Kurashiru",
+"full_name": "クラシル株式会社",
 "aliases": [
 "デリー",
 "クラシル",
-"Kurashiru"
+"dely株式会社",
+"dely"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -69560,7 +69417,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 299A",
 "scale": "",
 "funding": "",
 "campus_site": "https://kurashiru.co.jp/news/update/recruit_matome",
@@ -69654,7 +69511,7 @@
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "Affiliate advertising & e-commerce support",
-"parent": "LY Corporation",
+"parent": "",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -72250,64 +72107,6 @@
 "website": "https://www.dimps.co.jp"
 },
 {
-"name": "Pokelabo",
-"full_name": "株式会社ポケラボ",
-"aliases": [
-"ポケラボ"
-],
-"nature": "jp.company",
-"industry": "Technology",
-"sub": "Mobile games",
-"parent": "Sega Sammy Holdings",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://pokelabo.co.jp"
-},
-{
-"name": "Bandai Namco Online",
-"full_name": "株式会社バンダイナムコオンライン",
-"aliases": [
-"バンダイナムコオンライン"
-],
-"nature": "jp.company",
-"industry": "Technology",
-"sub": "Online games",
-"parent": "Bandai Namco Holdings",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": ""
-},
-{
 "name": "Konami Amusement",
 "full_name": "株式会社コナミアミューズメント",
 "aliases": [
@@ -72929,18 +72728,20 @@
 "website": "https://www.ono-pharma.com/ja"
 },
 {
-"name": "Mitsubishi Tanabe Pharma",
-"full_name": "田辺三菱製薬株式会社",
+"name": "Tanabe Pharma",
+"full_name": "田辺ファーマ株式会社",
 "aliases": [
 "田辺三菱製薬",
 "田辺三菱",
 "MTPC",
-"田边三菱制药"
+"田边三菱制药",
+"田辺三菱製薬株式会社",
+"Mitsubishi Tanabe Pharma"
 ],
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
-"parent": "",
+"parent": "Bain Capital",
 "hq": "Osaka",
 "cities": [
 "Osaka",
@@ -73471,7 +73272,7 @@
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
-"parent": "",
+"parent": "Shionogi",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -73733,10 +73534,12 @@
 "website": "https://www.maruho.co.jp/"
 },
 {
-"name": "Asahi Kasei Pharma",
-"full_name": "旭化成ファーマ株式会社",
+"name": "Asahi Kasei Therapeutics",
+"full_name": "旭化成セラピューティクス株式会社",
 "aliases": [
-"旭化成ファーマ"
+"旭化成ファーマ",
+"旭化成ファーマ株式会社",
+"Asahi Kasei Pharma"
 ],
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
@@ -73947,7 +73750,7 @@
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals",
-"parent": "",
+"parent": "Suzuken",
 "hq": "Nagoya",
 "cities": [
 "Nagoya",
@@ -74280,7 +74083,7 @@
 "cities": [
 "Toyama"
 ],
-"listed": "",
+"listed": "TSE 4577",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.daitonet.co.jp/recruit/newgraduate/",
@@ -75951,7 +75754,7 @@
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Contract research (CRO)",
-"parent": "",
+"parent": "M3",
 "hq": "Tokyo",
 "cities": [
 "Tokyo",
@@ -77729,7 +77532,7 @@
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmaceuticals (dermatology)",
-"parent": "",
+"parent": "Astena Holdings",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -77887,12 +77690,12 @@
 "nature": "jp.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Biotech (regenerative medicine)",
-"parent": "Fujifilm Holdings",
+"parent": "Teijin",
 "hq": "Gamagori",
 "cities": [
 "Gamagori"
 ],
-"listed": "",
+"listed": "TSE 7774",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.jpte.co.jp/careers/outline/internship/",
@@ -78827,7 +78630,7 @@
 "cities": [
 "Naha"
 ],
-"listed": "",
+"listed": "TSE 9436",
 "scale": "",
 "funding": "",
 "campus_site": "https://corp.okinawa-cellular.jp/recruit/",
@@ -79518,7 +79321,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Commercial television (Kansai)",
-"parent": "",
+"parent": "Yomiuri Chukyo FS Broadcasting Holdings",
 "hq": "Osaka",
 "cities": [
 "Osaka"
@@ -79751,7 +79554,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Commercial television (Chukyo)",
-"parent": "",
+"parent": "Yomiuri Chukyo FS Broadcasting Holdings",
 "hq": "Nagoya",
 "cities": [
 "Nagoya"
@@ -80012,7 +79815,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional television and radio (Hokkaido)",
-"parent": "",
+"parent": "Yomiuri Chukyo FS Broadcasting Holdings",
 "hq": "Sapporo",
 "cities": [
 "Sapporo"
@@ -80213,7 +80016,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Regional television (Fukuoka)",
-"parent": "",
+"parent": "Yomiuri Chukyo FS Broadcasting Holdings",
 "hq": "Fukuoka",
 "cities": [
 "Fukuoka"
@@ -85170,7 +84973,11 @@
 "full_name": "株式会社博報堂",
 "aliases": [
 "博報堂",
-"博报堂"
+"博报堂",
+"Hakuhodo DY Media Partners",
+"博報堂DYメディアパートナーズ",
+"HDYMP",
+"株式会社博報堂DYメディアパートナーズ"
 ],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
@@ -85205,42 +85012,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.hakuhodo.co.jp"
-},
-{
-"name": "Hakuhodo DY Media Partners",
-"full_name": "株式会社博報堂DYメディアパートナーズ",
-"aliases": [
-"博報堂DYメディアパートナーズ",
-"HDYMP"
-],
-"nature": "jp.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Media buying and planning",
-"parent": "Hakuhodo DY Holdings",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://hakusuku.jp/recruit/information/internship/",
-"https://hakusuku.jp/recruit/information/internship/2026/winter/business_design/",
-"https://hakusuku.jp/recruit/information/internship/2026/winter/workshop_business_design",
-"https://hakusuku.jp/recruit/information/internship/2026/winter/workshop_business_design/",
-"https://hakusuku.jp/recruit/"
-],
-"website": "https://www.hakuhodody-media.co.jp"
 },
 {
 "name": "Daiko Advertising",
@@ -85516,7 +85287,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Interpublic Group",
+"parent": "Omnicom",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -85568,10 +85339,12 @@
 "website": "https://www.h-products.co.jp"
 },
 {
-"name": "Dentsu Tec",
-"full_name": "株式会社電通テック",
+"name": "Dentsu Promotion",
+"full_name": "株式会社電通プロモーション",
 "aliases": [
-"電通テック"
+"電通テック",
+"株式会社電通テック",
+"Dentsu Tec"
 ],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
@@ -85754,38 +85527,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.kyodo-pr.co.jp"
-},
-{
-"name": "Daiichi Kikaku",
-"full_name": "第一企画株式会社",
-"aliases": [
-"第一企画"
-],
-"nature": "jp.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Advertising agency",
-"parent": "",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://www.dik.co.jp/news/recruit202610/",
-"https://www.dik.co.jp/uncategorized/recruit/"
-],
-"website": "https://www.dik.co.jp"
 },
 {
 "name": "Oricom",
@@ -86546,7 +86287,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Music label",
-"parent": "",
+"parent": "JVCKenwood",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -86576,7 +86317,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Music label",
-"parent": "",
+"parent": "Faith",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -87092,11 +86833,12 @@
 "website": "https://www.ebc.co.jp"
 },
 {
-"name": "itv Ainan Broadcasting",
+"name": "Ai Television (itv)",
 "full_name": "あいテレビ株式会社",
 "aliases": [
 "itv",
-"あいテレビ"
+"あいテレビ",
+"itv Ainan Broadcasting"
 ],
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
@@ -87466,7 +87208,7 @@
 "nature": "jp.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Publishing (manga and light novels)",
-"parent": "",
+"parent": "Kodansha",
 "hq": "Tokyo",
 "cities": [
 "Tokyo"
@@ -87583,13 +87325,13 @@
 "website": "https://www.jics.or.jp"
 },
 {
-"name": "HIDA (formerly AOTS)",
+"name": "AOTS",
 "full_name": "一般財団法人海外産業人材育成協会",
 "aliases": [
 "HIDA",
-"AOTS",
 "海外産業人材育成協会",
-"Overseas Human Resources and Industry Development Association"
+"Overseas Human Resources and Industry Development Association",
+"HIDA (formerly AOTS)"
 ],
 "nature": "jp.nonprofit",
 "industry": "Nonprofit & Education",
@@ -89159,11 +88901,13 @@
 "website": "https://www.jiia.or.jp"
 },
 {
-"name": "Tokyo Foundation for Policy Research",
-"full_name": "公益財団法人東京財団政策研究所",
+"name": "Tokyo Foundation",
+"full_name": "東京財団",
 "aliases": [
 "東京財団",
-"东京财团"
+"东京财团",
+"公益財団法人東京財団政策研究所",
+"Tokyo Foundation for Policy Research"
 ],
 "nature": "jp.nonprofit",
 "industry": "Nonprofit & Education",
@@ -95906,7 +95650,7 @@
 "Tokyo",
 "Osaka"
 ],
-"listed": "TSE 3978",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.macromill.com/recruit/",
@@ -96725,7 +96469,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "",
+"listed": "TSE 438A",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -97001,9 +96745,10 @@
 },
 {
 "name": "Dai-ichi Life Research Institute",
-"full_name": "株式会社第一生命経済研究所",
+"full_name": "第一ライフ資産運用経済研究所",
 "aliases": [
-"第一生命経済研究所"
+"第一生命経済研究所",
+"株式会社第一生命経済研究所"
 ],
 "nature": "jp.company",
 "industry": "Professional Services",
@@ -97032,10 +96777,11 @@
 },
 {
 "name": "Japan Economic Research Institute",
-"full_name": "株式会社日本経済研究所",
+"full_name": "株式会社DBJ総合研究所",
 "aliases": [
 "日本経済研究所",
-"JERI"
+"JERI",
+"株式会社日本経済研究所"
 ],
 "nature": "jp.company",
 "industry": "Professional Services",
@@ -104379,7 +104125,7 @@
 "Nagoya",
 "Fukuoka"
 ],
-"listed": "TSE 1973",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.nesic.co.jp/recruit/index.html",
@@ -104680,10 +104426,11 @@
 },
 {
 "name": "NTT Data Intellilink",
-"full_name": "NTTデータ・インテリリンク株式会社",
+"full_name": "株式会社NTTデータ先端技術",
 "aliases": [
 "NTTデータ先端技術",
-"NTT DATA INTELLILINK"
+"NTT DATA INTELLILINK",
+"NTTデータ・インテリリンク株式会社"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -105218,11 +104965,15 @@
 "website": "https://www.tjsys.co.jp"
 },
 {
-"name": "TIS",
-"full_name": "TIS株式会社",
+"name": "TISI",
+"full_name": "TISI株式会社",
 "aliases": [
 "TIS",
-"TISインテックグループ"
+"TISインテックグループ",
+"TIS株式会社",
+"INTEC",
+"インテック",
+"株式会社インテック"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -105254,42 +105005,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.tis.co.jp"
-},
-{
-"name": "INTEC",
-"full_name": "株式会社インテック",
-"aliases": [
-"インテック"
-],
-"nature": "jp.company",
-"industry": "Technology",
-"sub": "System integrator",
-"parent": "TIS",
-"hq": "Toyama",
-"cities": [
-"Toyama",
-"Tokyo",
-"Osaka",
-"Nagoya"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.tisi.jp/recruit/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Systems engineer"
-],
-"notes": "",
-"sources": [
-"https://www.tisi.jp/recruit/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.intec.co.jp"
 },
 {
 "name": "AGREX",
@@ -105373,7 +105088,7 @@
 "Nagoya",
 "Fukuoka"
 ],
-"listed": "TSE 9719",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.scsk.jp/recruit/saiyo/index.html",
@@ -108118,7 +107833,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 3857",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.lac.co.jp/recruit/new-graduate/",
@@ -109076,10 +108791,11 @@
 },
 {
 "name": "Toyo Business Engineering",
-"full_name": "東洋ビジネスエンジニアリング株式会社",
+"full_name": "ビジネスエンジニアリング株式会社",
 "aliases": [
 "B-EN-G",
-"東洋ビジネスエンジニアリング"
+"東洋ビジネスエンジニアリング",
+"東洋ビジネスエンジニアリング株式会社"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -109338,9 +109054,10 @@
 },
 {
 "name": "Minori Solutions",
-"full_name": "株式会社 minori ソリューションズ",
+"full_name": "SCSK Minoriソリューションズ株式会社",
 "aliases": [
-"minoriソリューションズ"
+"minoriソリューションズ",
+"株式会社 minori ソリューションズ"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -109350,7 +109067,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 3822",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -109604,7 +109321,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 4312",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.cybernet.co.jp/recruit/",
@@ -110983,10 +110700,11 @@
 },
 {
 "name": "NI+C",
-"full_name": "日本情報通信株式会社",
+"full_name": "NTTインテグレーション株式会社",
 "aliases": [
 "日本情報通信",
-"NI+C"
+"NI+C",
+"日本情報通信株式会社"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -112353,7 +112071,7 @@
 "Osaka",
 "Nagoya"
 ],
-"listed": "TSE 7451",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.mitsubishi-shokuhin.com/recruit/",
@@ -112437,7 +112155,10 @@
 "full_name": "三菱商事ライフサイエンス株式会社",
 "aliases": [
 "三菱商事ライフサイエンス",
-"MCLS"
+"MCLS",
+"Mitsubishi Shoji Foodtech",
+"三菱商事フードテック",
+"三菱商事フードテック株式会社"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -113461,9 +113182,10 @@
 },
 {
 "name": "Marubeni Tetsugen",
-"full_name": "丸紅テツゲン株式会社",
+"full_name": "丸紅テツゲンメタルズ株式会社",
 "aliases": [
-"丸紅テツゲン"
+"丸紅テツゲン",
+"丸紅テツゲン株式会社"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -114788,9 +114510,10 @@
 },
 {
 "name": "Yuasa Trading",
-"full_name": "ユアサ商事株式会社",
+"full_name": "株式会社YUASA",
 "aliases": [
-"ユアサ商事"
+"ユアサ商事",
+"ユアサ商事株式会社"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -114954,9 +114677,10 @@
 },
 {
 "name": "Nichiden",
-"full_name": "ニチデン株式会社",
+"full_name": "株式会社日伝",
 "aliases": [
-"ニチデン"
+"ニチデン",
+"ニチデン株式会社"
 ],
 "nature": "jp.company",
 "industry": "Trading Companies",
@@ -115095,7 +114819,7 @@
 "Yokohama",
 "Tokyo"
 ],
-"listed": "TSE 3132",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.macnica.co.jp/recruit/recruiting_shinsotsu/internship/",
@@ -116286,40 +116010,6 @@
 "website": ""
 },
 {
-"name": "Mitsubishi Shoji Foodtech",
-"full_name": "三菱商事フードテック株式会社",
-"aliases": [
-"三菱商事フードテック"
-],
-"nature": "jp.company",
-"industry": "Trading Companies",
-"sub": "Food ingredients trading",
-"parent": "Mitsubishi Corporation",
-"hq": "Tokyo",
-"cities": [
-"Tokyo"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://recruit.mcls-ltd.com/entry/",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://recruit.mcls-ltd.com/entry/"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://recruit.mcls-ltd.com",
-"https://recruit.mcls-ltd.com/"
-],
-"website": "https://www.mcls-ltd.com/"
-},
-{
 "name": "Toyota Motor",
 "full_name": "トヨタ自動車株式会社",
 "aliases": [
@@ -116665,14 +116355,14 @@
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Trucks and buses",
-"parent": "",
+"parent": "ARCHION",
 "hq": "Hino",
 "cities": [
 "Hino",
 "Koga",
 "Tokyo"
 ],
-"listed": "TSE 7205",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.hino-recruit-ginou-highschool.net/",
@@ -117427,7 +117117,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Tyres and industrial rubber",
 "parent": "",
-"hq": "Tokyo",
+"hq": "Hiratsuka",
 "cities": [
 "Tokyo",
 "Hiratsuka",
@@ -117744,7 +117434,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Automotive systems (foreign supplier's local arm)",
 "parent": "Robert Bosch",
-"hq": "Tokyo",
+"hq": "Yokohama",
 "cities": [
 "Tokyo",
 "Yokohama",
@@ -117972,10 +117662,11 @@
 },
 {
 "name": "NOK",
-"full_name": "NOK株式会社",
+"full_name": "NOK Group株式会社",
 "aliases": [
 "NOK Corporation",
-"日本オイルシール工業"
+"日本オイルシール工業",
+"NOK株式会社"
 ],
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
@@ -121759,7 +121450,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 9179",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -122524,7 +122215,7 @@
 "Nagoya",
 "Tokyo"
 ],
-"listed": "TSE 9058",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://recruit.trancom.co.jp/",
@@ -122609,22 +122300,24 @@
 "website": "https://www.sbs-group.co.jp"
 },
 {
-"name": "Tonami Holdings",
-"full_name": "トナミホールディングス株式会社",
+"name": "JP Tonami Group",
+"full_name": "JPトナミグループ株式会社",
 "aliases": [
 "Tonami Transportation",
-"トナミ運輸"
+"トナミ運輸",
+"トナミホールディングス株式会社",
+"Tonami Holdings"
 ],
 "nature": "jp.company",
 "industry": "Transportation & Automotive",
 "sub": "Road freight",
-"parent": "",
+"parent": "Japan Post",
 "hq": "Takaoka",
 "cities": [
 "Takaoka",
 "Tokyo"
 ],
-"listed": "TSE 9070",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.tonami.co.jp/newgraduate/",
@@ -123004,7 +122697,7 @@
 "Tokyo",
 "Yokohama"
 ],
-"listed": "TSE 9066",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",

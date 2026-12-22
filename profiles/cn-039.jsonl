@@ -8,7 +8,7 @@
 {"name": "剑桥科技", "industries": ["telecom_equipment", "components"], "business": "宽带接入终端、无线网络设备与高速光模块", "intro": "剑桥科技（CIG）2005年创立于上海，以JDM和ODM模式为通信设备商制造家庭网关、无线接入点和交换机，后收购海外光模块业务。", "founded": 2005}
 {"name": "华工科技", "industries": ["machinery", "telecom_equipment", "components"], "business": "激光加工装备、光模块与温度传感器", "intro": "华工科技由华中科技大学的校办企业改制而来，旗下有华工激光、华工正源和华工高理，分别从事激光设备、光模块和传感器，后转由武汉市国资控股。", "founded": 1999, "ownership": "state"}
 {"name": "光库科技", "industries": ["components", "semiconductor"], "business": "光纤激光器件、光通讯器件与铌酸锂调制器", "intro": "光库科技2000年创立于珠海，以隔离器、光纤光栅等无源器件起家，收购Lumentum的铌酸锂调制器产品线后进入高速调制器领域，由华发集团控股。", "founded": 2000, "ownership": "state"}
-{"name": "博创科技", "industries": ["components", "telecom_equipment"], "business": "PLC光分路器、光模块与有源光缆", "intro": "博创科技起步于浙江嘉兴，以平面光波导分路器起家，后由长飞光纤控股并收购长芯盛，更名为长芯博创，产品用于电信网络和数据中心。", "founded": 2003}
+{"name": "长芯博创", "industries": ["components", "telecom_equipment"], "business": "PLC光分路器、光模块与有源光缆", "intro": "博创科技起步于浙江嘉兴，以平面光波导分路器起家，后由长飞光纤控股并收购长芯盛，更名为长芯博创，产品用于电信网络和数据中心。", "founded": 2003}
 {"name": "太辰光", "industries": ["components"], "business": "陶瓷插芯、MPO光纤连接器等光器件", "intro": "太辰光2000年创立于深圳，以光纤连接器及陶瓷插芯为主要产品，高密度光纤连接产品主要用于数据中心，以出口为主，长期为康宁供货。", "founded": 2000}
 {"name": "联特科技", "industries": ["telecom_equipment", "components"], "business": "电信网络与数据中心用光模块", "intro": "联特科技2011年创立于武汉，以波分复用光模块见长，产品覆盖10G至800G等多种速率，主要销往海外的设备商和网络内容客户。", "founded": 2011}
 {"name": "德科立", "industries": ["telecom_equipment", "components"], "business": "光收发模块、光放大器与光传输子系统", "intro": "德科立由从事光电器件的无锡企业发展而来，主要产品为长距离光模块、光纤放大器和传输子系统，供应通信设备商、运营商及数据中心客户。"}

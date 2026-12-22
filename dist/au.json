@@ -13463,7 +13463,7 @@
 "nature": "au.state",
 "industry": "Consumer, Health & Transport",
 "sub": "Rail operator",
-"parent": "",
+"parent": "Queensland Government",
 "hq": "Brisbane",
 "cities": [
 "Brisbane"
@@ -27719,8 +27719,8 @@
 "full_name": "Cancer Institute NSW",
 "aliases": [],
 "nature": "au.government",
-"industry": "Consumer, Health & Transport",
-"sub": "Health agency",
+"industry": "Government & Research",
+"sub": "Cancer control agency",
 "parent": "NSW Health",
 "hq": "Sydney",
 "cities": [
@@ -27732,7 +27732,7 @@
 "campus_site": "https://www.cancer.nsw.gov.au/research-and-data/grants/grants-we-ve-funded/career-support-grants/2023-career-support-funds-granted",
 "system": "",
 "hires": [
-"graduate"
+"experienced"
 ],
 "roles": [],
 "notes": "",
@@ -42114,11 +42114,12 @@
 "name": "ASC",
 "full_name": "ASC Pty Ltd",
 "aliases": [
-"Australian Submarine Corporation"
+"Australian Submarine Corporation",
+"ASC Pty Ltd"
 ],
 "nature": "au.state",
-"industry": "Resources, Energy & Engineering",
-"sub": "Submarine sustainment",
+"industry": "Government & Research",
+"sub": "Government-owned submarine sustainment and shipbuilding",
 "parent": "Australian Government",
 "hq": "Adelaide",
 "cities": [
@@ -42135,15 +42136,17 @@
 "internship"
 ],
 "roles": [
-"Engineering graduate"
+"Graduate engineer",
+"Graduate (supply chain and finance)"
 ],
-"notes": "Australian citizenship and a security clearance required",
+"notes": "Security clearance required",
 "sources": [
-"https://www.asc.com.au/careers/traineeships/"
+"https://www.asc.com.au/careers/traineeships/",
+"https://www.asc.com.au/careers/graduate-program/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.asc.com.au"
+"website": "https://asc.com.au"
 },
 {
 "name": "Australian Defence Force",
@@ -78853,7 +78856,7 @@
 "nature": "au.company",
 "industry": "Professional Services",
 "sub": "Management and technology consulting",
-"parent": "",
+"parent": "Accenture",
 "hq": "Sydney",
 "cities": [
 "Sydney",
@@ -94253,7 +94256,7 @@
 "nature": "au.company",
 "industry": "Resources, Energy & Engineering",
 "sub": "Mineral processing and operations",
-"parent": "",
+"parent": "CIMIC Group",
 "hq": "Brisbane",
 "cities": [
 "Brisbane"

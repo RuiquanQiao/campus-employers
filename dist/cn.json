@@ -3550,7 +3550,7 @@
 "full_name": "",
 "aliases": [],
 "nature": "cn.private",
-"industry": "电子与通信设备",
+"industry": "人工智能与机器人",
 "sub": "智能清洁电器",
 "parent": "科沃斯",
 "hq": "苏州",
@@ -54358,7 +54358,7 @@
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "白酒",
-"parent": "",
+"parent": "山西杏花村汾酒集团",
 "hq": "汾阳",
 "cities": [
 "汾阳"
@@ -54387,7 +54387,7 @@
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "白酒",
-"parent": "",
+"parent": "茅台集团",
 "hq": "遵义",
 "cities": [
 "遵义"
@@ -54416,7 +54416,7 @@
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "白酒",
-"parent": "",
+"parent": "五粮液集团",
 "hq": "宜宾",
 "cities": [
 "宜宾"
@@ -54443,7 +54443,7 @@
 "full_name": "",
 "aliases": [],
 "nature": "cn.local_soe",
-"industry": "地方国企",
+"industry": "消费、零售与服务业",
 "sub": "白酒",
 "parent": "泸州老窖集团",
 "hq": "泸州",
@@ -58632,8 +58632,8 @@
 "full_name": "",
 "aliases": [],
 "nature": "cn.private",
-"industry": "先进制造与材料",
-"sub": "精细化工",
+"industry": "消费、零售与服务业",
+"sub": "物流与化工",
 "parent": "传化集团",
 "hq": "杭州",
 "cities": [
@@ -58645,8 +58645,7 @@
 "campus_site": "https://app.mokahr.com/campus-recruitment/wynca/92577",
 "system": "Moka",
 "hires": [
-"校招",
-"实习"
+"校招"
 ],
 "roles": [],
 "notes": "",
@@ -64763,7 +64762,7 @@
 "industry": "消费、零售与服务业",
 "sub": "休闲服饰",
 "parent": "",
-"hq": "广州",
+"hq": "东莞",
 "cities": [
 "广州"
 ],
@@ -64823,7 +64822,7 @@
 "industry": "消费、零售与服务业",
 "sub": "女装",
 "parent": "",
-"hq": "深圳",
+"hq": "广州",
 "cities": [
 "深圳"
 ],
@@ -65591,9 +65590,11 @@
 "website": "https://www.belleintl.com"
 },
 {
-"name": "星期六",
-"full_name": "",
-"aliases": [],
+"name": "遥望科技",
+"full_name": "广东遥望科技集团股份有限公司",
+"aliases": [
+"星期六"
+],
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "鞋履",
@@ -65933,7 +65934,7 @@
 "nature": "cn.local_soe",
 "industry": "消费、零售与服务业",
 "sub": "珠宝",
-"parent": "老凤祥",
+"parent": "豫园珠宝时尚集团",
 "hq": "上海",
 "cities": [
 "上海"
@@ -69527,9 +69528,11 @@
 "website": "http://www.afrlaser.com"
 },
 {
-"name": "博创科技",
+"name": "长芯博创",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"博创科技"
+],
 "nature": "cn.private",
 "industry": "电子与通信设备",
 "sub": "光器件",

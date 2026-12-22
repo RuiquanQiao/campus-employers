@@ -2730,7 +2730,7 @@
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Payments",
-"parent": "Visa",
+"parent": "Visa Inc.",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2805,7 +2805,7 @@
 "nature": "sg.company",
 "industry": "Technology, Industry & Government",
 "sub": "Payments",
-"parent": "PayPal",
+"parent": "PayPal Holdings",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -2833,12 +2833,11 @@
 "name": "Airwallex",
 "full_name": "Airwallex (Singapore) Pte. Ltd.",
 "aliases": [
-"Airwallex",
 "空中云汇"
 ],
 "nature": "sg.company",
-"industry": "Finance & Professional Services",
-"sub": "Fintech / payments",
+"industry": "Technology, Industry & Government",
+"sub": "Fintech",
 "parent": "Airwallex",
 "hq": "Singapore",
 "cities": [
@@ -2854,14 +2853,17 @@
 "internship",
 "experienced"
 ],
-"roles": [],
+"roles": [
+"Software engineer",
+"Data analyst"
+],
 "notes": "",
 "sources": [
 "https://careers.airwallex.com/job/39651124-122a-4033-91a2-af2687b83441/software-engineer-intern-jan-to-jun-2027/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.airwallex.com"
+"website": "https://www.airwallex.com/sg"
 },
 {
 "name": "Nium",

@@ -1295,7 +1295,7 @@
 "Jersey City",
 "Lake Mary"
 ],
-"listed": "NYSE BK",
+"listed": "NYSE BNY",
 "scale": "",
 "funding": "",
 "campus_site": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/BNY-Careers",
@@ -1516,7 +1516,7 @@
 "Indianapolis",
 "Charlotte"
 ],
-"listed": "Nasdaq FITB",
+"listed": "NYSE FITB",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.53.com/content/fifth-third/en/careers/early-careers.html",
@@ -1799,7 +1799,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Fifth Third Bancorp",
 "hq": "Dallas",
 "cities": [
 "Dallas",
@@ -1807,7 +1807,7 @@
 "San Jose",
 "Auburn Hills"
 ],
-"listed": "NYSE CMA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.comerica.com/us/en/job/CDKCBCUS257683EXTERNALENUS/Commercial-Banking-Intern-Detroit-MI",
@@ -1833,7 +1833,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Banco Santander",
 "hq": "Stamford",
 "cities": [
 "Stamford",
@@ -1841,7 +1841,7 @@
 "New York",
 "Boston"
 ],
-"listed": "NYSE WBS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.websterbank.com/webster-bank-careers/?_ga=2.242800194.1759806723.1631627972-296609041.1617124185",
@@ -1868,7 +1868,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Pinnacle Financial Partners",
 "hq": "Columbus",
 "cities": [
 "Columbus",
@@ -1876,7 +1876,7 @@
 "Birmingham",
 "Nashville"
 ],
-"listed": "NYSE SNV",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.synovus.com/us/en",
@@ -1950,7 +1950,7 @@
 "Dallas",
 "Austin"
 ],
-"listed": "NYSE CFR",
+"listed": "TXSE CFR",
 "scale": "",
 "funding": "",
 "campus_site": "https://frostbank.wd5.myworkdayjobs.com/external/login",
@@ -2174,12 +2174,13 @@
 "website": "https://www.valley.com"
 },
 {
-"name": "New York Community Bank",
-"full_name": "Flagstar Financial, Inc.",
+"name": "Flagstar Bank",
+"full_name": "Flagstar Bank, N.A.",
 "aliases": [
 "NYCB",
 "Flagstar",
-"Flagstar Bank"
+"Flagstar Financial, Inc.",
+"New York Community Bank"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -2222,7 +2223,7 @@
 "Nashville",
 "Atlanta"
 ],
-"listed": "Nasdaq PNFP",
+"listed": "NYSE PNFP",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -2280,13 +2281,13 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Huntington Bancshares",
 "hq": "Tupelo",
 "cities": [
 "Tupelo",
 "Houston"
 ],
-"listed": "NYSE CADE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -2555,7 +2556,7 @@
 "Houston",
 "Austin"
 ],
-"listed": "Nasdaq TCBI",
+"listed": "TXSE TXCP",
 "scale": "",
 "funding": "",
 "campus_site": "https://texascapitalbank.wd12.myworkdayjobs.com/Careers?source=texascapitalbank.com",
@@ -2621,7 +2622,7 @@
 "cities": [
 "Kalispell"
 ],
-"listed": "Nasdaq GBCI",
+"listed": "NYSE GBCI",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -2909,7 +2910,7 @@
 "cities": [
 "Atlanta"
 ],
-"listed": "Nasdaq ABCB",
+"listed": "NYSE ABCB",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -3027,7 +3028,10 @@
 "name": "South State Bank",
 "full_name": "SouthState Corporation",
 "aliases": [
-"SouthState"
+"SouthState",
+"Independent Bank Group",
+"Independent Bank",
+"Independent Bank Group, Inc."
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -3039,7 +3043,7 @@
 "Columbia",
 "Atlanta"
 ],
-"listed": "Nasdaq SSB",
+"listed": "NYSE SSB",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.southstatebank.com/about/corporate-stewardship/early-career-programs",
@@ -3087,37 +3091,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.localfirstbank.com"
-},
-{
-"name": "Independent Bank Group",
-"full_name": "Independent Bank Group, Inc.",
-"aliases": [
-"Independent Bank"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "",
-"hq": "McKinney",
-"cities": [
-"McKinney",
-"Dallas"
-],
-"listed": "Nasdaq IBTX",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.ib.com"
 },
 {
 "name": "Cathay Bank",
@@ -3196,12 +3169,12 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Columbia Banking System",
 "hq": "Irvine",
 "cities": [
 "Irvine"
 ],
-"listed": "Nasdaq PPBI",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -3410,10 +3383,15 @@
 "website": "https://www.easternbank.com"
 },
 {
-"name": "Berkshire Bank",
-"full_name": "Berkshire Hills Bancorp, Inc.",
+"name": "Beacon Bank",
+"full_name": "Beacon Financial Corporation",
 "aliases": [
-"Beacon Bancorp"
+"Beacon Bancorp",
+"Berkshire Hills Bancorp, Inc.",
+"Berkshire Bank",
+"Brookline Bancorp",
+"Brookline Bank",
+"Brookline Bancorp, Inc."
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -3424,7 +3402,7 @@
 "Boston",
 "Pittsfield"
 ],
-"listed": "NYSE BHLB",
+"listed": "NYSE BBT",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -3522,7 +3500,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Card issuer and consumer bank",
-"parent": "",
+"parent": "Capital One Financial",
 "hq": "Riverwoods",
 "cities": [
 "Riverwoods",
@@ -3530,7 +3508,7 @@
 "Phoenix",
 "Wilmington"
 ],
-"listed": "NYSE DFS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://capitalone.wd12.myworkdayjobs.com/Capital_One/login",
@@ -3791,44 +3769,11 @@
 "website": "https://www.onemainfinancial.com"
 },
 {
-"name": "Cowen",
-"full_name": "Cowen Inc.",
-"aliases": [
-"TD Cowen"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Investment bank",
-"parent": "Toronto-Dominion Bank",
-"hq": "New York",
-"cities": [
-"New York",
-"Boston",
-"San Francisco"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers?jobFamilyGroup=de769652963501d54ac13db5070407ac",
-"system": "Workday",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://td.wd3.myworkdayjobs.com/en-US/TD_Bank_Careers?jobFamilyGroup=de769652963501d54ac13db5070407ac"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.cowen.com"
-},
-{
 "name": "B. Riley Securities",
-"full_name": "B. Riley Financial, Inc.",
+"full_name": "BRC Group Holdings, Inc.",
 "aliases": [
-"B. Riley"
+"B. Riley",
+"B. Riley Financial, Inc."
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -4627,7 +4572,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Investment bank and wealth",
-"parent": "Penn Mutual",
+"parent": "KKR",
 "hq": "Philadelphia",
 "cities": [
 "Philadelphia"
@@ -4658,7 +4603,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Broker-dealer and wealth",
-"parent": "Advisor Group",
+"parent": "Osaic",
 "hq": "Miami",
 "cities": [
 "Miami",
@@ -4793,7 +4738,7 @@
 "cities": [
 "Wilmington"
 ],
-"listed": "Nasdaq LOB",
+"listed": "NYSE LOB",
 "scale": "",
 "funding": "",
 "campus_site": "https://liveoakbancshares.wd1.myworkdayjobs.com/Live_Oak",
@@ -4859,7 +4804,7 @@
 "Hauppauge",
 "New York"
 ],
-"listed": "Nasdaq DCOM",
+"listed": "NYSE DCOM",
 "scale": "",
 "funding": "",
 "campus_site": "https://recruiting.ultipro.com/BRI1012TBNB/JobBoard/e22afb71-1464-5de7-5bd7-02f2c92421b2/?q=Internship&o=relevance",
@@ -5077,7 +5022,10 @@
 "name": "TD Securities US",
 "full_name": "TD Securities (USA) LLC",
 "aliases": [
-"TD Securities"
+"TD Securities",
+"Cowen",
+"TD Cowen",
+"Cowen Inc."
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -7620,7 +7568,7 @@
 "cities": [
 "Charlottesville"
 ],
-"listed": "NYSE BRBS",
+"listed": "NYSE American BRBS",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.mybrb.bank/careers.html",
@@ -7812,7 +7760,7 @@
 "Laredo",
 "Houston"
 ],
-"listed": "Nasdaq IBOC",
+"listed": "TXSE IBOC",
 "scale": "",
 "funding": "",
 "campus_site": "https://ibc.wd5.myworkdayjobs.com/ibc_careers",
@@ -7876,7 +7824,7 @@
 "cities": [
 "Ithaca"
 ],
-"listed": "NYSE TMP",
+"listed": "NYSE American TMP",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-tompkinsfinancial.icims.com/jobs/login?loginOnly=1",
@@ -8006,7 +7954,7 @@
 "Newark",
 "Columbus"
 ],
-"listed": "NYSE PRK",
+"listed": "NYSE American PRK",
 "scale": "",
 "funding": "",
 "campus_site": "https://parknationalbank.com/about/careers/",
@@ -8033,13 +7981,13 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "UMB Financial",
 "hq": "Dubuque",
 "cities": [
 "Dubuque",
 "Denver"
 ],
-"listed": "Nasdaq HTLF",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://umb.wd1.myworkdayjobs.com/UMBExternal",
@@ -8058,37 +8006,6 @@
 "website": "https://www.htlf.com"
 },
 {
-"name": "Great Western Bank",
-"full_name": "Great Western Bancorp",
-"aliases": [
-"Great Western"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "",
-"hq": "Sioux Falls",
-"cities": [
-"Sioux Falls",
-"Omaha"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.greatwesternbank.com"
-},
-{
 "name": "Bremer Bank",
 "full_name": "Bremer Financial Corporation",
 "aliases": [
@@ -8097,7 +8014,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Old National Bancorp",
 "hq": "St. Paul",
 "cities": [
 "St. Paul"
@@ -8360,7 +8277,7 @@
 "Tupelo",
 "Memphis"
 ],
-"listed": "Nasdaq RNST",
+"listed": "NYSE RNST",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -8422,7 +8339,7 @@
 "Ruston",
 "Dallas"
 ],
-"listed": "Nasdaq OBK",
+"listed": "TXSE OBK",
 "scale": "",
 "funding": "",
 "campus_site": "https://originbank.wd1.myworkdayjobs.com/Careers",
@@ -8519,7 +8436,7 @@
 "Greenville",
 "Atlanta"
 ],
-"listed": "Nasdaq UCB",
+"listed": "NYSE UCB",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-ucbi.icims.com/jobs/search?hashed=-625884048&?mode=job&iis=Company+Website&iisn=UCB",
@@ -8579,12 +8496,12 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Atlantic Union Bankshares",
 "hq": "Olney",
 "cities": [
 "Olney"
 ],
-"listed": "Nasdaq SASR",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.atlanticunionbank.com/about/careers/internship",
@@ -8744,7 +8661,7 @@
 "Coral Gables",
 "Miami"
 ],
-"listed": "Nasdaq AMTB",
+"listed": "NYSE AMTB",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.amerantbank.com/careers/",
@@ -8834,13 +8751,13 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Huntington Bancshares",
 "hq": "Dallas",
 "cities": [
 "Dallas",
 "Houston"
 ],
-"listed": "Nasdaq VBTX",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -8870,7 +8787,7 @@
 "cities": [
 "Tyler"
 ],
-"listed": "Nasdaq SBSI",
+"listed": "NYSE SBSI",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.southside.com/resources/careers/",
@@ -9049,36 +8966,6 @@
 "website": "https://www.rocklandtrust.com"
 },
 {
-"name": "Brookline Bancorp",
-"full_name": "Brookline Bancorp, Inc.",
-"aliases": [
-"Brookline Bank"
-],
-"nature": "us.company",
-"industry": "Banking & Financial Services",
-"sub": "Regional bank",
-"parent": "",
-"hq": "Boston",
-"cities": [
-"Boston"
-],
-"listed": "Nasdaq BRKL",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.brooklinebank.com"
-},
-{
 "name": "Cambridge Trust",
 "full_name": "Cambridge Bancorp",
 "aliases": [
@@ -9087,12 +8974,12 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Eastern Bankshares",
 "hq": "Cambridge",
 "cities": [
 "Cambridge"
 ],
-"listed": "Nasdaq CATC",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -9180,12 +9067,12 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Regional bank",
-"parent": "",
+"parent": "Provident Financial Services",
 "hq": "Oak Ridge",
 "cities": [
 "Oak Ridge"
 ],
-"listed": "Nasdaq LBAI",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -10410,7 +10297,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.bigd.com"
+"website": "https://big-d.com"
 },
 {
 "name": "Alberici Corporation",
@@ -10791,7 +10678,7 @@
 "cities": [
 "Dallas"
 ],
-"listed": "Nasdaq PRIM",
+"listed": "NYSE PRIM",
 "scale": "",
 "funding": "",
 "campus_site": "https://prim.wd108.myworkdayjobs.com/Primoris/",
@@ -11085,10 +10972,11 @@
 "website": "https://www.dayzim.com"
 },
 {
-"name": "Flatiron Construction",
+"name": "FlatironDragados",
 "full_name": "",
 "aliases": [
-"Flatiron"
+"Flatiron",
+"Flatiron Construction"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -11598,7 +11486,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
 "parent": "",
-"hq": "Schaumburg",
+"hq": "Chicago",
 "cities": [
 "Schaumburg"
 ],
@@ -11613,7 +11501,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.powerconstruction.com"
+"website": "https://www.powerconstruction.net"
 },
 {
 "name": "Walbridge",
@@ -11852,7 +11740,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "General contractor",
 "parent": "",
-"hq": "Cincinnati",
+"hq": "Dayton",
 "cities": [
 "Cincinnati"
 ],
@@ -12621,7 +12509,7 @@
 "cities": [
 "Grapevine"
 ],
-"listed": "NYSE SLND",
+"listed": "NYSE American SLND",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.southlandholdings.com/internship-program/",
@@ -12649,7 +12537,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Industrial and power engineering and construction",
-"parent": "",
+"parent": "MasTec",
 "hq": "Indianapolis",
 "cities": [
 "Indianapolis"
@@ -13129,10 +13017,12 @@
 "website": "https://www.mbakerintl.com"
 },
 {
-"name": "Gannett Fleming",
+"name": "GFT",
 "full_name": "",
 "aliases": [
-"Gannett Fleming Inc."
+"Gannett Fleming Inc.",
+"Gannett Fleming",
+"TranSystems"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -13622,33 +13512,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.olsson.com"
-},
-{
-"name": "TranSystems",
-"full_name": "",
-"aliases": [
-"TranSystems"
-],
-"nature": "us.company",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "Engineering and design consultancy",
-"parent": "",
-"hq": "Kansas City",
-"cities": [
-"Kansas City"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.transystems.com"
 },
 {
 "name": "Smith Seckman Reid",
@@ -14277,7 +14140,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
-"parent": "",
+"parent": "Acuren",
 "hq": "Hollywood",
 "cities": [
 "Hollywood"
@@ -14424,7 +14287,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
-"parent": "",
+"parent": "WSP",
 "hq": "New York",
 "cities": [
 "New York"
@@ -14936,7 +14799,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Engineering and design consultancy",
-"parent": "",
+"parent": "TYLin",
 "hq": "New York",
 "cities": [
 "New York"
@@ -15262,15 +15125,16 @@
 "website": "https://www.payette.com"
 },
 {
-"name": "Fentress Architects",
+"name": "Fentress Studios",
 "full_name": "",
 "aliases": [
-"Fentress"
+"Fentress",
+"Fentress Architects"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
-"parent": "",
+"parent": "Populous",
 "hq": "Denver",
 "cities": [
 "Denver"
@@ -15423,7 +15287,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Architecture and design",
-"parent": "",
+"parent": "Arcadis",
 "hq": "Seattle",
 "cities": [
 "Seattle"
@@ -16161,15 +16025,16 @@
 "website": "https://www.streamrealty.com"
 },
 {
-"name": "Eastdil Secured",
+"name": "Eastdil Secured Savills",
 "full_name": "",
 "aliases": [
-"Eastdil"
+"Eastdil",
+"Eastdil Secured"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
-"parent": "",
+"parent": "Savills",
 "hq": "New York",
 "cities": [
 "New York"
@@ -16327,8 +16192,8 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
-"parent": "",
-"hq": "Toronto",
+"parent": "FirstService",
+"hq": "Dania Beach",
 "cities": [
 "Toronto"
 ],
@@ -16608,15 +16473,15 @@
 "website": "https://www.homeservices.com"
 },
 {
-"name": "Realogy",
+"name": "Anywhere Real Estate",
 "full_name": "",
 "aliases": [
-"Anywhere Real Estate"
+"Realogy"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Real estate services and brokerage",
-"parent": "",
+"parent": "Compass",
 "hq": "Madison",
 "cities": [
 "Madison"
@@ -17180,9 +17045,13 @@
 "website": "https://www.are.com"
 },
 {
-"name": "Equity Residential",
-"full_name": "",
-"aliases": [],
+"name": "Vivmark Residential",
+"full_name": "Vivmark Residential",
+"aliases": [
+"Equity Residential",
+"AvalonBay Communities",
+"AvalonBay"
+],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
@@ -17191,7 +17060,7 @@
 "cities": [
 "Chicago"
 ],
-"listed": "NYSE EQR",
+"listed": "NYSE VMRK",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -17203,36 +17072,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.equityapartments.com"
-},
-{
-"name": "AvalonBay Communities",
-"full_name": "",
-"aliases": [
-"AvalonBay"
-],
-"nature": "us.company",
-"industry": "Real Estate, Construction & Engineering",
-"sub": "REIT and real estate investor",
-"parent": "",
-"hq": "Arlington",
-"cities": [
-"Arlington"
-],
-"listed": "NYSE AVB",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [
-"https://jobs.avalonbay.com/",
-"https://jobs.vivmarkresidential.com/"
-],
-"website": "https://www.avalonbay.com"
 },
 {
 "name": "Essex Property Trust",
@@ -17942,7 +17781,7 @@
 "cities": [
 "Birmingham"
 ],
-"listed": "NYSE MPW",
+"listed": "NYSE MPT",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.medicalpropertiestrust.com/job-listing/senior-of-accounting-international",
@@ -19018,12 +18857,12 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
-"parent": "",
+"parent": "Apollo Global Management",
 "hq": "Salt Lake City",
 "cities": [
 "Salt Lake City"
 ],
-"listed": "NYSE BRDG",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://bridgeigp.wd1.myworkdayjobs.com/BIGC",
@@ -19227,20 +19066,21 @@
 "website": "https://www.jbgsmith.com"
 },
 {
-"name": "Paramount Group",
+"name": "Elecor Properties",
 "full_name": "",
 "aliases": [
-"Paramount"
+"Paramount",
+"Paramount Group"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
-"parent": "",
+"parent": "Rithm Capital",
 "hq": "New York",
 "cities": [
 "New York"
 ],
-"listed": "NYSE PGRE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -19319,7 +19159,7 @@
 "industry": "Real Estate, Construction & Engineering",
 "sub": "REIT and real estate investor",
 "parent": "",
-"hq": "Charleston",
+"hq": "Nashville",
 "cities": [
 "Charleston"
 ],
@@ -19708,12 +19548,12 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Homebuilder and residential developer",
-"parent": "",
+"parent": "Sumitomo Forestry",
 "hq": "Irvine",
 "cities": [
 "Irvine"
 ],
-"listed": "NYSE TPH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-tripointehomes.icims.com/",
@@ -19767,12 +19607,12 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Homebuilder and residential developer",
-"parent": "",
+"parent": "Dream Finders Homes",
 "hq": "Atlanta",
 "cities": [
 "Atlanta"
 ],
-"listed": "NYSE BZH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.beazer.com/earlycareer",
@@ -19832,7 +19672,7 @@
 "cities": [
 "Plano"
 ],
-"listed": "Nasdaq GRBK",
+"listed": "NYSE GRBK",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-greenbrickpartners.icims.com/jobs/intro?hashed=-435589602&mobile=false&width=1504&height=500&bga=true&needsRedirect=false&jan1offset=-360&jun1offset=-300",
@@ -20113,10 +19953,10 @@
 "website": "https://www.cavco.com"
 },
 {
-"name": "Skyline Champion",
-"full_name": "",
+"name": "Champion Homes",
+"full_name": "Champion Homes, Inc.",
 "aliases": [
-"Champion Homes"
+"Skyline Champion"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -20315,7 +20155,7 @@
 "cities": [
 "Irving"
 ],
-"listed": "Nasdaq BLDR",
+"listed": "NYSE BLDR",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.bldr.com/",
@@ -20647,12 +20487,12 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "MasterBrand",
 "hq": "Winchester",
 "cities": [
 "Winchester"
 ],
-"listed": "Nasdaq AMWD",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://americanwoodmark.com/careers/early-career",
@@ -20706,12 +20546,12 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "QXO",
 "hq": "Daytona Beach",
 "cities": [
 "Daytona Beach"
 ],
-"listed": "NYSE BLD",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -21019,7 +20859,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "Cemex",
 "hq": "Houston",
 "cities": [
 "Houston"
@@ -21081,7 +20921,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "Heidelberg Materials",
 "hq": "Irving",
 "cities": [
 "Irving"
@@ -21114,7 +20954,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "Quikrete",
 "hq": "Denver",
 "cities": [
 "Denver"
@@ -21421,7 +21261,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "QXO",
 "hq": "Herndon",
 "cities": [
 "Herndon"
@@ -21598,12 +21438,12 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "Prysmian",
 "hq": "Harvey",
 "cities": [
 "Harvey"
 ],
-"listed": "NYSE ATKR",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.atkore.com/careers",
@@ -21627,7 +21467,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Building products and materials",
-"parent": "",
+"parent": "James Hardie",
 "hq": "Chicago",
 "cities": [
 "Chicago"
@@ -21800,10 +21640,10 @@
 "website": "https://www.usa.sika.com"
 },
 {
-"name": "Acuity Brands",
-"full_name": "",
+"name": "Acuity",
+"full_name": "Acuity Inc.",
 "aliases": [
-"Acuity"
+"Acuity Brands"
 ],
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -22010,7 +21850,7 @@
 "nature": "us.company",
 "industry": "Real Estate, Construction & Engineering",
 "sub": "Data centre and digital infrastructure",
-"parent": "",
+"parent": "American Tower",
 "hq": "Denver",
 "cities": [
 "Denver"
@@ -22695,13 +22535,13 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Snacks & cereal",
-"parent": "",
+"parent": "Mars",
 "hq": "Chicago",
 "cities": [
 "Chicago",
 "Battle Creek"
 ],
-"listed": "NYSE K",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -22730,12 +22570,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Cereal",
-"parent": "",
+"parent": "Ferrero Group",
 "hq": "Battle Creek",
 "cities": [
 "Battle Creek"
 ],
-"listed": "NYSE KLG",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.wkkellogg.com/us/en",
@@ -22769,7 +22609,7 @@
 "Chicago",
 "Pittsburgh"
 ],
-"listed": "Nasdaq KHC",
+"listed": "NYSE KHC",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.kraftheinzcompany.com/",
@@ -23407,7 +23247,7 @@
 "industry": "Consumer & Retail",
 "sub": "Athletic apparel",
 "parent": "",
-"hq": "New York",
+"hq": "Vancouver",
 "cities": [
 "New York",
 "Seattle"
@@ -23699,7 +23539,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel",
-"parent": "",
+"parent": "Gildan Activewear",
 "hq": "Winston-Salem",
 "cities": [
 "Winston-Salem"
@@ -23922,7 +23762,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Footwear retail",
-"parent": "",
+"parent": "Dick's Sporting Goods",
 "hq": "New York",
 "cities": [
 "New York"
@@ -24065,7 +23905,7 @@
 "cities": [
 "Bentonville"
 ],
-"listed": "NYSE WMT",
+"listed": "Nasdaq WMT",
 "scale": "",
 "funding": "",
 "campus_site": "https://corporate.walmart.com/suppliers/investing-in-american-jobs/partners-in-change/naterra-international",
@@ -24948,12 +24788,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Grocery distribution",
-"parent": "",
+"parent": "C&S Wholesale Grocers",
 "hq": "Byron Center",
 "cities": [
 "Byron Center"
 ],
-"listed": "Nasdaq SPTN",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -25332,7 +25172,7 @@
 "cities": [
 "Little Rock"
 ],
-"listed": "NYSE DDS",
+"listed": "TXSE DDS",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -25349,11 +25189,12 @@
 "website": "https://www.dillards.com"
 },
 {
-"name": "Saks Global",
+"name": "Exemplar Luxury Group",
 "full_name": "Saks Global Enterprises LLC",
 "aliases": [
 "Saks Fifth Avenue",
-"Neiman Marcus"
+"Neiman Marcus",
+"Saks Global"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -25863,11 +25704,12 @@
 "website": "https://www.la-z-boy.com"
 },
 {
-"name": "Tempur Sealy International",
+"name": "Somnigroup International",
 "full_name": "Somnigroup International Inc.",
 "aliases": [
 "Tempur Sealy",
-"Somnigroup"
+"Somnigroup",
+"Tempur Sealy International"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -25902,12 +25744,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Mattresses",
-"parent": "",
+"parent": "Sleep Country Canada",
 "hq": "Minneapolis",
 "cities": [
 "Minneapolis"
 ],
-"listed": "Nasdaq SNBR",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.sleepnumber.com/us/en",
@@ -26191,7 +26033,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Consumer robotics",
-"parent": "",
+"parent": "Shenzhen Picea Robotics",
 "hq": "Bedford",
 "cities": [
 "Bedford"
@@ -26520,7 +26362,7 @@
 "cities": [
 "Ann Arbor"
 ],
-"listed": "NYSE DPZ",
+"listed": "Nasdaq DPZ",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.dominos.com/us/explore-dominos/development-programs/",
@@ -27022,7 +26864,7 @@
 "cities": [
 "McLean"
 ],
-"listed": "NYSE HLT",
+"listed": "Nasdaq HLT",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.hilton.com/early-career-paths",
@@ -27213,7 +27055,7 @@
 "industry": "Consumer & Retail",
 "sub": "Luxury hotels",
 "parent": "",
-"hq": "New York",
+"hq": "Toronto",
 "cities": [
 "New York"
 ],
@@ -27438,12 +27280,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Private-label food",
-"parent": "",
+"parent": "Investindustrial",
 "hq": "Oak Brook",
 "cities": [
 "Oak Brook"
 ],
-"listed": "NYSE THS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.treehousefoods.com/page/internships",
@@ -27599,7 +27441,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Poultry",
-"parent": "",
+"parent": "JBS",
 "hq": "Greeley",
 "cities": [
 "Greeley"
@@ -27661,12 +27503,15 @@
 "name": "Smithfield Foods",
 "full_name": "Smithfield Foods, Inc.",
 "aliases": [
-"Smithfield"
+"Smithfield",
+"Smithfield Packaged Meats",
+"Smithfield Packaged",
+"Smithfield Packaged Meats Corp."
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Meat processing",
-"parent": "",
+"parent": "WH Group",
 "hq": "Smithfield",
 "cities": [
 "Smithfield"
@@ -28109,9 +27954,10 @@
 },
 {
 "name": "Fresh Del Monte Produce",
-"full_name": "Fresh Del Monte Produce Inc.",
+"full_name": "Del Monte Corporation",
 "aliases": [
-"Del Monte Fresh"
+"Del Monte Fresh",
+"Fresh Del Monte Produce Inc."
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -28121,7 +27967,7 @@
 "cities": [
 "Coral Gables"
 ],
-"listed": "NYSE FDP",
+"listed": "NYSE DMC",
 "scale": "",
 "funding": "",
 "campus_site": "https://freshdelmonte.com/careers/",
@@ -28313,7 +28159,7 @@
 "cities": [
 "Santa Paula"
 ],
-"listed": "Nasdaq CVGW",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -28659,11 +28505,12 @@
 "website": "https://www.brown-forman.com"
 },
 {
-"name": "Beam Suntory",
+"name": "Suntory Global Spirits",
 "full_name": "Beam Suntory, Inc.",
 "aliases": [
 "Jim Beam",
-"三得利"
+"三得利",
+"Beam Suntory"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -29221,12 +29068,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Office supplies retail",
-"parent": "",
+"parent": "Atlas Holdings",
 "hq": "Boca Raton",
 "cities": [
 "Boca Raton"
 ],
-"listed": "Nasdaq ODP",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -30041,7 +29888,7 @@
 "cities": [
 "Reynoldsburg"
 ],
-"listed": "NYSE VSCO",
+"listed": "NYSE VSXY",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.victoriassecret.com/en/internship",
@@ -30072,7 +29919,7 @@
 "cities": [
 "Secaucus"
 ],
-"listed": "Nasdaq PLCE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -30911,12 +30758,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Apparel",
-"parent": "",
+"parent": "Authentic Brands Group",
 "hq": "Los Angeles",
 "cities": [
 "Los Angeles"
 ],
-"listed": "NYSE GES",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.guess.com/us/en/careers",
@@ -31036,8 +30883,8 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Seafood",
-"parent": "",
-"hq": "Pittsburgh",
+"parent": "Dongwon Industries",
+"hq": "Reston",
 "cities": [
 "Pittsburgh"
 ],
@@ -31171,7 +31018,7 @@
 "cities": [
 "Hanover"
 ],
-"listed": "NYSE UTZ",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.utzsnacks.com/pages/careers",
@@ -31345,7 +31192,7 @@
 "website": "https://www.bgfoods.com"
 },
 {
-"name": "Lancaster Colony",
+"name": "The Marzetti Company",
 "full_name": "Lancaster Colony Corporation",
 "aliases": [
 "Lancaster Colony"
@@ -31358,7 +31205,7 @@
 "cities": [
 "Columbus"
 ],
-"listed": "Nasdaq LANC",
+"listed": "Nasdaq MZTI",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -31762,7 +31609,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Plant-based food",
-"parent": "Kellanova",
+"parent": "Mars, Incorporated",
 "hq": "Battle Creek",
 "cities": [
 "Battle Creek"
@@ -32207,12 +32054,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Consumer health",
-"parent": "",
-"hq": "Skillman",
+"parent": "Kimberly-Clark Corporation",
+"hq": "Summit",
 "cities": [
 "Skillman"
 ],
-"listed": "NYSE KVUE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://kenvue.wd5.myworkdayjobs.com/kenvue/login",
@@ -32365,12 +32212,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Beauty",
-"parent": "",
+"parent": "Henkel AG & Co. KGaA",
 "hq": "Santa Barbara",
 "cities": [
 "Santa Barbara"
 ],
-"listed": "Nasdaq OLPX",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://olaplex.com/pages/careers",
@@ -33085,12 +32932,12 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Casual dining",
-"parent": "",
+"parent": "TriArtisan Capital Advisors",
 "hq": "Spartanburg",
 "cities": [
 "Spartanburg"
 ],
-"listed": "Nasdaq DENN",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.dennys.com/sharedservices/global/en/job/R08848/Enterprise-Recruiter",
@@ -33728,7 +33575,7 @@
 "cities": [
 "City of Industry"
 ],
-"listed": "",
+"listed": "Nasdaq NEGG",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.newegg.com/NSIP",
@@ -34005,39 +33852,6 @@
 "website": "https://www.freshpet.com"
 },
 {
-"name": "Smithfield Packaged Meats",
-"full_name": "Smithfield Packaged Meats Corp.",
-"aliases": [
-"Smithfield Packaged"
-],
-"nature": "us.company",
-"industry": "Consumer & Retail",
-"sub": "Meat processing",
-"parent": "Smithfield Foods",
-"hq": "Smithfield",
-"cities": [
-"Smithfield"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://smithfieldfoods.wd1.myworkdayjobs.com/Careers",
-"system": "Workday",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://smithfieldfoods.wd1.myworkdayjobs.com/Careers",
-"https://www.smithfieldfoods.com/careers/early-careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.smithfieldfoods.com"
-},
-{
 "name": "Rich Products",
 "full_name": "Rich Products Corporation",
 "aliases": [
@@ -34077,7 +33891,7 @@
 "nature": "us.company",
 "industry": "Consumer & Retail",
 "sub": "Frozen food",
-"parent": "",
+"parent": "CJ CheilJedang",
 "hq": "Marshall",
 "cities": [
 "Marshall"
@@ -34288,10 +34102,10 @@
 "website": "https://www.treetop.com"
 },
 {
-"name": "Gold Medal and Ardent Mills",
+"name": "Ardent Mills",
 "full_name": "Ardent Mills LLC",
 "aliases": [
-"Ardent Mills"
+"Gold Medal and Ardent Mills"
 ],
 "nature": "us.company",
 "industry": "Consumer & Retail",
@@ -34333,7 +34147,7 @@
 "cities": [
 "Northlake"
 ],
-"listed": "Nasdaq FARM",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -34944,7 +34758,7 @@
 "cities": [
 "Dallas"
 ],
-"listed": "NYSE ET",
+"listed": "TXSE ET",
 "scale": "",
 "funding": "",
 "campus_site": "https://energytransfer.referrals.selectminds.com/landingpages/college-level-and-internships-opportunities-at-energy-transfer-family-of-partnerships-93",
@@ -35001,12 +34815,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Exploration & production",
-"parent": "",
+"parent": "Devon Energy",
 "hq": "Houston",
 "cities": [
 "Houston"
 ],
-"listed": "NYSE CTRA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://wellsaidcoterra.com/?p=17013",
@@ -35154,12 +34968,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Exploration & production",
-"parent": "",
+"parent": "SM Energy",
 "hq": "Denver",
 "cities": [
 "Denver"
 ],
-"listed": "NYSE CIVI",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -35604,12 +35418,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Exploration & production",
-"parent": "",
+"parent": "Crescent Energy",
 "hq": "Tulsa",
 "cities": [
 "Tulsa"
 ],
-"listed": "NYSE VTLE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -35694,7 +35508,7 @@
 "cities": [
 "Bakersfield"
 ],
-"listed": "Nasdaq BRY",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -35858,7 +35672,7 @@
 "cities": [
 "Denver"
 ],
-"listed": "NYSE STR",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -35912,7 +35726,7 @@
 "cities": [
 "The Woodlands"
 ],
-"listed": "NYSE REI",
+"listed": "NYSE American REI",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.ringenergy.com/careers",
@@ -36168,7 +35982,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Refining & marketing",
-"parent": "",
+"parent": "HF Sinclair",
 "hq": "Salt Lake City",
 "cities": [
 "Salt Lake City"
@@ -36252,10 +36066,10 @@
 "website": "https://www.citgo.com"
 },
 {
-"name": "Koch Industries",
+"name": "Koch",
 "full_name": "",
 "aliases": [
-"Koch"
+"Koch Industries"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -36413,7 +36227,9 @@
 "name": "Woodside Energy USA",
 "full_name": "",
 "aliases": [
-"Woodside"
+"Woodside",
+"BHP Petroleum USA",
+"BHP"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -36522,33 +36338,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.eni.com"
-},
-{
-"name": "BHP Petroleum USA",
-"full_name": "",
-"aliases": [
-"BHP"
-],
-"nature": "us.company",
-"industry": "Energy, Utilities & Materials",
-"sub": "Oil & gas",
-"parent": "BHP",
-"hq": "Houston",
-"cities": [
-"Houston"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.bhp.com"
 },
 {
 "name": "Vitol Inc",
@@ -37118,7 +36907,7 @@
 "cities": [
 "Austin"
 ],
-"listed": "NYSE USAC",
+"listed": "TXSE USAC",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.usacompression.com/careers",
@@ -37253,10 +37042,11 @@
 "website": "https://www.onetetra.com"
 },
 {
-"name": "Newpark Resources",
+"name": "NPK International",
 "full_name": "",
 "aliases": [
-"Newpark"
+"Newpark",
+"Newpark Resources"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -37266,7 +37056,7 @@
 "cities": [
 "The Woodlands"
 ],
-"listed": "NYSE NR",
+"listed": "NYSE NPKI",
 "scale": "",
 "funding": "",
 "campus_site": "https://newpark.com/about/careers/",
@@ -37324,7 +37114,7 @@
 "cities": [
 "Houston"
 ],
-"listed": "NYSE HLX",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -37347,7 +37137,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Offshore marine services",
 "parent": "",
-"hq": "New Orleans",
+"hq": "Houston",
 "cities": [
 "New Orleans"
 ],
@@ -37468,7 +37258,7 @@
 "cities": [
 "Houston"
 ],
-"listed": "NYSE NINE",
+"listed": "NYSE American NINE",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.nineenergyservice.com/careers",
@@ -37492,12 +37282,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Offshore drilling",
-"parent": "",
+"parent": "Transocean",
 "hq": "Houston",
 "cities": [
 "Houston"
 ],
-"listed": "NYSE VAL",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -37707,7 +37497,7 @@
 "cities": [
 "Midland"
 ],
-"listed": "Nasdaq KNTK",
+"listed": "NYSE KNTK",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -37734,7 +37524,7 @@
 "cities": [
 "Dallas"
 ],
-"listed": "NYSE SUN",
+"listed": "TXSE SUN",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sunocolp.com/about-us/careers",
@@ -37936,7 +37726,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Midstream",
-"parent": "DTE Energy",
+"parent": "",
 "hq": "Detroit",
 "cities": [
 "Detroit"
@@ -38112,7 +37902,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Refined products pipeline",
-"parent": "",
+"parent": "Brookfield Infrastructure Partners",
 "hq": "Alpharetta",
 "cities": [
 "Alpharetta"
@@ -38915,12 +38705,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Electric & gas utility",
-"parent": "",
+"parent": "PG&E Corporation",
 "hq": "Oakland",
 "cities": [
 "Oakland"
 ],
-"listed": "NYSE PCG",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://career4.successfactors.com/career?company=C0000161245P&site=&lang=en_US&requestParams=&navBarLevel=MY%5fPROFILE&_s.crb=N84ogc3LqV4QmBechdgFePf2OJOwTzSmo5QWzNL3HMM%3d",
@@ -39856,12 +39646,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Electric & gas utility",
-"parent": "",
+"parent": "Bright Horizon Energy",
 "hq": "Sioux Falls",
 "cities": [
 "Sioux Falls"
 ],
-"listed": "Nasdaq NWE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.northwesternenergy.com/about-us/careers/career-paths/internships",
@@ -39880,7 +39670,7 @@
 },
 {
 "name": "Black Hills Corporation",
-"full_name": "",
+"full_name": "Bright Horizon Energy",
 "aliases": [
 "Black Hills Energy"
 ],
@@ -39892,7 +39682,7 @@
 "cities": [
 "Rapid City"
 ],
-"listed": "NYSE BKH",
+"listed": "NYSE HZN",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -40222,7 +40012,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Power generation",
-"parent": "",
+"parent": "Constellation Energy",
 "hq": "Houston",
 "cities": [
 "Houston"
@@ -40261,7 +40051,7 @@
 "cities": [
 "Arlington"
 ],
-"listed": "NYSE AES",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.aes.com/careers/work-at-aes/early-career",
@@ -41219,7 +41009,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Utility construction services",
-"parent": "MDU Resources",
+"parent": "",
 "hq": "Bismarck",
 "cities": [
 "Bismarck"
@@ -42317,7 +42107,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://greenergy.com"
+"website": "https://greatriverenergy.com"
 },
 {
 "name": "Oglethorpe Power",
@@ -43121,11 +42911,11 @@
 "website": "https://www.aswater.com"
 },
 {
-"name": "SJW Group",
+"name": "H2O America",
 "full_name": "",
 "aliases": [
 "San Jose Water",
-"H2O America"
+"SJW Group"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -43135,7 +42925,7 @@
 "cities": [
 "San Jose"
 ],
-"listed": "NYSE SJW",
+"listed": "Nasdaq HTO",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.sjwater.com/our-company/news-media/water-blogged/sjw-internships",
@@ -45660,7 +45450,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Nuclear equipment & spent fuel storage",
 "parent": "",
-"hq": "Camden",
+"hq": "Jupiter",
 "cities": [
 "Camden"
 ],
@@ -46073,12 +45863,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Electronic materials",
-"parent": "DuPont",
+"parent": "",
 "hq": "Wilmington",
 "cities": [
 "Wilmington"
 ],
-"listed": "",
+"listed": "NYSE Q",
 "scale": "",
 "funding": "",
 "campus_site": "https://qnity.com/careers",
@@ -46094,7 +45884,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.qnity.com"
+"website": "https://www.qnityelectronics.com"
 },
 {
 "name": "LyondellBasell",
@@ -46241,7 +46031,7 @@
 "cities": [
 "Danbury"
 ],
-"listed": "NYSE LIN",
+"listed": "Nasdaq LIN",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.lindecareers.com/en/",
@@ -46561,7 +46351,7 @@
 "cities": [
 "Berwyn"
 ],
-"listed": "NYSE TSE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://namcareers-trinseo.icims.com/",
@@ -47761,7 +47551,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Chlor-alkali & vinyls",
-"parent": "Occidental Petroleum",
+"parent": "Berkshire Hathaway",
 "hq": "Dallas",
 "cities": [
 "Dallas"
@@ -48428,7 +48218,7 @@
 "industry": "Energy, Utilities & Materials",
 "sub": "Paper-based packaging",
 "parent": "",
-"hq": "Atlanta",
+"hq": "Dublin",
 "cities": [
 "Atlanta"
 ],
@@ -48523,12 +48313,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Protective packaging",
-"parent": "",
+"parent": "Clayton, Dubilier & Rice",
 "hq": "Charlotte",
 "cities": [
 "Charlotte"
 ],
-"listed": "NYSE SEE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.sealedair.com/content/StudentsandRecentGradsV2/?locale=en_US",
@@ -48718,7 +48508,7 @@
 "cities": [
 "Stamford"
 ],
-"listed": "Nasdaq SLGN",
+"listed": "NYSE SLGN",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -48903,12 +48693,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Timberlands & wood products",
-"parent": "",
+"parent": "Rayonier",
 "hq": "Spokane",
 "cities": [
 "Spokane"
 ],
-"listed": "Nasdaq PCH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://rayonier.wd501.myworkdayjobs.com/Rayonier_Careers",
@@ -48935,7 +48725,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Food & beverage packaging",
-"parent": "",
+"parent": "Novolex",
 "hq": "Lake Forest",
 "cities": [
 "Lake Forest"
@@ -49270,7 +49060,7 @@
 "cities": [
 "Lakewood"
 ],
-"listed": "NYSE UUUU",
+"listed": "NYSE American UUUU",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.energyfuels.com/careers/",
@@ -49301,7 +49091,7 @@
 "cities": [
 "Corpus Christi"
 ],
-"listed": "NYSE UEC",
+"listed": "NYSE American UEC",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -49520,7 +49310,7 @@
 "cities": [
 "Chicago"
 ],
-"listed": "NYSE RYI",
+"listed": "NYSE RYZ",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -49694,16 +49484,17 @@
 "website": "https://www.novelis.com"
 },
 {
-"name": "ArcelorMittal USA",
+"name": "Cleveland-Cliffs Steel",
 "full_name": "",
 "aliases": [
 "ArcelorMittal",
-"安赛乐米塔尔"
+"安赛乐米塔尔",
+"ArcelorMittal USA"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Steel",
-"parent": "ArcelorMittal",
+"parent": "Cleveland-Cliffs",
 "hq": "Chicago",
 "cities": [
 "Chicago"
@@ -49791,12 +49582,12 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Metals recycling",
-"parent": "",
+"parent": "Toyota Tsusho",
 "hq": "Portland",
 "cities": [
 "Portland"
 ],
-"listed": "Nasdaq RDUS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -49882,7 +49673,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Nickel and cobalt alloys",
-"parent": "",
+"parent": "Acerinox",
 "hq": "Kokomo",
 "cities": [
 "Kokomo"
@@ -49943,7 +49734,7 @@
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
 "sub": "Energy engineering",
-"parent": "Hatch",
+"parent": "WSP",
 "hq": "Hailey",
 "cities": [
 "Hailey"
@@ -50231,7 +50022,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "TIAA",
 "hq": "New York",
 "cities": [
 "New York"
@@ -50362,7 +50153,7 @@
 "cities": [
 "Des Moines"
 ],
-"listed": "NYSE PFG",
+"listed": "Nasdaq PFG",
 "scale": "",
 "funding": "",
 "campus_site": "https://careershk-principal.icims.com/jobs",
@@ -50389,12 +50180,12 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "Trian Partners",
 "hq": "Denver",
 "cities": [
 "Denver"
 ],
-"listed": "NYSE JHG",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.janushenderson.com/corporate/careers/early-careers/",
@@ -50638,7 +50429,7 @@
 "cities": [
 "Hartford"
 ],
-"listed": "Nasdaq VRTS",
+"listed": "NYSE VRTS",
 "scale": "",
 "funding": "",
 "campus_site": "https://virtus.wd5.myworkdayjobs.com/VirtusCareers",
@@ -50724,7 +50515,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "Ameriprise Financial",
 "hq": "Boston",
 "cities": [
 "Boston"
@@ -51053,7 +50844,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Fixed income asset management",
-"parent": "",
+"parent": "Franklin Templeton",
 "hq": "Pasadena",
 "cities": [
 "Pasadena"
@@ -51175,12 +50966,12 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "First Eagle Investments",
 "hq": "Columbus",
 "cities": [
 "Columbus"
 ],
-"listed": "Nasdaq DHIL",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://fei.wd5.myworkdayjobs.com/en-US/External",
@@ -51385,7 +51176,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Asset management",
-"parent": "",
+"parent": "New York Life",
 "hq": "New York",
 "cities": [
 "New York"
@@ -51493,7 +51284,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://kayne.com"
+"website": "https://kayneanderson.com"
 },
 {
 "name": "Fisher Investments",
@@ -51837,7 +51628,7 @@
 "cities": [
 "Boise"
 ],
-"listed": "NYSE CWAN",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://cwan.com/company/careers/",
@@ -52116,7 +51907,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Wealth management",
-"parent": "",
+"parent": "LPL Financial",
 "hq": "Waltham",
 "cities": [
 "Waltham"
@@ -52694,7 +52485,7 @@
 "cities": [
 "New York"
 ],
-"listed": "Nasdaq VIRT",
+"listed": "NYSE VIRT",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.virtu.com/careers/",
@@ -53255,7 +53046,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Hedge fund",
-"parent": "",
+"parent": "Pershing Square Inc.",
 "hq": "New York",
 "cities": [
 "New York"
@@ -53274,7 +53065,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://pershingsquare.com"
+"website": ""
 },
 {
 "name": "Paulson & Co.",
@@ -54042,13 +53833,15 @@
 "website": "https://www.goldentree.com"
 },
 {
-"name": "Marathon Asset Management",
+"name": "CVC Marathon",
 "full_name": "Marathon Asset Management",
-"aliases": [],
+"aliases": [
+"Marathon Asset Management"
+],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Credit asset management",
-"parent": "",
+"parent": "CVC",
 "hq": "New York",
 "cities": [
 "New York"
@@ -55093,7 +54886,7 @@
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Private credit",
-"parent": "",
+"parent": "BlackRock",
 "hq": "New York",
 "cities": [
 "New York"
@@ -58177,7 +57970,10 @@
 "full_name": "Marsh McLennan",
 "aliases": [
 "Marsh & McLennan Companies",
-"达信"
+"达信",
+"Marsh",
+"达信保险经纪",
+"Marsh LLC"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -58187,7 +57983,7 @@
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "NYSE MRSH",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.marsh.com/global/en/marsh-us-canada-graduate-programs",
@@ -58207,50 +58003,6 @@
 "https://careers.marsh.com/global/en"
 ],
 "website": "https://www.marshmclennan.com"
-},
-{
-"name": "Marsh",
-"full_name": "Marsh LLC",
-"aliases": [
-"Marsh McLennan",
-"Marsh & McLennan",
-"达信"
-],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Risk advisory and insurance broking",
-"parent": "Marsh McLennan",
-"hq": "New York",
-"cities": [
-"New York",
-"Chicago",
-"Boston",
-"Dallas",
-"Houston",
-"Atlanta",
-"San Francisco",
-"Los Angeles"
-],
-"listed": "NYSE MMC",
-"scale": "",
-"funding": "",
-"campus_site": "https://careers.marsh.com/global/en",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Analyst",
-"Associate"
-],
-"notes": "",
-"sources": [
-"https://careers.marsh.com/global/en"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.marsh.com/us"
 },
 {
 "name": "Guy Carpenter",
@@ -58809,7 +58561,7 @@
 "cities": [
 "New York"
 ],
-"listed": "Nasdaq MKTX",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.marketaxess.com/careers/early-careers",
@@ -58960,7 +58712,7 @@
 "cities": [
 "Milwaukee"
 ],
-"listed": "",
+"listed": "Nasdaq FISV",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.fiserv.com/us/en",
@@ -59730,7 +59482,7 @@
 "cities": [
 "San Francisco"
 ],
-"listed": "",
+"listed": "Nasdaq CHYM",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.chime.com/early-talent/",
@@ -59978,7 +59730,7 @@
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "Nasdaq GEMI",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.gemini.com/early-careers",
@@ -60066,7 +59818,7 @@
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "Nasdaq GLXY",
 "scale": "",
 "funding": "",
 "campus_site": "https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6223511004",
@@ -60266,9 +60018,11 @@
 "website": "https://www.upstart.com"
 },
 {
-"name": "LendingClub",
-"full_name": "LendingClub",
-"aliases": [],
+"name": "Happen Bank",
+"full_name": "Happen, Inc.",
+"aliases": [
+"LendingClub"
+],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
 "sub": "Online lending",
@@ -60277,7 +60031,7 @@
 "cities": [
 "San Francisco"
 ],
-"listed": "NYSE LC",
+"listed": "Nasdaq HAPN",
 "scale": "",
 "funding": "",
 "campus_site": "https://lendingclub.wd1.myworkdayjobs.com/External",
@@ -60425,7 +60179,7 @@
 "cities": [
 "Palo Alto"
 ],
-"listed": "",
+"listed": "Nasdaq WLTH",
 "scale": "",
 "funding": "",
 "campus_site": "https://eng.wealthfront.com/2023/10/04/the-wealthfront-engineering-intern-program-not-all-internships-are-built-the-same/",
@@ -61114,7 +60868,7 @@
 "cities": [
 "San Francisco"
 ],
-"listed": "",
+"listed": "Nasdaq FIGR",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.figure.com/careers/",
@@ -66028,10 +65782,12 @@
 "website": "https://www.gsa.gov"
 },
 {
-"name": "U.S. Digital Service",
-"full_name": "United States Digital Service",
+"name": "United States DOGE Service",
+"full_name": "United States DOGE Service",
 "aliases": [
-"USDS"
+"USDS",
+"United States Digital Service",
+"U.S. Digital Service"
 ],
 "nature": "us.government",
 "industry": "Government & Research",
@@ -66088,44 +65844,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://presidentialinnovationfellows.gov"
-},
-{
-"name": "Presidential Management Fellows Program",
-"full_name": "Presidential Management Fellows Program",
-"aliases": [
-"PMF"
-],
-"nature": "us.government",
-"industry": "Government & Research",
-"sub": "Federal leadership fellowship",
-"parent": "Office of Personnel Management",
-"hq": "Washington",
-"cities": [
-"Washington"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://earlycareer.usajobs.gov/",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "US citizens only (graduate degree holders; programme status subject to change)",
-"sources": [
-"https://earlycareer.usajobs.gov/"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://intern.usajobs.gov",
-"https://earlycareer.usajobs.gov/",
-"https://semesterofservice.usajobs.gov",
-"https://www.usajobs.gov/TalentNetwork/Join/EE98E59229774D55B117327769BB380B",
-"https://www.usajobs.gov/talentnetwork/join/ee98e59229774d55b117327769bb380b/"
-],
-"website": "https://www.pmf.gov"
 },
 {
 "name": "Office of Management and Budget",
@@ -66656,10 +66374,11 @@
 "website": "https://www.usip.org"
 },
 {
-"name": "Bureau of Land and Natural Resource Revenue (ONRR)",
+"name": "Office of Natural Resources Revenue",
 "full_name": "Office of Natural Resources Revenue",
 "aliases": [
-"ONRR"
+"ONRR",
+"Bureau of Land and Natural Resource Revenue (ONRR)"
 ],
 "nature": "us.government",
 "industry": "Government & Research",
@@ -70900,14 +70619,14 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "RF chips",
-"parent": "",
+"parent": "Skyworks Solutions",
 "hq": "Greensboro",
 "cities": [
 "Greensboro",
 "Hillsboro",
 "Richardson"
 ],
-"listed": "Nasdaq QRVO",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -71061,9 +70780,10 @@
 },
 {
 "name": "MKS Instruments",
-"full_name": "MKS Instruments, Inc.",
+"full_name": "MKS Inc.",
 "aliases": [
-"MKS"
+"MKS",
+"MKS Instruments, Inc."
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -71999,12 +71719,12 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "US foundry",
-"parent": "",
+"parent": "IonQ",
 "hq": "Bloomington",
 "cities": [
 "Bloomington"
 ],
-"listed": "Nasdaq SKYT",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.skywatertechnology.com/careers/",
@@ -72424,7 +72144,7 @@
 "industry": "Technology",
 "sub": "Processor IP",
 "parent": "",
-"hq": "Austin",
+"hq": "Cambridge",
 "cities": [
 "Austin",
 "San Jose",
@@ -72621,7 +72341,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Server processors",
-"parent": "",
+"parent": "SoftBank Group",
 "hq": "Santa Clara",
 "cities": [
 "Santa Clara"
@@ -72778,7 +72498,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Photonic interconnect",
-"parent": "",
+"parent": "Marvell",
 "hq": "Santa Clara",
 "cities": [
 "Santa Clara"
@@ -72862,38 +72582,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://mythic.ai"
-},
-{
-"name": "Esperanto Technologies",
-"full_name": "Esperanto Technologies, Inc.",
-"aliases": [
-"Esperanto"
-],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "RISC-V AI chips",
-"parent": "",
-"hq": "Mountain View",
-"cities": [
-"Mountain View"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.esperanto.ai/careers/",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.esperanto.ai/careers/",
-"https://jobs.jobvite.com/esperantocareers/job/oZbOmfw4"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.esperanto.ai"
 },
 {
 "name": "Enfabrica",
@@ -73412,12 +73100,12 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Thin-film equipment",
-"parent": "",
+"parent": "Seagate Technology",
 "hq": "Santa Clara",
 "cities": [
 "Santa Clara"
 ],
-"listed": "Nasdaq IVAC",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -73699,7 +73387,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Test and measurement",
-"parent": "Fortive",
+"parent": "Ralliant",
 "hq": "Beaverton",
 "cities": [
 "Beaverton"
@@ -74487,7 +74175,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Connectors",
-"parent": "",
+"parent": "Koch",
 "hq": "Lisle",
 "cities": [
 "Lisle"
@@ -74542,11 +74230,12 @@
 "website": "https://www.belden.com"
 },
 {
-"name": "CommScope",
-"full_name": "CommScope Holding Company, Inc.",
+"name": "Vistance Networks",
+"full_name": "Vistance Networks, Inc.",
 "aliases": [
 "CommScope",
-"康普"
+"康普",
+"CommScope Holding Company, Inc."
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -74557,7 +74246,7 @@
 "Hickory",
 "Richardson"
 ],
-"listed": "Nasdaq COMM",
+"listed": "Nasdaq VISN",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.commscope.com/solutions/building-campus/",
@@ -74650,7 +74339,7 @@
 "industry": "Technology",
 "sub": "Fibre lasers",
 "parent": "",
-"hq": "Oxford",
+"hq": "Marlborough",
 "cities": [
 "Oxford"
 ],
@@ -75169,7 +74858,7 @@
 "cities": [
 "Rolling Meadows"
 ],
-"listed": "Nasdaq CMBM",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.cambiumnetworks.com/about-cambium/careers/",
@@ -75353,10 +75042,11 @@
 "website": "https://www.netapp.com"
 },
 {
-"name": "Pure Storage",
-"full_name": "Pure Storage, Inc.",
+"name": "Everpure",
+"full_name": "Everpure, Inc.",
 "aliases": [
-"Pure Storage"
+"Pure Storage",
+"Pure Storage, Inc."
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -75367,7 +75057,7 @@
 "Santa Clara",
 "Mountain View"
 ],
-"listed": "NYSE PSTG",
+"listed": "NYSE P",
 "scale": "",
 "funding": "",
 "campus_site": "https://job-boards.greenhouse.io/purestorage/jobs/7258723",
@@ -75682,7 +75372,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Printers",
-"parent": "",
+"parent": "Xerox",
 "hq": "Lexington",
 "cities": [
 "Lexington"
@@ -76166,7 +75856,7 @@
 "cities": [
 "San Jose"
 ],
-"listed": "Nasdaq XPER",
+"listed": "NYSE XPER",
 "scale": "",
 "funding": "",
 "campus_site": "https://xperi.com/blog/growing-with-xperi-supporting-early-careers-at-the-company/",
@@ -76350,7 +76040,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Defence electronics",
-"parent": "",
+"parent": "Honeywell",
 "hq": "Arlington",
 "cities": [
 "Colorado Springs",
@@ -76419,7 +76109,7 @@
 "cities": [
 "San Francisco"
 ],
-"listed": "NYSE OUST",
+"listed": "Nasdaq OUST",
 "scale": "",
 "funding": "",
 "campus_site": "https://ouster.com/company/careers",
@@ -76452,7 +76142,7 @@
 "Orlando",
 "Palo Alto"
 ],
-"listed": "Nasdaq LAZR",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.lever.co/microvision",
@@ -76484,7 +76174,7 @@
 "cities": [
 "Mountain View"
 ],
-"listed": "NYSE AEVA",
+"listed": "Nasdaq AEVA",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.aeva.com/career/?lv_jid=a8adde37-73f0-4bdf-9735-e2d687b1e4a7",
@@ -76648,7 +76338,7 @@
 "cities": [
 "Palo Alto"
 ],
-"listed": "NYSE QBTS",
+"listed": "Nasdaq QBTS",
 "scale": "",
 "funding": "",
 "campus_site": "https://ats.rippling.com/d-wave-quantum/jobs",
@@ -77409,10 +77099,12 @@
 "website": "https://zoox.com"
 },
 {
-"name": "Kodiak Robotics",
-"full_name": "Kodiak Robotics, Inc.",
+"name": "Kodiak AI",
+"full_name": "Kodiak AI, Inc.",
 "aliases": [
-"Kodiak"
+"Kodiak",
+"Kodiak Robotics, Inc.",
+"Kodiak Robotics"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -77423,7 +77115,7 @@
 "Mountain View",
 "Dallas"
 ],
-"listed": "",
+"listed": "Nasdaq KDK",
 "scale": "",
 "funding": "",
 "campus_site": "https://kodiak.ai/careers",
@@ -77800,7 +77492,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.amp.ai"
+"website": "https://ampsortation.com"
 },
 {
 "name": "Pickle Robot",
@@ -79564,7 +79256,7 @@
 "cities": [
 "Miami"
 ],
-"listed": "NYSE NEUE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://job-boards.greenhouse.io/neuehealth",
@@ -80079,9 +79771,11 @@
 "website": "https://www.henryschein.com"
 },
 {
-"name": "Owens & Minor",
-"full_name": "",
-"aliases": [],
+"name": "Accendra Health",
+"full_name": "Accendra Health, Inc.",
+"aliases": [
+"Owens & Minor"
+],
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical supply distribution",
@@ -80090,7 +79784,7 @@
 "cities": [
 "Richmond"
 ],
-"listed": "NYSE OMI",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://owensminor.wd1.myworkdayjobs.com/OMCareers",
@@ -80154,7 +79848,7 @@
 "Northfield",
 "Chicago"
 ],
-"listed": "",
+"listed": "Nasdaq MDLN",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -80276,7 +79970,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Pharmacy automation",
 "parent": "",
-"hq": "Mountain View",
+"hq": "Fort Worth",
 "cities": [
 "Mountain View"
 ],
@@ -80424,7 +80118,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.trinityhealth.org"
+"website": "https://www.trinity-health.org"
 },
 {
 "name": "Providence",
@@ -80487,7 +80181,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://www.advocatehealth.com"
+"website": "https://www.advocatehealth.org"
 },
 {
 "name": "Atrium Health",
@@ -81378,7 +81072,7 @@
 "cities": [
 "Mechanicsburg"
 ],
-"listed": "NYSE SEM",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs-selectmedicalcorp.icims.com/jobs/381322/2027-summer-internship/job",
@@ -81777,7 +81471,7 @@
 "nature": "us.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Health system",
-"parent": "",
+"parent": "Sanford Health",
 "hq": "Marshfield",
 "cities": [
 "Marshfield"
@@ -82359,7 +82053,7 @@
 "nature": "us.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Health system",
-"parent": "",
+"parent": "BJC Health System",
 "hq": "Kansas City",
 "cities": [
 "Kansas City"
@@ -83755,7 +83449,7 @@
 "nature": "us.nonprofit",
 "industry": "Healthcare & Life Sciences",
 "sub": "Health system",
-"parent": "",
+"parent": "Risant Health",
 "hq": "Danville",
 "cities": [
 "Danville"
@@ -87066,12 +86760,12 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Virtual behavioral health",
-"parent": "",
+"parent": "Universal Health Services",
 "hq": "New York",
 "cities": [
 "New York"
 ],
-"listed": "Nasdaq TALK",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://job-boards.greenhouse.io/talkspacetherapist",
@@ -87124,7 +86818,10 @@
 {
 "name": "Hims & Hers Health",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Hims & Hers",
+"Hims & Hers Health, Inc."
+],
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Digital health",
@@ -87303,7 +87000,7 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Primary care",
-"parent": "",
+"parent": "Amazon.com",
 "hq": "San Francisco",
 "cities": [
 "San Francisco"
@@ -87367,7 +87064,7 @@
 "cities": [
 "Denver"
 ],
-"listed": "Nasdaq MODV",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://modivcare.wd1.myworkdayjobs.com/careers",
@@ -87590,9 +87287,11 @@
 "website": "https://www.gainwelltechnologies.com"
 },
 {
-"name": "Cotiviti",
+"name": "Structure Health",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Cotiviti"
+],
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Payment accuracy and analytics",
@@ -87905,12 +87604,12 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Home health and hospice",
-"parent": "",
+"parent": "Kinderhook Industries",
 "hq": "Dallas",
 "cities": [
 "Dallas"
 ],
-"listed": "NYSE EHAB",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.enhabit.com/",
@@ -88269,7 +87968,7 @@
 "cities": [
 "Bolingbrook"
 ],
-"listed": "NYSE ATIP",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://internal-amd.icims.com/jobs/search?back=none&redirect=search",
@@ -88286,7 +87985,7 @@
 ],
 "checked": "2026-11",
 "site_candidates": [],
-"website": "https://ati.com"
+"website": "https://www.atipt.com"
 },
 {
 "name": "Boeing",
@@ -88549,15 +88248,16 @@
 "website": "https://www.rtx.com/raytheon"
 },
 {
-"name": "Blue Canyon Technologies",
+"name": "MDA Space USA",
 "full_name": "",
 "aliases": [
-"BCT"
+"BCT",
+"Blue Canyon Technologies"
 ],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Small satellites",
-"parent": "RTX",
+"parent": "MDA Space",
 "hq": "Boulder",
 "cities": [
 "Boulder"
@@ -89145,7 +88845,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defense prime (US arm)",
 "parent": "BAE Systems plc",
-"hq": "Arlington",
+"hq": "Falls Church",
 "cities": [
 "Nashua",
 "Merrimack",
@@ -89368,7 +89068,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Government technology services",
 "parent": "",
-"hq": "Herndon",
+"hq": "Reston",
 "cities": [
 "Herndon",
 "Reston",
@@ -89943,7 +89643,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defense technology",
-"parent": "",
+"parent": "AeroVironment",
 "hq": "Albuquerque",
 "cities": [
 "Albuquerque",
@@ -90192,7 +89892,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Avionics & engines",
-"parent": "Honeywell",
+"parent": "",
 "hq": "Phoenix",
 "cities": [
 "Phoenix",
@@ -90201,7 +89901,7 @@
 "Olathe",
 "Clearwater"
 ],
-"listed": "",
+"listed": "Nasdaq HONA",
 "scale": "",
 "funding": "",
 "campus_site": "https://icfcjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Aerospace/jobs",
@@ -91124,7 +90824,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Agricultural & construction equipment",
 "parent": "",
-"hq": "Racine",
+"hq": "Basildon",
 "cities": [
 "Racine",
 "Burr Ridge",
@@ -92537,13 +92237,13 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Cryogenic equipment",
-"parent": "",
+"parent": "Baker Hughes",
 "hq": "Ball Ground",
 "cities": [
 "Ball Ground",
 "La Crosse"
 ],
-"listed": "NYSE GTLS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.chartindustries.com/go/StudentGraduate/8551600/",
@@ -92691,7 +92391,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Sealing & engineered products",
-"parent": "EnPro Industries",
+"parent": "",
 "hq": "Charlotte",
 "cities": [
 "Charlotte"
@@ -92875,12 +92575,12 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Specialty vehicles",
-"parent": "",
+"parent": "Terex",
 "hq": "Brookfield",
 "cities": [
 "Brookfield"
 ],
-"listed": "NYSE REVG",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://terex.wd1.myworkdayjobs.com/terexcareers",
@@ -93057,7 +92757,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Material handling",
 "parent": "",
-"hq": "Amherst",
+"hq": "Charlotte",
 "cities": [
 "Amherst"
 ],
@@ -93204,12 +92904,12 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Industrial processing equipment",
-"parent": "",
+"parent": "Lone Star Funds",
 "hq": "Batesville",
 "cities": [
 "Batesville"
 ],
-"listed": "NYSE HI",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://hillenbrand.wd3.myworkdayjobs.com/Global",
@@ -93684,7 +93384,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Launch & spacecraft",
 "parent": "",
-"hq": "Hawthorne",
+"hq": "Starbase",
 "cities": [
 "Hawthorne",
 "Starbase",
@@ -93693,7 +93393,7 @@
 "Redmond",
 "Bastrop"
 ],
-"listed": "",
+"listed": "Nasdaq SPCX",
 "scale": "",
 "funding": "",
 "campus_site": "https://spacex.com/internships",
@@ -94090,10 +93790,11 @@
 "website": "https://www.astrobotic.com"
 },
 {
-"name": "Maxar Space Systems",
+"name": "Lanteris Space Systems",
 "full_name": "",
 "aliases": [
-"Space Systems Loral"
+"Space Systems Loral",
+"Maxar Space Systems"
 ],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -94485,7 +94186,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Solid rocket motors",
 "parent": "",
-"hq": "Luling",
+"hq": "Albuquerque",
 "cities": [
 "Luling",
 "Albuquerque"
@@ -94816,7 +94517,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerostructures",
-"parent": "",
+"parent": "Boeing",
 "hq": "Wichita",
 "cities": [
 "Wichita",
@@ -95043,13 +94744,13 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerospace structures & systems",
-"parent": "",
+"parent": "Warburg Pincus and Berkshire Partners",
 "hq": "Berwyn",
 "cities": [
 "Berwyn",
 "Dallas"
 ],
-"listed": "NYSE TGI",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.triumphgroup.com/job/Clemmons-Intern%2C-Engineering-NC-27012/1266676000",
@@ -95344,9 +95045,11 @@
 "website": "https://www.precast.com"
 },
 {
-"name": "Albany International",
+"name": "Albany Innovative Materials",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Albany International"
+],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Machine clothing & engineered composites",
@@ -95634,12 +95337,12 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "General aviation aircraft",
-"parent": "",
+"parent": "AVIC",
 "hq": "Duluth",
 "cities": [
 "Duluth"
 ],
-"listed": "",
+"listed": "HKEX 2507",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-cirrusaircraft.icims.com/",
@@ -95745,10 +95448,11 @@
 "website": "https://www.gknaerospace.com"
 },
 {
-"name": "Elbit Systems of America",
+"name": "Twenty-Six Defense",
 "full_name": "",
 "aliases": [
-"艾尔比特"
+"艾尔比特",
+"Elbit Systems of America"
 ],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
@@ -95851,7 +95555,7 @@
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defense and satellite communications",
 "parent": "",
-"hq": "Melville",
+"hq": "Chandler",
 "cities": [
 "Melville",
 "Orlando"
@@ -95876,15 +95580,16 @@
 "website": "https://www.comtech.com"
 },
 {
-"name": "Sparton",
+"name": "Twenty-Six Defense Maritime",
 "full_name": "",
 "aliases": [
-"Ultra Maritime"
+"Ultra Maritime",
+"Sparton"
 ],
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Defense electronics",
-"parent": "",
+"parent": "Twenty-Six Defense",
 "hq": "Schaumburg",
 "cities": [
 "Schaumburg"
@@ -96858,7 +96563,7 @@
 "cities": [
 "Cleveland"
 ],
-"listed": "NYSE SIF",
+"listed": "NYSE American SIF",
 "scale": "",
 "funding": "",
 "campus_site": "https://sifco.com/careers/",
@@ -96888,7 +96593,7 @@
 "cities": [
 "Edgewood"
 ],
-"listed": "NYSE CVU",
+"listed": "NYSE American CVU",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.cpiaero.com/careers",
@@ -96917,7 +96622,7 @@
 "cities": [
 "Bay Shore"
 ],
-"listed": "NYSE AIRI",
+"listed": "NYSE American AIRI",
 "scale": "",
 "funding": "",
 "campus_site": "https://airindustriesgroup.com/careers/",
@@ -97164,7 +96869,7 @@
 "sources": [],
 "checked": "",
 "site_candidates": [],
-"website": "https://www.neros.com"
+"website": "https://www.neros.tech"
 },
 {
 "name": "Lunar Outpost",
@@ -97293,7 +96998,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerospace components",
-"parent": "",
+"parent": "RBC Bearings",
 "hq": "Tucson",
 "cities": [
 "Tucson"
@@ -97323,7 +97028,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Aerospace components",
-"parent": "",
+"parent": "Magellan Aerospace",
 "hq": "Bethesda",
 "cities": [
 "Bethesda"
@@ -97384,7 +97089,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Powertrain components",
-"parent": "",
+"parent": "Tenneco",
 "hq": "Southfield",
 "cities": [
 "Southfield"
@@ -97534,7 +97239,7 @@
 "nature": "us.company",
 "industry": "Industrials, Aerospace & Defense",
 "sub": "Capacitors for aerospace",
-"parent": "",
+"parent": "Knowles",
 "hq": "Cazenovia",
 "cities": [
 "Cazenovia"
@@ -97977,7 +97682,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Food delivery",
-"parent": "",
+"parent": "Wonder",
 "hq": "Chicago",
 "cities": [
 "Chicago",
@@ -98159,7 +97864,7 @@
 "cities": [
 "Palo Alto"
 ],
-"listed": "",
+"listed": "Nasdaq NAVN",
 "scale": "",
 "funding": "",
 "campus_site": "https://navan.com/careers",
@@ -98405,7 +98110,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Vacation rental management",
-"parent": "",
+"parent": "Casago",
 "hq": "Portland",
 "cities": [
 "Portland"
@@ -98466,7 +98171,7 @@
 "cities": [
 "Brooklyn"
 ],
-"listed": "Nasdaq ETSY",
+"listed": "NYSE ETSY",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.etsy.com/jobs/software-engineering-intern-2026-brooklyn-ny-brooklyn-new-york-united-states",
@@ -98643,7 +98348,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Fashion resale marketplace",
-"parent": "",
+"parent": "GOAT Group",
 "hq": "New York",
 "cities": [
 "New York"
@@ -98732,7 +98437,7 @@
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "NYSE STUB",
 "scale": "",
 "funding": "",
 "campus_site": "https://job-boards.eu.greenhouse.io/stubhubinc",
@@ -98832,34 +98537,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.groupon.com"
-},
-{
-"name": "Hims & Hers",
-"full_name": "Hims & Hers Health, Inc.",
-"aliases": [],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Telehealth and consumer wellness",
-"parent": "",
-"hq": "San Francisco",
-"cities": [
-"San Francisco"
-],
-"listed": "NYSE HIMS",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.forhims.com"
 },
 {
 "name": "Quince",
@@ -99366,7 +99043,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Social media",
-"parent": "",
+"parent": "SpaceX",
 "hq": "",
 "cities": [],
 "listed": "",
@@ -99429,7 +99106,7 @@
 "cities": [
 "San Francisco"
 ],
-"listed": "NYSE KIND",
+"listed": "Nasdaq NXDR",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -99840,14 +99517,14 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Streaming platform",
-"parent": "",
+"parent": "Fox Corporation",
 "hq": "San Jose",
 "cities": [
 "San Jose",
 "Boston",
 "Austin"
 ],
-"listed": "Nasdaq ROKU",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.weareroku.com/students",
@@ -99929,7 +99606,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Live TV streaming",
-"parent": "",
+"parent": "The Walt Disney Company",
 "hq": "New York",
 "cities": [
 "New York"
@@ -100313,7 +99990,7 @@
 "cities": [
 "Santa Monica"
 ],
-"listed": "",
+"listed": "NYSE ZIP",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -100705,7 +100382,7 @@
 "nature": "us.company",
 "industry": "Nonprofit & Education",
 "sub": "Education technology",
-"parent": "",
+"parent": "Coursera",
 "hq": "San Francisco",
 "cities": [
 "San Francisco"
@@ -100833,7 +100510,7 @@
 "nature": "us.company",
 "industry": "Nonprofit & Education",
 "sub": "Education technology",
-"parent": "",
+"parent": "KKR",
 "hq": "Salt Lake City",
 "cities": [
 "Salt Lake City"
@@ -100893,9 +100570,11 @@
 "website": "https://www.khanacademy.org"
 },
 {
-"name": "Code.org",
+"name": "CodeAI",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Code.org"
+],
 "nature": "us.nonprofit",
 "industry": "Technology",
 "sub": "Computer science education",
@@ -100923,10 +100602,10 @@
 "website": "https://code.org"
 },
 {
-"name": "Grammarly",
+"name": "Superhuman",
 "full_name": "Grammarly, Inc.",
 "aliases": [
-"Superhuman"
+"Grammarly"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -101454,11 +101133,12 @@
 "aliases": [],
 "nature": "us.company",
 "industry": "Technology",
-"sub": "Website builder",
+"sub": "Website software",
 "parent": "Permira",
 "hq": "New York",
 "cities": [
-"New York"
+"New York",
+"Portland"
 ],
 "listed": "",
 "scale": "",
@@ -101469,11 +101149,12 @@
 "graduate",
 "internship"
 ],
-"roles": [],
+"roles": [
+"Software engineer"
+],
 "notes": "",
 "sources": [
-"https://www.squarespace.com/about/careers",
-"https://squarespace.com/careers/early-career"
+"https://www.squarespace.com/about/careers"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -101817,13 +101498,15 @@
 "website": "https://www.anthropic.com"
 },
 {
-"name": "xAI",
+"name": "SpaceX Super Intelligence",
 "full_name": "X.AI Corp.",
-"aliases": [],
+"aliases": [
+"xAI"
+],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Frontier AI lab",
-"parent": "",
+"parent": "SpaceX",
 "hq": "Palo Alto",
 "cities": [
 "Palo Alto",
@@ -103395,7 +103078,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Game developer and publisher",
-"parent": "",
+"parent": "Tencent",
 "hq": "Los Angeles",
 "cities": [
 "Los Angeles",
@@ -103492,7 +103175,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Game publisher",
-"parent": "",
+"parent": "Public Investment Fund",
 "hq": "Redwood City",
 "cities": [
 "Redwood City",
@@ -103502,7 +103185,7 @@
 "EA",
 "艺电"
 ],
-"listed": "Nasdaq EA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.ea.com/careers/early-careers",
@@ -104129,7 +103812,7 @@
 "industry": "Technology",
 "sub": "Game studio",
 "parent": "Activision",
-"hq": "Madison",
+"hq": "Middleton",
 "cities": [
 "Madison"
 ],
@@ -104188,7 +103871,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Game studio",
-"parent": "Embracer Group",
+"parent": "Take-Two Interactive",
 "hq": "Frisco",
 "cities": [
 "Frisco"
@@ -104420,7 +104103,7 @@
 "industry": "Technology",
 "sub": "Game publisher",
 "parent": "Bandai Namco Holdings",
-"hq": "Santa Clara",
+"hq": "Irvine",
 "cities": [
 "Santa Clara"
 ],
@@ -104863,13 +104546,15 @@
 "website": "https://www.playtika.com"
 },
 {
-"name": "Niantic",
+"name": "Scopely Explore",
 "full_name": "Niantic, Inc.",
-"aliases": [],
+"aliases": [
+"Niantic"
+],
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Location-based games",
-"parent": "",
+"parent": "Scopely",
 "hq": "San Francisco",
 "cities": [
 "San Francisco"
@@ -104928,34 +104613,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.roblox.com"
-},
-{
-"name": "Rec Room",
-"full_name": "",
-"aliases": [],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Social VR games",
-"parent": "",
-"hq": "Seattle",
-"cities": [
-"Seattle"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://recroom.com"
 },
 {
 "name": "Certain Affinity",
@@ -105056,8 +104713,8 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Game studio",
-"parent": "",
-"hq": "Palo Alto",
+"parent": "Daybreak Game Company",
+"hq": "Los Angeles",
 "cities": [
 "Palo Alto"
 ],
@@ -105274,7 +104931,7 @@
 "full_name": "DoubleVerify Holdings, Inc.",
 "aliases": [],
 "nature": "us.company",
-"industry": "Technology",
+"industry": "Media, Telecom & Entertainment",
 "sub": "Ad verification",
 "parent": "",
 "hq": "New York",
@@ -105287,7 +104944,6 @@
 "campus_site": "https://doubleverify.com/en/company/careers",
 "system": "",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
@@ -105306,20 +104962,19 @@
 "IAS"
 ],
 "nature": "us.company",
-"industry": "Technology",
+"industry": "Media, Telecom & Entertainment",
 "sub": "Ad verification",
 "parent": "Novacap",
 "hq": "New York",
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "Nasdaq IAS",
 "scale": "",
 "funding": "",
 "campus_site": "https://integralads.wd1.myworkdayjobs.com/en-US/IAScareers/",
 "system": "Workday",
 "hires": [
-"graduate",
 "internship"
 ],
 "roles": [],
@@ -105334,32 +104989,28 @@
 {
 "name": "LiveRamp",
 "full_name": "LiveRamp Holdings, Inc.",
-"aliases": [
-"RAMP"
-],
+"aliases": [],
 "nature": "us.company",
 "industry": "Technology",
-"sub": "Data connectivity software",
-"parent": "",
+"sub": "Data connectivity",
+"parent": "Publicis Groupe",
 "hq": "San Francisco",
 "cities": [
 "San Francisco"
 ],
-"listed": "",
+"listed": "NYSE RAMP",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.ashbyhq.com/liveramp-inc",
 "system": "Ashby",
 "hires": [
-"graduate",
-"internship"
+"graduate"
 ],
-"roles": [
-"Software engineer"
-],
+"roles": [],
 "notes": "",
 "sources": [
-"https://jobs.ashbyhq.com/liveramp-inc"
+"https://jobs.ashbyhq.com/liveramp-inc",
+"https://www.term.liveramp.com/"
 ],
 "checked": "2026-11",
 "site_candidates": [],
@@ -105402,12 +105053,12 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Advertising platform",
-"parent": "Outbrain",
+"parent": "",
 "hq": "New York",
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "Nasdaq TEAD",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -106637,7 +106288,7 @@
 "West Chester",
 "Salt Lake City"
 ],
-"listed": "NYSE TEVA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.careers.teva/careers",
@@ -106740,13 +106391,13 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Women's health pharmaceuticals",
-"parent": "",
+"parent": "Sun Pharma",
 "hq": "Jersey City",
 "cities": [
 "Jersey City",
 "Plymouth Meeting"
 ],
-"listed": "NYSE OGN",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.organon.com/careers/",
@@ -107323,7 +106974,7 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Diagnostics and women's health devices",
-"parent": "",
+"parent": "Blackstone and TPG",
 "hq": "Marlborough",
 "cities": [
 "Marlborough",
@@ -107331,7 +106982,7 @@
 "Newark",
 "Danbury"
 ],
-"listed": "Nasdaq HOLX",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.hologic.com/",
@@ -107562,7 +107213,7 @@
 "industry": "Healthcare & Life Sciences",
 "sub": "Dental devices",
 "parent": "",
-"hq": "San Jose",
+"hq": "Tempe",
 "cities": [
 "San Jose",
 "Raleigh"
@@ -107658,12 +107309,12 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Patient monitoring devices",
-"parent": "",
+"parent": "Danaher",
 "hq": "Irvine",
 "cities": [
 "Irvine"
 ],
-"listed": "Nasdaq MASI",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -108673,7 +108324,7 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Molecular diagnostics and sample technologies",
-"parent": "QIAGEN",
+"parent": "",
 "hq": "Germantown",
 "cities": [
 "Germantown",
@@ -108713,7 +108364,7 @@
 "cities": [
 "Columbus"
 ],
-"listed": "NYSE MTD",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.mt.com/us/en/home/site_content/hr/careers/internship-program-us.html",
@@ -108774,14 +108425,14 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Life science reagents and diagnostics",
-"parent": "",
+"parent": "Merck KGaA",
 "hq": "Minneapolis",
 "cities": [
 "Minneapolis",
 "Newark",
 "San Jose"
 ],
-"listed": "Nasdaq TECH",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://biotechne.wd5.myworkdayjobs.com/en-US/Biotechne/job/Hardware-Engineering-Intern_JR101533",
@@ -109022,14 +108673,14 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Cancer diagnostics",
-"parent": "",
+"parent": "Abbott Laboratories",
 "hq": "Madison",
 "cities": [
 "Madison",
 "Marlborough",
 "Phoenix"
 ],
-"listed": "Nasdaq EXAS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://exactsciences.wd1.myworkdayjobs.com/Exact_Sciences",
@@ -110021,7 +109672,7 @@
 "cities": [
 "Boston"
 ],
-"listed": "Nasdaq CRSP",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://crisprtx.wd12.myworkdayjobs.com/careers/",
@@ -110746,7 +110397,7 @@
 "Johns Creek",
 "Lake Forest"
 ],
-"listed": "NYSE ALC",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://alcon.wd5.myworkdayjobs.com/careers_alcon",
@@ -111139,7 +110790,7 @@
 "cities": [
 "Emeryville"
 ],
-"listed": "Nasdaq DVAX",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.dynavax.com/careers/",
@@ -111841,12 +111492,12 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Medical devices",
-"parent": "",
+"parent": "American Industrial Partners",
 "hq": "Alpharetta",
 "cities": [
 "Alpharetta"
 ],
-"listed": "NYSE AVNS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.avanos.com",
@@ -112269,7 +111920,7 @@
 "Redwood City",
 "Gaithersburg"
 ],
-"listed": "Nasdaq ACLX",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -112416,12 +112067,12 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "RNA therapeutics",
-"parent": "",
+"parent": "Novartis AG",
 "hq": "San Diego",
 "cities": [
 "San Diego"
 ],
-"listed": "Nasdaq RNA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -112477,12 +112128,12 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Neuroscience biopharmaceuticals",
-"parent": "",
+"parent": "Supernus Pharmaceuticals",
 "hq": "Cambridge",
 "cities": [
 "Cambridge"
 ],
-"listed": "Nasdaq SAGE",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -113344,7 +112995,7 @@
 "Tewksbury",
 "Durham"
 ],
-"listed": "NYSE GLW",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -113545,7 +113196,7 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Clinical trial data technology",
-"parent": "",
+"parent": "Thermo Fisher Scientific",
 "hq": "Philadelphia",
 "cities": [
 "Philadelphia",
@@ -113676,13 +113327,13 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Rare disease biotechnology",
-"parent": "",
+"parent": "BioMarin Pharmaceutical",
 "hq": "Princeton",
 "cities": [
 "Princeton",
 "Philadelphia"
 ],
-"listed": "Nasdaq FOLD",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -114010,7 +113661,7 @@
 "West Lafayette",
 "Indianapolis"
 ],
-"listed": "Nasdaq NOTV",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://inotivco.wd5.myworkdayjobs.com/en-US/EXT/introduceYourself",
@@ -114123,7 +113774,7 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Spatial biology",
-"parent": "",
+"parent": "Quanterix",
 "hq": "Marlborough",
 "cities": [
 "Marlborough",
@@ -114218,7 +113869,7 @@
 "cities": [
 "Redwood City"
 ],
-"listed": "NYSE NVRO",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-nevro.icims.com/",
@@ -114417,8 +114068,8 @@
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Dental and spine devices",
-"parent": "",
-"hq": "Westminster",
+"parent": "ARCHIMED",
+"hq": "Palm Beach Gardens",
 "cities": [
 "Westminster",
 "Palm Beach Gardens"
@@ -114948,7 +114599,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Cable operator",
-"parent": "Cox Enterprises",
+"parent": "Charter Communications",
 "hq": "Atlanta",
 "cities": [
 "Atlanta"
@@ -115012,7 +114663,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Broadcast television and radio",
-"parent": "Cox Enterprises",
+"parent": "Apollo Global Management",
 "hq": "Atlanta",
 "cities": [
 "Atlanta"
@@ -115035,11 +114686,13 @@
 "website": "https://www.coxmediagroup.com"
 },
 {
-"name": "Altice USA",
-"full_name": "Altice USA, Inc.",
+"name": "Optimum Communications",
+"full_name": "Optimum Communications, Inc.",
 "aliases": [
 "Optimum",
-"Suddenlink"
+"Suddenlink",
+"Altice USA, Inc.",
+"Altice USA"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -115049,7 +114702,7 @@
 "cities": [
 "Long Island City"
 ],
-"listed": "NYSE ATUS",
+"listed": "NYSE OPTU",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -115108,7 +114761,7 @@
 "cities": [
 "Monroe"
 ],
-"listed": "NYSE LUMN",
+"listed": "Nasdaq LUMN",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.lumen.com/global/en/",
@@ -115136,7 +114789,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Fibre broadband",
-"parent": "",
+"parent": "Verizon",
 "hq": "Dallas",
 "cities": [
 "Dallas"
@@ -115168,7 +114821,7 @@
 "cities": [
 "Englewood"
 ],
-"listed": "Nasdaq SATS",
+"listed": "Nasdaq ECHO",
 "scale": "",
 "funding": "",
 "campus_site": "https://attract-careers1-dish.icims.com/jobs/login?_sp=9a0bd1b6-69d2-49e0-8935-e4681d3e7517.1710428470619&loginOnly=1",
@@ -115291,12 +114944,12 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Cable operator",
-"parent": "",
+"parent": "DigitalBridge and Crestview",
 "hq": "Englewood",
 "cities": [
 "Englewood"
 ],
-"listed": "NYSE WOW",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -115350,7 +115003,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Telecom carrier",
-"parent": "",
+"parent": "Uniti Group",
 "hq": "Little Rock",
 "cities": [
 "Little Rock"
@@ -115375,10 +115028,11 @@
 "website": "https://www.windstream.com"
 },
 {
-"name": "Consolidated Communications",
+"name": "Fidium",
 "full_name": "Consolidated Communications Holdings, Inc.",
 "aliases": [
-"Consolidated"
+"Consolidated",
+"Consolidated Communications"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -115502,7 +115156,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Fibre broadband",
-"parent": "",
+"parent": "BCE",
 "hq": "Kirkland",
 "cities": [
 "Kirkland"
@@ -115651,12 +115305,12 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Satellite communications",
-"parent": "",
+"parent": "Rocket Lab",
 "hq": "McLean",
 "cities": [
 "McLean"
 ],
-"listed": "Nasdaq IRDM",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-iridium.icims.com/",
@@ -115688,7 +115342,7 @@
 "cities": [
 "Covington"
 ],
-"listed": "NYSE GSAT",
+"listed": "Nasdaq GSAT",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.globalstar.com/en-us/corporate/careers",
@@ -116188,12 +115842,12 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media and entertainment group",
-"parent": "",
+"parent": "Skydance",
 "hq": "New York",
 "cities": [
 "New York"
 ],
-"listed": "Nasdaq WBD",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.wbd.com/global/en/wbd-internships-early-careers",
@@ -116277,13 +115931,15 @@
 "website": "https://www.cnn.com"
 },
 {
-"name": "Paramount Skydance",
-"full_name": "Paramount Skydance Corporation",
+"name": "Skydance",
+"full_name": "Skydance Corporation",
 "aliases": [
 "Paramount",
 "Paramount Global",
 "ViacomCBS",
-"派拉蒙"
+"派拉蒙",
+"Paramount Skydance Corporation",
+"Paramount Skydance"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -116293,7 +115949,7 @@
 "cities": [
 "New York"
 ],
-"listed": "Nasdaq PSKY",
+"listed": "NYSE SKYD",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.paramount.com/careers",
@@ -116834,7 +116490,7 @@
 "cities": [
 "Atlanta"
 ],
-"listed": "Nasdaq CMLS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.cumulusmedia.com/jobs",
@@ -116923,7 +116579,7 @@
 "cities": [
 "Grosse Pointe Farms"
 ],
-"listed": "NYSE American SGA",
+"listed": "Nasdaq SGA",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -116972,12 +116628,12 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Radio and Christian media",
-"parent": "",
+"parent": "WaterStone",
 "hq": "Irving",
 "cities": [
 "Irving"
 ],
-"listed": "Nasdaq SALM",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers-salemmedia.icims.com/",
@@ -117154,12 +116810,12 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Local television",
-"parent": "",
+"parent": "Nexstar Media Group",
 "hq": "Tysons",
 "cities": [
 "Tysons"
 ],
-"listed": "NYSE TGNA",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.tegna.com/careers/explore-internships-and-residencies-opportunities/",
@@ -117282,7 +116938,7 @@
 "cities": [
 "Santa Monica"
 ],
-"listed": "Nasdaq LION",
+"listed": "NYSE LION",
 "scale": "",
 "funding": "",
 "campus_site": "https://jobs.lionsgate.com/",
@@ -117313,7 +116969,7 @@
 "cities": [
 "Santa Monica"
 ],
-"listed": "",
+"listed": "Nasdaq STRZ",
 "scale": "",
 "funding": "",
 "campus_site": "https://starz.wd5.myworkdayjobs.com/en-US/Starz",
@@ -117332,10 +116988,11 @@
 "website": "https://www.starz.com"
 },
 {
-"name": "AMC Networks",
-"full_name": "AMC Networks Inc.",
+"name": "AMC Global Media",
+"full_name": "AMC Global Media Inc.",
 "aliases": [
-"AMC Networks Inc."
+"AMC Networks Inc.",
+"AMC Networks"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -117671,7 +117328,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Theme parks",
 "parent": "",
-"hq": "Arlington",
+"hq": "Charlotte",
 "cities": [
 "Arlington",
 "Sandusky"
@@ -117925,7 +117582,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Book publisher",
-"parent": "",
+"parent": "Bertelsmann",
 "hq": "New York",
 "cities": [
 "New York"
@@ -117985,7 +117642,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Book publisher",
-"parent": "",
+"parent": "KKR",
 "hq": "New York",
 "cities": [
 "New York"
@@ -118048,7 +117705,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Book publisher",
-"parent": "",
+"parent": "Holtzbrinck Publishing Group",
 "hq": "New York",
 "cities": [
 "New York"
@@ -118167,10 +117824,11 @@
 "website": "https://www.people.inc"
 },
 {
-"name": "IAC",
-"full_name": "IAC Inc.",
+"name": "People Incorporated",
+"full_name": "People Incorporated",
 "aliases": [
-"IAC Inc."
+"IAC Inc.",
+"IAC"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -118180,7 +117838,7 @@
 "cities": [
 "New York"
 ],
-"listed": "Nasdaq IAC",
+"listed": "Nasdaq PPLI",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -118508,7 +118166,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "News and digital media",
-"parent": "",
+"parent": "Cox Enterprises",
 "hq": "Arlington",
 "cities": [
 "Arlington"
@@ -118799,11 +118457,12 @@
 },
 {
 "name": "USA TODAY Co.",
-"full_name": "Gannett Co., Inc.",
+"full_name": "USA TODAY Co., Inc.",
 "aliases": [
 "Gannett",
 "Gannett Co.",
-"USA TODAY Network"
+"USA TODAY Network",
+"Gannett Co., Inc."
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -118813,7 +118472,7 @@
 "cities": [
 "McLean"
 ],
-"listed": "NYSE GCI",
+"listed": "NYSE TDAY",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.usatodayco.com/careers/",
@@ -119247,11 +118906,11 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "News and professional information",
 "parent": "",
-"hq": "New York",
+"hq": "Toronto",
 "cities": [
 "New York"
 ],
-"listed": "NYSE TRI",
+"listed": "Nasdaq TRI",
 "scale": "",
 "funding": "",
 "campus_site": "https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site",
@@ -120356,33 +120015,6 @@
 "website": "https://www.fenway.com"
 },
 {
-"name": "Main Street Sports Group",
-"full_name": "",
-"aliases": [
-"Bally Sports"
-],
-"nature": "us.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Regional sports networks",
-"parent": "",
-"hq": "Phoenix",
-"cities": [
-"Phoenix"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.mainstreetsportsgroup.com"
-},
-{
 "name": "Dallas Cowboys",
 "full_name": "",
 "aliases": [
@@ -120904,7 +120536,7 @@
 "cities": [
 "Atlanta"
 ],
-"listed": "",
+"listed": "Nasdaq BATRA",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.mlb.com/braves/team/trainee-program",
@@ -121552,39 +121184,6 @@
 "website": "https://www.omnicomgroup.com"
 },
 {
-"name": "Interpublic Group",
-"full_name": "The Interpublic Group of Companies, Inc.",
-"aliases": [
-"IPG",
-"The Interpublic Group of Companies",
-"埃培智"
-],
-"nature": "us.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Advertising holding company",
-"parent": "Omnicom Group",
-"hq": "New York",
-"cities": [
-"New York"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://job-boards.greenhouse.io/interpublicgroup/jobs/5541426004",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://job-boards.greenhouse.io/interpublicgroup/jobs/5541426004"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.interpublic.com"
-},
-{
 "name": "WPP",
 "full_name": "WPP plc",
 "aliases": [
@@ -121596,7 +121195,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising holding company",
 "parent": "",
-"hq": "New York",
+"hq": "London",
 "cities": [
 "New York"
 ],
@@ -121664,7 +121263,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising holding company",
 "parent": "",
-"hq": "New York",
+"hq": "Paris",
 "cities": [
 "New York"
 ],
@@ -122012,12 +121611,12 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising holding company",
-"parent": "Vivendi",
+"parent": "Bolloré",
 "hq": "New York",
 "cities": [
 "New York"
 ],
-"listed": "",
+"listed": "Euronext Amsterdam HAVAS",
 "scale": "",
 "funding": "",
 "campus_site": "https://wd3.myworkdaysite.com/en-US/recruiting/havas/GroupExternalCareerSite",
@@ -122155,33 +121754,6 @@
 "website": "https://www.bbdo.com"
 },
 {
-"name": "DDB",
-"full_name": "",
-"aliases": [
-"DDB Worldwide"
-],
-"nature": "us.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Advertising agency",
-"parent": "Omnicom Group",
-"hq": "New York",
-"cities": [
-"New York"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.ddb.com"
-},
-{
 "name": "TBWA Worldwide",
 "full_name": "",
 "aliases": [
@@ -122299,7 +121871,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Interpublic Group",
+"parent": "Omnicom Group",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122328,7 +121900,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Interpublic Group",
+"parent": "Omnicom Group",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122357,7 +121929,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Media and marketing services",
-"parent": "Interpublic Group",
+"parent": "Omnicom Group",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122382,7 +121954,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Digital agency",
-"parent": "Truelogic",
+"parent": "Truelink Capital",
 "hq": "New York",
 "cities": [
 "New York"
@@ -122505,7 +122077,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Interpublic Group",
+"parent": "Stagwell",
 "hq": "Los Angeles",
 "cities": [
 "Los Angeles"
@@ -122530,7 +122102,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "Interpublic Group",
+"parent": "Attivo",
 "hq": "Boston",
 "cities": [
 "Boston"
@@ -122549,15 +122121,16 @@
 "website": "https://www.hillholliday.com"
 },
 {
-"name": "Crispin Porter Bogusky",
+"name": "Crispin",
 "full_name": "",
 "aliases": [
-"CP+B"
+"CP+B",
+"Crispin Porter Bogusky"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Advertising agency",
-"parent": "",
+"parent": "Stagwell",
 "hq": "Miami",
 "cities": [
 "Miami"
@@ -122642,7 +122215,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Marketing data and technology",
-"parent": "Interpublic Group",
+"parent": "Omnicom Group",
 "hq": "Conway",
 "cities": [
 "Conway"
@@ -122823,12 +122396,12 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Out-of-home advertising",
-"parent": "",
+"parent": "Mubadala Investment Company",
 "hq": "San Antonio",
 "cities": [
 "San Antonio"
 ],
-"listed": "NYSE CCO",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://clearchanneloutdoor.wd5.myworkdayjobs.com/en-US/CCO",
@@ -123038,7 +122611,7 @@
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
-"parent": "Interpublic Group",
+"parent": "Omnicom Group",
 "hq": "New York",
 "cities": [
 "New York"
@@ -123094,9 +122667,12 @@
 "website": "https://fleishmanhillard.com"
 },
 {
-"name": "Ketchum",
+"name": "Golin Ketchum",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"Ketchum",
+"Golin"
+],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
 "sub": "Public relations",
@@ -123155,36 +122731,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.burson.com"
-},
-{
-"name": "Golin",
-"full_name": "",
-"aliases": [],
-"nature": "us.company",
-"industry": "Media, Telecom & Entertainment",
-"sub": "Public relations",
-"parent": "Interpublic Group",
-"hq": "Chicago",
-"cities": [
-"Chicago"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/?REC_-_CF_LRV_Recruiting_Agency__Job_Posting_Anchor__Extended=737cc862d4701000c8d601ad8fd30000",
-"system": "Workday",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://interpublic.wd5.myworkdayjobs.com/en-US/OMC/?REC_-_CF_LRV_Recruiting_Agency__Job_Posting_Anchor__Extended=737cc862d4701000c8d601ad8fd30000",
-"https://interpublic.wd5.myworkdayjobs.com/OMC/job/New-York-New-York-United-States-of-America/Healthcare-PR-Intern_R18232"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://golin.com"
 },
 {
 "name": "MSL",
@@ -123477,7 +123023,7 @@
 "cities": [
 "Chicago"
 ],
-"listed": "Nasdaq NIQ",
+"listed": "NYSE NIQ",
 "scale": "",
 "funding": "",
 "campus_site": "https://join.smartrecruiters.com/NielsenIQ/04980a77-a032-429d-aafa-c98f19912694-global-career-site-prospects",
@@ -123507,7 +123053,7 @@
 "industry": "Media, Telecom & Entertainment",
 "sub": "Market research",
 "parent": "",
-"hq": "New York",
+"hq": "Paris",
 "cities": [
 "New York"
 ],
@@ -124164,10 +123710,10 @@
 "website": "https://magid.com"
 },
 {
-"name": "Insider Intelligence",
+"name": "EMARKETER",
 "full_name": "",
 "aliases": [
-"eMarketer"
+"Insider Intelligence"
 ],
 "nature": "us.company",
 "industry": "Media, Telecom & Entertainment",
@@ -127363,10 +126909,11 @@
 "website": "https://www.care.org"
 },
 {
-"name": "Mercy Corps",
+"name": "Prosper Global",
 "full_name": "Mercy Corps",
 "aliases": [
-"美慈组织"
+"美慈组织",
+"Mercy Corps"
 ],
 "nature": "us.nonprofit",
 "industry": "Nonprofit & Education",
@@ -128307,9 +127854,11 @@
 "website": "https://www.citizenschools.org"
 },
 {
-"name": "Urban Teachers",
+"name": "City Teaching Alliance",
 "full_name": "Urban Teachers",
-"aliases": [],
+"aliases": [
+"Urban Teachers"
+],
 "nature": "us.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Teaching fellowship",
@@ -129556,7 +129105,7 @@
 "Columbus",
 "Dubuque"
 ],
-"listed": "",
+"listed": "NYSE MH",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.mheducation.com/highered/campuswide-solutions/videos.html",
@@ -130663,16 +130212,18 @@
 "website": "https://www.alz.org"
 },
 {
-"name": "Leukemia & Lymphoma Society",
-"full_name": "The Leukemia & Lymphoma Society",
+"name": "Blood Cancer United",
+"full_name": "Blood Cancer United",
 "aliases": [
-"LLS"
+"LLS",
+"The Leukemia & Lymphoma Society",
+"Leukemia & Lymphoma Society"
 ],
 "nature": "us.nonprofit",
 "industry": "Nonprofit & Education",
 "sub": "Health charity",
 "parent": "",
-"hq": "Rye Brook",
+"hq": "Washington",
 "cities": [
 "Rye Brook"
 ],
@@ -132370,7 +131921,9 @@
 "Baker Tilly",
 "Baker Tilly Virchow Krause",
 "Anchin",
-"Anchin, Block & Anchin LLP"
+"Anchin, Block & Anchin LLP",
+"Moss Adams",
+"Moss Adams LLP"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -132418,7 +131971,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Mid-tier accounting",
-"parent": "Mazars Group",
+"parent": "",
 "hq": "Springfield",
 "cities": [
 "Springfield",
@@ -132447,45 +132000,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.forvismazars.us"
-},
-{
-"name": "Moss Adams",
-"full_name": "Moss Adams LLP",
-"aliases": [],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Mid-tier accounting",
-"parent": "",
-"hq": "Seattle",
-"cities": [
-"Seattle",
-"San Francisco",
-"Los Angeles",
-"Portland",
-"Phoenix",
-"Denver"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://mossadams.com/careers/campus",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [
-"Assurance Associate",
-"Tax Associate"
-],
-"notes": "",
-"sources": [
-"https://mossadams.com/careers/campus"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.mossadams.com/careers/students"
-],
-"website": "https://www.mossadams.com"
 },
 {
 "name": "Plante Moran",
@@ -132562,11 +132076,13 @@
 {
 "name": "Marcum",
 "full_name": "Marcum LLP",
-"aliases": [],
+"aliases": [
+"Friedman LLP"
+],
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Mid-tier accounting",
-"parent": "",
+"parent": "CBIZ",
 "hq": "New York",
 "cities": [
 "New York",
@@ -133825,7 +133341,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Technology consulting",
-"parent": "",
+"parent": "Apax Partners",
 "hq": "Chicago",
 "cities": [
 "Chicago",
@@ -133834,7 +133350,7 @@
 "Atlanta",
 "Dallas"
 ],
-"listed": "Nasdaq TWKS",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://talentacquisitiontiaras.com/2026-winners/",
@@ -134834,10 +134350,11 @@
 "website": "https://www.dwt.com"
 },
 {
-"name": "Winston & Strawn",
+"name": "Winston Taylor",
 "full_name": "Winston & Strawn LLP",
 "aliases": [
-"Winston"
+"Winston",
+"Winston & Strawn"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -135155,9 +134672,11 @@
 "website": "https://www.mofo.com"
 },
 {
-"name": "Perkins Coie",
+"name": "Ashurst Perkins Coie",
 "full_name": "Perkins Coie LLP",
-"aliases": [],
+"aliases": [
+"Perkins Coie"
+],
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Law firm",
@@ -135355,15 +134874,19 @@
 "website": "https://www.wilmerhale.com"
 },
 {
-"name": "Hogan Lovells US",
+"name": "Hogan Lovells Cadwalader",
 "full_name": "Hogan Lovells US LLP",
 "aliases": [
-"Hogan Lovells"
+"Hogan Lovells",
+"Hogan Lovells US",
+"Cadwalader, Wickersham & Taft",
+"Cadwalader",
+"Cadwalader, Wickersham & Taft LLP"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Law firm",
-"parent": "Hogan Lovells",
+"parent": "",
 "hq": "Washington",
 "cities": [
 "Washington",
@@ -136453,38 +135976,6 @@
 "website": "https://www.haynesboone.com"
 },
 {
-"name": "Gibbons",
-"full_name": "Gibbons P.C.",
-"aliases": [],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "",
-"hq": "Newark",
-"cities": [
-"Newark",
-"New York",
-"Philadelphia",
-"Trenton"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://fbtgibbons.com/careers/graduates/",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://fbtgibbons.com/careers/graduates/"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.gibbonslaw.com"
-},
-{
 "name": "Proskauer Rose",
 "full_name": "Proskauer Rose LLP",
 "aliases": [
@@ -136523,113 +136014,6 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.proskauer.com"
-},
-{
-"name": "Schulte Roth & Zabel",
-"full_name": "Schulte Roth & Zabel LLP",
-"aliases": [
-"SRZ"
-],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "",
-"hq": "New York",
-"cities": [
-"New York",
-"Washington"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://srz.com/en/careers/law-students",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [
-"Summer Associate",
-"Associate"
-],
-"notes": "Summer associate programme is for law students (JD)",
-"sources": [
-"https://srz.com/en/careers/law-students"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.srz.com/careers"
-],
-"website": "https://www.srz.com"
-},
-{
-"name": "Kramer Levin",
-"full_name": "Kramer Levin Naftalis & Frankel LLP",
-"aliases": [],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "",
-"hq": "New York",
-"cities": [
-"New York",
-"Silicon Valley",
-"Washington"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.kramerlevin.com/en/careers/law-student/",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.kramerlevin.com/en/careers/law-student/"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.kramerlevin.com/en/careers"
-],
-"website": "https://www.kramerlevin.com"
-},
-{
-"name": "Cadwalader, Wickersham & Taft",
-"full_name": "Cadwalader, Wickersham & Taft LLP",
-"aliases": [
-"Cadwalader"
-],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "",
-"hq": "New York",
-"cities": [
-"New York",
-"Washington",
-"Charlotte"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://hoganlovells.wd3.myworkdayjobs.com/Search",
-"system": "Workday",
-"hires": [
-"internship"
-],
-"roles": [
-"Summer Associate",
-"Associate"
-],
-"notes": "Summer associate programme is for law students (JD)",
-"sources": [
-"https://hoganlovells.wd3.myworkdayjobs.com/Search",
-"https://makehistory.cadwalader.com/our-summer-program"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.cadwalader.com"
 },
 {
 "name": "Mintz",
@@ -136741,10 +136125,14 @@
 "website": "https://www.nixonpeabody.com"
 },
 {
-"name": "McDermott Will & Emery",
+"name": "McDermott Will & Schulte",
 "full_name": "McDermott Will & Schulte LLP",
 "aliases": [
-"McDermott"
+"McDermott",
+"McDermott Will & Emery",
+"Schulte Roth & Zabel",
+"SRZ",
+"Schulte Roth & Zabel LLP"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -137328,7 +136716,10 @@
 "name": "Womble Bond Dickinson US",
 "full_name": "Womble Bond Dickinson (US) LLP",
 "aliases": [
-"Womble Carlyle"
+"Womble Carlyle",
+"Lewis Roca",
+"Lewis Roca Rothgerber",
+"Lewis Roca Rothgerber Christie LLP"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -137644,48 +137035,6 @@
 "website": "https://www.jw.com"
 },
 {
-"name": "Lewis Roca",
-"full_name": "Lewis Roca Rothgerber Christie LLP",
-"aliases": [
-"Lewis Roca Rothgerber"
-],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Law firm",
-"parent": "",
-"hq": "Phoenix",
-"cities": [
-"Phoenix",
-"Las Vegas",
-"Denver",
-"Tucson",
-"Reno"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://www.womblebonddickinson.com/us/careers/law-students",
-"system": "",
-"hires": [
-"internship"
-],
-"roles": [],
-"notes": "",
-"sources": [
-"https://www.womblebonddickinson.com/us/careers/law-students"
-],
-"checked": "2026-11",
-"site_candidates": [
-"https://www.womblebonddickinson.com/cdn-cgi/l/email-protection",
-"https://www.womblebonddickinson.com/us/careers/law-students",
-"https://wbd-us-careers.viglobalcloud.com/viRecruitSelfApply/RecDefault.aspx",
-"https://wbdus.rec.pro.ukg.net/WOM1002WOMBL/JobBoard/5c9d91e4-c47e-469c-825b-704b2e2cb147",
-"https://www.womblebonddickinson.com/us/careers",
-"https://www.lewisroca.com/careers"
-],
-"website": "https://www.lewisroca.com"
-},
-{
 "name": "Snell & Wilmer",
 "full_name": "Snell & Wilmer L.L.P.",
 "aliases": [],
@@ -137916,11 +137265,12 @@
 "website": "https://www.duanemorris.com"
 },
 {
-"name": "Mercer US",
+"name": "Marsh People and Investments",
 "full_name": "Mercer (US) LLC",
 "aliases": [
 "Mercer",
-"美世"
+"美世",
+"Mercer US"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -138085,7 +137435,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "HR and benefits consulting",
-"parent": "",
+"parent": "Arthur J. Gallagher & Co.",
 "hq": "New York",
 "cities": [
 "New York",
@@ -138172,6 +137522,50 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.marshmma.com"
+},
+{
+"name": "Marsh",
+"full_name": "Marsh LLC",
+"aliases": [
+"Marsh McLennan",
+"Marsh & McLennan",
+"达信"
+],
+"nature": "us.company",
+"industry": "Professional Services",
+"sub": "Risk advisory and insurance broking",
+"parent": "Marsh McLennan",
+"hq": "New York",
+"cities": [
+"New York",
+"Chicago",
+"Boston",
+"Dallas",
+"Houston",
+"Atlanta",
+"San Francisco",
+"Los Angeles"
+],
+"listed": "NYSE MMC",
+"scale": "",
+"funding": "",
+"campus_site": "https://careers.marsh.com/global/en",
+"system": "",
+"hires": [
+"graduate",
+"internship"
+],
+"roles": [
+"Analyst",
+"Associate"
+],
+"notes": "",
+"sources": [
+"https://careers.marsh.com/global/en"
+],
+"checked": "2026-11",
+"site_candidates": [],
+"website": "https://www.marsh.com/us"
 },
 {
 "name": "ICF",
@@ -138505,7 +137899,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Architecture and engineering",
-"parent": "",
+"parent": "Stantec",
 "hq": "Austin",
 "cities": [
 "Austin",
@@ -138986,7 +138380,7 @@
 "Seattle",
 "San Francisco"
 ],
-"listed": "NYSE STN",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -139181,7 +138575,7 @@
 "nature": "us.company",
 "industry": "Professional Services",
 "sub": "Life sciences strategy consulting",
-"parent": "",
+"parent": "Parexel",
 "hq": "Newton",
 "cities": [
 "Newton",
@@ -139712,10 +139106,13 @@
 "website": "https://www.taftlaw.com"
 },
 {
-"name": "Frost Brown Todd",
+"name": "FBT Gibbons",
 "full_name": "Frost Brown Todd LLP",
 "aliases": [
-"FBT"
+"FBT",
+"Frost Brown Todd",
+"Gibbons",
+"Gibbons P.C."
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -141473,7 +140870,9 @@
 "name": "Herbert Smith Freehills Kramer",
 "full_name": "Herbert Smith Freehills Kramer (US) LLP",
 "aliases": [
-"Kramer Levin merger"
+"Kramer Levin merger",
+"Kramer Levin",
+"Kramer Levin Naftalis & Frankel LLP"
 ],
 "nature": "us.company",
 "industry": "Professional Services",
@@ -142192,31 +141591,6 @@
 "website": "https://www.cshco.com"
 },
 {
-"name": "Friedman LLP",
-"full_name": "Friedman LLP",
-"aliases": [],
-"nature": "us.company",
-"industry": "Professional Services",
-"sub": "Mid-tier accounting",
-"parent": "",
-"hq": "New York",
-"cities": [
-"New York"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.friedmanllp.com"
-},
-{
 "name": "Argonne National Laboratory",
 "full_name": "Argonne National Laboratory",
 "aliases": [
@@ -142458,11 +141832,12 @@
 "website": "https://www.lanl.gov"
 },
 {
-"name": "National Renewable Energy Laboratory",
-"full_name": "National Renewable Energy Laboratory",
+"name": "National Laboratory of the Rockies",
+"full_name": "National Laboratory of the Rockies",
 "aliases": [
 "NREL",
-"国家可再生能源实验室"
+"国家可再生能源实验室",
+"National Renewable Energy Laboratory"
 ],
 "nature": "us.research",
 "industry": "Government & Research",
@@ -142875,7 +142250,7 @@
 "nature": "us.research",
 "industry": "Government & Research",
 "sub": "NNSA production site",
-"parent": "Consolidated Nuclear Security",
+"parent": "PanTeXas Deterrence",
 "hq": "Amarillo",
 "cities": [
 "Amarillo"
@@ -142966,15 +142341,16 @@
 },
 {
 "name": "Bettis Atomic Power Laboratory",
-"full_name": "Bechtel Marine Propulsion Corporation, Bettis Atomic Power Laboratory",
+"full_name": "Fluor Marine Propulsion, LLC, Bettis Atomic Power Laboratory",
 "aliases": [
 "Bettis",
-"Bechtel Plant Machinery"
+"Bechtel Plant Machinery",
+"Bechtel Marine Propulsion Corporation, Bettis Atomic Power Laboratory"
 ],
 "nature": "us.research",
 "industry": "Government & Research",
 "sub": "Naval reactors laboratory",
-"parent": "Bechtel",
+"parent": "Fluor",
 "hq": "West Mifflin",
 "cities": [
 "West Mifflin"
@@ -151836,7 +151212,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Data streaming software",
-"parent": "",
+"parent": "IBM",
 "hq": "Mountain View",
 "cities": [
 "Mountain View",
@@ -152305,7 +151681,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Identity security",
-"parent": "",
+"parent": "Palo Alto Networks",
 "hq": "Newton",
 "cities": [
 "Newton"
@@ -152377,7 +151753,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Cybersecurity",
-"parent": "",
+"parent": "Thoma Bravo",
 "hq": "Sunnyvale",
 "cities": [
 "Sunnyvale",
@@ -152449,7 +151825,7 @@
 "cities": [
 "Santa Clara"
 ],
-"listed": "",
+"listed": "Nasdaq NTSK",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.netskope.com/company/careers",
@@ -152791,7 +152167,7 @@
 "cities": [
 "Austin"
 ],
-"listed": "",
+"listed": "Nasdaq SAIL",
 "scale": "",
 "funding": "",
 "campus_site": "https://sailpoint.wd1.myworkdayjobs.com/SailPoint/jobs?locationCountry=bc33aa3152ec42d4995f4791a106ed09",
@@ -153085,7 +152461,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Cloud security software",
-"parent": "",
+"parent": "Google",
 "hq": "New York",
 "cities": [
 "New York",
@@ -153292,7 +152668,7 @@
 "San Francisco",
 "Denver"
 ],
-"listed": "NYSE FSLY",
+"listed": "Nasdaq FSLY",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.fastly.com/about/careers",
@@ -153575,7 +152951,7 @@
 "cities": [
 "American Fork"
 ],
-"listed": "Nasdaq DOMO",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.progress.com/company/careers",
@@ -154779,7 +154155,7 @@
 "cities": [
 "Chicago"
 ],
-"listed": "NYSE CCCS",
+"listed": "Nasdaq CCC",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -155476,7 +154852,7 @@
 "Burlington",
 "Raleigh"
 ],
-"listed": "",
+"listed": "NYSE NABL",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -155879,7 +155255,7 @@
 "Glendale",
 "San Francisco"
 ],
-"listed": "",
+"listed": "Nasdaq TTAN",
 "scale": "",
 "funding": "",
 "campus_site": "https://servicetitan.wd1.myworkdayjobs.com/ServiceTitan/job/US-Remote/Commercial-Counsel_JR115440",
@@ -156248,7 +155624,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Marketing software",
-"parent": "",
+"parent": "Adobe Inc.",
 "hq": "Boston",
 "cities": [
 "Boston"
@@ -156288,7 +155664,7 @@
 "Vancouver",
 "Waltham"
 ],
-"listed": "",
+"listed": "Nasdaq GTM",
 "scale": "",
 "funding": "",
 "campus_site": "https://talentautopilot.ai",
@@ -157107,7 +156483,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "Sales enablement software",
-"parent": "",
+"parent": "Seismic",
 "hq": "Seattle",
 "cities": [
 "Seattle"
@@ -157567,10 +156943,10 @@
 "website": "https://www.ellucian.com"
 },
 {
-"name": "Anthology",
+"name": "Blackboard",
 "full_name": "Anthology Inc.",
 "aliases": [
-"Blackboard"
+"Anthology"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -158682,7 +158058,7 @@
 "nature": "us.company",
 "industry": "Technology",
 "sub": "IT services",
-"parent": "Baring Private Equity Asia",
+"parent": "EQT",
 "hq": "Westborough",
 "cities": [
 "Westborough",
@@ -158818,7 +158194,9 @@
 "full_name": "Genpact Limited (US operations)",
 "aliases": [
 "Genpact US",
-"Genpact USA, Inc."
+"Genpact USA, Inc.",
+"Rightpoint",
+"Rightpoint, Inc."
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -159764,36 +159142,6 @@
 "website": "https://www.credera.com"
 },
 {
-"name": "Rightpoint",
-"full_name": "Rightpoint, Inc.",
-"aliases": [],
-"nature": "us.company",
-"industry": "Technology",
-"sub": "Digital consulting",
-"parent": "Genpact",
-"hq": "Chicago",
-"cities": [
-"Chicago"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate",
-"internship"
-],
-"roles": [
-"Consultant"
-],
-"notes": "",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.rightpoint.com"
-},
-{
 "name": "SADA",
 "full_name": "SADA Systems, Inc.",
 "aliases": [],
@@ -159843,7 +159191,7 @@
 "Austin",
 "Mountain View"
 ],
-"listed": "NYSE GM",
+"listed": "Nasdaq GM",
 "scale": "",
 "funding": "",
 "campus_site": "https://generalmotors.avature.net/TalentCommunity",
@@ -160515,7 +159863,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Automaker",
 "parent": "Volkswagen Group",
-"hq": "Blythewood",
+"hq": "Charlotte",
 "cities": [
 "Blythewood"
 ],
@@ -160891,12 +160239,12 @@
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Specialty vehicles",
-"parent": "",
+"parent": "Aebi Schmidt Group",
 "hq": "Novi",
 "cities": [
 "Novi"
 ],
-"listed": "Nasdaq SHYF",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://theshyftgroup.com/careers/",
@@ -161215,7 +160563,7 @@
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Auto supplier",
-"parent": "Continental AG",
+"parent": "AUMOVIO",
 "hq": "Auburn Hills",
 "cities": [
 "Auburn Hills",
@@ -161272,11 +160620,13 @@
 "website": "https://www.dana.com"
 },
 {
-"name": "American Axle & Manufacturing",
-"full_name": "American Axle & Manufacturing Holdings, Inc.",
+"name": "Dauch Corporation",
+"full_name": "Dauch Corporation",
 "aliases": [
 "AAM",
-"American Axle"
+"American Axle",
+"American Axle & Manufacturing Holdings, Inc.",
+"American Axle & Manufacturing"
 ],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
@@ -161286,7 +160636,7 @@
 "cities": [
 "Detroit"
 ],
-"listed": "NYSE AXL",
+"listed": "NYSE DCH",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.dauch.com/en/category/early-careers-students-jobs/44944/8710112/1",
@@ -161593,7 +160943,7 @@
 "cities": [
 "Southfield"
 ],
-"listed": "NYSE SUP",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.supind.com/search/",
@@ -162188,7 +161538,7 @@
 "cities": [
 "Carmel"
 ],
-"listed": "NYSE OPEN",
+"listed": "NYSE OPLN",
 "scale": "",
 "funding": "",
 "campus_site": "https://openlane.wd115.myworkdayjobs.com/en-US/OPENLANE_Careers?q=Sales Team",
@@ -162879,12 +162229,12 @@
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Airline",
-"parent": "",
+"parent": "Allegiant Travel Company",
 "hq": "Minneapolis",
 "cities": [
 "Minneapolis"
 ],
-"listed": "Nasdaq SNCY",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://careers.suncountry.com/internships",
@@ -163004,7 +162354,7 @@
 "cities": [
 "Indianapolis"
 ],
-"listed": "",
+"listed": "Nasdaq RJET",
 "scale": "",
 "funding": "",
 "campus_site": "https://rjet.com/internships-and-partner-schools/",
@@ -163331,10 +162681,12 @@
 "website": "https://www.flexjet.com"
 },
 {
-"name": "Blade Air Mobility",
-"full_name": "Blade Air Mobility, Inc.",
+"name": "Strata Critical Medical",
+"full_name": "Strata Critical Medical, Inc.",
 "aliases": [
-"Blade"
+"Blade",
+"Blade Air Mobility, Inc.",
+"Blade Air Mobility"
 ],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
@@ -163344,7 +162696,7 @@
 "cities": [
 "New York"
 ],
-"listed": "Nasdaq BLDE",
+"listed": "Nasdaq SRTA",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -163547,12 +162899,12 @@
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Aircraft leasing",
-"parent": "",
+"parent": "Sumitomo",
 "hq": "Los Angeles",
 "cities": [
 "Los Angeles"
 ],
-"listed": "NYSE AL",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -165021,16 +164373,17 @@
 "website": "https://mvtransit.com"
 },
 {
-"name": "FirstGroup America",
-"full_name": "FirstGroup America, Inc.",
+"name": "First Student",
+"full_name": "First Student, Inc.",
 "aliases": [
-"First Student",
-"First Transit"
+"First Transit",
+"FirstGroup America, Inc.",
+"FirstGroup America"
 ],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "School bus & transit operations",
-"parent": "FirstGroup",
+"parent": "EQT",
 "hq": "Cincinnati",
 "cities": [
 "Cincinnati"
@@ -166103,7 +165456,7 @@
 "industry": "Transportation & Automotive",
 "sub": "Freight forwarding",
 "parent": "",
-"hq": "Seattle",
+"hq": "Bellevue",
 "cities": [
 "Seattle"
 ],
@@ -166544,7 +165897,7 @@
 "cities": [
 "Chattanooga"
 ],
-"listed": "Nasdaq CVLG",
+"listed": "NYSE CVLG",
 "scale": "",
 "funding": "",
 "campus_site": "https://www.covenantlogistics.com/employment/career-opportunities",
@@ -167343,7 +166696,7 @@
 "cities": [
 "Bellevue"
 ],
-"listed": "",
+"listed": "NYSE American RLGT",
 "scale": "",
 "funding": "",
 "campus_site": "https://radiantdelivers.com/join-us",
@@ -167367,7 +166720,7 @@
 "nature": "us.company",
 "industry": "Transportation & Automotive",
 "sub": "Freight forwarding",
-"parent": "",
+"parent": "A.P. Moller-Maersk",
 "hq": "Lima",
 "cities": [
 "Lima"
@@ -167672,9 +167025,10 @@
 },
 {
 "name": "TOTE Maritime",
-"full_name": "TOTE Services, LLC",
+"full_name": "",
 "aliases": [
-"Tote"
+"Tote",
+"TOTE Services, LLC"
 ],
 "nature": "us.company",
 "industry": "Transportation & Automotive",
@@ -167846,7 +167200,7 @@
 "cities": [
 "Phoenix"
 ],
-"listed": "Nasdaq UHAL",
+"listed": "NYSE UHAL",
 "scale": "",
 "funding": "",
 "campus_site": "https://uhaul.wd1.myworkdayjobs.com/fr-CA/UhaulJobs",
@@ -167990,34 +167344,5 @@
 "checked": "2026-11",
 "site_candidates": [],
 "website": "https://www.merchantsfleet.com"
-},
-{
-"name": "Getaround",
-"full_name": "Getaround, Inc.",
-"aliases": [
-"Getaround"
-],
-"nature": "us.company",
-"industry": "Transportation & Automotive",
-"sub": "Car sharing",
-"parent": "",
-"hq": "Atlanta",
-"cities": [
-"Atlanta"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "https://getaround.com/careers",
-"system": "",
-"hires": [],
-"roles": [],
-"notes": "",
-"sources": [
-"https://getaround.com/careers"
-],
-"checked": "2026-11",
-"site_candidates": [],
-"website": "https://www.getaround.com"
 }
 ]
