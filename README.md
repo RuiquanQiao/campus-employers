@@ -115,7 +115,7 @@ passes over blank, tiny, over-wide and generic ones (a site builder's default ic
 writes the first good one to `docs/logos/`, at most 96 px, named by its content. A lapsed domain now showing gambling
 or pirated video gives none. Employers left without one are looked for on their own careers site
 (`logos.py fetch --careers`) and, for large Chinese ones, as the icon of the App Store app that bears exactly their
-name (`scripts/logos_apps.py`). A subsidiary with none takes its group's mark; `data/logos-groups.tsv` says by hand
+name (`scripts/logos_apps.py`), then in the file Wikidata names (`scripts/logos_wikidata.py`). A subsidiary with none takes its group's mark; `data/logos-groups.tsv` says by hand
 where the mark of a group is when its own site gave none. 23,946 of 29,520 employers have one (4,228 of 7,750 in
 mainland China, where most of the rest have no homepage in the list). The logos are their owners' trademarks and are here only to identify the employers.
 
