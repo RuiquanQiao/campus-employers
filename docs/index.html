@@ -49,12 +49,34 @@ a:hover { text-decoration: underline; }
 .ced-bar i { display: block; height: 100%; background: var(--accent); }
 
 .ced-filters { display: grid; grid-template-columns: minmax(220px, 1fr) 200px 180px auto; gap: 8px; align-items: center; }
-.ced-filters input[type="search"], .ced-filters select { font: inherit; color: var(--text); background: var(--surface);
+.ced-filters input[type="search"], .ced-pick-btn { font: inherit; color: var(--text); background: var(--surface);
   border: 1px solid var(--line); border-radius: 8px; height: 38px; padding: 0 12px; width: 100%; min-width: 0; }
 .ced-filters input[type="search"] { font-size: var(--fs-l); }
-.ced-filters input[type="search"]:focus, .ced-filters select:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
+.ced-filters input[type="search"]:focus, .ced-pick-btn:focus-visible, .ced-pick-btn[aria-expanded="true"] { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
 .ced-check { display: flex; align-items: center; gap: 6px; color: var(--muted); font-size: var(--fs-s); white-space: nowrap; cursor: pointer; }
-.ced-check input { accent-color: var(--accent); margin: 0; }
+.ced-check input { position: absolute; opacity: 0; width: 16px; height: 16px; margin: 0; cursor: pointer; }
+.ced-check { position: relative; }
+.ced-tick { width: 16px; height: 16px; border: 1px solid var(--faint); border-radius: 4px; background: var(--surface); display: grid; place-items: center; flex-shrink: 0; }
+.ced-tick svg { width: 10px; height: 10px; stroke: var(--surface); stroke-width: 2.2; fill: none; opacity: 0; }
+.ced-check input:checked + .ced-tick { background: var(--accent); border-color: var(--accent); }
+.ced-check input:checked + .ced-tick svg { opacity: 1; }
+.ced-check input:focus-visible + .ced-tick { box-shadow: 0 0 0 3px var(--accent-soft); border-color: var(--accent); }
+.ced-filters input[type="search"]::-webkit-search-cancel-button { display: none; }
+.ced-pick { position: relative; min-width: 0; }
+.ced-pick-btn { display: flex; align-items: center; gap: 8px; text-align: left; cursor: pointer; }
+.ced-pick-btn:hover { background: var(--hover); }
+.ced-pick-btn span { flex: 1; min-width: 0; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.ced-pick-btn svg { width: 10px; height: 10px; stroke: var(--muted); stroke-width: 1.8; fill: none; flex-shrink: 0; }
+.ced-pop { position: absolute; z-index: 20; top: calc(100% + 4px); left: 0; min-width: 100%; width: max-content; max-width: min(340px, calc(100vw - 32px));
+  background: var(--surface); border: 1px solid var(--line); border-radius: 10px; box-shadow: 0 10px 30px rgba(15, 18, 30, .16); padding: 4px; }
+.ced-pop[hidden] { display: none; }
+.ced-pop input { font: inherit; width: 100%; height: 34px; padding: 0 10px; margin-bottom: 4px; border: 0; border-bottom: 1px solid var(--line);
+  background: transparent; color: var(--text); outline: none; }
+.ced-opts { max-height: 320px; overflow-y: auto; scrollbar-width: thin; scrollbar-color: var(--line) transparent; }
+.ced-opt { display: flex; justify-content: space-between; gap: 16px; padding: 6px 10px; border-radius: 6px; cursor: pointer; }
+.ced-opt i { font-style: normal; color: var(--faint); font-size: var(--fs-s); font-variant-numeric: tabular-nums; }
+.ced-opt.on { background: var(--hover); }
+.ced-opt[aria-selected="true"] { color: var(--accent); background: var(--accent-soft); }
 .ced-count { color: var(--muted); font-size: var(--fs-s); margin: 14px 2px 8px; }
 
 .ced-list { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; overflow: hidden; }
@@ -125,9 +147,9 @@ a:hover { text-decoration: underline; }
 
   <div class="ced-filters">
     <input type="search" id="q" autocomplete="off" data-tp="search">
-    <select id="industry" aria-label="Industry"></select>
-    <select id="nature" aria-label="Type"></select>
-    <label class="ced-check"><input type="checkbox" id="only"><span data-t="only">仅显示已核实招聘官网</span></label>
+    <div class="ced-pick" id="industry"></div>
+    <div class="ced-pick" id="nature"></div>
+    <label class="ced-check"><input type="checkbox" id="only"><span class="ced-tick"><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M1.5 5.2 4 7.6 8.5 2.6"/></svg></span><span data-t="only">仅显示已核实招聘官网</span></label>
   </div>
   <div class="ced-count" id="count" aria-live="polite"></div>
 
@@ -145,13 +167,13 @@ const T = {
   zh: {
     title: "校招雇主库", github: "GitHub 仓库", lang: "English", search: "搜索公司名称、简称、行业或城市",
     lead: (n, c, k) => `收录 ${k} 个国家和地区招收应届毕业生的 ${n} 家雇主，其中 ${c} 家已核实招聘官网。点击任一行可查看详情。`,
-    only: "仅显示已核实招聘官网", allInd: "全部行业", allNat: "全部性质",
+    only: "仅显示已核实招聘官网", findOpt: "搜索", noOpt: "无匹配项", allInd: "全部行业", allNat: "全部性质",
     count: (n, all) => n === all ? `共 ${n} 家` : `筛选出 ${n} 家（共 ${all} 家）`,
     careers: (c, n) => `${c} 家有招聘官网`, employers: n => `${n} 家`,
     col: ["雇主", "行业", "性质", "总部", "招聘"], site: "招聘官网", home: "官网", none: "暂无",
     more: n => `加载更多（剩余 ${n} 家）`, empty: "未找到符合条件的雇主。请调整关键词或筛选条件。",
     loading: "正在加载数据…", failed: "数据加载失败，请刷新页面重试。",
-    d: { full_name: "全称", aliases: "别名", parent: "上级单位", cities: "招聘城市", listed: "上市信息", scale: "规模",
+    d: { full_name: "全称", aliases: "别名", parent: "上级单位", cities: "招聘城市", listed: "上市信息", scale: "规模", facts: "经营数据",
          hires: "招聘类型", roles: "常见岗位", system: "招聘系统", notes: "申请条件" },
     foot1: "雇主名单、行业与介绍由 AI 依据行业知识整理，可能存在错漏；官网与招聘官网均由程序打开页面核实，未经核实的网址不予显示。招聘系统已识别的招聘官网，可在 Resume Studio 中直接扫描岗位。",
     foot2: (d) => `数据更新于 ${d}。如发现错漏，请在 <a href="${REPO}/issues">GitHub Issues</a> 提交；完整数据见 <a href="${REPO}/tree/main/dist">dist 目录</a>。`,
@@ -164,14 +186,14 @@ const T = {
   en: {
     title: "Graduate Employer Directory", github: "GitHub", lang: "中文", search: "Search by name, abbreviation, industry or city",
     lead: (n, c, k) => `${n} employers that hire new graduates ${k === 1 ? "in one country" : `across ${k} countries and regions`}; ${c} have a verified careers site. Select a row for details.`,
-    only: "Verified careers site only", allInd: "All industries", allNat: "All types",
+    only: "Verified careers site only", findOpt: "Search", noOpt: "No matches", allInd: "All industries", allNat: "All types",
     count: (n, all) => n === all ? `${n} employers` : `${n} of ${all} employers`,
     careers: (c, n) => `${c} with careers site`, employers: n => `${n} employers`,
     col: ["Employer", "Industry", "Type", "Head office", "Apply"], site: "Careers site", home: "Website", none: "Not available",
     more: n => `Show more (${n} remaining)`, empty: "No employers match. Try other keywords or filters.",
     loading: "Loading data…", failed: "The data could not be loaded. Reload the page to try again.",
     d: { full_name: "Registered name", aliases: "Also known as", parent: "Parent", cities: "Hiring cities", listed: "Listing",
-         scale: "Size", hires: "Hires", roles: "Typical roles", system: "Recruiting system", notes: "Eligibility" },
+         scale: "Size", facts: "Figures", hires: "Hires", roles: "Typical roles", system: "Recruiting system", notes: "Eligibility" },
     foot1: "The employer list, industries and introductions are compiled by AI from industry knowledge and may contain mistakes; every homepage and careers site was opened and checked by a script, and no unverified address is shown. Careers sites whose recruiting system is identified can be scanned directly in Resume Studio.",
     foot2: (d) => `Updated ${d}. Report an error in <a href="${REPO}/issues">GitHub Issues</a>; the full data is in the <a href="${REPO}/tree/main/dist">dist folder</a>.`,
     countries: { cn: "Mainland China", au: "Australia", sg: "Singapore", hk: "Hong Kong SAR", gb: "United Kingdom", us: "United States", jp: "Japan", de: "Germany" },
@@ -230,22 +252,78 @@ async function load(cc) {
   }
 }
 
+// a list to choose one from, in the page's own look: type to narrow it, arrows and Enter, Esc or a click elsewhere closes it
+function picker(id, label) {
+  const el = $(id), st = { value: "", opts: [], at: 0 };
+  el.innerHTML = `<button type="button" class="ced-pick-btn" aria-haspopup="listbox" aria-expanded="false" aria-label="${label}"><span></span><svg viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 5 6.8 8 3.5"/></svg></button>
+    <div class="ced-pop" hidden><input type="text" role="combobox" autocomplete="off" aria-expanded="true" aria-controls="${id}-opts" aria-label="${label}"><div class="ced-opts" role="listbox" id="${id}-opts"></div></div>`;
+  const btn = el.querySelector("button"), pop = el.querySelector(".ced-pop"), q = el.querySelector("input"), list = el.querySelector(".ced-opts");
+  const hits = () => { const w = q.value.trim().toLowerCase(); return st.opts.filter(o => !w || o.text.toLowerCase().includes(w)); };
+  const text = () => { btn.querySelector("span").textContent = (st.opts.find(o => o.value === st.value) || st.opts[0] || { text: "" }).text; };
+  const paint = () => {
+    const hs = hits();
+    st.at = Math.max(0, Math.min(st.at, hs.length - 1));
+    list.innerHTML = hs.map((o, i) => `<div class="ced-opt${i === st.at ? " on" : ""}" role="option" id="${id}-o${i}" data-v="${esc(o.value)}" aria-selected="${o.value === st.value}"><span>${esc(o.text)}</span><i>${o.n == null ? "" : fmt(o.n)}</i></div>`).join("")
+      || `<div class="ced-opt" aria-disabled="true"><i>${esc(t().noOpt)}</i></div>`;
+    q.setAttribute("aria-activedescendant", hs.length ? `${id}-o${st.at}` : "");
+    const on = list.children[st.at]; if (on) on.scrollIntoView({ block: "nearest" });
+  };
+  const close = (back) => { if (pop.hidden) return; pop.hidden = true; btn.setAttribute("aria-expanded", "false"); if (back) btn.focus(); };
+  const show = () => {
+    pop.hidden = false; btn.setAttribute("aria-expanded", "true"); q.value = ""; q.placeholder = t().findOpt;
+    st.at = Math.max(0, st.opts.findIndex(o => o.value === st.value));
+    pop.style.left = "0"; const over = pop.getBoundingClientRect().right - (document.documentElement.clientWidth - 16);
+    if (over > 0) pop.style.left = -over + "px";
+    paint(); q.focus();
+  };
+  const take = (v) => { st.value = v; text(); close(true); el.dispatchEvent(new Event("change")); };
+  btn.addEventListener("click", () => pop.hidden ? show() : close());
+  q.addEventListener("input", () => { st.at = 0; paint(); });
+  pop.addEventListener("keydown", e => {
+    const hs = hits();
+    if (e.key === "Escape") { e.preventDefault(); close(true); }
+    else if (e.key === "Tab") close();
+    else if (e.key === "Enter") { e.preventDefault(); if (hs[st.at]) take(hs[st.at].value); }
+    else if (e.key === "ArrowDown" || e.key === "ArrowUp") { e.preventDefault(); st.at += e.key === "ArrowDown" ? 1 : -1; paint(); }
+  });
+  q.addEventListener("change", e => e.stopPropagation());
+  list.addEventListener("click", e => { const o = e.target.closest("[data-v]"); if (o) take(o.dataset.v); });
+  document.addEventListener("pointerdown", e => { if (!el.contains(e.target)) close(); });
+  Object.defineProperty(el, "value", { get: () => st.value, set: v => { st.value = st.opts.some(o => o.value === v) ? v : ""; text(); } });
+  el.fill = (opts) => { st.opts = opts; el.value = st.value; };
+}
+picker("industry", "Industry"); picker("nature", "Type");
+
+const indLabel = id => { const x = (index && index.industries || {})[id]; return x ? x[lang === "zh" ? 0 : 1] : id; };
+
 function fillSelects() {
   const all = data[country] || [];
-  const cnt = (k) => { const m = new Map(); all.forEach(o => m.set(o[k], (m.get(o[k]) || 0) + 1)); return [...m].filter(x => x[0]).sort((a, b) => b[1] - a[1]); };
-  const keep = (id) => $(id).value;
-  const ind = keep("industry"), nat = keep("nature");
-  $("industry").innerHTML = `<option value="">${esc(t().allInd)}</option>` + cnt("industry").map(([v, n]) => `<option value="${esc(v)}">${esc(v)}（${fmt(n)}）</option>`).join("");
-  $("nature").innerHTML = `<option value="">${esc(t().allNat)}</option>` + cnt("nature").map(([v, n]) => `<option value="${esc(v)}">${esc(natLabel(v))}（${fmt(n)}）</option>`).join("");
-  if ([...$("industry").options].some(o => o.value === ind)) $("industry").value = ind;
-  if ([...$("nature").options].some(o => o.value === nat)) $("nature").value = nat;
-  if (lang !== "zh") document.querySelectorAll(".ced-filters option").forEach(o => o.textContent = o.textContent.replace("（", " (").replace("）", ")"));
+  const cnt = (get) => { const m = new Map(); all.forEach(o => get(o).forEach(v => v && m.set(v, (m.get(v) || 0) + 1))); return [...m].sort((a, b) => b[1] - a[1]); };
+  $("industry").fill([{ value: "", text: t().allInd }, ...cnt(o => o.industries || []).map(([v, n]) => ({ value: v, text: indLabel(v), n }))]);
+  $("nature").fill([{ value: "", text: t().allNat }, ...cnt(o => [o.nature]).map(([v, n]) => ({ value: v, text: natLabel(v), n }))]);
+}
+
+// what its filings say, in one line: "2006 年成立；员工 776,682 人；营业收入 1.31 万亿 CNY（2025-12）"
+function amount(v, cur) {
+  const f = new Intl.NumberFormat(lang === "zh" ? "zh-CN" : "en", { notation: "compact", maximumSignificantDigits: 4 });
+  const zh = { CNY: "元", HKD: "港元", USD: "美元", AUD: "澳元", GBP: "英镑", EUR: "欧元", JPY: "日元", SGD: "新加坡元" }[cur];
+  return lang === "zh" && zh ? f.format(v).replace(/([万亿]+)$/, " $1") + zh : `${f.format(v)} ${cur || ""}`.trim();
+}
+function factLine(f) {
+  if (!f) return "";
+  const zh = lang === "zh", when = d => d ? (zh ? `（${d}）` : ` (${d})`) : "", out = [];
+  if (f.founded) out.push(zh ? `${f.founded} 年成立` : `founded ${f.founded}`);
+  if (f.employees) out.push((zh ? `员工 ${fmt(f.employees)} 人` : `${fmt(f.employees)} employees`) + when(f.period));
+  if (f.revenue != null && f.currency) out.push((zh ? "营业收入 " : "revenue ") + amount(f.revenue, f.currency) + when(f.period));
+  if (f.profit != null && f.currency) out.push((zh ? "净利润 " : "net profit ") + amount(f.profit, f.currency) + when(f.period));
+  if (f.cap && f.cap_currency) out.push((zh ? "市值 " : "market value ") + amount(f.cap, f.cap_currency) + when(f.cap_date));
+  return esc(out.join(zh ? "；" : "; ")) + (f.group && out.length > (f.founded ? 1 : 0) ? esc(zh ? "（所属集团数据）" : " (its parent group's figures)") : "");
 }
 
 function filter() {
   const words = $("q").value.trim().toLowerCase().split(/\s+/).filter(Boolean);
   const ind = $("industry").value, nat = $("nature").value, only = $("only").checked;
-  rows = (data[country] || []).filter(o => (!ind || o.industry === ind) && (!nat || o.nature === nat) && (!only || o.campus_site)
+  rows = (data[country] || []).filter(o => (!ind || (o.industries || []).includes(ind)) && (!nat || o.nature === nat) && (!only || o.campus_site)
     && words.every(w => o._k.includes(w)));
   if (words.length) {   // an exact or leading name match first
     const w = words.join(" ");
@@ -268,14 +346,14 @@ function row(o, i) {
       ${o.full_name && o.full_name !== o.name ? `<div class="ced-sub">${esc(o.full_name)}</div>` : ""}
       ${o.intro ? `<div class="ced-intro">${esc(o.intro)}</div>` : ""}
       ${o.notes ? `<span class="ced-note">${esc(o.notes)}</span>` : ""}</div></div>
-    <div class="ced-c-ind">${esc(o.industry)}${o.business || o.sub ? `<div class="ced-sub">${esc(o.business || o.sub)}</div>` : ""}</div>
+    <div class="ced-c-ind">${esc((o.industries || []).map(indLabel).join(lang === "zh" ? "、" : ", ") || o.industry)}${o.business || o.sub ? `<div class="ced-sub">${esc(o.business || o.sub)}</div>` : ""}</div>
     <div class="ced-c-nat"><span class="ced-tag">${esc(natLabel(o.nature))}</span></div>
     <div class="ced-c-hq">${esc(o.hq)}</div>
     <div class="ced-c-links ced-links">${links.length ? links.join("") : `<span class="ced-none">${esc(t().none)}</span>`}
       ${o.system ? `<span class="ced-sub">${esc(o.system)}</span>` : ""}</div>
     <dl class="ced-detail">
       ${cell(d.aliases, join(o.aliases))}${cell(d.parent, esc(o.parent))}${cell(d.cities, join(o.cities))}
-      ${cell(d.listed, esc(o.listed))}${cell(d.scale, esc(o.scale))}
+      ${cell(d.listed, esc(o.listed))}${cell(d.scale, esc(o.scale))}${cell(d.facts, factLine(o.facts))}
       ${cell(d.hires, join((o.hires || []).map(h => t().hires[h] || h)))}${cell(d.roles, join(o.roles))}
       ${cell(d.system, esc(o.system))}${cell(d.notes, esc(o.notes))}
     </dl></div>`;
@@ -346,7 +424,10 @@ $("lang").addEventListener("click", () => {
   if (p.get("q")) $("q").value = p.get("q");
   if (p.get("careers")) $("only").checked = true;
   await pick(index.countries.some(c => c.code === cc) ? cc : index.countries[0].code);
-  if (p.get("industry") || p.get("type")) { $("industry").value = p.get("industry") || ""; $("nature").value = p.get("type") || ""; filter(); }
+  if (p.get("industry") || p.get("type")) {
+    const was = p.get("industry") || "";   // a link made before 2026-12-22 has the industry's name
+    $("industry").value = was in index.industries ? was : (Object.entries(index.industries).find(([, n]) => n.includes(was)) || [""])[0]; $("nature").value = p.get("type") || ""; filter();
+  }
 })();
 </script>
 </body>

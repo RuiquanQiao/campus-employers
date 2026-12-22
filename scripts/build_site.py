@@ -112,7 +112,7 @@ def main() -> int:
     # "version" is the build time, so a copy built later the same day is still told apart; "sha" lets a reader
     # download only the countries whose file changed.
     index = {"updated": time.strftime("%Y-%m-%d"), "version": time.strftime("%Y-%m-%dT%H:%M:%SZ", time.gmtime()),
-             "countries": countries}
+             "countries": countries, "industries": {k: list(v) for k, v in names.items() if not k.startswith("#")}}
     (out / "index.json").write_text(json.dumps(index, ensure_ascii=False, indent=1), encoding="utf-8")
     return 0
 
