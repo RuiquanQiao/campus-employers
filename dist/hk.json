@@ -424,12 +424,13 @@
 "website": "https://www.dbs.com.hk"
 },
 {
-"name": "OCBC Wing Hang Bank",
+"name": "OCBC Bank (Hong Kong)",
 "full_name": "OCBC Bank (Hong Kong) Limited",
 "aliases": [
 "OCBC HK",
 "华侨银行（香港）",
-"华侨永亨银行"
+"华侨永亨银行",
+"OCBC Wing Hang Bank"
 ],
 "nature": "hk.company",
 "industry": "Banking & Financial Services",
@@ -500,7 +501,7 @@
 "nature": "hk.company",
 "industry": "Banking & Financial Services",
 "sub": "Commercial bank",
-"parent": "Cinda International",
+"parent": "China Cinda Asset Management",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -5691,7 +5692,7 @@
 "nature": "hk.company",
 "industry": "Property",
 "sub": "Commercial property",
-"parent": "Wharf Holdings",
+"parent": "Wheelock & Co.",
 "hq": "Hong Kong",
 "cities": [
 "Hong Kong"
@@ -5962,7 +5963,7 @@
 "industry": "Property",
 "sub": "Developer",
 "parent": "Shui On Group",
-"hq": "Hong Kong",
+"hq": "Shanghai",
 "cities": [
 "Hong Kong"
 ],
@@ -7857,10 +7858,15 @@
 "website": "https://www.hko.gov.hk"
 },
 {
-"name": "Efficiency Office",
-"full_name": "Efficiency Office, HKSAR Government",
+"name": "Digital Policy Office",
+"full_name": "",
 "aliases": [
-"效率促进办公室"
+"效率促进办公室",
+"Efficiency Office",
+"Office of the Government Chief Information Officer",
+"OGCIO",
+"政府资讯科技总监办公室",
+"资科办"
 ],
 "nature": "hk.government",
 "industry": "Government & Public Sector",
@@ -7884,39 +7890,6 @@
 "checked": "",
 "site_candidates": [],
 "website": "https://www.effo.gov.hk"
-},
-{
-"name": "Office of the Government Chief Information Officer",
-"full_name": "Office of the Government Chief Information Officer",
-"aliases": [
-"OGCIO",
-"政府资讯科技总监办公室",
-"资科办"
-],
-"nature": "hk.government",
-"industry": "Government & Public Sector",
-"sub": "Government information technology",
-"parent": "HKSAR Government",
-"hq": "Hong Kong",
-"cities": [
-"Hong Kong"
-],
-"listed": "",
-"scale": "",
-"funding": "",
-"campus_site": "",
-"system": "",
-"hires": [
-"graduate"
-],
-"roles": [
-"Analyst/Programmer II"
-],
-"notes": "Civil service general requirement: Hong Kong permanent residents",
-"sources": [],
-"checked": "",
-"site_candidates": [],
-"website": "https://www.ogcio.gov.hk"
 },
 {
 "name": "Marine Department",
@@ -10045,11 +10018,12 @@
 "website": "https://www.hksh.com"
 },
 {
-"name": "Gleneagles Hong Kong Hospital",
+"name": "Gleneagles Hospital Hong Kong",
 "full_name": "Gleneagles Hospital Hong Kong",
 "aliases": [
 "Gleneagles",
-"港怡医院"
+"港怡医院",
+"Gleneagles Hong Kong Hospital"
 ],
 "nature": "hk.company",
 "industry": "Healthcare",
@@ -11198,12 +11172,13 @@
 "website": "https://www.scmp.com"
 },
 {
-"name": "Television Broadcasts Limited",
+"name": "TVB Limited",
 "full_name": "Television Broadcasts Limited",
 "aliases": [
 "TVB",
 "无线电视",
-"无线"
+"无线",
+"Television Broadcasts Limited"
 ],
 "nature": "hk.company",
 "industry": "Media",
@@ -11266,12 +11241,13 @@
 "website": "https://www.rthk.hk"
 },
 {
-"name": "CITIC Bank International",
+"name": "China CITIC Bank International",
 "full_name": "China CITIC Bank International Limited",
 "aliases": [
 "CNCBI",
 "中信银行（国际）",
-"中信银行国际"
+"中信银行国际",
+"CITIC Bank International"
 ],
 "nature": "hk.company",
 "industry": "Banking & Financial Services",

@@ -13399,7 +13399,7 @@
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
 "sub": "Government technology agency",
-"parent": "Smart Nation and Digital Government Group",
+"parent": "Ministry of Digital Development and Information",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -13510,7 +13510,7 @@
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
 "sub": "Statutory board",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -13621,7 +13621,7 @@
 "nature": "sg.research",
 "industry": "Technology, Industry & Government",
 "sub": "Public research agency",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -13938,16 +13938,17 @@
 "website": "https://www.ura.gov.sg"
 },
 {
-"name": "Jurong Town Corporation",
+"name": "JTC Corporation",
 "full_name": "JTC Corporation",
 "aliases": [
 "JTC",
-"裕廊集团"
+"裕廊集团",
+"Jurong Town Corporation"
 ],
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
 "sub": "Statutory board",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -14117,7 +14118,7 @@
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
 "sub": "Statutory board",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -14152,7 +14153,7 @@
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
 "sub": "Statutory board",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -14308,11 +14309,12 @@
 "website": "https://www.mof.gov.sg"
 },
 {
-"name": "Ministry of Trade and Industry Singapore",
+"name": "Ministry of Energy, Trade and Industry Singapore",
 "full_name": "Ministry of Trade and Industry (Singapore)",
 "aliases": [
 "MTI",
-"贸工部"
+"贸工部",
+"Ministry of Trade and Industry Singapore"
 ],
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
@@ -15036,7 +15038,7 @@
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
 "sub": "Statutory board",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"
@@ -19190,7 +19192,7 @@
 "nature": "sg.government",
 "industry": "Technology, Industry & Government",
 "sub": "Statutory board",
-"parent": "Ministry of Trade and Industry",
+"parent": "Ministry of Energy, Trade and Industry",
 "hq": "Singapore",
 "cities": [
 "Singapore"

@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-22",
- "version": "2026-12-22T12:11:25Z",
+ "version": "2026-12-22T12:14:40Z",
  "countries": [
   {
    "code": "cn",
@@ -13,12 +13,12 @@
   },
   {
    "code": "au",
-   "employers": 3807,
-   "careers": 2233,
-   "system": 444,
-   "logos": 3261,
-   "intros": 3804,
-   "sha": "9cc750a0210b"
+   "employers": 3798,
+   "careers": 2229,
+   "system": 443,
+   "logos": 3257,
+   "intros": 3795,
+   "sha": "4f8a4404e4fe"
   },
   {
    "code": "sg",
@@ -27,16 +27,16 @@
    "system": 101,
    "logos": 513,
    "intros": 587,
-   "sha": "f28cbb1fb191"
+   "sha": "ccd63196d456"
   },
   {
    "code": "hk",
-   "employers": 391,
+   "employers": 390,
    "careers": 180,
    "system": 45,
-   "logos": 316,
-   "intros": 391,
-   "sha": "c5a936056230"
+   "logos": 315,
+   "intros": 390,
+   "sha": "31bd200c82dd"
   },
   {
    "code": "gb",
