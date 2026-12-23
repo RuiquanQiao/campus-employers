@@ -3,6 +3,7 @@ year founded. No AI.
 
     python scripts/logos_baike.py cards       # every employer of cn and hk: .cache/baike/cards.jsonl
     python scripts/logos_baike.py pictures    # the picture of those with no logo: .cache/logos/fetch-baike.jsonl
+    python scripts/logos_baike.py founded     # the years founded: data/baike.json
     python scripts/logos_baike.py sieve       # takes off the ones that are no logo
 
 A card is taken only when it is about the employer: its title, or the company name in it, is one of the employer's own
@@ -161,6 +162,16 @@ def main() -> int:
         run(todo, lambda k: look(k[0], recs[k]), CARDS)
         return 0
     out = WORK / "fetch-baike.jsonl"
+    if sys.argv[1:] == ["founded"]:   # data/baike.json: the year the registered company was founded, with its article
+        got = {}
+        for c in read(CARDS):
+            r, k = recs.get((c["cc"], c["name"])), c.get("card")
+            m = k and re.match(r"(1[6-9]\d\d|20[0-2]\d)", next((v for n, v in k["fields"].items() if re.search(r"成立(时间|日期)|创立时间|创办时间|建立时间", n)), ""))
+            if r and m and plain(k["title"]) in {plain(n) for n in names_of(r)}:
+                got[f"{c['cc']}:{c['name']}"] = int(m.group(1))
+        (ROOT / "data" / "baike.json").write_text("{\n" + ",\n".join(f"{json.dumps(k, ensure_ascii=False)}: {v}" for k, v in sorted(got.items())) + "\n}\n", encoding="utf-8")
+        print(len(got), "founding years")
+        return 0
     if sys.argv[1:] == ["sieve"]:
         sieve(out)
         return 0
