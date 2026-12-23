@@ -8,7 +8,7 @@
 {"name": "美满电子中国", "industries": ["semiconductor"], "business": "数据中心互连、网络、存储控制与定制芯片", "intro": "美国美满电子（Marvell）的中国业务。公司由周秀文、戴伟立等人于1995年创立，以硬盘控制芯片起家，现以光互连、交换和定制计算芯片为主。", "founded": 1995}
 {"name": "迈来芯中国", "industries": ["semiconductor", "auto_parts"], "business": "汽车用磁传感器、电流传感器与电机驱动芯片", "intro": "比利时半导体企业迈来芯（Melexis）的中国业务。公司创立于1988年，专注汽车芯片，产品有霍尔位置传感器、电流传感器、温度传感器和驱动芯片。", "founded": 1988}
 {"name": "罗姆半导体中国", "industries": ["semiconductor", "components"], "business": "电源管理芯片、碳化硅器件、晶体管与电阻", "intro": "日本罗姆株式会社的中国业务。公司1958年创立于京都，以生产电阻起家，产品有电源管理芯片、碳化硅功率器件、二极管和LED。", "founded": 1958}
-{"name": "三星电子中国", "industries": ["electronics", "semiconductor", "appliances", "components"], "business": "手机、电视、家电、存储芯片与显示产品", "intro": "韩国三星在中国的投资与管理公司。三星电子成立于1969年，产品有Galaxy手机、电视、家电和存储芯片，在西安设有闪存工厂，在苏州生产家电。", "founded": 1969}
+{"name": "三星电子中国", "industries": ["electronics", "semiconductor", "appliances", "components"], "business": "手机、平板电脑、可穿戴设备与存储芯片", "intro": "韩国三星在中国的投资与管理公司。三星电子成立于1969年，产品有Galaxy手机、电视、家电和存储芯片，在西安设有闪存工厂，在苏州生产家电。", "founded": 1969}
 {"name": "三星（中国）半导体", "industries": ["semiconductor"], "business": "NAND闪存芯片的制造与封装测试", "intro": "三星电子在西安高新区的全资半导体企业，2012年设立，从事3D NAND闪存芯片的晶圆制造和封装测试，是三星在韩国以外的主要存储芯片生产基地。", "founded": 2012}
 {"name": "SK海力士中国", "industries": ["semiconductor"], "business": "DRAM存储芯片的晶圆制造", "intro": "韩国SK海力士在无锡的全资半导体制造企业，生产DRAM存储芯片，是其海外主要的DRAM生产基地。SK海力士前身为现代电子，2012年并入SK集团。"}
 {"name": "应用材料中国", "industries": ["semiconductor", "machinery"], "business": "芯片沉积、刻蚀、离子注入设备及技术服务", "intro": "美国半导体设备企业应用材料的中国业务。公司创立于1967年，1984年在北京设立技术服务中心，提供薄膜沉积、刻蚀、抛光和显示面板制造设备。", "founded": 1967}
@@ -45,7 +45,7 @@
 {"name": "费斯托中国", "industries": ["robotics", "machinery", "education"], "business": "气动元件、电驱动、自动化系统与工业培训设备", "intro": "德国费斯托集团的中国子公司。集团1925年创立于埃斯林根，为家族企业，以气动技术见长，旗下费斯托教学业务提供工业培训设备与课程。", "founded": 1925}
 {"name": "西克中国", "industries": ["robotics", "instruments"], "business": "光电传感器、安全光幕、激光雷达与气体分析仪", "intro": "德国西克公司（SICK）的中国子公司。公司1946年由欧文·西克创立，总部位于瓦尔德基希，以安全光幕起家，产品用于工厂、物流和过程自动化。", "founded": 1946}
 {"name": "通用电气中国", "industries": ["aerospace", "power_equipment", "wind"], "business": "航空发动机、燃气轮机、风电与电网设备", "intro": "美国通用电气在中国的业务。通用电气1892年成立，2023年至2024年拆分为GE医疗、GE Vernova和GE航空航天三家独立公司。", "founded": 1892}
-{"name": "伊顿中国", "industries": ["power_equipment", "auto_parts", "aerospace"], "business": "配电设备、不间断电源、液压与车辆部件", "intro": "伊顿公司的中国业务。公司1911年以卡车车桥起家，总部设于爱尔兰都柏林，2012年收购库柏工业，电气业务包括断路器、UPS和熔断器。", "founded": 1911}
+{"name": "伊顿中国", "industries": ["power_equipment", "auto_parts", "aerospace"], "business": "配电设备、不间断电源、断路器与车辆、航空部件", "intro": "伊顿公司的中国业务。公司1911年以卡车车桥起家，总部设于爱尔兰都柏林，2012年收购库柏工业，电气业务包括断路器、UPS和熔断器。", "founded": 1911}
 {"name": "派克汉尼汾中国", "industries": ["machinery", "aerospace"], "business": "液压、气动、过滤、密封与流体连接件", "intro": "美国派克汉尼汾公司的中国业务。公司1917年创立于克利夫兰，从事运动与控制技术，产品有液压泵阀、软管接头、过滤器、密封件和航空液压系统。", "founded": 1917}
 {"name": "丹佛斯中国", "industries": ["machinery", "power_equipment"], "business": "制冷压缩机、变频器、供热控制与液压动力产品", "intro": "丹麦丹佛斯集团的中国公司，在天津武清设有生产基地。集团1933年创立于丹麦诺堡，由创始人家族基金会控股，产品有制冷阀件、变频器和温控阀。", "founded": 1933}
 {"name": "卡特彼勒中国", "industries": ["machinery", "power_equipment"], "business": "挖掘机、推土机、矿用卡车、发动机与发电机组", "intro": "美国工程机械制造商卡特彼勒的中国业务。公司1925年由两家履带式拖拉机企业合并成立，品牌有Cat、珀金斯和山工机械，在徐州等地设有工厂。", "founded": 1925}

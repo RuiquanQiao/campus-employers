@@ -38,7 +38,7 @@
 {"name": "美康生物", "industries": ["medical_devices", "healthcare"], "business": "生化诊断试剂、血脂亚组分检测与第三方医学检验", "intro": "美康生物总部位于宁波，以生化诊断试剂起步，业务包括体外诊断仪器与试剂的产销、代理经销和医学检验所服务，VAP血脂亚组分检测为其特色项目。", "founded": 2003}
 {"name": "凯普生物", "industries": ["medical_devices", "healthcare"], "business": "HPV、地中海贫血等核酸检测试剂与医学检验服务", "intro": "凯普生物以导流杂交技术平台开发分子诊断产品，人乳头瘤病毒（HPV）核酸检测试剂是其代表产品，并在多个城市设立医学检验所，提供第三方检验服务。", "founded": 2003}
 {"name": "圣湘生物", "industries": ["medical_devices", "biotech"], "business": "病毒性肝炎、呼吸道、妇幼等核酸检测试剂与仪器", "intro": "圣湘生物由戴立忠在长沙创办，以磁珠法核酸提取等技术开发分子诊断试剂和仪器，产品用于病毒性肝炎、呼吸道感染、生殖道感染等疾病的检测。", "founded": 2008}
-{"name": "达安基因", "industries": ["medical_devices", "healthcare"], "business": "荧光定量PCR诊断试剂、仪器及检验服务", "intro": "达安基因依托中山大学的科研成果创办，总部位于广州，以荧光定量PCR核酸检测试剂为主要产品，用于肝炎、艾滋病、性病等传染病以及遗传病、血液筛查的检测。", "founded": 1993}
+{"name": "达安基因", "industries": ["medical_devices", "healthcare"], "business": "荧光定量PCR诊断试剂、仪器及检验服务", "intro": "达安基因依托中山大学的科研成果创办，总部位于广州，以荧光定量PCR核酸检测试剂为主要产品，用于肝炎、艾滋病、性病等传染病以及遗传病、血液筛查的检测。", "founded": 1988}
 {"name": "之江生物", "industries": ["medical_devices"], "business": "病毒、细菌等病原体核酸检测试剂与自动化仪器", "intro": "之江生物总部位于上海，从事分子诊断试剂与仪器的研制，产品包括HPV、呼吸道病原体等检测试剂，以及Autra系列自动化核酸提取与检测设备。", "founded": 2005}
 {"name": "硕世生物", "industries": ["medical_devices"], "business": "传染病核酸检测、女性生殖道微生态检测产品", "intro": "硕世生物总部位于泰州，产品包括多重荧光定量PCR核酸检测试剂和阴道微生态检测试剂与仪器，用户为疾病预防控制机构和医院。", "founded": 2010}
 {"name": "华大基因", "industries": ["biotech", "healthcare"], "business": "无创产前、肿瘤、病原等基因检测与科研测序服务", "intro": "华大基因是华大集团旗下的上市企业，业务涵盖生育健康、肿瘤防控、感染防控和多组学科研服务，无创产前基因检测是其代表项目，总部位于深圳。"}

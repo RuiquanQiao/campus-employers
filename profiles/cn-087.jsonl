@@ -33,7 +33,7 @@
 {"name": "内蒙古一机集团", "industries": ["defense", "machinery", "rail_equipment"], "business": "坦克、装甲车辆、铁路车辆与工程机械", "intro": "中国兵器工业集团所属企业，为“一五”时期建设的坦克制造厂，生产主战坦克、轮式装甲车辆及铁路货车，旗下有上市公司内蒙一机。", "founded": 1954}
 {"name": "内蒙古国有资本运营", "industries": ["private_equity", "asset_management"], "business": "国有股权运营、基金投资与资产管理", "intro": "内蒙古自治区属国有资本运营平台，从事国有股权持有与管理、产业基金投资和国有资产盘活。"}
 {"name": "内蒙古机场集团", "industries": ["aviation"], "business": "呼和浩特等地民用机场的运营管理", "intro": "内蒙古自治区国有机场企业，管理呼和浩特等区内多个民用机场，提供飞行保障、旅客服务与货运服务。"}
-{"name": "北方稀土", "industries": ["metals", "materials"], "business": "稀土氧化物、稀土金属、磁性与抛光材料", "intro": "包钢集团控股的稀土上市公司，依托白云鄂博矿资源，从事轻稀土的冶炼分离，并生产磁性、抛光、储氢等稀土功能材料。"}
+{"name": "北方稀土", "industries": ["metals", "materials"], "business": "稀土氧化物、稀土金属、磁性与抛光材料", "intro": "包钢集团控股的稀土上市公司，依托白云鄂博矿资源，从事轻稀土的冶炼分离，并生产磁性、抛光、储氢等稀土功能材料。", "founded": 1961}
 {"name": "辽宁省交通投资集团", "industries": ["transport", "construction"], "business": "高速公路的投资、建设、运营与养护", "intro": "辽宁省属国有交通企业，负责省内高速公路的投融资、收费运营和养护，并开展服务区经营与工程施工。"}
 {"name": "辽宁能源投资集团", "industries": ["power", "private_equity"], "business": "电力、热力与新能源项目的投资", "intro": "辽宁省国有能源投资企业，从事火电、供热、风电等能源项目的投资与管理。"}
 {"name": "辽宁省港口集团", "industries": ["shipping", "logistics"], "business": "油品、集装箱、矿石与粮食的港口装卸", "intro": "辽宁省内的大型港口企业，由大连港、营口港等港口整合组建，由招商局集团控股，旗下有上市公司辽港股份。"}
@@ -50,11 +50,11 @@
 {"name": "吉林省能源投资集团", "industries": ["power"], "business": "电力与新能源项目的投资与运营", "intro": "吉林省国有能源投资企业，从事省内能源项目的投资、建设与经营管理。"}
 {"name": "吉林省水务投资集团", "industries": ["utilities", "construction"], "business": "水利工程、城乡供水与污水处理投资", "intro": "吉林省属国有水务投资企业，从事省内水利基础设施、城乡供水和水环境项目的投资、建设与运营。"}
 {"name": "吉林省农业投资集团", "industries": ["agriculture"], "business": "农业项目投资与农业产业化经营", "intro": "吉林省属国有农业投资企业，从事省内农业基础设施和农业产业项目的投资与经营。"}
-{"name": "吉林粮食集团", "industries": ["agriculture", "trading"], "business": "玉米、水稻等粮食的收储、加工与贸易", "intro": "吉林省国有粮食企业，依托当地玉米和水稻产区，从事粮食收购、仓储、加工、物流与进出口贸易。"}
+{"name": "吉林粮食集团", "industries": ["agriculture", "trading"], "business": "玉米、水稻等粮食的收储、加工与贸易", "intro": "吉林粮食集团由省内多家粮食企业整合组建，现为混合所有制企业，依托当地玉米和水稻产区，从事粮食收购、仓储、加工、物流与进出口贸易。"}
 {"name": "长春市城市发展投资控股", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资建设与国有资产运营", "intro": "长春市属国有城市投资建设平台，承担市内道路等基础设施、城市开发和公用事业项目的投融资与建设。"}
 {"name": "长春轨道交通集团", "industries": ["transport"], "business": "长春地铁与轻轨线路的建设和运营", "intro": "长春市属国有轨道交通企业，负责长春地铁和轻轨的规划建设、运营管理及沿线资源开发。"}
 {"name": "吉林化纤", "industries": ["textiles", "materials"], "business": "粘胶长丝、碳纤维与粘胶短纤", "intro": "吉林化纤集团旗下上市公司，位于吉林市，以人造丝（粘胶长丝）为传统主导产品，并生产碳纤维及复合材料制品。"}
-{"name": "黑龙江省交通投资集团", "industries": ["transport", "construction"], "business": "公路投资、建设、运营与工程施工", "intro": "黑龙江省属国有交通企业，承担省内高速公路等交通基础设施的投融资、建设和运营，旗下有上市公司龙建股份。"}
+{"name": "黑龙江省交通投资集团", "industries": ["transport", "construction"], "business": "公路投资、建设、运营与工程施工", "intro": "黑龙江省属国有交通企业，承担省内高速公路等交通基础设施的投融资、建设和运营，并从事公路养护、服务区管理、物资贸易和能源等业务。"}
 {"name": "北大荒农垦集团", "industries": ["agriculture", "food"], "business": "水稻、玉米、大豆种植与粮油、乳品加工", "intro": "由黑龙江垦区改制而来的国有农业企业，拥有大规模耕地和农场群，旗下有北大荒股份、完达山乳业、九三粮油等企业。", "founded": 1947}
 {"name": "龙江森工集团", "industries": ["agriculture", "travel"], "business": "森林经营、林下经济、木材加工与森林旅游", "intro": "由黑龙江省森工林区改制而来的国有林业企业，负责国有林区的森林资源管护经营，并发展森林食品、种植养殖与生态旅游。"}
 {"name": "黑龙江龙煤矿业控股集团", "industries": ["coal"], "business": "煤炭开采、洗选加工与销售", "intro": "黑龙江省属国有煤炭企业，由鸡西、鹤岗、双鸭山、七台河四个矿区的煤矿企业重组而成，产品以焦煤和动力煤为主。", "founded": 2004}

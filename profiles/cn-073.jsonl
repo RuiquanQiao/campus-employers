@@ -12,7 +12,7 @@
 {"name": "热云数据", "industries": ["software", "advertising"], "business": "移动广告效果监测与应用数据分析", "intro": "热云数据以手游数据统计起步，主要产品为移动广告归因监测工具TrackingIO，为游戏和应用开发者衡量广告投放效果，后被汇量科技收购。"}
 {"name": "凯叔讲故事", "industries": ["media", "education", "internet"], "business": "儿童故事音频、图书与益智类教育产品", "intro": "凯叔讲故事由前央视主持人王凯创办，内容包括《凯叔·西游记》《凯叔·三国演义》等音频节目，并开发图书、玩具随身听等衍生产品。", "founded": 2014}
 {"name": "孔夫子旧书网", "industries": ["ecommerce", "culture", "retail"], "business": "古旧书、二手书与收藏品的线上交易与拍卖", "intro": "孔夫子旧书网由孙雨田创办，汇集各地旧书店和个人书摊，除旧书外还经营古籍善本、名人墨迹、期刊等藏品的在线拍卖。", "founded": 2002}
-{"name": "聚美优品", "industries": ["ecommerce", "beauty"], "business": "化妆品等商品的线上限时特卖", "intro": "聚美优品由陈欧等人创办，最初名为团美网，以化妆品团购起步，后转为美妆特卖电商，并投资共享充电宝企业街电，曾在纽约上市后私有化。", "founded": 2010}
+{"name": "聚美优品", "industries": ["ecommerce", "beauty"], "business": "化妆品等商品的线上限时特卖", "intro": "聚美优品由陈欧等人创办，最初名为团美网，以化妆品团购起步，后转为美妆特卖电商，曾在纽约上市后私有化，其电商业务此后基本停滞。", "founded": 2010}
 {"name": "且慢", "industries": ["asset_management", "fintech", "internet"], "business": "公募基金投资顾问与组合策略服务", "intro": "且慢是盈米基金旗下的个人投资服务平台，以“长赢指数投资计划”等基金组合跟投为人所知，并按“四笔钱”框架为用户规划资金。"}
 {"name": "好买财富", "industries": ["asset_management", "other_finance"], "business": "公募基金、私募基金代销与投资顾问服务", "intro": "好买财富由杨文斌创办，是首批获得独立基金销售牌照的第三方机构之一，向个人和机构投资者提供基金产品及研究服务，腾讯为其股东。", "founded": 2007}
 {"name": "房多多", "industries": ["internet", "real_estate", "software"], "business": "新房分销、二手房交易与经纪商户SaaS", "intro": "房多多由段毅等人创办，为房产经纪商户提供房源、客源和交易工具，早期以连接开发商与经纪公司的新房分销业务起步。", "founded": 2011}

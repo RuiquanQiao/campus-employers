@@ -14,7 +14,7 @@
 {"name": "恩捷股份", "industries": ["battery", "materials", "paper_packaging"], "business": "湿法锂电池隔膜、铝塑膜与烟标等包装印刷品", "intro": "恩捷股份由云南创新新材料发展而来，原以烟标和无菌包装为主业，注入上海恩捷后以湿法隔膜为核心业务，为国内外电池企业供货。"}
 {"name": "璞泰来", "industries": ["battery", "materials", "machinery"], "business": "人造石墨负极、隔膜涂覆加工与涂布机等锂电设备", "intro": "璞泰来由梁丰创办，总部位于上海，采用多子公司经营模式，旗下有江西紫宸、深圳新嘉拓等，业务覆盖负极材料、涂覆隔膜和自动化装备。", "founded": 2012}
 {"name": "天赐材料", "industries": ["chemicals", "battery", "beauty"], "business": "锂电池电解液、六氟磷酸锂与日化材料", "intro": "天赐材料位于广州，由徐金富创办，以个人护理用表面活性剂等日化材料起家，现以锂离子电池电解液为主要产品，并自产锂盐和磷酸铁。", "founded": 2000}
-{"name": "当升科技", "industries": ["battery", "materials"], "business": "多元材料、磷酸锰铁锂和固态电池用正极材料", "intro": "当升科技位于北京，隶属中央企业矿冶科技集团，以钴酸锂起步，主要产品为高镍多元正极材料，向国内外动力电池企业供货。", "founded": 2001, "ownership": "state"}
+{"name": "当升科技", "industries": ["battery", "materials"], "business": "多元材料、磷酸锰铁锂和固态电池用正极材料", "intro": "当升科技位于北京，隶属中央企业矿冶科技集团，以钴酸锂起步，主要产品为高镍多元正极材料，向国内外动力电池企业供货。", "founded": 1998, "ownership": "state"}
 {"name": "容百科技", "industries": ["battery", "materials"], "business": "高镍三元、磷酸锰铁锂与钠电正极材料", "intro": "容百科技总部位于浙江余姚，由白厚善创办，以高镍三元正极材料为主要产品，在贵州、湖北和韩国设有生产基地。", "founded": 2014}
 {"name": "华友钴业", "industries": ["metals", "battery", "materials"], "business": "钴、镍、铜冶炼与三元前驱体、正极材料", "intro": "华友钴业由陈雪华创办，总部位于浙江桐乡，以钴产品起家，在刚果（金）、印度尼西亚和津巴布韦开发铜钴、镍、锂资源，并向下游锂电材料延伸。", "founded": 2002}
 {"name": "赣锋锂业", "industries": ["metals", "battery", "chemicals"], "business": "锂矿开发、氢氧化锂、金属锂与固液混合电池", "intro": "赣锋锂业位于江西新余，由李良彬创办，以金属锂和锂盐加工起步，在澳大利亚、阿根廷、马里等地持有锂资源，并经营锂电池及回收业务。", "founded": 2000}
@@ -44,7 +44,7 @@
 {"name": "天合光能", "industries": ["solar", "battery"], "business": "光伏组件、跟踪支架、分布式光伏系统与储能", "intro": "天合光能位于江苏常州，由高纪凡创办，以“至尊”系列210毫米大尺寸组件为代表产品，设有光伏科学与技术全国重点实验室，分布式品牌为天合富家。", "founded": 1997}
 {"name": "晶澳科技", "industries": ["solar"], "business": "单晶硅片、太阳能电池、光伏组件与电站运营", "intro": "晶澳科技由靳保芳创办，起步于河北宁晋，业务覆盖硅片、电池到组件的光伏制造环节，“DeepBlue”系列组件为其主要产品，产品销往全球。", "founded": 2005}
 {"name": "阿特斯", "industries": ["solar", "battery"], "business": "光伏组件与大型电网侧储能系统", "intro": "阿特斯是加拿大太阳能公司（Canadian Solar）在中国境内的制造业务上市主体，由瞿晓铧创办，主要生产组件和SolBank储能产品。", "founded": 2001}
-{"name": "TCL中环", "industries": ["solar", "semiconductor"], "business": "光伏单晶硅片、叠瓦组件与半导体材料", "intro": "TCL中环前身为天津中环半导体股份有限公司，混合所有制改革后由TCL科技控股，以G12（210毫米）大尺寸硅片为代表产品，并控股组件企业Maxeon。"}
+{"name": "TCL中环", "industries": ["solar", "semiconductor"], "business": "光伏单晶硅片、叠瓦组件与半导体材料", "intro": "TCL中环前身为天津中环半导体股份有限公司，混合所有制改革后由TCL科技控股，以G12（210毫米）大尺寸硅片为代表产品，并控股组件企业Maxeon。", "founded": 1958}
 {"name": "爱旭股份", "industries": ["solar"], "business": "ABC背接触太阳能电池、组件与PERC电池", "intro": "爱旭股份由陈刚创办，以太阳能电池片专业制造起步，后推出ABC（全背接触）电池与组件，在珠海、义乌、天津等地设有生产基地。", "founded": 2009}
 {"name": "协鑫集成", "industries": ["solar", "engineering", "battery"], "business": "光伏组件、电池片、电站工程与储能系统", "intro": "协鑫集成是协鑫集团旗下的上市公司，由重整后的超日太阳更名而来，主要从事组件制造与光伏电站系统集成。"}
 {"name": "大全能源", "industries": ["solar", "materials"], "business": "光伏级与半导体级高纯多晶硅的生产", "intro": "大全能源是大全集团旗下的多晶硅企业，生产基地位于新疆石河子和内蒙古包头，母公司大全新能源在纽约证券交易所上市。", "founded": 2011}

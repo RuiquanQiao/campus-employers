@@ -55,6 +55,6 @@
 {"name": "福晶科技", "industries": ["components", "materials", "instruments"], "business": "非线性光学晶体、激光晶体与精密光学元件", "intro": "福晶科技由中国科学院福建物质结构研究所创办并控股，以该所发明的LBO、BBO非线性光学晶体闻名，产品供应全球激光器制造商，子公司至期光子从事超精密光学。", "founded": 1990, "ownership": "state"}
 {"name": "昂纳科技", "industries": ["telecom_equipment", "components"], "business": "光通信放大器、无源器件与光模块", "intro": "昂纳科技由那庆林创办，生产光放大器、隔离器、波分复用器等光网络器件，供应国内外通信设备商，并涉足激光雷达部件和机器视觉，曾为香港上市公司。", "founded": 2000}
 {"name": "海信宽带多媒体", "industries": ["telecom_equipment", "components"], "business": "光通信模块、光芯片与家庭宽带接入终端", "intro": "海信宽带多媒体是海信集团旗下的光通信企业，光模块用于光纤接入和数据中心，在光纤到户光模块领域供应量较大，另生产机顶盒和光网络终端。", "founded": 2003}
-{"name": "索尔思光电", "industries": ["telecom_equipment", "semiconductor"], "business": "光通信模块、激光器芯片与光组件", "intro": "索尔思光电（Source Photonics）在成都、江苏金坛和台湾等地设有研发生产基地，兼具光芯片和光模块制造能力，产品用于数据中心和电信网络，后被东山精密收购。"}
+{"name": "索尔思光电", "industries": ["telecom_equipment", "semiconductor"], "business": "光通信模块、激光器芯片与光组件", "intro": "索尔思光电（Source Photonics）在成都、江苏金坛和台湾等地设有研发生产基地，兼具光芯片和光模块制造能力，产品用于数据中心和电信网络，后被东山精密收购。", "founded": 2000}
 {"name": "永新光学", "industries": ["instruments", "components"], "business": "光学显微镜、条码扫描与激光雷达用光学元组件", "intro": "永新光学由曹其东家族控制，源自宁波和南京的光学仪器厂，以江南、NOVEL等品牌生产显微镜，并为条码扫描、机器视觉和车载激光雷达配套光学部件。", "founded": 1997, "standing": ["single_champion"]}
 {"name": "火炬电子", "industries": ["components", "defense", "materials"], "business": "高可靠陶瓷电容器、钽电容与碳化硅陶瓷纤维材料", "intro": "火炬电子由蔡明通家族在泉州创办，生产用于航空、航天和军工装备的多层陶瓷电容器，同时代理国外品牌被动元件，子公司立亚新材从事高性能陶瓷纤维。", "founded": 1989}

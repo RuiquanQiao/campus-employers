@@ -52,7 +52,7 @@
 {"name": "中国长江电力", "industries": ["power"], "business": "大型水电站的运营与电力销售", "intro": "三峡集团旗下的水电运营企业，2002年创立，管理长江干流上的乌东德、白鹤滩、溪洛渡、向家坝、三峡、葛洲坝六座梯级电站，是国内装机规模最大的水电公司。", "founded": 2002}
 {"name": "三峡能源", "industries": ["wind", "solar", "power"], "business": "陆上与海上风电、光伏电站的投资和运营", "intro": "三峡集团的新能源业务平台，项目分布于全国多个省区，在广东阳江、福建、江苏等沿海地区开发海上风电场，在西北地区建有大型风电和光伏基地。"}
 {"name": "中国三峡建工", "industries": ["construction", "power", "engineering"], "business": "大型水电与抽水蓄能工程的建设管理", "intro": "三峡集团的工程建设管理平台，总部位于成都，承接集团在三峡、溪洛渡、向家坝、乌东德、白鹤滩等工程中积累的建设管理业务，并参与抽水蓄能项目建设。"}
-{"name": "华电科工", "industries": ["engineering", "power_equipment", "environment"], "business": "电力工程总承包、物料输送、环保与氢能装备", "intro": "中国华电集团的工程技术与装备制造企业，总部位于北京，控股上市公司华电重工，业务涉及电站系统工程、海上风电施工、水处理和氢能等领域。"}
+{"name": "华电科工", "industries": ["engineering", "power_equipment", "environment"], "business": "电力工程总承包、物料输送、环保与氢能装备", "intro": "中国华电集团的工程技术与装备制造企业，总部位于北京，控股上市公司华电重工，业务涉及电站系统工程、海上风电施工、水处理和氢能等领域。", "founded": 1978}
 {"name": "中国核工业集团", "industries": ["nuclear", "defense", "engineering"], "business": "核电、核燃料、核军工、核技术应用与核工程建设", "intro": "承担国家核军工和核能开发任务的中央企业，拥有完整的核燃料循环体系，旗下有中国核电、中国核建、中国铀业等，自主研发“华龙一号”和“玲龙一号”。", "standing": ["global500"]}
 {"name": "中国石油", "industries": ["oil_gas", "chemicals"], "business": "油气勘探开发、炼油化工、管道储运与油品销售", "intro": "国内主要的油气生产和供应企业，前身为石油工业部，1988年改组为总公司，旗下有中国石油股份，经营大庆、长庆、塔里木等油气田和昆仑品牌润滑油。", "founded": 1988, "standing": ["global500"]}
 {"name": "中国石化", "industries": ["oil_gas", "chemicals"], "business": "炼油、石油化工、油气勘探与成品油零售", "intro": "1983年成立，以炼油和石化产品生产为主业，旗下有中国石化股份、上海石化等公司，经营“易捷”便利店和“长城”润滑油，并开发涪陵页岩气田。", "founded": 1983, "standing": ["global500"]}

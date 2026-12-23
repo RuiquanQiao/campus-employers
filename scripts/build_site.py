@@ -21,7 +21,7 @@ from logos import groups  # noqa: E402
 ROOT = Path(__file__).resolve().parent.parent
 FIELDS = ["name", "full_name", "aliases", "nature", "industry", "sub", "parent", "hq", "cities", "listed", "scale",
           "website", "campus_site", "system", "hires", "roles", "notes", "logo", "industries", "business", "intro", "facts"]
-ORDER = ["cn", "au", "sg", "hk", "gb", "us", "jp", "de"]
+ORDER = ["cn", "au", "nz", "sg", "hk", "gb", "us", "ca", "jp", "kr", "de", "fr", "nl", "it"]
 
 
 LISTS = ("aliases", "cities", "hires", "roles", "industries")

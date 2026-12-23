@@ -133,7 +133,27 @@ recruit apart) gets one line per unit that runs its own graduate intake.
 - `notes` wordings: "Fluent German required (C1)"; "English-language trainee programme"; "EU citizenship required
   (civil service / Beamte)"; "Security clearance required". Only when known.
 
-## Sectors (for `gb`, `jp`, `de`)
+## Canada (`ca`), New Zealand (`nz`), France (`fr`), the Netherlands (`nl`), Italy (`it`), South Korea (`kr`)
+
+- `nature`: `<cc>.company`, `<cc>.state` (owned by the state, a province, region or city: Hydro-Québec, Air New Zealand
+  while majority state-held, SNCF, Schiphol, Poste Italiane while state-controlled, KEPCO and the other 공기업),
+  `<cc>.government`, `<cc>.research` (universities, CNRS, TNO, CNR, KAIST, 출연연구기관), `<cc>.nonprofit`.
+- `name` as used, in Latin letters (`Royal Bank of Canada`, `L'Oréal`, `Samsung Electronics`); for South Korea
+  `full_name` is the registered Korean name (`삼성전자 주식회사`) and `aliases` holds the short Korean name (삼성전자). The
+  Chinese name goes in `aliases` when in common use. `hq` and `cities` in English (`Milan`, `The Hague`, `Seoul`).
+- `listed`: `TSX RY`, `NZX AIR`, `Euronext Paris OR`, `Euronext Amsterdam ASML`, `Borsa Italiana ENI`, `KRX 005930`,
+  `KOSDAQ 035720` only when sure of the code.
+- What counts as a graduate intake. Canada: new-graduate roles, co-op and internships, rotational programmes, the federal
+  Post-Secondary Recruitment. New Zealand: graduate programmes, summer internships. France: jeune diplômé roles,
+  graduate programmes, stages (`internship`), V.I.E; alternance alone is not. Netherlands: traineeships (`graduate`), stages and
+  thesis placements (`internship`). Italy: neolaureati roles, graduate programmes, stage and tirocinio (`internship`). South
+  Korea: 신입 공채 and 수시채용 for new graduates (`graduate`), 채용연계형 인턴 and 체험형 인턴 (`internship`).
+- `notes` wordings, only when known: "Canadian citizens and permanent residents preferred (federal public service)";
+  "Open to New Zealand and Australian citizens and residents"; "French nationality or EU citizenship required (civil
+  servant posts)"; "Fluent Dutch required"; "English-language traineeship"; "Italian or EU citizenship required (public
+  competition)"; "Fluent Korean required"; "Separate recruitment for foreign nationals (외국인 채용)". Never guess visas.
+
+## Sectors (for `gb`, `jp`, `de`, `ca`, `nz`, `fr`, `nl`, `it`, `kr`)
 
 `industry` is the label in brackets; the same label as the United States so the filter reads the same.
 

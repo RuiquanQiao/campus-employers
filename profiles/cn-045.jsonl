@@ -25,7 +25,7 @@
 {"name": "通宇通讯", "industries": ["telecom_equipment"], "business": "基站天线、微波天线、射频器件及光模块", "intro": "通宇通讯以移动通信基站天线为核心产品，向国内外电信运营商和设备集成商供货，并从事微波天线、射频器件和光模块业务。", "founded": 1996}
 {"name": "武汉凡谷", "industries": ["telecom_equipment", "components"], "business": "基站双工器、滤波器等射频器件与子系统", "intro": "武汉凡谷主要为通信主设备商配套移动通信基站所用的滤波器和双工器，具备从结构件加工、表面处理到装配测试的制造环节。", "founded": 1989}
 {"name": "盛路通信", "industries": ["telecom_equipment", "defense"], "business": "通信天线、射频器件及微波电子组件", "intro": "盛路通信由通信天线制造起家，民用业务供应基站天线、微波天线和室内分布设备，另设面向国防装备的微波电子业务。", "founded": 1998}
-{"name": "世嘉科技", "industries": ["telecom_equipment", "machinery"], "business": "基站滤波器、天线及电梯轿厢等精密箱体", "intro": "世嘉科技原以电梯轿厢和专用设备箱体制造为主，后通过收购波发特进入移动通信领域，生产基站滤波器和天线。", "founded": 1995}
+{"name": "世嘉科技", "industries": ["telecom_equipment", "machinery"], "business": "基站滤波器、天线及电梯轿厢等精密箱体", "intro": "世嘉科技原以电梯轿厢和专用设备箱体制造为主，后通过收购波发特进入移动通信领域，生产基站滤波器和天线。", "founded": 1990}
 {"name": "华为数字能源", "industries": ["power_equipment", "solar", "battery"], "business": "光伏逆变器、储能、站点与数据中心能源、充电设施", "intro": "华为数字能源是华为旗下从事数字能源业务的子公司，由通信电源业务发展而来，产品包括智能光伏逆变器、数据中心供配电与温控、电动汽车充电设备。", "founded": 2021}
 {"name": "华脉科技", "industries": ["telecom_equipment"], "business": "光通信网络设备、光缆、配线架及无源器件", "intro": "华脉科技为电信运营商等客户提供通信网络物理连接设备，产品包括光纤配线、光缆交接箱、光缆和无线网络配套设备。"}
 {"name": "星宸科技", "industries": ["semiconductor"], "business": "网络摄像机、行车记录仪等视频影像SoC芯片", "intro": "星宸科技的英文品牌为SigmaStar，专注端侧视觉SoC设计，芯片用于安防摄像机、视频会议、行车记录仪和智能机器人等设备。", "founded": 2017}

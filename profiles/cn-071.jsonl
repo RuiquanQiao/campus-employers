@@ -31,7 +31,7 @@
 {"name": "途家", "industries": ["internet", "travel"], "business": "民宿、公寓与度假房屋的在线预订", "intro": "途家由罗军等人创办，专营民宿和度假公寓预订，曾先后并购蚂蚁短租及携程、去哪儿的民宿业务，现属携程集团体系。", "founded": 2011}
 {"name": "木鸟民宿", "industries": ["internet", "travel"], "business": "民宿和短租房屋的在线预订", "intro": "木鸟民宿由黄越创办，原名木鸟短租，平台连接房东与旅客，提供国内城市和景区周边的民宿、公寓、客栈预订。", "founded": 2012}
 {"name": "小猪民宿", "industries": ["internet", "travel"], "business": "民宿和短租房屋的在线预订及房东服务", "intro": "小猪由陈驰等人创办，原名小猪短租，早期倡导由个人房东分享空闲房间的模式，并为房东提供保洁、智能门锁等配套服务。", "founded": 2012}
-{"name": "路歌", "industries": ["software", "logistics", "internet"], "business": "公路货运数字化软件与货运交易服务", "intro": "路歌由冯雷创办，为物流企业和货主提供全链路数字货运服务及货运SaaS软件，并经营面向货车司机的社区“卡友地带”。"}
+{"name": "路歌", "industries": ["software", "logistics", "internet"], "business": "公路货运数字化软件与货运交易服务", "intro": "路歌由冯雷创办，为物流企业和货主提供全链路数字货运服务及货运SaaS软件，并经营面向货车司机的社区“卡友地带”。", "founded": 2002}
 {"name": "找钢网", "industries": ["ecommerce", "steel", "logistics"], "business": "钢材线上交易及物流、仓储加工、供应链服务", "intro": "找钢网由王东创办，连接钢厂、钢贸商和中小用钢企业，提供钢材撮合交易、物流、仓储加工和软件服务，并将模式延伸至其他工业原材料。"}
 {"name": "钢银电商", "industries": ["ecommerce", "steel"], "business": "钢材现货线上交易与供应链服务", "intro": "钢银电商是上海钢联控股的钢材交易平台，为钢贸商和终端用户提供寄售交易、供应链服务及仓储、物流配套，数据业务与母公司“我的钢铁网”相协同。", "founded": 2008}
 {"name": "震坤行", "industries": ["ecommerce", "retail"], "business": "工具、劳保、化学品等工业用品的线上采购服务", "intro": "震坤行由陈龙创办，以经销工业胶粘剂等产品起家，后建立工业用品电商平台，向制造企业供应维修、运营类物料，另设平台“工邦邦”。"}

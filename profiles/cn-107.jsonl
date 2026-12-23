@@ -30,10 +30,10 @@
 {"name": "普华永道中国", "industries": ["accounting", "consulting"], "business": "审计鉴证、税务、交易与管理咨询服务", "intro": "普华永道中国是国际会计网络普华永道的成员机构，中国内地审计主体为普华永道中天会计师事务所，服务上市公司、金融机构和跨国企业。", "standing": ["big_four"]}
 {"name": "德勤中国", "industries": ["accounting", "consulting"], "business": "审计鉴证、税务与法律、管理咨询、风险与财务顾问", "intro": "德勤中国是国际会计网络德勤的成员机构，1917年即在上海设立办事处，内地审计主体为德勤华永会计师事务所。", "founded": 1917, "standing": ["big_four"]}
 {"name": "安永中国", "industries": ["accounting", "consulting"], "business": "审计鉴证、税务、战略与交易、管理咨询服务", "intro": "安永中国是国际会计网络安永的成员机构，内地审计主体为1992年成立的安永华明会计师事务所，客户包括大型国有企业和金融机构。", "standing": ["big_four"]}
-{"name": "毕马威中国", "industries": ["accounting", "consulting"], "business": "审计鉴证、税务与管理、风险及交易咨询服务", "intro": "毕马威中国是国际会计网络毕马威的成员机构，1992年成为首家在内地获准中外合作开业的国际会计师事务所，内地审计主体为毕马威华振。", "standing": ["big_four"]}
+{"name": "毕马威中国", "industries": ["accounting", "consulting"], "business": "审计鉴证、税务与管理、风险及交易咨询服务", "intro": "毕马威中国是国际会计网络毕马威的成员机构，1992年成为首家在内地获准中外合作开业的国际会计师事务所，内地审计主体为毕马威华振。", "standing": ["big_four"], "founded": 1992}
 {"name": "立信会计师事务所", "industries": ["accounting"], "business": "上市公司审计、验资、内控审计与税务、咨询服务", "intro": "立信由会计学家潘序伦于1927年在上海创办，是中国最早的会计师事务所之一，现为国际会计网络BDO的成员所，以A股上市公司审计见长。", "founded": 1927}
 {"name": "天健会计师事务所", "industries": ["accounting"], "business": "上市公司审计、IPO审计、内控审计与税务咨询", "intro": "天健会计师事务所总部位于杭州，1983年起步，是国内A股上市公司审计客户数量较多的内资会计师事务所之一。", "founded": 1983}
-{"name": "信永中和会计师事务所", "industries": ["accounting", "consulting"], "business": "审计鉴证、管理咨询、税务服务与工程造价咨询", "intro": "信永中和会计师事务所总部位于北京，以ShineWing为国际品牌自建网络，在内地及香港、新加坡、日本等地设有机构。"}
+{"name": "信永中和会计师事务所", "industries": ["accounting", "consulting"], "business": "审计鉴证、管理咨询、税务服务与工程造价咨询", "intro": "信永中和会计师事务所总部位于北京，以ShineWing为国际品牌自建网络，在内地及香港、新加坡、日本等地设有机构。", "founded": 1986}
 {"name": "容诚会计师事务所", "industries": ["accounting"], "business": "上市公司审计、IPO审计、税务与咨询服务", "intro": "容诚会计师事务所原名华普天健，由安徽发展而来，总部现设于北京，是国际会计网络RSM在中国内地的成员所。", "founded": 1988}
 {"name": "致同会计师事务所", "industries": ["accounting", "consulting"], "business": "审计、税务、咨询、评估估值与工程造价服务", "intro": "致同会计师事务所是国际会计网络Grant Thornton（致同国际）的中国成员所，总部位于北京，前身可追溯至1981年成立的北京会计师事务所。", "founded": 1981}
 {"name": "中汇会计师事务所", "industries": ["accounting"], "business": "证券审计、税务鉴证、管理咨询与工程咨询", "intro": "中汇会计师事务所总部位于杭州，与中汇税务师事务所、中汇工程咨询等机构组成专业服务集团，承办上市公司与拟上市企业审计。", "founded": 1992}

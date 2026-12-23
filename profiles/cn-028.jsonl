@@ -5,12 +5,12 @@
 {"name": "北京市城市规划设计研究院", "industries": ["engineering", "government"], "business": "北京城市总体规划、专项规划的编制与研究", "intro": "北京市规划主管部门所属的规划机构，主要承担首都城市总体规划、分区规划、交通市政专项规划的编制和规划政策研究。"}
 {"name": "上海市城市规划设计研究院", "industries": ["engineering", "government"], "business": "上海城市总体规划、详细规划编制与研究", "intro": "上海市规划主管部门所属的规划机构，承担全市总体规划、重点地区详细规划、交通市政专项规划的编制和技术研究。"}
 {"name": "浙江省城乡规划设计研究院", "industries": ["engineering"], "business": "城镇体系规划、市政、风景园林和建筑设计", "intro": "服务于浙江省城乡建设的综合性规划设计机构，承担省内城镇体系、市县规划和风景名胜区规划，也从事给排水、道路交通工程设计。"}
-{"name": "武汉市规划研究院", "industries": ["engineering", "government"], "business": "武汉城市总体规划、专项规划编制与研究", "intro": "武汉市规划主管部门所属的规划机构，承担全市总体规划、重点功能区规划、交通市政专项规划和历史文化保护规划。"}
+{"name": "武汉市规划研究院", "industries": ["engineering", "government"], "business": "武汉城市总体规划、专项规划编制与研究", "intro": "武汉市规划主管部门所属的规划机构，承担全市总体规划、重点功能区规划、交通市政专项规划和历史文化保护规划。", "founded": 1979}
 {"name": "重庆市规划设计研究院", "industries": ["engineering", "government"], "business": "重庆城乡总体规划、详细规划编制与研究", "intro": "重庆市的专业规划机构，承担全市总体规划、区县规划、山地城市设计和历史文化名城保护等规划的编制与研究。"}
 {"name": "上海勘测设计研究院", "industries": ["engineering", "power"], "business": "水利水电、海上风电和水环境工程勘察设计", "intro": "由上海的水利水电勘测设计院发展而来，现隶属中国长江三峡集团，参与东海大桥海上风电场等项目设计，并从事长江水环境治理和新能源工程。", "founded": 1954}
 {"name": "艾奕康", "industries": ["engineering", "environment"], "business": "交通、水务、建筑和环境工程设计与项目管理", "intro": "美国工程咨询公司AECOM的中国业务，AECOM于1990年由多家工程设计公司组成，在中国承担城市规划、景观、轨道交通和环境工程咨询。", "founded": 1990}
 {"name": "日建设计", "industries": ["engineering"], "business": "超高层、轨交枢纽综合体设计与城市规划", "intro": "日本的综合性建筑设计事务所，历史可追溯到1900年的住友本店临时建筑部，设计过东京晴空塔，在中国有上海、广州等地的办公和综合体项目。", "founded": 1900}
-{"name": "万邦工程管理咨询", "industries": ["engineering", "consulting"], "business": "造价咨询、招标代理、项目管理与BIM咨询", "intro": "总部位于杭州，1988年成立，2000年由浙江省审计厅下属单位脱钩改制，以工程造价和投资管控为主业，并提供招标代理、项目代建管理和BIM咨询。", "founded": 1988}
+{"name": "万邦工程管理咨询", "industries": ["engineering", "consulting"], "business": "造价咨询、招标代理、项目管理与BIM咨询", "intro": "前身为1988年成立的浙江省审计师事务所，后脱钩改制，以工程造价和投资管控为主业，并提供招标代理、项目代建管理、工程监理和BIM咨询。", "founded": 1988}
 {"name": "戴德梁行", "industries": ["property_services", "consulting"], "business": "商业地产租赁代理、估价、投资顾问和物业管理", "intro": "国际房地产服务公司Cushman & Wakefield在中国使用的名称，由原戴德梁行与高纬环球合并而成，为业主、租户和投资者提供租赁、估价与资产管理服务。", "founded": 1917}
 {"name": "仲量联行", "industries": ["property_services", "asset_management", "consulting"], "business": "写字楼租赁代理、物业管理和房地产投资顾问", "intro": "英文简称JLL，由伦敦的仲量行与美国LaSalle Partners合并而成，提供租赁、设施管理、估价服务，并通过LaSalle从事房地产投资管理。", "founded": 1783}
 {"name": "世邦魏理仕", "industries": ["property_services", "asset_management", "consulting"], "business": "商业地产租赁、估价、设施管理和投资顾问", "intro": "英文名CBRE，1906年起源于美国旧金山，为企业租户、业主和投资者提供租赁代理、物业与设施管理、资产估值服务，在中国多个城市设有机构。", "founded": 1906, "standing": ["sp500"]}
@@ -26,7 +26,7 @@
 {"name": "旭辉集团", "industries": ["real_estate", "property_services"], "business": "住宅开发、商业运营和代建服务", "intro": "由林中于2000年在上海创办，以长三角及国内主要城市的住宅开发为主，旗下有旭辉建管，物业公司旭辉永升服务单独上市。", "founded": 2000}
 {"name": "中梁控股", "industries": ["real_estate"], "business": "住宅与配套商业物业开发", "intro": "由温州籍企业家杨剑创办，从温州起步，后将总部迁至上海，曾以三四线城市的住宅开发为主要业务，并采用合伙人跟投机制。"}
 {"name": "中南置地", "industries": ["real_estate"], "business": "住宅与城市综合体开发", "intro": "中南集团旗下的房地产业务主体，由陈锦石创办的南通建筑企业发展而来，以江苏及长三角地区为主开发住宅和“中南城”综合体项目。"}
-{"name": "弘阳地产", "industries": ["real_estate", "property_services"], "business": "住宅开发、商业广场运营", "intro": "弘阳集团旗下的房地产公司，由曾焕沙创办的南京建材家居市场业务发展而来，在江苏等地开发住宅，并经营南京弘阳广场等商业项目。"}
+{"name": "弘阳地产", "industries": ["real_estate", "property_services"], "business": "住宅开发、商业广场运营", "intro": "弘阳集团旗下的房地产公司，由曾焕沙创办的南京建材家居市场业务发展而来，在江苏等地开发住宅，并经营南京弘阳广场等商业项目。", "founded": 1999}
 {"name": "龙光集团", "industries": ["real_estate"], "business": "住宅开发、城市更新与商业经营", "intro": "1996年由纪海鹏在汕头创办，后总部设于深圳，主要在粤港澳大湾区、粤东和广西南宁等地开发住宅，并参与大湾区旧城改造。", "founded": 1996}
 {"name": "时代中国", "industries": ["real_estate"], "business": "住宅开发、城市更新和产业园区运营", "intro": "由岑钊雄于1999年在广州创办，以广州、佛山等珠三角城市的住宅和旧城改造为主，建有广州时代美术馆，旗下物业公司为时代邻里。", "founded": 1999}
 {"name": "佳兆业集团", "industries": ["real_estate", "property_services"], "business": "住宅开发、城市更新与物业经营", "intro": "由郭英成等人于1999年在深圳创办，早期以收购改造烂尾楼起步，后以深圳等大湾区城市的旧城改造为特色，旗下有佳兆业美好物业公司。", "founded": 1999}

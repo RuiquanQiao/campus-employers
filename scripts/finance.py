@@ -159,7 +159,7 @@ def main() -> int:
     out: dict[str, dict] = {}
     odd, n_listed = [], 0
     best: dict[tuple, tuple] = {}   # (country, code) -> (closeness, key): one employer per listing
-    for cc in ("cn", "hk", "us", "gb", "sg", "au", "de", "jp"):
+    for cc in ("cn", "hk", "us", "gb", "sg", "au", "de", "jp", "ca", "nz", "fr", "nl", "it", "kr"):
         for rec in json.loads((ROOT / "dist" / f"{cc}.json").read_text(encoding="utf-8")):
             cs = codes(rec.get("listed") or "")
             if not cs and cc == "cn" and rec.get("full_name") in by_name and not rec.get("listed"):

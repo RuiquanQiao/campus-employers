@@ -1,4 +1,4 @@
-{"name": "兔宝宝", "industries": ["building_materials", "furniture"], "business": "环保板材、胶粘剂等装饰材料及全屋定制家具", "intro": "兔宝宝由丁鸿敏在浙江德清创办，以装饰贴面板和生态板知名，板材业务多采用品牌授权和委托生产方式，并经营地板、木门和定制衣柜。"}
+{"name": "兔宝宝", "industries": ["building_materials", "furniture"], "business": "环保板材、胶粘剂等装饰材料及全屋定制家具", "intro": "兔宝宝由丁鸿敏在浙江德清创办，以装饰贴面板和生态板知名，板材业务多采用品牌授权和委托生产方式，并经营地板、木门和定制衣柜。", "founded": 1992}
 {"name": "江山欧派", "industries": ["building_materials", "furniture"], "business": "实木复合门、夹板模压门等木门的生产与销售", "intro": "江山欧派由吴水根于2006年在浙江江山创办，以木门为主要产品，除经销商渠道外，也为房地产企业的精装修项目批量供应木门和柜类产品。", "founded": 2006}
 {"name": "皮阿诺", "industries": ["furniture"], "business": "定制橱柜、衣柜和木门的设计、生产与销售", "intro": "皮阿诺由马礼斌于2005年在广东中山创办，以定制橱柜起步，后扩展至全屋定制，销售渠道包括加盟经销商和房地产企业的精装修工程。", "founded": 2005}
 {"name": "嘉宝莉", "industries": ["chemicals", "building_materials"], "business": "建筑涂料、木器漆和工业涂料的研发、生产与销售", "intro": "嘉宝莉起步于广东江门，以木器漆和内外墙涂料为主要产品，是国内主要的涂料品牌之一，后由中国建材集团旗下的北新建材收购控股。", "ownership": "state"}
@@ -34,7 +34,7 @@
 {"name": "成都航空", "industries": ["aviation"], "business": "国内航空客货运输", "intro": "成都航空由鹰联航空重组而来，基地设在成都，是国产喷气支线客机ARJ21（现称C909）的首家运营商，同时运营空客A320系列飞机。"}
 {"name": "长龙航空", "industries": ["aviation", "logistics"], "business": "国内外航空客运与货运", "intro": "长龙航空由刘启宏创办，以杭州萧山机场为主基地，从航空货运起步，2013年开始客运，主要运营空客A320系列飞机，是浙江本土的航空公司。", "founded": 2011}
 {"name": "联发集团", "industries": ["real_estate"], "business": "住宅与商业地产开发、产业园区和物业运营", "intro": "联发集团1983年在厦门成立，早期参与厦门经济特区湖里工业区的开发建设，后以住宅开发为主业，为建发集团体系内的房地产企业。", "founded": 1983}
-{"name": "中骏集团", "industries": ["real_estate"], "business": "住宅开发与购物中心等商业地产经营", "intro": "中骏集团由黄朝阳创办，起步于福建泉州，后将总部迁至上海，从事住宅开发，并以“中骏世界城”品牌经营购物中心。", "founded": 1996}
+{"name": "中骏集团", "industries": ["real_estate"], "business": "住宅开发与购物中心等商业地产经营", "intro": "中骏集团由黄朝阳创办，起步于福建泉州，后将总部迁至上海，从事住宅开发，并以“中骏世界城”品牌经营购物中心。", "founded": 1987}
 {"name": "德信中国", "industries": ["real_estate"], "business": "住宅与商业地产的开发销售", "intro": "德信中国由胡一平创办，1995年起步于浙江德清，以住宅开发为主业，项目集中在杭州、温州等浙江城市及长三角地区。", "founded": 1995}
 {"name": "卓越置地", "industries": ["real_estate", "property_services"], "business": "写字楼、购物中心与住宅的开发和运营", "intro": "该公司由李华于1996年在深圳创办，以深圳福田和前海的写字楼开发闻名，兼营住宅、商业“One Avenue”和城市更新项目。", "founded": 1996}
 {"name": "星河控股", "industries": ["real_estate", "property_services", "private_equity"], "business": "住宅、购物中心与产业园区的开发运营及投资", "intro": "星河控股由黄楚龙于1988年创办，总部位于深圳，以住宅开发和城市更新为主业，运营星河COCO Park购物中心和星河WORLD产业园区。", "founded": 1988}

@@ -32,7 +32,7 @@
 {"name": "深圳市深福保集团", "industries": ["real_estate", "logistics", "property_services"], "business": "保税园区与产业园区的开发、运营和物业", "intro": "深圳市属国有园区企业，源于福田保税区的开发建设，从事产业园区投资、运营、物业管理和保税物流服务。"}
 {"name": "深圳市东部公共交通", "industries": ["transport"], "business": "城市公共汽车客运与出租车服务", "intro": "深圳市主要公交企业之一，经营罗湖、盐田、龙岗等东部片区的公共汽车线路，车辆已实现全面电动化。"}
 {"name": "珠海港控股集团", "industries": ["shipping", "logistics", "power"], "business": "港口航运、物流供应链与新能源投资", "intro": "珠海市属国有港口企业，经营高栏港等港口的码头与物流业务，旗下有上市公司珠海港，并投资风电等新能源及装备制造。"}
-{"name": "珠海水控集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水环境治理", "intro": "珠海市属国有水务企业，经营市内供水、排水和水环境治理，并承担向澳门供应原水的任务。"}
+{"name": "珠海水控集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水环境治理", "intro": "珠海市属国有水务企业，经营市内供水、排水和水环境治理，并承担向澳门供应原水的任务。", "founded": 1981}
 {"name": "广西新发展交通集团", "industries": ["transport", "construction"], "business": "高速公路投资、建设与运营", "intro": "广西壮族自治区国有交通企业，从事区内高速公路等交通基础设施的投资、建设、运营和沿线开发。"}
 {"name": "柳州市城市投资建设发展集团", "industries": ["construction", "real_estate", "utilities"], "business": "城市基础设施投资建设与公用事业经营", "intro": "柳州市属国有城市建设投资企业，承担市内道路、桥梁、水务和土地开发等项目的投融资与建设。"}
 {"name": "南宁威宁投资集团", "industries": ["private_equity", "retail", "property_services"], "business": "商贸流通、资产经营与股权投资", "intro": "南宁市属国有投资企业，经营市内农贸市场、商业物业等资产，并从事股权投资，是上市公司南宁百货的主要股东。"}
@@ -43,7 +43,7 @@
 {"name": "重庆市地产集团", "industries": ["real_estate", "construction"], "business": "土地整治、保障性住房与公租房建设", "intro": "重庆市属国有地产企业，承担土地储备整治、公共租赁住房和重点功能区开发建设，并经营房地产项目。"}
 {"name": "重庆市水利投资集团", "industries": ["utilities", "power", "construction"], "business": "水利工程、城乡供水与水力发电", "intro": "重庆市国有水利投资企业，从事市内水源工程的投融资与建设，经营区县供水、排水和水电业务。"}
 {"name": "三峰环境", "industries": ["environment", "power", "machinery"], "business": "垃圾焚烧发电项目投资运营与焚烧设备制造", "intro": "总部位于重庆的垃圾焚烧发电上市公司，引进德国马丁焚烧技术并实现国产化，业务涵盖项目投资、工程总承包、焚烧炉设备制造与运营。"}
-{"name": "渝开发", "industries": ["real_estate", "property_services"], "business": "房地产开发、会展场馆与物业经营", "intro": "重庆市国有控股的房地产上市公司，由重庆城投集团控股，在重庆开发住宅与商业项目，并经营石黄隧道、国际会议展览中心等资产。"}
+{"name": "渝开发", "industries": ["real_estate", "property_services"], "business": "房地产开发、会展场馆与物业经营", "intro": "重庆市国有控股的房地产上市公司，由重庆城投集团控股，在重庆开发住宅与商业项目，并经营石黄隧道、国际会议展览中心等资产。", "founded": 1978}
 {"name": "重庆国创投资", "industries": ["private_equity"], "business": "产业股权投资与基金管理", "intro": "重庆市国有投资企业，从事产业项目股权投资、基金投资与资产管理。"}
 {"name": "四川煤炭产业集团", "industries": ["coal", "power"], "business": "煤炭开采、洗选、贸易与综合利用", "intro": "四川省属国有煤炭企业，由攀枝花、达竹、广旺、芙蓉等矿区企业重组而成，产品包括炼焦煤、无烟煤和动力煤。", "founded": 2005}
 {"name": "四川省公路规划勘察设计研究院", "industries": ["engineering"], "business": "公路、桥梁、隧道的勘察设计与咨询", "intro": "蜀道投资集团所属的公路勘察设计机构，承担四川省内山区高速公路、大跨径桥梁和特长隧道的勘察、设计、咨询与科研。"}

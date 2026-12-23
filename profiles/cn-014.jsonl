@@ -14,7 +14,7 @@
 {"name": "中国电子信息产业集团", "industries": ["software", "semiconductor", "cybersecurity", "components"], "business": "计算产业、集成电路、网络安全与电子制造", "intro": "1989年成立的中央电子信息企业，2021年起总部设于深圳，围绕飞腾处理器和麒麟操作系统构建计算体系，旗下有中国长城、中国软件、深科技等上市公司。", "founded": 1989}
 {"name": "国网信息通信产业集团", "industries": ["software", "telecom_equipment", "power"], "business": "电网信息系统、电力通信、北斗与云网服务", "intro": "国家电网的信息通信产业单位，为电网企业提供软件开发、系统集成、通信网络建设和运维服务，旗下有上市公司国网信通及中电普华等企业。"}
 {"name": "南瑞集团", "industries": ["power_equipment", "software", "robotics"], "business": "电网调度自动化、继电保护与柔性输电装备", "intro": "国家电网直属的科研产业单位，前身为1973年成立的电力自动化研究机构，总部位于南京，在电网调度、变电站自动化、继电保护领域产品应用较广，控股国电南瑞。", "founded": 1973}
-{"name": "国电南瑞", "industries": ["power_equipment", "software", "semiconductor"], "business": "电网调度自动化、继电保护、柔直与电力信息化", "intro": "国家电网旗下南瑞集团控股的电力自动化企业，2001年创立，产品包括调度控制系统、变电站监控、柔性直流换流阀和轨道交通监控系统，并开展IGBT研制。", "founded": 2001}
+{"name": "国电南瑞", "industries": ["power_equipment", "software", "semiconductor"], "business": "电网调度自动化、继电保护、柔直与电力信息化", "intro": "国家电网旗下的电力自动化企业，2001年由南瑞集团作为主发起人设立，产品包括调度控制系统、变电站监控、柔性直流换流阀和轨道交通监控系统，并开展IGBT研制。", "founded": 2001}
 {"name": "许继集团", "industries": ["power_equipment"], "business": "继电保护、直流换流阀、智能电表与充电设备", "intro": "总部位于河南许昌的电力装备企业，1970年由阿城继电器厂部分迁建而来，控股许继电气，参与多项特高压直流工程，2021年起划归中国电气装备集团。", "founded": 1970}
 {"name": "平高集团", "industries": ["power_equipment"], "business": "高压、超高压、特高压开关设备制造", "intro": "总部位于河南平顶山的高压开关制造企业，1970年始建，控股平高电气，产品用于多项特高压交流工程，2021年起由国家电网划归中国电气装备集团。", "founded": 1970}
 {"name": "中国电力科学研究院", "industries": ["research", "power_equipment", "testing"], "business": "电网仿真、特高压、调度、电工设备试验检测", "intro": "国家电网直属的综合性电力科研机构，1951年成立，建有特高压交流、直流试验基地和国家电网仿真中心，从事电网技术研究、标准制定与设备检测。", "founded": 1951}

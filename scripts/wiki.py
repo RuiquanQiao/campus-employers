@@ -23,9 +23,9 @@ from urllib.parse import urlsplit
 ROOT = Path(__file__).resolve().parents[1]
 CACHE = ROOT / ".cache" / "wiki"
 UA = "campus-employers/1.0 (open employer directory; data check)"
-WIKIS = {"cn": ["zh", "en"], "hk": ["en", "zh"], "jp": ["ja", "en"], "de": ["de", "en"]}
-COUNTRY = {"cn": {"Q148"}, "hk": {"Q8646", "Q148"}, "jp": {"Q17"}, "de": {"Q183"}, "au": {"Q408"}, "gb": {"Q145"}, "us": {"Q30"}, "sg": {"Q334"}}
-MONEY = {"Q25224": "GBP", "Q4917": "USD", "Q4916": "EUR", "Q8146": "JPY", "Q259502": "AUD", "Q39099": "CNY", "Q31015": "HKD", "Q190951": "SGD"}
+WIKIS = {"cn": ["zh", "en"], "hk": ["en", "zh"], "jp": ["ja", "en"], "de": ["de", "en"], "fr": ["fr", "en"], "nl": ["nl", "en"], "it": ["it", "en"], "kr": ["ko", "en"]}
+COUNTRY = {"cn": {"Q148"}, "hk": {"Q8646", "Q148"}, "jp": {"Q17"}, "de": {"Q183"}, "au": {"Q408"}, "gb": {"Q145"}, "us": {"Q30"}, "sg": {"Q334"}, "ca": {"Q16"}, "nz": {"Q664"}, "fr": {"Q142"}, "nl": {"Q55", "Q29999"}, "it": {"Q38"}, "kr": {"Q884"}}
+MONEY = {"Q25224": "GBP", "Q4917": "USD", "Q4916": "EUR", "Q8146": "JPY", "Q259502": "AUD", "Q39099": "CNY", "Q31015": "HKD", "Q190951": "SGD", "Q1104069": "CAD", "Q1472704": "NZD", "Q202040": "KRW"}
 TWO = {"com", "co", "org", "net", "edu", "gov", "ac", "or", "go", "ne", "nhs", "ltd", "plc"}
 
 

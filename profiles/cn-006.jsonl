@@ -33,7 +33,7 @@
 {"name": "光洋股份", "industries": ["auto_parts", "machinery", "components"], "business": "汽车轴承、同步器、行星排与印制电路板", "intro": "光洋股份以汽车变速器、离合器及轮毂用轴承为主要产品，通过收购天津天海同步增加同步器业务，另经营柔性电路板等电子产品。"}
 {"name": "今飞凯达", "industries": ["auto_parts"], "business": "汽车、摩托车与电动自行车用铝合金车轮", "intro": "今飞凯达总部位于浙江金华，产品包括汽车、摩托车和电动自行车铝合金轮毂，供应整车配套与售后市场，并生产铝合金型材。"}
 {"name": "申达股份", "industries": ["textiles", "auto_parts", "trading"], "business": "汽车地毯等内饰声学件、纺织新材料与外贸", "intro": "申达股份隶属东方国际（集团），由传统纺织转向产业用纺织品，收购美国IAC的软饰声学业务后组建Auria，生产汽车地毯与声学元件。", "founded": 1986}
-{"name": "湖南天雁", "industries": ["auto_parts"], "business": "发动机涡轮增压器、进排气门与冷却风机", "intro": "湖南天雁位于衡阳，前身为江雁机械厂，以“江雁”牌涡轮增压器为主要产品，为商用车、乘用车及非道路机械发动机配套。"}
+{"name": "湖南天雁", "industries": ["auto_parts"], "business": "发动机涡轮增压器、进排气门与冷却风机", "intro": "湖南天雁位于衡阳，前身为江雁机械厂，以“江雁”牌涡轮增压器为主要产品，为商用车、乘用车及非道路机械发动机配套。", "founded": 1950}
 {"name": "贝斯特", "industries": ["auto_parts", "machinery"], "business": "涡轮增压器精密零件、工装夹具与直线滚动部件", "intro": "贝斯特1997年创立于无锡，以涡轮增压器叶轮、中间壳等精密加工零件为主要产品，并通过子公司宇华精机开发滚珠丝杠和直线导轨。", "founded": 1997}
 {"name": "东箭科技", "industries": ["auto_parts"], "business": "汽车踏板、行李架、前后护杠与电动尾门", "intro": "东箭科技生产越野车、皮卡和SUV用的侧踏板、防护杠、行李架等装饰防护产品，面向整车厂配套和海外售后改装市场销售。"}
 {"name": "上海电驱动", "industries": ["auto_parts", "power_equipment"], "business": "新能源汽车驱动电机、控制器与电驱总成", "intro": "上海电驱动2008年成立，2015年起为大洋电机的子公司，为乘用车和商用车企业配套驱动电机系统。", "founded": 2008, "ownership": "private"}

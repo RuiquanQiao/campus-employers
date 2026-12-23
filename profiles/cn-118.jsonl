@@ -33,7 +33,7 @@
 {"name": "赢时胜", "industries": ["software", "fintech", "asset_management"], "business": "资产托管、估值核算与投资管理软件", "intro": "赢时胜由唐球、鄢建红等人创办，为基金公司、银行托管部和保险资管机构提供资产估值、托管清算和监控软件。", "founded": 2001}
 {"name": "顶点软件", "industries": ["software", "fintech", "securities"], "business": "证券业务系统与流程管理平台软件", "intro": "顶点软件由严孟宇创办，源于福州，以证券公司客户关系与柜台业务系统见长，自研LiveBOS平台和核心交易系统。", "founded": 1996}
 {"name": "大智慧", "industries": ["fintech", "software", "internet"], "business": "证券行情软件与金融信息终端", "intro": "大智慧由张长虹创办，以“大智慧”股票行情分析软件为主要产品，并向证券机构提供数据终端和海外行情服务。", "founded": 2000}
-{"name": "指南针", "industries": ["fintech", "securities", "software"], "business": "证券分析软件与证券经纪业务", "intro": "指南针以“全赢”系列证券行情分析软件为主要产品，后收购网信证券并更名为麦高证券，形成软件与券商业务结合。", "founded": 2001}
+{"name": "指南针", "industries": ["fintech", "securities", "software"], "business": "证券分析软件与证券经纪业务", "intro": "指南针以“全赢”系列证券行情分析软件为主要产品，后收购网信证券并更名为麦高证券，形成软件与券商业务结合。", "founded": 1997}
 {"name": "宇信科技", "industries": ["software", "fintech", "banking"], "business": "银行信贷、风险管理与渠道系统软件", "intro": "宇信科技由洪卫东创办，为国有大行、股份制银行和城商行提供信贷管理、监管报送及数据类系统。"}
 {"name": "长亮科技", "industries": ["software", "fintech", "banking"], "business": "银行核心业务系统与大数据应用软件", "intro": "长亮科技由王长春创办，以银行核心业务系统见长，客户包括国内中小银行、大型银行和东南亚金融机构。", "founded": 2002}
 {"name": "科蓝软件", "industries": ["software", "fintech", "banking"], "business": "电子银行、手机银行系统与数据库软件", "intro": "科蓝软件由王安京创办，以网上银行和手机银行系统见长，后取得韩国数据库企业SUNJESOFT的控股权，开发Goldilocks数据库。", "founded": 1999}
@@ -50,7 +50,7 @@
 {"name": "天融信", "industries": ["cybersecurity", "cloud"], "business": "防火墙、数据安全与云计算产品", "intro": "天融信以自主防火墙产品起家，经借壳南洋股份上市，产品覆盖网络安全、大数据、超融合和车联网安全。", "founded": 1995}
 {"name": "安恒信息", "industries": ["cybersecurity", "software"], "business": "Web应用防护、数据安全与安全服务", "intro": "安恒信息由范渊创办，以Web应用防火墙和数据库审计产品起家，曾为杭州G20峰会、杭州亚运会提供网络安保。", "founded": 2007}
 {"name": "迪普科技", "industries": ["cybersecurity", "telecom_equipment"], "business": "防火墙、应用交付与网络交换设备", "intro": "迪普科技由郑树生创办，核心团队多来自华三通信，产品包括网络安全设备、应用交付和基础网络设备，客户以运营商和政府为主。", "founded": 2008}
-{"name": "山石网科", "industries": ["cybersecurity", "software"], "business": "下一代防火墙、微隔离与安全运营产品", "intro": "山石网科由前NetScreen技术人员罗东平等人创办，以下一代防火墙和云安全微隔离产品见长，研发机构设在苏州等地。"}
+{"name": "山石网科", "industries": ["cybersecurity", "software"], "business": "下一代防火墙、微隔离与安全运营产品", "intro": "山石网科由前NetScreen技术人员罗东平等人创办，以下一代防火墙和云安全微隔离产品见长，研发机构设在苏州等地。", "founded": 2007}
 {"name": "电科网安", "industries": ["cybersecurity", "telecom_equipment", "semiconductor"], "business": "密码芯片、加密设备与安全服务", "intro": "电科网安原名卫士通，由中国电科三十所发起设立，从事商用密码产品、网络安全设备和安全集成服务。", "founded": 1998}
 {"name": "三未信安", "industries": ["cybersecurity", "semiconductor"], "business": "密码芯片、密码卡、密码机与密码系统", "intro": "三未信安由张岳公创办，以密码板卡、服务器密码机和密钥管理系统为主要产品，用于金融、证券与电子政务等领域。", "founded": 2008}
 {"name": "格尔软件", "industries": ["cybersecurity", "software"], "business": "数字证书认证系统与身份管理产品", "intro": "格尔软件是国内较早开发公钥基础设施（PKI）的企业，产品包括证书认证系统、安全网关和电子签章系统。", "founded": 1998}

@@ -9,7 +9,7 @@
 {"name": "汇川联合动力", "industries": ["auto_parts", "power_equipment"], "business": "新能源汽车电驱系统、电源系统的研发与制造", "intro": "联合动力由汇川技术的新能源汽车业务发展而来，向国内外车企供应电机、电控、驱动总成与车载电源，乘用车和商用车均有配套。", "founded": 2016}
 {"name": "精进电动", "industries": ["auto_parts", "power_equipment"], "business": "新能源汽车电机、控制器与驱动总成的研发制造", "intro": "精进电动2008年在北京成立，产品包括驱动电机、控制器和减速器等传动部件，为国内外乘用车与商用车企业配套电驱动总成。", "founded": 2008}
 {"name": "方正电机", "industries": ["auto_parts", "power_equipment", "components"], "business": "新能源汽车驱动电机、微特电机与智能控制器", "intro": "方正电机以缝纫机电机起家，后扩展至新能源汽车驱动电机，并通过深圳高科润、上海海能分别经营智能控制器和汽车电子业务。", "founded": 1995}
-{"name": "大洋电机", "industries": ["power_equipment", "auto_parts"], "business": "家电及建筑用电机、新能源汽车动力总成与旋转电器", "intro": "大洋电机总部位于广东中山，由空调等家电用微特电机扩展至汽车领域，旗下上海电驱动从事新能源汽车电驱动系统，另生产起动机与发电机。", "founded": 2000}
+{"name": "大洋电机", "industries": ["power_equipment", "auto_parts"], "business": "家电及建筑用电机、新能源汽车动力总成与旋转电器", "intro": "大洋电机总部位于广东中山，由空调等家电用微特电机扩展至汽车领域，旗下上海电驱动从事新能源汽车电驱动系统，另生产起动机与发电机。", "founded": 1994}
 {"name": "英搏尔", "industries": ["auto_parts", "power_equipment"], "business": "新能源车辆电机控制器、驱动总成与车载电源", "intro": "英搏尔2005年在珠海成立，早期生产场地电动车控制器，后转向新能源汽车，产品包括“集成芯”驱动总成、车载充电机和DC/DC转换器。", "founded": 2005}
 {"name": "蓝黛科技", "industries": ["auto_parts", "components"], "business": "汽车变速器总成、齿轮轴等传动件与触控显示器件", "intro": "蓝黛科技1996年创立于重庆，原主营乘用车变速器及齿轮、轴类零件，后收购台冠科技，形成动力传动与触控显示两项业务。", "founded": 1996}
 {"name": "联明股份", "industries": ["auto_parts", "logistics"], "business": "汽车车身冲压焊接零部件与供应链仓储服务", "intro": "联明股份总部位于上海，为上汽系等整车厂配套车身冲压件和焊接总成，并通过子公司经营汽车零部件包装、仓储和配送业务。"}
@@ -52,8 +52,8 @@
 {"name": "中信戴卡", "industries": ["auto_parts"], "business": "铝合金车轮与铝制底盘零部件的研发制造", "intro": "中信戴卡1988年成立，是中国大陆较早生产铝车轮的企业，隶属中信集团，总部位于秦皇岛，并收购了德国铸件企业凯世曼。", "founded": 1988}
 {"name": "骆驼股份", "industries": ["battery", "auto_parts"], "business": "汽车低压铅酸及锂电池、废旧电池回收与储能", "intro": "骆驼股份1980年创立于湖北，以“骆驼”牌汽车起动电池为主要产品，建有铅酸电池生产、销售与回收循环体系，并开展锂电池业务。", "founded": 1980}
 {"name": "金龙汽车", "industries": ["auto"], "business": "大中型客车、轻型客车的研发、生产与销售", "intro": "金龙汽车是福建汽车工业集团控股的客车企业，旗下有厦门金龙、厦门金旅和苏州金龙三家整车企业，产品包括公交、公路与旅游客车。", "founded": 1988}
-{"name": "汉马科技", "industries": ["auto", "machinery"], "business": "重型卡车、专用车及零部件的研发、生产与销售", "intro": "汉马科技原名华菱星马，总部位于安徽马鞍山，生产重卡、混凝土搅拌车等，2020年起由吉利商用车集团控股，发展新能源商用车。", "ownership": "private"}
-{"name": "阿尔特汽车技术", "industries": ["engineering", "auto", "auto_parts"], "business": "整车研发设计、核心零部件与智能化平台开发", "intro": "阿尔特是独立汽车设计公司，2007年在北京创立，为车企提供造型、工程设计、样车试制与试验等整车开发服务，并生产混合动力减速器等部件。", "founded": 2007}
+{"name": "汉马科技", "industries": ["auto", "machinery"], "business": "重型卡车、专用车及零部件的研发、生产与销售", "intro": "汉马科技原名华菱星马，总部位于安徽马鞍山，生产重卡、混凝土搅拌车等，2020年起由吉利商用车集团控股，发展新能源商用车。", "ownership": "private", "founded": 1970}
+{"name": "阿尔特汽车技术", "industries": ["engineering", "auto", "auto_parts"], "business": "整车研发设计、核心零部件与智能化平台开发", "intro": "阿尔特是独立汽车设计公司，总部位于北京，为车企提供造型、工程设计、样车试制与试验等整车开发服务，并生产混合动力减速器等部件。", "founded": 2002}
 {"name": "中汽创智", "industries": ["auto_parts", "research", "smart_driving"], "business": "智能底盘、新能源动力与智能网联技术研发", "intro": "中汽创智由中国一汽、东风公司、兵器装备集团、长安汽车和南京江宁经开科技共同设立，承担汽车共性、前瞻技术研发与产业孵化。"}
 {"name": "启明信息", "industries": ["software", "auto"], "business": "汽车制造企业管理软件、智能制造与信创服务", "intro": "启明信息是中国一汽旗下的信息技术企业，总部位于长春，为汽车制造等企业提供覆盖研发、生产、供应、销售与服务环节的信息化方案。", "founded": 2000}
 {"name": "零束科技", "industries": ["software", "smart_driving"], "business": "智能汽车软件平台与电子电气架构的研发", "intro": "零束科技由上汽集团软件中心发展而来，负责研发“银河”智能车全栈解决方案，为上汽旗下品牌提供电子架构、软件平台与数据服务。"}

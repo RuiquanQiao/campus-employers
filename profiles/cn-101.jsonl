@@ -1,9 +1,9 @@
-{"name": "长城证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资银行、资产管理与证券投资", "intro": "长城证券总部位于深圳，是中国华能集团旗下华能资本控股的证券公司，在能源行业投资银行业务上有股东资源，并参股长城基金和景顺长城基金。"}
+{"name": "长城证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资银行、资产管理与证券投资", "intro": "长城证券总部位于深圳，是中国华能集团旗下华能资本控股的证券公司，在能源行业投资银行业务上有股东资源，并参股长城基金和景顺长城基金。", "founded": 1995}
 {"name": "国海证券", "industries": ["securities", "asset_management"], "business": "财富管理、企业金融服务、销售交易与证券研究", "intro": "国海证券总部位于南宁，由广西投资集团控股，是在广西注册的综合性证券公司，旗下设有国海良时期货，并控股国海富兰克林基金。", "founded": 1988}
 {"name": "湘财证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "湘财证券注册于长沙，是上市公司湘财股份的子公司，以证券经纪和信用业务为主，与多家金融信息软件企业合作开展线上服务。"}
 {"name": "华创证券", "industries": ["securities"], "business": "证券经纪、研究、投资银行、自营与资产管理", "intro": "华创证券总部位于贵阳，是上市公司华创云信的主要经营主体，以证券研究和固定收益业务见长，营业网点以贵州为主。", "founded": 2002}
 {"name": "开源证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、固定收益与资产管理", "intro": "开源证券总部位于西安，由陕西煤业化工集团控股，以面向中小企业的新三板挂牌和北京证券交易所保荐业务为特色，并参股前海开源基金。", "founded": 1994}
-{"name": "德邦证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、资产证券化与资产管理", "intro": "德邦证券总部位于上海，长期由复星系企业控股，在资产证券化业务上较有特色，旗下设有德邦基金。", "founded": 2003}
+{"name": "德邦证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、资产证券化与资产管理", "intro": "德邦证券实行济南、上海双总部架构，原由复星系企业控股，后由山东省财金投资集团取得实际控制权，在资产证券化业务上较有特色，旗下设有德邦基金。", "founded": 2003}
 {"name": "东海证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "东海证券总部位于江苏常州，前身为常州证券，控股股东为常州投资集团，营业网点以江苏为主，旗下设有东海期货和东海基金。", "founded": 1993}
 {"name": "万联证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "万联证券是广州市属国有证券公司，由广州金融控股集团控股，营业网点以广东为主，从事综合类证券业务。", "founded": 2001}
 {"name": "华福证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "华福证券总部位于福州，前身为福建省华福证券公司，由福建省属国有资本控股，营业网点以福建为主，并控股兴银基金。", "founded": 1988}
@@ -15,7 +15,7 @@
 {"name": "联储证券", "industries": ["securities"], "business": "证券经纪、投资银行、资产管理与自营投资", "intro": "联储证券前身为众成证券，后更名为现名，从事综合类证券业务，包括经纪、债券承销和资产管理。", "founded": 2001}
 {"name": "五矿证券", "industries": ["securities"], "business": "证券经纪、投资银行、固定收益与资产管理", "intro": "五矿证券总部位于深圳，是中国五矿旗下五矿资本的证券公司，侧重金属矿产、新能源等产业链的投资银行和研究业务。", "founded": 2000}
 {"name": "中银国际证券", "industries": ["securities", "asset_management"], "business": "投资银行、证券经纪、资产管理与公募基金", "intro": "中银证券由中银国际控股发起设立，属中国银行体系，总部位于上海，自身持有公募基金管理资格，旗下设有中银国际期货。", "founded": 2002}
-{"name": "恒泰证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "恒泰证券注册于呼和浩特，前身为内蒙古证券，由北京金融街集团方面控股，营业网点以内蒙古为主，旗下有恒泰长财证券和新华基金。"}
+{"name": "恒泰证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "恒泰证券前身为内蒙古证券，注册于呼和浩特，由北京金融街集团方面控制，已更名为金融街证券，营业网点以内蒙古为主，旗下有恒泰长财证券和新华基金。", "founded": 1992}
 {"name": "华宝证券", "industries": ["securities"], "business": "证券经纪、ETF交易服务、资产管理与自营投资", "intro": "华宝证券是中国宝武旗下的证券公司，总部位于上海，以ETF等金融产品的交易与研究服务、量化交易服务为特色。", "founded": 2002}
 {"name": "国都证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "国都证券总部位于北京，由中诚信托、北京国际信托的证券业务重组设立，后由浙商证券控股，并持有中欧基金股权。", "founded": 2001}
 {"name": "财信证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "财信证券原名财富证券，总部位于长沙，是湖南财信金融控股集团旗下的省属国有证券公司，营业网点以湖南为主。", "founded": 2002}
@@ -34,8 +34,8 @@
 {"name": "爱建证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "爱建证券总部位于上海，由爱建系企业发起组建，名称源于上海工商界人士创办的爱国建设公司，从事综合类证券业务。", "founded": 2002}
 {"name": "华龙证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "华龙证券总部位于兰州，是甘肃省属国有证券公司，营业网点以甘肃为主，旗下设有华龙期货，并为华商基金第一大股东。", "founded": 2001}
 {"name": "国融证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "国融证券原名日信证券，注册于呼和浩特，后由西部证券收购控股，营业网点以内蒙古为主，旗下有首创京都期货等子公司。", "founded": 2002, "ownership": "state"}
-{"name": "华源证券", "industries": ["securities"], "business": "投资银行、固定收益、研究与证券经纪", "intro": "华源证券原名九州证券，前身为青海的天源证券，武汉金融控股集团成为主要股东后，业务重心迁往武汉，以投资银行和固定收益为主要业务。", "ownership": "state"}
-{"name": "万和证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "万和证券由深圳市属国有资本设立，注册于海口，主要经营地为深圳，后由国信证券收购控股。", "founded": 2002, "ownership": "state"}
+{"name": "华源证券", "industries": ["securities"], "business": "投资银行、固定收益、研究与证券经纪", "intro": "华源证券原名九州证券，前身为青海的天源证券，武汉金融控股集团成为主要股东后，业务重心迁往武汉，以投资银行和固定收益为主要业务。", "ownership": "state", "founded": 2002}
+{"name": "万和证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "万和证券原由深圳市属国有资本设立，注册于海口，总部办公地在深圳，经国信证券收购成为其控股子公司，并更名为国信财富（海南）证券。", "founded": 2002, "ownership": "state"}
 {"name": "国新证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "国新证券原名华融证券，由中国华融发起设立，后转由中国国新控股并更为现名，总部位于北京，旗下设有国新国证期货与基金公司。", "founded": 2007}
 {"name": "诚通证券", "industries": ["securities"], "business": "证券经纪、投资银行、自营投资与资产管理", "intro": "诚通证券原名新时代证券，后由中国诚通控股并更为现名，总部位于北京，为融通基金的控股股东。", "founded": 2003}
 {"name": "中国中金财富证券", "industries": ["securities"], "business": "财富管理、证券经纪、投资顾问与金融产品销售", "intro": "中金财富前身为中国中投证券，中金公司收购后将其作为境内财富管理业务平台，从事零售经纪、买方投资顾问和产品配置服务。", "founded": 2005}

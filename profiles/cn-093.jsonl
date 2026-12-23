@@ -7,19 +7,19 @@
 {"name": "康达新材", "industries": ["chemicals", "materials"], "business": "环氧胶、聚氨酯胶等胶粘剂及电子信息材料", "intro": "康达新材由上海康达化工发展而来，以风电叶片用环氧结构胶为主要产品，并生产包装用胶和特种树脂，另有电子信息材料与电子科技业务。", "founded": 1988, "ownership": "state"}
 {"name": "回天新材", "industries": ["chemicals", "materials", "solar"], "business": "有机硅胶、聚氨酯胶、环氧胶和光伏背板", "intro": "回天新材总部位于湖北襄阳，由襄樊市胶粘技术研究所改制而来，工程胶粘剂用于光伏组件、汽车、电子和包装等行业，并生产太阳能电池背板。", "founded": 1977}
 {"name": "硅宝科技", "industries": ["chemicals", "building_materials"], "business": "建筑、工业用有机硅密封胶和硅烷偶联剂", "intro": "硅宝科技位于成都，以建筑幕墙和中空玻璃用有机硅密封胶起步，产品扩展到光伏、动力电池、电子和汽车用胶，并收购嘉好股份进入热熔胶领域。", "founded": 1998}
-{"name": "合盛硅业", "industries": ["materials", "chemicals", "solar"], "business": "工业硅、有机硅及多晶硅的生产", "intro": "合盛硅业总部位于浙江嘉兴，主要产品为工业硅和有机硅，在新疆、云南、四川等地设有生产基地，业务从工业硅延伸到硅橡胶和光伏材料。", "founded": 2005}
+{"name": "合盛硅业", "industries": ["materials", "chemicals", "solar"], "business": "工业硅、有机硅及多晶硅的生产", "intro": "合盛硅业以工业硅和有机硅为主要产品，在浙江嘉兴、新疆、四川等地设有生产基地，业务从工业硅延伸到硅橡胶和光伏材料，产品用于建筑、电子和新能源等行业。", "founded": 2005}
 {"name": "宏柏新材", "industries": ["chemicals", "materials"], "business": "含硫硅烷偶联剂、气凝胶等硅基材料", "intro": "宏柏新材位于江西乐平，以用于绿色轮胎的含硫硅烷偶联剂为主要产品，并生产气相白炭黑、气凝胶和氨基硅烷等硅基材料。", "founded": 2005}
 {"name": "晨光新材", "industries": ["chemicals", "materials"], "business": "功能性硅烷偶联剂、交联剂及硅基材料", "intro": "晨光新材位于江西九江湖口，主要产品为氨基、环氧基和含硫等各类功能性硅烷，用于复合材料、橡胶、涂料和胶粘剂等行业。", "founded": 2006}
 {"name": "沙钢集团", "industries": ["steel"], "business": "热轧卷板、中厚板、线材与特种钢的冶炼和轧制", "intro": "沙钢集团位于江苏张家港，由轧花厂的小型轧钢车间发展为大型民营钢铁企业，产品包括宽厚板、热轧卷板、高速线材和螺纹钢，并控股上市公司沙钢股份。", "founded": 1975, "standing": ["global500"]}
 {"name": "永钢集团", "industries": ["steel"], "business": "棒材、线材、特种钢等钢铁产品的冶炼和轧制", "intro": "永钢集团位于江苏张家港永联村，由村办轧钢厂发展而来，主要产品为建筑用钢和优特钢线棒材，并经营贸易、建筑等配套业务。", "founded": 1984}
 {"name": "德龙钢铁", "industries": ["steel"], "business": "热轧带钢等钢铁产品的冶炼与轧制", "intro": "德龙钢铁位于河北邢台，以热轧卷板和带钢为主要产品，所属的德龙集团还拥有天津新天钢集团，并在印度尼西亚投资建设钢铁基地。"}
 {"name": "敬业集团", "industries": ["steel"], "business": "螺纹钢、中厚板、热轧卷板与优特钢", "intro": "敬业集团位于河北平山，以螺纹钢和中厚板等产品为主，收购了英国钢铁公司和乌兰浩特钢铁，并发展增材制造等业务。", "founded": 1988, "standing": ["global500"]}
-{"name": "青山控股集团", "industries": ["steel", "metals", "battery"], "business": "不锈钢、镍铁及镍钴等新能源原料的冶炼加工", "intro": "青山控股集团起步于温州，是大型不锈钢生产企业，在印度尼西亚参与建设莫罗瓦利等工业园，业务涵盖镍矿、镍铁、不锈钢，旗下有瑞浦兰钧等电池企业。", "standing": ["global500"]}
+{"name": "青山控股集团", "industries": ["steel", "metals", "battery"], "business": "不锈钢、镍铁及镍钴等新能源原料的冶炼加工", "intro": "青山控股集团起步于温州，是大型不锈钢生产企业，在印度尼西亚参与建设莫罗瓦利等工业园，业务涵盖镍矿、镍铁、不锈钢，旗下有瑞浦兰钧等电池企业。", "standing": ["global500"], "founded": 1988}
 {"name": "南山铝业", "industries": ["metals", "aerospace", "auto_parts"], "business": "氧化铝、电解铝和航空板、汽车板、罐料等铝材", "intro": "南山铝业是南山集团旗下的上市公司，在山东龙口建有从氧化铝到铝箔的加工链，产品包括航空板、汽车板和易拉罐料，并在印度尼西亚建有氧化铝项目。"}
 {"name": "南山集团", "industries": ["conglomerate", "metals", "textiles", "chemicals"], "business": "铝加工、毛纺服饰、石化、金融、旅游与教育", "intro": "南山集团由山东龙口南山村的村办企业发展而来，旗下有南山铝业、南山智尚、恒通股份等上市公司，并参与投资裕龙石化炼化一体化项目。"}
 {"name": "魏桥创业集团", "industries": ["metals", "textiles", "power"], "business": "棉纺织、印染、服装家纺与铝业", "intro": "魏桥创业集团位于山东邹平，由油棉加工厂发展为纺织与铝业并重的企业集团，旗下有在香港上市的魏桥纺织和中国宏桥，其中魏桥纺织后退市。", "founded": 1951, "standing": ["global500"]}
 {"name": "中国宏桥", "industries": ["metals", "power"], "business": "氧化铝、液态铝合金、铝锭及铝加工产品", "intro": "中国宏桥是魏桥创业集团旗下的铝业公司，形成铝土矿、氧化铝、电解铝与铝深加工一体的产业链，参与几内亚铝土矿开发，并在印度尼西亚建有氧化铝厂。", "founded": 1994}
-{"name": "东方希望集团", "industries": ["conglomerate", "metals", "agriculture", "chemicals"], "business": "饲料与养殖、电解铝、多晶硅、煤化工和电力", "intro": "东方希望集团由刘永行创办，源于刘氏兄弟的希望集团，从饲料业务起步，进入重化工业，业务包括铝业、硅业、化工和农牧。"}
+{"name": "东方希望集团", "industries": ["conglomerate", "metals", "agriculture", "chemicals"], "business": "饲料与养殖、电解铝、多晶硅、煤化工和电力", "intro": "东方希望集团由刘永行创办，源于刘氏兄弟的希望集团，从饲料业务起步，进入重化工业，业务包括铝业、硅业、化工和农牧。", "founded": 1995}
 {"name": "明泰铝业", "industries": ["metals"], "business": "铝板带箔、铝型材和再生铝综合利用", "intro": "明泰铝业位于河南巩义，以铝板带箔加工为主业，产品包括印刷版基、电子铝箔坯料、汽车和轨道交通用铝材，并回收利用废铝和铝灰渣。", "founded": 1997}
 {"name": "鼎胜新材", "industries": ["metals", "battery"], "business": "动力电池箔、空调箔、包装箔和铝板带", "intro": "鼎胜新材主要生产基地位于江苏镇江，由空调用铝箔起步，锂离子电池正极集流体用铝箔是其主要产品之一，另有单零箔、双零箔等包装材料。", "founded": 2003}
 {"name": "洛阳钼业", "industries": ["metals", "trading"], "business": "铜、钴、钼、钨、铌、磷的采选冶与金属贸易", "intro": "洛阳钼业由栾川的钼矿企业发展为跨国矿业公司，运营刚果（金）TFM和KFM铜钴矿、巴西铌磷业务及河南栾川钼钨矿，旗下IXM从事金属贸易。", "founded": 1969, "standing": ["global500"]}
@@ -32,9 +32,9 @@
 {"name": "海亮材料", "industries": ["metals"], "business": "空调制冷用铜管、铜棒、铜箔和导体材料", "intro": "海亮材料原名海亮股份，是海亮集团旗下的上市公司，主要产品为空调制冷用铜管，在亚洲、欧洲和美洲设有生产基地，并在甘肃兰州投资建设铜箔项目。"}
 {"name": "金田股份", "industries": ["metals", "materials"], "business": "铜线排、铜管、铜板带与钕铁硼永磁材料", "intro": "金田股份位于宁波，由乡镇铜加工厂发展而来，产品包括铜棒、铜管、铜线、电磁线等铜材，以及用于电机的烧结钕铁硼磁体。", "founded": 1986}
 {"name": "远东控股集团", "industries": ["power_equipment", "battery"], "business": "电线电缆、锂电池、电工材料与智慧能源服务", "intro": "远东控股集团位于江苏宜兴，由蒋锡培创办，以“远东”牌电线电缆为主业，旗下上市公司为远东股份，业务还包括锂电池、铜箔和机场工程。", "founded": 1985}
-{"name": "万马股份", "industries": ["power_equipment", "materials"], "business": "电力电缆、电缆用高分子材料与新能源充电设备", "intro": "万马股份位于杭州临安，主要产品包括高压和超高压电力电缆、交联聚乙烯绝缘料，并以“万马爱充”经营充电桩制造与运营。", "ownership": "state"}
+{"name": "万马股份", "industries": ["power_equipment", "materials"], "business": "电力电缆、电缆用高分子材料与新能源充电设备", "intro": "万马股份位于杭州临安，主要产品包括高压和超高压电力电缆、交联聚乙烯绝缘料，并以“万马爱充”经营充电桩制造与运营。", "ownership": "state", "founded": 1992}
 {"name": "起帆电缆", "industries": ["power_equipment"], "business": "布电线、普通电力电缆和特种电缆的生产与销售", "intro": "起帆电缆位于上海金山，由电线电缆经销起家转为制造企业，产品用于建筑、电力、轨道交通等领域，并布局海底电缆业务。", "founded": 1994}
-{"name": "汉缆股份", "industries": ["power_equipment"], "business": "高压、超高压电缆及附件，海底电缆和输变电工程", "intro": "汉缆股份位于青岛崂山，主要产品为电力电缆、电缆附件和海缆，客户以电网、发电和石化企业为主，并提供电缆状态检测与工程总包。"}
+{"name": "汉缆股份", "industries": ["power_equipment"], "business": "高压、超高压电缆及附件，海底电缆和输变电工程", "intro": "汉缆股份位于青岛崂山，主要产品为电力电缆、电缆附件和海缆，客户以电网、发电和石化企业为主，并提供电缆状态检测与工程总包。", "founded": 1982}
 {"name": "思源电气", "industries": ["power_equipment"], "business": "GIS、断路器、互感器、变压器和继电保护设备", "intro": "思源电气总部位于上海，产品涵盖开关设备、线圈类设备、无功补偿和变电站自动化系统，供应国内外电网企业，并收购烯晶碳能进入超级电容领域。", "founded": 1993}
 {"name": "良信股份", "industries": ["power_equipment"], "business": "断路器、接触器等低压电器及智能配电产品", "intro": "良信股份总部位于上海，以“Nader”为品牌，定位于低压电器中高端市场，产品用于新能源、数据中心、通信、建筑和电动汽车等领域。", "founded": 1999}
 {"name": "北京科锐", "industries": ["power_equipment"], "business": "环网柜、箱式变电站、柱上开关等配电设备", "intro": "北京科锐位于北京，源自中国电力科学研究院体系，主要产品为12kV及以下的配电开关、箱变和配电自动化设备，客户以电网企业为主。", "founded": 1988}
@@ -49,7 +49,7 @@
 {"name": "海兴电力", "industries": ["instruments", "power_equipment", "iot"], "business": "智能电表、配网设备、水表与能源管理系统", "intro": "海兴电力总部位于杭州，长期面向海外电力公司供应电表和用电管理系统，在巴西、印度尼西亚等国设有工厂，并发展配电和新能源产品。"}
 {"name": "德力西集团", "industries": ["power_equipment"], "business": "断路器、开关等低压电器与工业自动化产品", "intro": "德力西集团由胡成中创办，发源于温州柳市，与施耐德电气合资经营德力西电气，业务涵盖低压电器、输配电设备和环保等。", "founded": 1984}
 {"name": "人民电器集团", "industries": ["power_equipment"], "business": "高低压电器、成套设备、变压器和电线电缆", "intro": "人民电器集团由郑元豹创办，总部位于浙江乐清柳市，以“人民电器”品牌生产断路器、接触器等低压电器和输配电成套设备。"}
-{"name": "天正电气", "industries": ["power_equipment"], "business": "配电电器、控制电器、终端电器等低压电器", "intro": "天正电气发源于温州柳市，以“天正”品牌生产塑壳断路器、小型断路器和接触器等产品，主要通过经销网络与行业客户销售。", "founded": 1999}
+{"name": "天正电气", "industries": ["power_equipment"], "business": "配电电器、控制电器、终端电器等低压电器", "intro": "天正电气发源于温州柳市，以“天正”品牌生产塑壳断路器、小型断路器和接触器等产品，主要通过经销网络与行业客户销售。", "founded": 1990}
 {"name": "宝时得", "industries": ["machinery", "robotics"], "business": "电动工具、园林工具与割草机器人", "intro": "宝时得总部位于苏州工业园区，由代工企业转型为自有品牌经营，拥有WORX威克士、Kress卡胜等品牌，产品主要销往欧美，并开发Landroid割草机器人。", "founded": 1994}
 {"name": "泉峰控股", "industries": ["machinery"], "business": "电动工具与锂电户外动力设备的研发和制造", "intro": "泉峰控股总部位于南京，拥有EGO、FLEX、SKIL、大有等品牌，EGO以锂电割草机、吹风机等户外动力设备为主，产品主要销往北美和欧洲。", "founded": 1993}
 {"name": "威胜控股", "industries": ["instruments", "power_equipment", "iot"], "business": "智能电表、水气热表、通信终端与配电设备", "intro": "威胜控股总部位于长沙，业务分为电智能计量、通信及流体计量和智能配电，旗下威胜信息在上交所科创板上市，客户包括国家电网、南方电网。", "founded": 2000}
@@ -57,4 +57,4 @@
 {"name": "友发集团", "industries": ["steel"], "business": "焊接钢管、热镀锌钢管、方矩管和钢塑复合管", "intro": "友发集团位于天津静海，以“友发”牌焊接钢管为主要产品，用于供水、燃气、消防、建筑结构等领域，在天津、唐山、邯郸等地设有生产基地。", "founded": 2000}
 {"name": "方大特钢", "industries": ["steel"], "business": "弹簧扁钢、汽车板簧和建筑用钢的生产", "intro": "方大特钢位于南昌，前身为南昌钢铁厂，后改制并入辽宁方大集团，主要产品为汽车用弹簧扁钢、板簧和螺纹钢。", "founded": 1958}
 {"name": "方大炭素", "industries": ["materials", "metals"], "business": "石墨电极、炭砖、特种石墨与炭纤维材料", "intro": "方大炭素位于兰州红古区，前身为兰州炭素厂，属于辽宁方大集团，主要产品为炼钢电弧炉用石墨电极、高炉炭砖和核电用炭材料。", "founded": 1965}
-{"name": "建龙集团", "industries": ["steel", "metals", "shipbuilding", "machinery"], "business": "钢铁冶炼、铁铜钼钒矿产采选、造船与机电装备", "intro": "建龙集团总部位于北京，由张志祥创办，通过兼并重组形成覆盖东北、华北、西北的钢铁基地，旗下有抚顺新钢铁、西林钢铁等，并经营钒化工和船舶业务。", "founded": 1999, "standing": ["global500"]}
+{"name": "建龙集团", "industries": ["steel", "metals", "shipbuilding", "machinery"], "business": "钢铁冶炼、铁铜钼钒矿产采选、造船与机电装备", "intro": "建龙集团总部位于北京，由张志祥创办，通过兼并重组形成覆盖东北、华北、西北的钢铁基地，旗下有抚顺新钢铁、西林钢铁等，并经营钒化工和船舶业务。", "standing": ["global500"]}

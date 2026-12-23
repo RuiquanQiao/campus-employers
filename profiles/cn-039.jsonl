@@ -54,7 +54,7 @@
 {"name": "萤石网络", "industries": ["iot", "cloud"], "business": "家用摄像头、智能门锁、服务机器人与物联网云服务", "intro": "萤石网络由海康威视分拆而来，以“萤石”（EZVIZ）品牌经营家用安防摄像头、智能入户产品和清洁机器人，并向开发者开放视频云平台。", "ownership": "state"}
 {"name": "光峰科技", "industries": ["electronics", "components"], "business": "激光投影光源、影院放映设备与家用投影仪", "intro": "光峰科技由李屹于2006年在深圳创办，以自主研发的ALPD激光荧光显示技术为基础，产品用于影院、工程和家用投影，并进入车载显示领域。", "founded": 2006}
 {"name": "视源股份", "industries": ["electronics", "components"], "business": "液晶显示主控板卡与交互智能平板", "intro": "视源股份（CVTE）2005年创立于广州，以电视主控板卡起家，拥有教育品牌“希沃”和企业会议品牌“MAXHUB”，教室交互大屏为其代表产品。", "founded": 2005}
-{"name": "鸿合科技", "industries": ["electronics", "education"], "business": "教育交互大屏、智慧黑板与课堂录播等教学设备", "intro": "鸿合科技总部位于北京，以“鸿合HiteVision”品牌向中小学供应交互智能平板和智慧黑板，海外市场使用“Newline”品牌，并提供课后服务。"}
+{"name": "鸿合科技", "industries": ["electronics", "education"], "business": "教育交互大屏、智慧黑板与课堂录播等教学设备", "intro": "鸿合科技总部位于北京，以“鸿合HiteVision”品牌向中小学供应交互智能平板和智慧黑板，海外市场使用“Newline”品牌，并提供课后服务。", "founded": 1990}
 {"name": "康冠科技", "industries": ["electronics"], "business": "智能电视、交互平板、显示器的设计与代工制造", "intro": "康冠科技（KTC）1995年创立于深圳，为海外品牌设计和制造电视、电竞显示器与商用交互平板，并经营“KTC”“皓丽”等自有品牌。", "founded": 1995}
 {"name": "兆驰股份", "industries": ["electronics", "components", "telecom_equipment"], "business": "电视代工、LED芯片封装显示与光通信产品", "intro": "兆驰股份由顾伟于2005年在深圳创办，以液晶电视ODM起家，后建成LED芯片、封装到COB显示屏的产业链，并进入光模块和光芯片业务。", "founded": 2005}
 {"name": "小鸟看看", "industries": ["electronics", "entertainment"], "business": "虚拟现实、混合现实头显设备与内容平台", "intro": "小鸟看看由周宏伟于2015年创办，以“PICO”品牌销售VR一体机，2021年被字节跳动收购，产品面向个人娱乐以及教育、培训等企业用户。", "founded": 2015}

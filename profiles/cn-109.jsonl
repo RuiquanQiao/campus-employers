@@ -27,7 +27,7 @@
 {"name": "世邦魏理仕中国", "industries": ["property_services", "real_estate"], "business": "商业地产租赁、设施管理、估价与投资顾问", "intro": "世邦魏理仕（CBRE）总部位于美国，历史可追溯至1906年，为国际商业地产服务与投资公司，在中国服务企业租户、业主和投资机构。"}
 {"name": "高力国际中国", "industries": ["property_services", "real_estate"], "business": "商业地产租赁、物业管理、估价与投资咨询", "intro": "高力国际（Colliers）总部位于加拿大多伦多，为国际房地产专业服务公司，在中国为业主、租户和投资者提供代理与顾问服务。"}
 {"name": "第一太平戴维斯", "industries": ["property_services", "real_estate"], "business": "物业管理、住宅与商业地产代理、估价和投资顾问", "intro": "第一太平戴维斯（Savills）1855年创立于英国，总部位于伦敦，在中国以高端住宅与写字楼物业管理、招商代理业务见长。"}
-{"name": "克而瑞", "industries": ["real_estate", "software", "consulting"], "business": "房地产数据系统、市场研究、排行榜与咨询", "intro": "克而瑞属易居企业集团体系，总部位于上海，以房地产市场数据系统和房企销售排行榜为人所知，客户主要为房地产开发企业。"}
+{"name": "克而瑞", "industries": ["real_estate", "software", "consulting"], "business": "房地产数据系统、市场研究、排行榜与咨询", "intro": "克而瑞属易居企业集团体系，总部位于上海，以房地产市场数据系统和房企销售排行榜为人所知，客户主要为房地产开发企业。", "founded": 2006}
 {"name": "中指研究院", "industries": ["real_estate", "consulting", "software"], "business": "房地产数据库、土地与市场研究、指数与顾问服务", "intro": "中指研究院与房天下渊源深厚，总部位于北京，编制中国房地产指数系统和百城价格指数，并发布房地产百强企业研究。"}
 {"name": "中国建筑设计研究院", "industries": ["engineering"], "business": "公共建筑、住宅与城市规划设计及工程咨询", "intro": "中国建筑设计研究院1952年起步，隶属中央企业中国建设科技集团，作品包括首都博物馆及与外方合作的国家体育场“鸟巢”。", "founded": 1952}
 {"name": "华建集团", "industries": ["engineering"], "business": "建筑设计、工程咨询、市政水利与工程总承包", "intro": "华建集团是上海市属国有上市公司，旗下有华东建筑设计研究院、上海建筑设计研究院等机构，前身为上海现代建筑设计集团。", "founded": 1952}

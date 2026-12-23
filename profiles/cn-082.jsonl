@@ -15,7 +15,7 @@
 {"name": "潍坊城市建设发展投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "潍坊市属国有城市建设企业，承担当地基础设施和城市开发项目的投融资与建设。"}
 {"name": "淄博市城市资产运营集团", "industries": ["construction", "property_services", "real_estate"], "business": "城市基础设施建设与城市资产运营", "intro": "淄博市属国有城市运营企业，负责当地城市基础设施建设和公共资产的经营管理。"}
 {"name": "济宁城投控股集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与产业投资", "intro": "济宁市属国有城市建设企业，承担当地城市基础设施和公共项目的投资建设，并开展产业投资。"}
-{"name": "济宁能源发展集团", "industries": ["coal", "shipping", "power"], "business": "煤炭开采、内河港航物流与电力生产", "intro": "济宁市属国有能源企业，以煤炭生产为基础，依托京杭大运河发展内河港口、航运和大宗物资物流。"}
+{"name": "济宁能源发展集团", "industries": ["coal", "shipping", "power"], "business": "煤炭开采、内河港航物流与电力生产", "intro": "济宁市属国有企业，现名山东融汇物产集团，以煤炭生产为基础，依托京杭大运河发展内河港口、航运和大宗物资贸易，并从事高端制造。"}
 {"name": "临沂城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "临沂市属国有城市建设企业，承担当地市政设施、公共建筑和片区开发项目。"}
 {"name": "临沂文旅集团", "industries": ["travel", "culture"], "business": "景区、酒店经营与文旅项目投资", "intro": "临沂市属国有文化旅游企业，从事沂蒙地区文旅资源的投资、开发和经营。"}
 {"name": "泰安市国有资本运营集团", "industries": ["conglomerate"], "business": "国有资本运营、产业投资与资产管理", "intro": "泰安市的国有资本运营平台，从事市属国有股权管理和产业投资。"}
@@ -37,7 +37,7 @@
 {"name": "上海申迪(集团)有限公司", "industries": ["travel", "real_estate"], "business": "国际旅游度假区开发、投资与配套运营", "intro": "上海国际旅游度假区的国有开发主体，与华特迪士尼公司合资建设上海迪士尼度假区，并负责度假区周边土地和配套设施开发。", "founded": 2010}
 {"name": "上海燃气(集团)有限公司", "industries": ["utilities"], "business": "天然气采购、管网输配与销售服务", "intro": "上海市的城市燃气供应企业，隶属申能（集团），负责全市天然气的统筹采购、管网输配和终端供应。"}
 {"name": "上海联和投资有限公司", "industries": ["private_equity", "semiconductor"], "business": "高新技术产业、金融与现代服务业的股权投资", "intro": "上海市属国有投资公司，长期投资集成电路、显示、医疗设备等产业，参与发起或投资了兆芯、和辉光电、联影医疗等企业。", "founded": 1994}
-{"name": "上海市城市建设设计研究总院", "industries": ["engineering"], "business": "道路桥梁、轨道交通、给排水与水利工程设计", "intro": "上海城投（集团）旗下的市政工程设计机构，承担城市道路、桥梁隧道、轨道交通、水务和景观等工程的规划、勘察与设计。", "founded": 1963}
+{"name": "上海市城市建设设计研究总院", "industries": ["engineering"], "business": "道路桥梁、轨道交通、给排水与水利工程设计", "intro": "隧道股份旗下的市政工程设计机构，源自上海市城建局市政工程处设计室，承担城市道路、桥梁隧道、轨道交通和水务等工程的规划、勘察与设计。", "founded": 1963}
 {"name": "上海国际信托", "industries": ["other_finance", "asset_management"], "business": "资产管理信托、财富管理与家族信托", "intro": "国内较早设立的信托公司之一，由上海国际集团的信托业务发展而来，后成为上海浦东发展银行的控股子公司，并曾参与发起上投摩根基金。", "founded": 1981}
 {"name": "上海贝岭", "industries": ["semiconductor"], "business": "电源管理、信号链等模拟与数模混合集成电路", "intro": "国内较早上市的集成电路企业，产品包括电源管理芯片、计量芯片、存储器和功率器件，控股股东为中国电子旗下的华大半导体。", "founded": 1988}
 {"name": "光明肉业", "industries": ["food", "agriculture"], "business": "猪肉、牛羊肉、罐头与休闲食品的生产销售", "intro": "光明食品（集团）旗下的肉类与食品上市公司，原名上海梅林，拥有“梅林”罐头、“大白兔”奶糖、“冠生园”蜂制品等品牌，并持股新西兰银蕨农场牛肉业务。"}

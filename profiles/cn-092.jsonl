@@ -1,4 +1,4 @@
-{"name": "天仪空间", "industries": ["aerospace"], "business": "商业SAR遥感卫星、科研卫星的研制与遥感数据服务", "intro": "天仪空间原名天仪研究院，是中国较早从事微小卫星研制的商业航天企业，研制了C波段商业SAR遥感卫星“海丝一号”，并提供科研载荷搭载和遥感数据服务。", "standing": ["little_giant"], "founded": 2016}
+{"name": "天仪空间", "industries": ["aerospace"], "business": "商业SAR遥感卫星、科研卫星的研制与遥感数据服务", "intro": "天仪空间原名天仪研究院，是中国较早从事微小卫星研制的商业航天企业，研制了C波段商业SAR遥感卫星“海丝一号”，并提供科研载荷搭载和遥感数据服务。", "standing": ["little_giant"]}
 {"name": "微纳星空", "industries": ["aerospace"], "business": "卫星整星及部组件的设计、制造、试验与在轨测运控", "intro": "微纳星空是总部位于北京的商业航天企业，以卫星整星研制为主业，为客户提供从论证、设计、制造到发射、测运控的星地一体化服务。", "founded": 2017, "standing": ["little_giant"]}
 {"name": "时空道宇", "industries": ["aerospace", "telecom"], "business": "低轨通信卫星星座的研制、建设与卫星通信服务", "intro": "时空道宇是吉利控股集团投资的商业航天企业，建设并运营低轨卫星星座“吉利未来出行星座”，业务涉及卫星研制、卫星通信与高精度定位，应用于汽车和物联网等领域。", "founded": 2018}
 {"name": "爱乐达", "industries": ["aerospace"], "business": "航空零部件精密数控加工、特种工艺处理与部组件装配", "intro": "爱乐达位于成都，为飞机主机厂配套机身、机翼等部位的结构零件，业务覆盖军用飞机与民用客机，工序包括数控加工、热表处理、无损检测和部组件装配。", "founded": 2004}
@@ -12,7 +12,7 @@
 {"name": "新时代造船", "industries": ["shipbuilding"], "business": "油轮、散货船、集装箱船等远洋船舶的设计与建造", "intro": "新时代造船位于江苏靖江，是大型民营造船企业，前身为地方船厂，产品包括成品油轮、原油轮、散货船和LNG双燃料动力船。", "founded": 1971}
 {"name": "恒力重工", "industries": ["shipbuilding", "machinery"], "business": "散货船、油轮、集装箱船及船用发动机的制造", "intro": "恒力重工是恒力集团旗下的造船企业，在收购原STX大连造船资产的基础上建成，位于大连长兴岛，业务包括船舶总装建造和船用发动机制造。", "founded": 2022}
 {"name": "太平洋造船", "industries": ["shipbuilding"], "business": "散货船、海洋工程辅助船的设计与建造", "intro": "太平洋造船集团隶属春和集团，曾拥有扬州大洋造船、浙江造船等船厂，以自主设计的皇冠系列散货船和海洋工程辅助船为主要产品。"}
-{"name": "恒逸石化", "industries": ["chemicals", "textiles", "oil_gas"], "business": "炼油、PTA、己内酰胺、聚酯瓶片与涤纶长丝", "intro": "恒逸石化是恒逸集团的上市平台，在文莱大摩拉岛建有炼化一体化项目，国内业务覆盖PTA、己内酰胺和聚酯纤维，形成从原油加工到化纤的产业链。"}
+{"name": "恒逸石化", "industries": ["chemicals", "textiles", "oil_gas"], "business": "炼油、PTA、己内酰胺、聚酯瓶片与涤纶长丝", "intro": "恒逸石化是恒逸集团的上市平台，在文莱大摩拉岛建有炼化一体化项目，国内业务覆盖PTA、己内酰胺和聚酯纤维，形成从原油加工到化纤的产业链。", "founded": 1974}
 {"name": "恒逸集团", "industries": ["chemicals", "textiles", "oil_gas"], "business": "石油化工、聚酯化纤的投资、生产与贸易", "intro": "恒逸集团总部位于杭州萧山，由纺织印染企业发展为石化化纤集团，旗下上市公司为恒逸石化，主要资产包括文莱炼化项目以及PTA、己内酰胺和聚酯生产基地。", "founded": 1994, "standing": ["global500"]}
 {"name": "桐昆股份", "industries": ["chemicals", "textiles"], "business": "涤纶长丝及PTA、乙二醇等上游原料的生产", "intro": "桐昆股份是桐昆集团的上市公司，以民用涤纶长丝为主业，产品包括POY、FDY、DTY等，并参股浙江石油化工有限公司，向上游炼化延伸。", "founded": 1981}
 {"name": "新凤鸣", "industries": ["chemicals", "textiles"], "business": "民用涤纶长丝、涤纶短纤和PTA的生产", "intro": "新凤鸣位于浙江桐乡，是国内主要的涤纶长丝生产商之一，产品以POY、FDY和DTY为主，用于服装、家纺和产业用纺织品，并自建PTA装置。", "founded": 2000}
@@ -20,7 +20,7 @@
 {"name": "盛虹集团", "industries": ["chemicals", "textiles", "oil_gas"], "business": "石化炼化、化工新材料、化纤与印染", "intro": "盛虹集团总部位于苏州吴江盛泽，由印染业务起步，发展为涵盖炼化、新材料、化纤和纺织印染的产业集团，旗下上市公司为东方盛虹。", "founded": 1992, "standing": ["global500"]}
 {"name": "荣盛控股集团", "industries": ["chemicals", "textiles", "oil_gas"], "business": "炼油化工、PTA、聚酯及化纤的生产与贸易", "intro": "荣盛控股集团总部位于杭州萧山，旗下上市公司包括荣盛石化和宁波联合，由荣盛石化控股的浙江石油化工有限公司在舟山运营大型炼化一体化基地。", "founded": 1989, "standing": ["global500"]}
 {"name": "恒力集团", "industries": ["chemicals", "textiles", "oil_gas", "shipbuilding"], "business": "炼油、石化、聚酯新材料、纺织与造船", "intro": "恒力集团起步于苏州吴江的织造业务，发展为从原油炼化到纺织的全产业链企业，旗下有恒力石化、恒力重工等，在大连长兴岛建有炼化一体化基地。", "founded": 1994, "standing": ["global500"]}
-{"name": "恒申控股集团", "industries": ["chemicals", "textiles"], "business": "己内酰胺、锦纶切片、锦纶长丝与氨纶", "intro": "恒申控股集团位于福州长乐，形成从己内酰胺、聚合到纺丝、织造的锦纶产业链，曾收购荷兰福邦特的己内酰胺业务，旗下有上市公司恒申新材。"}
+{"name": "恒申控股集团", "industries": ["chemicals", "textiles"], "business": "己内酰胺、锦纶切片、锦纶长丝与氨纶", "intro": "恒申控股集团位于福州长乐，形成从己内酰胺、聚合到纺丝、织造的锦纶产业链，曾收购荷兰福邦特的己内酰胺业务，旗下有上市公司恒申新材。", "founded": 1984}
 {"name": "华峰集团", "industries": ["chemicals", "materials", "metals"], "business": "聚氨酯、氨纶、己二酸、超纤革与铝材", "intro": "华峰集团总部位于温州瑞安，以聚氨酯材料起家，主要产品包括聚氨酯原液、氨纶、己二酸、超细纤维革和铝热传输材料，旗下有华峰化学、华峰铝业等上市公司。", "founded": 1991}
 {"name": "华峰化学", "industries": ["chemicals", "textiles"], "business": "氨纶纤维、聚氨酯原液和己二酸的生产", "intro": "华峰化学是华峰集团旗下的上市公司，前身为华峰氨纶，后并入华峰新材的聚氨酯原液与己二酸业务，产品用于纺织服装、制鞋和尼龙等行业。", "founded": 1999}
 {"name": "华峰铝业", "industries": ["metals", "auto_parts", "battery"], "business": "铝热传输材料、电池料等铝板带箔的生产", "intro": "华峰铝业是华峰集团旗下的上市公司，主要生产用于汽车散热器、空调等热交换系统的铝热传输复合材料，以及新能源汽车电池用铝材。", "founded": 2008}

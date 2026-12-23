@@ -29,7 +29,7 @@
 {"name": "西藏珠峰", "industries": ["metals"], "business": "铅锌铜矿采选与盐湖锂资源开发", "intro": "西藏珠峰的主要资产为塔吉克斯坦的塔中矿业，从事铅、锌、铜矿采选，并在阿根廷推进盐湖锂项目开发。"}
 {"name": "大中矿业", "industries": ["metals", "steel"], "business": "铁矿石采选、球团生产与锂矿资源开发", "intro": "大中矿业在内蒙古和安徽拥有铁矿山，主要产品为铁精粉和球团，向钢铁企业供货，并在湖南临武、四川马尔康等地开发锂矿。", "founded": 1999}
 {"name": "川能动力", "industries": ["power", "wind", "metals", "battery"], "business": "风电、光伏与垃圾发电，锂矿采选与锂盐生产", "intro": "川能动力是四川省属能源企业旗下的上市平台，在四川运营风电和光伏电站，并拥有阿坝州李家沟锂辉石矿的开发权益。"}
-{"name": "致远锂业", "industries": ["battery", "chemicals"], "business": "碳酸锂、氢氧化锂等锂盐产品的生产", "intro": "致远锂业是盛新锂能的子公司，位于四川射洪，以锂辉石等矿石为原料生产电池级碳酸锂和氢氧化锂。", "founded": 2015}
+{"name": "致远锂业", "industries": ["battery", "chemicals"], "business": "碳酸锂、氢氧化锂等锂盐产品的生产", "intro": "致远锂业是盛新锂能的控股子公司，位于四川绵竹的德阳阿坝生态经济产业园，以锂辉石等矿石为原料，生产电池级碳酸锂、氢氧化锂和氯化锂。", "founded": 2015}
 {"name": "寒锐钴业", "industries": ["metals", "materials", "battery"], "business": "钴粉、氢氧化钴、电积铜等钴铜产品", "intro": "寒锐钴业以硬质合金用钴粉起家，在刚果（金）设有钴铜矿冶炼基地，产品用于硬质合金和锂电池材料。", "founded": 1997}
 {"name": "腾远钴业", "industries": ["metals", "battery", "materials"], "business": "硫酸钴、氯化钴、电积钴、电积铜与镍锂产品", "intro": "腾远钴业位于江西赣州，从事钴、铜湿法冶炼，在刚果（金）设有生产基地，钴盐主要供应电池材料企业。", "founded": 2004}
 {"name": "中科星城", "industries": ["battery", "materials"], "business": "人造石墨等锂电池负极材料的研发与生产", "intro": "中科星城是中科电气的控股子公司，在湖南宁乡、贵州铜仁、四川石棉设有负极材料基地，产品用于动力和储能电池。"}
@@ -46,7 +46,7 @@
 {"name": "国鸿氢能", "industries": ["power_equipment", "battery"], "business": "氢燃料电池电堆、动力系统与制氢装备", "intro": "国鸿氢能早期引进加拿大巴拉德的电堆技术，后推出自主研发的“鸿芯”“鸿途”系列产品，燃料电池系统主要用于商用车和发电。", "founded": 2015}
 {"name": "捷氢科技", "industries": ["auto_parts", "power_equipment"], "business": "燃料电池电堆、膜电极与燃料电池系统", "intro": "捷氢科技是上汽集团旗下的氢燃料电池企业，产品以PROME系列电堆和系统为主，配套上汽大通等品牌的客车、物流车和重卡。", "founded": 2018}
 {"name": "未势能源", "industries": ["auto_parts", "power_equipment"], "business": "燃料电池系统、电堆、膜电极及车载储氢部件", "intro": "未势能源由长城汽车孵化，从事氢燃料电池及核心零部件研发生产，产品包括车载储氢瓶与阀门，用于重卡等商用车。"}
-{"name": "氢璞创能", "industries": ["power_equipment", "auto_parts"], "business": "氢燃料电池电堆与燃料电池系统", "intro": "氢璞创能从事质子交换膜燃料电池电堆的研发与制造，产品用于客车、物流车等商用车辆。"}
+{"name": "氢璞创能", "industries": ["power_equipment", "auto_parts"], "business": "氢燃料电池电堆与燃料电池系统", "intro": "氢璞创能从事质子交换膜燃料电池电堆的研发与制造，产品用于客车、物流车等商用车辆。", "founded": 2010}
 {"name": "济平新能源", "industries": ["materials", "power_equipment"], "business": "氢燃料电池用铂基催化剂等关键材料", "intro": "济平新能源从事燃料电池关键材料业务，以膜电极所用的铂基催化剂为主要产品。"}
 {"name": "中科派思", "industries": ["battery"], "business": "锂硫电池等高比能电池与储能技术的研发", "intro": "中科派思位于大连，技术来源于中国科学院大连化学物理研究所，从事锂硫电池等新型电池的研发与产业化。"}
 {"name": "派瑞氢能", "industries": ["power_equipment", "machinery"], "business": "碱性与质子交换膜电解水制氢设备、氢气纯化设备", "intro": "派瑞氢能隶属中国船舶集团，由邯郸的第七一八研究所氢能业务发展而来，生产电解水制氢和加氢站装备，用于能源、化工、电子等行业。"}

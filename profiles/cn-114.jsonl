@@ -4,7 +4,7 @@
 {"name": "北京空间机电研究所（航天五院508所）", "industries": ["aerospace", "instruments", "research"], "business": "航天器回收着陆系统与空间光学遥感器研制", "intro": "北京空间机电研究所隶属航天五院，研制返回式卫星和神舟飞船的降落伞回收系统，以及遥感卫星搭载的光学相机。"}
 {"name": "西安空间无线电技术研究所（航天五院504所）", "industries": ["aerospace", "telecom_equipment", "research"], "business": "卫星有效载荷、星载天线与微波产品研制", "intro": "西安空间无线电技术研究所隶属航天五院，为通信、导航和遥感等卫星研制转发器、天线及数据传输设备。"}
 {"name": "兰州空间技术物理研究所（航天五院510所）", "industries": ["aerospace", "instruments", "research"], "business": "真空、低温与空间电推进等技术研究和产品", "intro": "兰州空间技术物理研究所隶属航天五院，前身为中国科学院兰州物理研究所，从事真空计量、电推进和空间环境效应等研究。", "founded": 1962}
-{"name": "中国空间技术研究院西安分院", "industries": ["aerospace", "telecom_equipment", "research"], "business": "卫星有效载荷与空间电子系统的研制", "intro": "航天五院设在西安的分院，以卫星通信、导航、遥感等有效载荷和星载天线、微波产品的研制为主。"}
+{"name": "中国空间技术研究院西安分院", "industries": ["aerospace", "telecom_equipment", "research"], "business": "卫星有效载荷与空间电子系统的研制", "intro": "航天五院设在西安的分院，以卫星通信、导航、遥感等有效载荷和星载天线、微波产品的研制为主。", "founded": 1965}
 {"name": "中国空间技术研究院钱学森空间技术实验室", "industries": ["aerospace", "research"], "business": "空间科学与航天前沿技术基础研究", "intro": "航天五院设立的研究机构，以钱学森命名，从事空间技术前沿、交叉学科和未来航天任务概念研究。"}
 {"name": "北京卫星信息工程研究所（航天五院）", "industries": ["aerospace", "telecom_equipment", "research"], "business": "卫星应用系统、地面站与卫星信息处理", "intro": "北京卫星信息工程研究所隶属航天五院，从事卫星通信、导航、遥感应用系统及地面设备的研制与集成。"}
 {"name": "北京航天自动控制研究所（航天一院十八所）", "industries": ["aerospace", "defense", "research"], "business": "运载火箭控制系统的设计与研制", "intro": "北京航天自动控制研究所隶属航天一院，为长征系列运载火箭研制制导、导航与姿态控制系统及地面测试发射控制设备。"}
@@ -24,7 +24,7 @@
 {"name": "航天科技集团九院七七一所（西安微电子技术研究所）", "industries": ["semiconductor", "aerospace", "research"], "business": "航天计算机、集成电路与混合集成电路研制", "intro": "西安微电子技术研究所隶属航天九院，兼有计算机、半导体集成电路和混合集成电路三类专业，产品用于火箭、卫星和飞船。", "founded": 1965}
 {"name": "航天科技集团九院七七二所（北京微电子技术研究所）", "industries": ["semiconductor", "aerospace", "research"], "business": "宇航级抗辐射集成电路设计与封装测试", "intro": "北京微电子技术研究所隶属航天九院，研制抗辐射处理器、存储器、现场可编程门阵列等宇航用集成电路。"}
 {"name": "航天软件", "industries": ["software", "aerospace"], "business": "航天信息化软件与产品研制管理系统", "intro": "北京神舟航天软件技术股份有限公司隶属中国航天科技集团，提供产品数据管理系统、数据治理和信息化集成服务。"}
-{"name": "四川航天技术研究院", "industries": ["aerospace", "defense", "research"], "business": "航天产品与运载火箭部件的研制生产", "intro": "四川航天技术研究院又称航天七院，隶属中国航天科技集团，源于三线建设时期的航天基地，从事航天与防务产品研制生产。"}
+{"name": "四川航天技术研究院", "industries": ["aerospace", "defense", "research"], "business": "航天产品与运载火箭部件的研制生产", "intro": "四川航天技术研究院又称航天七院，隶属中国航天科技集团，源于三线建设时期的航天基地，从事航天与防务产品研制生产。", "founded": 1965}
 {"name": "贵州航天技术研究院", "industries": ["aerospace", "defense", "components", "research"], "business": "防空武器、航天产品与电子元件研制生产", "intro": "贵州航天技术研究院隶属中国航天科工集团，由贵州三线航天基地发展而来，下属企业包括航天电器。"}
 {"name": "中国航天科工二院", "industries": ["defense", "aerospace", "research"], "business": "防空反导武器系统及雷达、制导设备研制", "intro": "航天科工二院隶属中国航天科工集团，前身为国防部第五研究院二分院，是“红旗”系列防空导弹的主要研制单位。", "founded": 1957}
 {"name": "中国航天科工三院（航天科工飞航技术研究院）", "industries": ["defense", "aerospace", "research"], "business": "飞航导弹及动力、惯性与制导系统研制", "intro": "中国航天科工飞航技术研究院隶属中国航天科工集团，从事飞航导弹的研究、设计、试制和生产，“鹰击”系列为其代表产品。", "founded": 1961}
@@ -54,7 +54,7 @@
 {"name": "中国电子科技集团公司第十六研究所", "industries": ["instruments", "defense", "research"], "business": "低温制冷、超导电子与低温电子设备研制", "intro": "中国电科十六所位于合肥，从事微型制冷机、低温工程和低温电子技术的研究，产品用于红外探测和航天等领域。", "founded": 1966}
 {"name": "中国电子科技集团公司第二十研究所", "industries": ["aerospace", "telecom_equipment", "defense", "research"], "business": "无线电导航、着陆引导与通信系统研制", "intro": "中国电科二十所又称西安导航技术研究所，从事无线电导航、卫星导航应用和飞机着陆引导设备的研究生产。", "founded": 1961}
 {"name": "中国电子科技集团公司第二十一研究所", "industries": ["components", "power_equipment", "research"], "business": "微特电机、伺服控制与组件研制", "intro": "中国电科二十一所又称上海微电机研究所，从事微特电机、驱动控制器和机器人关节等产品的研究与生产。", "founded": 1963}
-{"name": "中国电子科技集团公司第二十二研究所", "industries": ["telecom_equipment", "defense", "research"], "business": "电波传播、天线与电波环境探测研究", "intro": "中国电科二十二所又称中国电波传播研究所，从事电离层观测、超视距雷达、天线和石油测井等技术研究，本部位于青岛。", "founded": 1963}
+{"name": "中国电子科技集团公司第二十二研究所", "industries": ["telecom_equipment", "defense", "research"], "business": "电波传播、天线与电波环境探测研究", "intro": "中国电科二十二所又称中国电波传播研究所，从事电离层观测、超视距雷达、天线和石油测井等技术研究，在新乡和青岛设有科研机构。", "founded": 1963}
 {"name": "中国电子科技集团公司第二十三研究所", "industries": ["components", "telecom_equipment", "research"], "business": "射频电缆、光纤光缆与连接器研制", "intro": "中国电科二十三所又称上海传输线研究所，从事同轴电缆、光纤光缆、连接器和组件的研究、检测与生产。", "founded": 1963}
 {"name": "中国电子科技集团公司第二十四研究所", "industries": ["semiconductor", "defense", "research"], "business": "模拟、数模混合集成电路研制", "intro": "中国电科二十四所位于重庆，从事高性能模拟集成电路、数据转换器和微系统的研制，与二十六所、四十四所同处重庆。", "founded": 1968}
 {"name": "中国电子科技集团公司第二十六研究所", "industries": ["components", "defense", "research"], "business": "声表面波、压电与声光器件研制", "intro": "中国电科二十六所位于重庆，从事声表面波滤波器、压电惯性器件、声光器件和晶体材料的研究与生产。", "founded": 1970}

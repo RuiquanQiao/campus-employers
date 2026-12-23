@@ -163,8 +163,11 @@ def main() -> int:
         return 0
     out = WORK / "fetch-baike.jsonl"
     if sys.argv[1:] == ["founded"]:   # data/baike.json: the year the registered company was founded, with its article
-        got = {}
+        got, no = {}, ROOT / "data" / "baike-not.txt"   # articles found, on reading, to be about someone else
+        others = set(no.read_text(encoding="utf-8").splitlines()) if no.exists() else set()
         for c in read(CARDS):
+            if c["cc"] == "cn" and c["name"] in others:
+                continue
             r, k = recs.get((c["cc"], c["name"])), c.get("card")
             m = k and re.match(r"(1[6-9]\d\d|20[0-2]\d)", next((v for n, v in k["fields"].items() if re.search(r"成立(时间|日期)|创立时间|创办时间|建立时间", n)), ""))
             if r and m and plain(k["title"]) in {plain(n) for n in names_of(r)}:

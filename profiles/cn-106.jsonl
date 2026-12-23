@@ -28,13 +28,13 @@
 {"name": "中国银河资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、债务重组与资产管理", "intro": "中国银河资产是继信达、华融、东方、长城之后的第五家全国性金融资产管理公司，由建投中信资产管理公司转型而来，中国银河金控为其控股股东。"}
 {"name": "浙商资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产收购处置、企业重组与资产管理", "intro": "浙商资产成立于2013年，由浙江省国贸集团控股，是浙江省第一家可批量受让金融不良资产的省级资产管理公司。", "founded": 2013}
 {"name": "江苏资产管理", "industries": ["other_finance", "asset_management"], "business": "金融与非金融不良资产收购处置、企业重整", "intro": "江苏资产是江苏省的省级地方资产管理公司，由无锡市国联发展集团等国有股东出资设立，参与省内银行不良资产批量受让和困境企业重整。", "founded": 2013}
-{"name": "深圳资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、上市公司纾困与特殊机遇投资", "intro": "深圳资产是深圳市国资委下属深圳市投资控股有限公司控股的地方资产管理公司，从事银行不良资产批量收购与企业重组业务。", "founded": 2017}
+{"name": "深圳资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、上市公司纾困与特殊机遇投资", "intro": "深圳资产是深圳市国资委下属深圳市投资控股有限公司控股的地方资产管理公司，从事银行不良资产批量收购与企业重组业务。", "founded": 2020}
 {"name": "广东粤财资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产收购处置与企业债务重组", "intro": "粤财资产是广东粤财投资控股有限公司旗下的省级地方资产管理公司，承担广东省内金融不良资产的批量收购和处置。"}
 {"name": "北京资产管理", "industries": ["other_finance", "asset_management"], "business": "金融与非金融不良资产收购处置、企业重组", "intro": "北京资产是首都地区设立的地方资产管理公司，2019年注册成立，在北京市地方金融管理部门监管下开展不良资产业务。", "founded": 2019}
 {"name": "上海国有资产经营", "industries": ["other_finance", "private_equity"], "business": "国有股权管理、金融股权投资与不良资产经营", "intro": "上海国有资产经营有限公司隶属上海国际集团，承担市属国有资本运作职能，持有多家金融机构股权，并具有地方不良资产经营资质。", "founded": 1999}
 {"name": "河南资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业重组与基金管理", "intro": "河南资产是经批准设立的河南省地方资产管理公司，由河南投资集团等股东发起，参与省内金融机构不良资产处置和国企改革。", "founded": 2017}
 {"name": "国厚资产", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业重组与投资管理", "intro": "国厚资产总部位于合肥，是安徽省首家具有批量收购金融不良资产资质的地方资产管理公司，由民营资本主导设立。", "founded": 2014, "ownership": "private"}
-{"name": "福建省闽投资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产的收购、管理与处置", "intro": "福建省首家省级地方资产管理公司，2014年由福建省投资开发集团出资设立，从事金融不良资产的批量收购、管理与处置。", "founded": 2014}
+{"name": "福建省闽投资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产的收购、管理与处置", "intro": "福建省闽投资产管理有限公司前身为闽投工业投资公司，2014年获得地方资产管理公司资质，是福建省首家省级地方资产管理公司，由福建省投资开发集团全资持有。", "founded": 2008}
 {"name": "四川发展资产管理", "industries": ["other_finance", "asset_management"], "business": "金融不良资产收购处置与企业重组", "intro": "四川发展资产管理公司是四川发展（控股）有限责任公司旗下的省级地方资产管理公司，参与四川省内银行不良资产批量受让与处置。"}
 {"name": "山东省金融资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业重组与投资管理", "intro": "山东金资是山东省的省级地方资产管理公司，由山东省鲁信投资控股集团等国有股东出资设立，从事金融与非金融不良资产经营。", "founded": 2014}
 {"name": "湖北资产管理", "industries": ["other_finance", "asset_management"], "business": "不良资产收购处置、企业纾困与重组", "intro": "湖北资产是湖北省的省级地方资产管理公司，由省属国有的湖北宏泰集团控股，从事省内金融机构不良资产收购与困境企业重组。"}
@@ -55,6 +55,6 @@
 {"name": "银行间市场清算所", "industries": ["payments"], "business": "银行间市场债券、外汇与衍生品的登记托管和清算", "intro": "上海清算所由中国人民银行推动设立，2009年成立，是银行间市场的合格中央对手方，也为短期融资券、同业存单等提供登记托管。", "founded": 2009}
 {"name": "上海黄金交易所", "industries": ["payments", "metals"], "business": "黄金、白银、铂金等贵金属的现货及延期交易与清算", "intro": "上海黄金交易所由中国人民银行组建，2002年开业，是国内黄金现货交易市场，组织竞价、询价交易，并提供清算、交割和储运服务。", "founded": 2002}
 {"name": "上海票据交易所", "industries": ["payments", "banking"], "business": "票据报价交易、登记托管、清算结算与信息服务", "intro": "上海票据交易所由中国人民银行推动筹建，2016年开业，是全国统一的票据交易平台，承担商业汇票的登记、贴现信息、交易与清算职能。", "founded": 2016}
-{"name": "中证金融研究院", "industries": ["research", "securities"], "business": "资本市场与期货市场的政策、理论与实务研究", "intro": "中证金融研究院是中国证监会直属的研究机构，围绕资本市场改革、监管和运行开展研究，为监管决策提供支持。"}
+{"name": "中证金融研究院", "industries": ["research", "securities"], "business": "资本市场与期货市场的政策、理论与实务研究", "intro": "中证金融研究院是中国证监会直属的研究机构，围绕资本市场改革、监管和运行开展研究，为监管决策提供支持。", "founded": 2012}
 {"name": "中证指数", "industries": ["payments", "securities"], "business": "证券指数的编制、发布、授权与指数数据服务", "intro": "中证指数有限公司由上海、深圳证券交易所共同出资设立，编制沪深300、中证500、中证1000等指数，供指数基金和衍生品跟踪使用。", "founded": 2005}
 {"name": "中国证券投资者保护基金", "industries": ["payments", "securities"], "business": "证券投资者保护基金筹集、管理与投资者服务", "intro": "中国证券投资者保护基金公司由国务院出资设立，归口中国证监会管理，负责筹集和运作保护基金，参与证券公司风险处置，并运营12386投资者热线。", "founded": 2005}

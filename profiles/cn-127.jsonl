@@ -5,10 +5,10 @@
 {"name": "中车资阳机车", "industries": ["rail_equipment", "machinery"], "business": "内燃机车、新能源机车与发动机部件研制", "intro": "中国中车旗下的机车制造企业，1966年始建于四川资阳，产品有内燃机车、混合动力和氢能调车机车以及山地齿轨列车，并向多国出口机车。", "founded": 1966}
 {"name": "中车长江车辆", "industries": ["rail_equipment", "machinery"], "business": "铁路货车、集装化运输装备与配件研制", "intro": "中国中车旗下的铁路货车制造企业，由武汉、株洲等地的货车工厂重组而成，产品有敞车、罐车、平车和冷链集装箱等。"}
 {"name": "中车永济电机", "industries": ["rail_equipment", "power_equipment", "wind"], "business": "牵引电机、风力发电机与石油钻采电机研制", "intro": "中国中车旗下的电机制造企业，1969年始建于山西永济，产品有机车和动车组牵引电机、风力发电机及变流装置。", "founded": 1969}
-{"name": "中车戚墅堰机车", "industries": ["rail_equipment", "machinery"], "business": "内燃机车研制、机车修理与发动机制造", "intro": "中国中车旗下的机车企业，1905年始建于上海吴淞，后迁常州戚墅堰，产品有“东风”系列和“和谐”系列内燃机车，并承担机车大修。", "founded": 1905}
-{"name": "中车西安车辆", "industries": ["rail_equipment", "machinery"], "business": "铁路罐车等货车制造与检修", "intro": "中国中车旗下的铁路货车企业，以铁路罐车制造与检修见长，产品用于石油、化工等液体介质的运输，并生产相关压力容器产品。"}
+{"name": "中车戚墅堰机车", "industries": ["rail_equipment", "machinery"], "business": "内燃机车研制、机车修理与发动机制造", "intro": "中国中车旗下的机车企业，前身为上海的吴淞机厂，1936年迁至常州戚墅堰，产品有“东风”系列和“和谐”系列内燃机车，并承担机车大修。"}
+{"name": "中车西安车辆", "industries": ["rail_equipment", "machinery"], "business": "铁路罐车等货车制造与检修", "intro": "中国中车旗下的铁路货车企业，以铁路罐车制造与检修见长，产品用于石油、化工等液体介质的运输，并生产相关压力容器产品。", "founded": 1938}
 {"name": "中车四方车辆", "industries": ["rail_equipment", "machinery"], "business": "轨道客车、动车组检修与配件制造", "intro": "中国中车在青岛的轨道车辆企业，源自原四方机车车辆厂，从事铁路客车和动车组检修、城轨车辆维修及零部件制造。"}
-{"name": "北京市地铁运营", "industries": ["transport"], "business": "北京地铁多条线路的运营、维护与票务", "intro": "北京市属的地铁运营企业，运营中国第一条地铁——1969年建成通车的北京地铁1号线等多条线路，并承担车辆维修和线路养护。"}
+{"name": "北京市地铁运营", "industries": ["transport"], "business": "北京地铁多条线路的运营、维护与票务", "intro": "北京市属的地铁运营企业，运营中国第一条地铁——1969年建成通车的北京地铁1号线等多条线路，并承担车辆维修和线路养护。", "founded": 1970}
 {"name": "北京京投", "industries": ["transport", "real_estate", "private_equity"], "business": "轨道交通投融资、建设管理与沿线土地开发", "intro": "北京市属的基础设施投资企业，承担北京轨道交通的投融资、前期规划和资产管理，参与京港地铁投资，并经营轨道沿线地产与装备产业。"}
 {"name": "京港地铁", "industries": ["transport"], "business": "北京地铁4号线、14号线等线路的投资与运营", "intro": "由香港铁路有限公司、北京首创和京投公司合资组建，以公私合作（PPP）方式投资并运营北京地铁4号线、14号线、16号线及大兴线。", "founded": 2006}
 {"name": "港铁轨道交通(深圳)", "industries": ["transport"], "business": "深圳地铁4号线的投资、建设与运营", "intro": "香港铁路有限公司的全资附属企业，以特许经营方式建设和运营深圳地铁4号线（龙华线），连接福田口岸与龙华、观澜方向。", "founded": 2004}
@@ -31,7 +31,7 @@
 {"name": "洛阳轨道交通", "industries": ["transport"], "business": "洛阳地铁的投资、建设、运营与资源开发", "intro": "洛阳市属的轨道交通企业，负责洛阳地铁1号线、2号线的建设和运营，1号线于2021年开通，洛阳是中西部首个开通地铁的非省会城市。"}
 {"name": "惠州市轨道交通", "industries": ["transport"], "business": "惠州市轨道交通项目的投资与建设", "intro": "惠州市属的轨道交通投资建设企业，承担本市轨道交通项目的投融资、前期工作和建设管理。"}
 {"name": "珠海交通控股集团", "industries": ["transport", "construction"], "business": "珠海交通基础设施投资建设与公共交通运营", "intro": "珠海市属的交通企业，从事公路、桥梁、轨道等交通基础设施的投资、建设和养护，并经营公共交通及相关业务。"}
-{"name": "上海公交", "industries": ["transport"], "business": "上海市区公共汽电车运营", "intro": "上海久事集团旗下的公共交通企业，简称巴士集团，经营上海中心城区的大部分公共汽车和无轨电车线路，下设多家营运公司。"}
+{"name": "上海公交", "industries": ["transport"], "business": "上海市区公共汽电车运营", "intro": "上海久事集团旗下的公共交通企业，2018年由原巴士公交集团与上海交通投资集团重组为久事公共交通集团，经营上海中心城区的大部分公共汽车和无轨电车线路。"}
 {"name": "首汽集团", "industries": ["transport", "business_services"], "business": "汽车租赁、出租车、网约车与会议用车服务", "intro": "首旅集团旗下的客运企业，1951年成立，长期承担重大会议和外事活动用车，业务包括出租车、旅游客车、汽车租赁，并发起首汽约车。", "founded": 1951}
 {"name": "曹操出行", "industries": ["transport", "internet"], "business": "网约车平台运营与定制车出行服务", "intro": "2015年由吉利控股集团孵化的网约车平台，在运营中使用枫叶80V、曹操60等定制换电车型，并开展自动驾驶出行试点。", "founded": 2015}
 {"name": "T3出行", "industries": ["transport", "internet"], "business": "网约车平台运营与车队管理服务", "intro": "2019年由中国一汽、东风汽车、长安汽车联合互联网企业等投资设立的出行平台，总部在南京，以网约车业务为主。", "founded": 2019}
@@ -39,7 +39,7 @@
 {"name": "如祺出行", "industries": ["transport", "internet", "smart_driving"], "business": "网约车、自动驾驶出行与车队管理服务", "intro": "2019年由广汽集团与腾讯等投资设立的出行平台，业务以粤港澳大湾区为主，提供有人驾驶网约车与Robotaxi混合运营服务。", "founded": 2019}
 {"name": "嘀嗒出行", "industries": ["transport", "internet"], "business": "顺风车平台与出租车网约服务", "intro": "2014年由宋中杰创办的出行平台，原名嘀嗒拼车，以顺风车为主营业务，撮合私家车主与同路乘客，并提供出租车扬召和网约数字化服务。", "founded": 2014}
 {"name": "连云港港口集团", "industries": ["shipping", "logistics"], "business": "连云港港口装卸、仓储与多式联运", "intro": "连云港市的港口运营企业，经营连云港港的集装箱、散货和件杂货码头，该港是新亚欧大陆桥东端起点，设有中哈（连云港）物流合作基地。"}
-{"name": "盐田港", "industries": ["shipping", "logistics"], "business": "港口码头投资运营、仓储物流与收费公路", "intro": "深圳港口集团旗下的港口企业，投资盐田国际等集装箱码头，并参与黄石新港、惠州荃湾煤炭港等项目，兼营仓储与路桥。", "founded": 1997}
+{"name": "盐田港", "industries": ["shipping", "logistics"], "business": "港口码头投资运营、仓储物流与收费公路", "intro": "深圳港集团旗下的港口企业，投资盐田国际等集装箱码头，并参与黄石新港、惠州荃湾煤炭港等项目，兼营仓储与路桥。", "founded": 1997}
 {"name": "珠海港", "industries": ["shipping", "logistics", "power"], "business": "港口航运、物流供应链与风电等能源业务", "intro": "珠海市属国有控股的港口企业，经营珠海高栏港等码头和西江流域驳船航运，并投资风力发电、管道燃气等能源业务。"}
 {"name": "营口港务", "industries": ["shipping", "logistics"], "business": "营口港装卸、仓储与铁水联运", "intro": "辽宁港口集团旗下的港口企业，经营营口老港区与鲅鱼圈港区，装卸货种有集装箱、铁矿石、钢材、粮食和油品，内贸集装箱运输较为发达。"}
 {"name": "锦州港", "industries": ["shipping", "logistics"], "business": "锦州港油品、粮食、煤炭与集装箱装卸仓储", "intro": "辽宁锦州的港口运营企业，经营油品、散杂货、粮食和集装箱码头，是辽西及内蒙古东部地区的出海口岸之一。", "founded": 1993}
@@ -52,7 +52,7 @@
 {"name": "民生轮船", "industries": ["shipping", "logistics"], "business": "长江内河与近洋集装箱、商品汽车滚装运输", "intro": "重庆民生实业集团旗下的航运企业，承继卢作孚于1925年创办的民生公司，经营长江集装箱、商品汽车滚装和沪渝快班运输。"}
 {"name": "中远海运集团", "industries": ["shipping", "logistics", "shipbuilding", "other_finance"], "business": "集装箱、油气、干散货与特种船运输及港口、物流", "intro": "2016年由中远集团与中国海运集团重组而成的中央企业，综合运力规模居世界首位，业务还包括码头运营、船舶修造、物流和航运金融。", "founded": 2016, "standing": ["global500"]}
 {"name": "中远海运集运", "industries": ["shipping"], "business": "国际与国内集装箱班轮运输及供应链服务", "intro": "中远海运控股旗下的集装箱班轮公司，英文名COSCO SHIPPING Lines，与东方海外同为集团双品牌，参与海洋联盟（OCEAN Alliance）。"}
-{"name": "东方海外国际", "industries": ["shipping", "logistics"], "business": "远洋与近洋集装箱班轮运输及物流服务", "intro": "由董浩云创立的航运企业，旗下“东方海外货柜航运”（OOCL）为国际集装箱班轮品牌，2018年被中远海运控股收购后保留独立品牌。"}
+{"name": "东方海外国际", "industries": ["shipping", "logistics"], "business": "远洋与近洋集装箱班轮运输及物流服务", "intro": "由董浩云创立的航运企业，旗下“东方海外货柜航运”（OOCL）为国际集装箱班轮品牌，2018年被中远海运控股收购后保留独立品牌。", "founded": 1947}
 {"name": "中远海运能源运输", "industries": ["shipping", "oil_gas"], "business": "原油、成品油与液化天然气海上运输", "intro": "中国远洋海运集团旗下的能源运输企业，运营超大型油轮、成品油轮及LNG运输船队，客户包括国内外石油公司，油轮运力规模居世界前列。"}
 {"name": "中远海运特种运输", "industries": ["shipping", "logistics"], "business": "多用途船、重吊船、半潜船与汽车船运输", "intro": "中国远洋海运集团旗下的特种船运输企业，运营半潜船、重吊船、纸浆船、沥青船和汽车船，承运风电设备、海工平台等大型货物。", "founded": 1999}
 {"name": "中远海运发展", "industries": ["shipping", "machinery", "other_finance"], "business": "集装箱制造、集装箱租赁与船舶租赁", "intro": "中国远洋海运集团旗下的航运产融平台，由原中海集运转型而来，旗下有上海寰宇从事集装箱制造、佛罗伦国际从事集装箱租赁。"}

@@ -16,12 +16,12 @@
 {"name": "厦门港务控股集团", "industries": ["shipping", "logistics"], "business": "集装箱码头、散杂货装卸与港航物流", "intro": "经营厦门港主要码头的国有企业，在海沧、东渡等港区开展集装箱装卸，并建有自动化码头，现为福建省港口集团成员。"}
 {"name": "厦门金圆投资集团", "industries": ["other_finance", "securities", "asset_management"], "business": "信托、证券、基金、担保与产业投资", "intro": "厦门市属金融控股平台，旗下有厦门国际信托、金圆统一证券和圆信永丰基金，并管理市级产业引导基金。", "founded": 2011}
 {"name": "厦门轨道交通集团", "industries": ["transport", "property_services"], "business": "厦门城市轨道交通的投资、建设与运营", "intro": "负责厦门地铁建设运营的市属企业，1号线于2017年开通，其中一段沿集杏海堤跨海行驶，并开展沿线物业开发。", "founded": 2011}
-{"name": "厦门住宅建设集团", "industries": ["real_estate", "construction"], "business": "商品住宅与保障性住房开发、建筑施工", "intro": "厦门市属房地产与建设企业，简称“住宅集团”，承担厦门多处保障性住房代建，并开发商品住宅和公共建筑。"}
+{"name": "厦门住宅建设集团", "industries": ["real_estate", "construction"], "business": "商品住宅与保障性住房开发、建筑施工", "intro": "厦门国有房地产与建设企业，简称“住宅集团”，承担厦门多处保障性住房代建，并开发商品住宅和公共建筑，后与安居集团整合组建为厦门安居控股集团。"}
 {"name": "厦门路桥建设集团", "industries": ["construction", "transport"], "business": "跨海桥隧、道路的投资、建设与管养", "intro": "厦门市属路桥建设企业，参与厦门海沧大桥、翔安隧道等跨海通道的建设管理，并从事工程施工和建材业务。"}
 {"name": "厦门翔业集团", "industries": ["aviation", "travel", "logistics"], "business": "机场运营、酒店、航空食品与物流", "intro": "原厦门国际航空港集团，管理厦门、福州、龙岩等地机场，控股上市公司厦门空港，并经营佰翔酒店品牌。"}
 {"name": "厦门航空", "industries": ["aviation"], "business": "国内国际航空客运、货运与机务维修", "intro": "首家按现代企业制度运行的国内地方航空公司，由南方航空控股，标识为“一鹭高飞”，机队以波音机型为主，是天合联盟成员。", "founded": 1984}
 {"name": "厦门火炬集团", "industries": ["real_estate", "private_equity", "property_services"], "business": "高新区园区开发、产业载体运营与创业投资", "intro": "服务厦门火炬高新技术产业开发区的国有企业，建设运营区内产业园区载体，并开展孵化器和科技投资业务。"}
-{"name": "厦门水务集团", "industries": ["utilities", "environment"], "business": "自来水供应、污水处理与水环境治理", "intro": "厦门市属水务企业，承担全市原水、供水和排水业务，并在外地投资运营污水处理项目。"}
+{"name": "厦门水务集团", "industries": ["utilities", "environment"], "business": "原水供应、自来水生产供应、直饮水与水务工程建设", "intro": "由原厦门市自来水公司等多家单位整合组建的国有水务企业，隶属厦门市政集团，承担全市水源建设和城市供水，污水处理业务已划出。"}
 {"name": "厦门燃气集团", "industries": ["utilities"], "business": "管道天然气、液化石油气供应与燃气服务", "intro": "经营厦门全市管道燃气的企业，核心业务由上市公司厦门燃气承载，另提供燃气设施安装和用气设备服务。"}
 {"name": "厦门信达", "industries": ["trading", "retail", "iot", "components"], "business": "大宗商品贸易、汽车经销、射频识别与光电产品", "intro": "厦门国贸控股集团控股的上市公司，经营多个品牌的汽车4S店，旗下信达物联从事RFID电子标签，信达光电生产LED产品。", "founded": 1984}
 {"name": "建发股份", "industries": ["trading", "real_estate", "property_services"], "business": "浆纸、钢铁、农产品等供应链运营与房地产开发", "intro": "厦门建发集团的核心上市公司，纸浆、纸张和钢材贸易规模较大，控股建发房产、联发集团以及家居商场运营商美凯龙。", "founded": 1998}
@@ -45,8 +45,8 @@
 {"name": "广州环投集团", "industries": ["environment", "power"], "business": "生活垃圾焚烧发电、填埋与环卫服务", "intro": "广州市属环保企业，建设运营福山、南沙、增城等循环经济产业园的垃圾焚烧发电厂，旗下有上市公司永兴股份。", "founded": 2008}
 {"name": "广州水投集团", "industries": ["utilities", "environment"], "business": "供水、排水、污水处理与水务工程投资", "intro": "广州市属水务投资企业，统筹中心城区水务设施的投融资、建设和运营，旗下包括广州自来水和净水等专业公司。", "founded": 2008}
 {"name": "广州市建筑集团", "industries": ["construction", "engineering"], "business": "房屋建筑、市政、地铁工程施工与勘察设计", "intro": "简称“广州建筑”，广州市属建筑企业，旗下拥有多家施工、勘察和设计单位，承接房屋建筑、市政和轨道交通工程，并开展装配式建筑业务。", "standing": ["global500"]}
-{"name": "广州市市政集团", "industries": ["construction"], "business": "道路、桥梁、隧道与给排水等市政工程施工", "intro": "广州的市政施工企业，承建城市道路、立交、地铁和污水处理工程，隶属广州市建筑集团体系。"}
-{"name": "广州数字科技集团", "industries": ["defense", "fintech", "testing", "electronics"], "business": "无线通信与导航、金融电子设备、计量检测", "intro": "原广州无线电集团，由国营军工电子厂发展而来，旗下有海格通信、广电运通、广电计量三家上市公司。", "founded": 1956}
+{"name": "广州市市政集团", "industries": ["construction"], "business": "道路、桥梁、隧道与给排水等市政工程施工", "intro": "广州的市政施工企业，承建城市道路、立交、地铁和污水处理工程，隶属广州市建筑集团体系。", "founded": 1949}
+{"name": "广州数字科技集团", "industries": ["defense", "fintech", "testing", "electronics"], "business": "无线通信与导航、金融电子设备、计量检测", "intro": "原广州无线电集团，由国营军工电子厂发展而来，旗下有海格通信、广电运通、广电计量、广哈通信和中科江南等上市公司。", "founded": 1956}
 {"name": "广州恒运企业集团", "industries": ["power", "utilities", "solar"], "business": "热电联产、工业供热、售电与新能源", "intro": "股票简称“穗恒运A”，位于广州黄埔的热电企业，向周边工业企业集中供热，并投资光伏、储能和氢能项目。", "founded": 1987}
 {"name": "广州广电运通金融电子股份有限公司", "industries": ["fintech", "electronics", "ai"], "business": "自动取款机、清分设备等金融智能终端与服务", "intro": "股票简称“广电运通”，以自主钞票识别技术和ATM产品起家，向全球银行供应自助设备，并经营运维、金库外包及交通自动售检票系统。", "founded": 1999}
 {"name": "广州市广百集团", "industries": ["retail"], "business": "百货商场、购物中心与专业卖场经营", "intro": "广州市属零售企业，位于北京路的广百百货为其代表门店，后并购广州友谊，在广东多地经营百货与购物中心。"}
@@ -54,7 +54,7 @@
 {"name": "广州市水务集团", "industries": ["utilities", "environment"], "business": "自来水生产供应、污水处理与管网维护", "intro": "承担广州中心城区供水和排水服务的市属水务企业，经营西村、西洲、南洲等自来水厂。"}
 {"name": "广州电气装备集团", "industries": ["power_equipment", "machinery"], "business": "电气与机械装备的制造和产业投资", "intro": "广州市属装备制造企业，由市机电工业系统资产整合发展而来，业务以电气装备及相关机械制造为主。"}
 {"name": "深圳市地铁集团", "industries": ["transport", "real_estate", "property_services"], "business": "地铁与铁路投资、建设、运营及上盖物业开发", "intro": "深圳市属轨道交通企业，1号线于2004年开通，以“轨道＋物业”模式开发车辆段上盖项目，并为万科企业的第一大股东。", "founded": 1998}
-{"name": "深圳市人才集团", "industries": ["hr"], "business": "人才招聘、猎头、劳务派遣与人才住房服务", "intro": "深圳市属人力资源企业，承接政府人才引进和企业招聘项目，提供高层次人才寻访、培训测评和人事外包等服务。"}
+{"name": "深圳市人才集团", "industries": ["hr"], "business": "人才招聘、猎头、劳务派遣与人才住房服务", "intro": "深圳市属人力资源企业，承接政府人才引进和企业招聘项目，提供高层次人才寻访、培训测评和人事外包等服务。", "founded": 1984}
 {"name": "深圳市特发集团", "industries": ["telecom_equipment", "property_services", "travel", "real_estate"], "business": "光纤光缆、珠宝商业、旅游与物业服务", "intro": "深圳经济特区早期设立的综合性企业，旗下有生产光纤光缆的特发信息、经营水贝珠宝商业的特力，以及小梅沙旅游开发和特发服务。", "founded": 1981}
 {"name": "深圳市农科集团", "industries": ["agriculture", "real_estate"], "business": "农业科研、种苗、农产品与园区开发", "intro": "深圳市属农业企业，由市农业科研单位改制而来，从事种苗、花卉、农产品和环境绿化业务，并开发农业科技园区。"}
 {"name": "深圳资本集团", "industries": ["private_equity", "asset_management"], "business": "战略性股权投资、并购基金与国有资本运作", "intro": "全称深圳市资本运营集团，原名远致投资，为深圳市属国有资本运营平台，控股麦捷科技，并为中集集团的主要股东。", "founded": 2007}

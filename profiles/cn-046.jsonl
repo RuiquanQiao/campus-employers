@@ -13,7 +13,7 @@
 {"name": "国巨电子中国", "industries": ["components"], "business": "片式电阻、积层陶瓷电容、电感等被动元件", "intro": "国巨是总部位于中国台湾的被动元件制造商，以片式电阻和积层陶瓷电容著称，旗下有基美（KEMET）、普思（Pulse）等品牌，苏州为其在大陆的主要基地之一。"}
 {"name": "紫米科技", "industries": ["electronics", "battery"], "business": "移动电源、充电器、电池及充电配件", "intro": "紫米以ZMI为品牌，早期作为小米生态链企业研制小米移动电源，后并入小米，产品以移动电源、充电器和数据线为主。", "founded": 2012}
 {"name": "倍思", "industries": ["electronics"], "business": "充电器、移动电源、数据线、耳机及车载配件", "intro": "倍思的英文品牌为Baseus，主要通过电商平台和线下渠道在国内外销售手机、电脑周边的充电、音频和车载配件。"}
-{"name": "中维世纪", "industries": ["iot", "electronics"], "business": "网络摄像机、硬盘录像机及视频云平台", "intro": "中维世纪的品牌为JOVISION，由视频监控产品的研发制造起步，经营智能摄像机、录像机和解码设备，以及慧视云等视频平台。"}
+{"name": "中维世纪", "industries": ["iot", "electronics"], "business": "网络摄像机、硬盘录像机及视频云平台", "intro": "中维世纪的品牌为JOVISION，由视频监控产品的研发制造起步，经营智能摄像机、录像机和解码设备，以及云视通开放平台等视频云平台。", "founded": 2000}
 {"name": "乐橙科技", "industries": ["iot", "electronics"], "business": "家用摄像机、智能门锁、可视门铃及云服务", "intro": "乐橙的海外品牌为Imou，源自大华股份的民用智能安防业务，面向家庭和小微商户销售联网摄像机、智能门锁等产品并提供云存储。"}
 {"name": "武汉虹信技术", "industries": ["telecom_equipment"], "business": "移动通信网络设备与网络技术服务", "intro": "武汉虹信是中国信科旗下的移动通信企业，由武汉邮电科学研究院的无线通信业务发展而来，业务围绕移动网络覆盖展开。"}
 {"name": "铂科新材", "industries": ["materials", "components"], "business": "金属软磁粉、金属软磁粉芯与芯片电感", "intro": "铂科新材以铁硅系金属软磁粉芯为主要产品，用于光伏逆变器、变频空调、充电桩和新能源汽车，芯片电感则用于为处理器供电。", "founded": 2009}
@@ -27,7 +27,7 @@
 {"name": "英集芯", "industries": ["semiconductor"], "business": "移动电源SoC、快充协议与无线充电芯片", "intro": "英集芯以移动电源主控芯片起步，将充放电管理与多种快充协议集成在单颗芯片上，产品用于移动电源、充电器、车充和TWS耳机充电仓。", "founded": 2014}
 {"name": "明微电子", "industries": ["semiconductor"], "business": "LED显示屏驱动、照明驱动与电源管理芯片", "intro": "明微电子的LED驱动芯片用于显示屏、景观照明和家居照明，除芯片设计外还自设封装测试环节。", "founded": 2003}
 {"name": "赛腾股份", "industries": ["robotics", "semiconductor"], "business": "消费电子自动化组装、检测设备与晶圆检测设备", "intro": "赛腾股份主要为苹果公司产业链提供组装和检测自动化设备，并通过收购日本Optima进入半导体晶圆缺陷检测领域。", "founded": 2007}
-{"name": "联得装备", "industries": ["machinery", "semiconductor"], "business": "显示模组绑定贴合设备、半导体封装与锂电设备", "intro": "联得装备以平板显示后段模组的绑定和贴合设备为主，客户为显示面板及模组厂商，并开发引线框架类封装设备和锂电池装备。", "founded": 2002}
+{"name": "联得装备", "industries": ["machinery", "semiconductor"], "business": "显示模组绑定贴合设备、半导体封装与锂电设备", "intro": "联得装备以平板显示后段模组的绑定和贴合设备为主，客户为显示面板及模组厂商，并开发引线框架类封装设备和锂电池装备。", "founded": 1998}
 {"name": "精智达", "industries": ["semiconductor", "machinery"], "business": "AMOLED面板检测设备与DRAM测试设备", "intro": "精智达由新型显示器件检测设备起步，用于AMOLED面板的光学检测与校正，后将业务扩展至存储芯片的老化、测试机和探针卡。", "founded": 2011}
 {"name": "光力科技", "industries": ["semiconductor", "machinery"], "business": "半导体划片机、空气主轴与煤矿安全监控设备", "intro": "光力科技以煤矿安全监控装备起家，后收购英国LP、LPB和以色列ADT，形成晶圆划切机及其核心部件空气主轴业务。", "founded": 1994}
 {"name": "劲拓股份", "industries": ["machinery", "semiconductor"], "business": "回流焊、波峰焊设备及半导体热工设备", "intro": "劲拓股份以电路板组装用的回流焊和波峰焊设备为主要产品，并将热工技术延伸至芯片封装设备和显示模组贴合设备。", "founded": 2004}
@@ -50,7 +50,7 @@
 {"name": "技嘉科技", "industries": ["electronics"], "business": "主板、显卡、服务器、笔记本电脑与显示器", "intro": "技嘉的品牌为GIGABYTE，总部位于中国台湾，以主板和显卡著称，旗下设有电竞品牌AORUS，并经营服务器业务。", "founded": 1986}
 {"name": "中国宝武", "industries": ["steel", "metals", "materials"], "business": "碳钢、不锈钢、特钢制造及矿产、新材料、贸易物流", "intro": "中国宝武由宝钢集团与武钢集团联合重组而成，后相继整合马钢、太钢等企业，是全球粗钢产量最大的钢铁集团，由国务院国资委监管。", "standing": ["global500"]}
 {"name": "宝山钢铁", "industries": ["steel"], "business": "汽车板、硅钢、厚板、钢管等碳钢产品", "intro": "宝钢股份是中国宝武的核心上市公司，设有宝山、青山、东山、梅山等制造基地，以汽车用钢板和取向硅钢为代表产品。"}
-{"name": "宝武集团中南钢铁", "industries": ["steel"], "business": "中厚板、棒材、线材等钢材生产与区域钢铁业务管理", "intro": "宝武中南钢铁总部位于广东韶关，在韶关钢铁基础上组建，是中国宝武面向中南地区的钢铁业务平台，管理韶钢、鄂钢等生产基地。"}
+{"name": "宝武集团中南钢铁", "industries": ["steel"], "business": "中厚板、棒材、线材等钢材生产与区域钢铁业务管理", "intro": "宝武中南钢铁总部位于广州，在韶关钢铁基础上组建，是中国宝武面向中南地区的钢铁业务平台，旗下韶钢生产基地位于广东韶关。"}
 {"name": "宝武集团鄂城钢铁", "industries": ["steel"], "business": "宽厚板、棒材、线材等钢材", "intro": "鄂城钢铁位于湖北鄂州，始建于1958年，原属武钢集团，随宝钢与武钢重组进入中国宝武，产品用于桥梁、建筑和机械制造。", "founded": 1958}
 {"name": "宝钢湛江钢铁", "industries": ["steel"], "business": "热轧、冷轧薄板与厚板等碳钢板材", "intro": "湛江钢铁位于广东湛江东海岛，是宝钢股份在华南沿海新建的大型钢铁基地，即“东山基地”，产品供应汽车、家电和造船等行业。"}
 {"name": "武汉钢铁", "industries": ["steel"], "business": "硅钢、汽车板、重轨等钢铁产品", "intro": "武汉钢铁源自新中国成立后兴建的第一个特大型钢铁联合企业武钢，1958年建成投产，后与宝钢集团联合重组为中国宝武，以硅钢等板材闻名。", "founded": 1958}

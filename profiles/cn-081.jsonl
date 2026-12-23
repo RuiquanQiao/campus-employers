@@ -9,7 +9,7 @@
 {"name": "湖州交通投资集团", "industries": ["transport", "construction"], "business": "公路等交通基础设施的投资、建设与运营", "intro": "湖州市属国有交通企业，负责当地公路等交通设施的投融资、建设与经营。"}
 {"name": "丽水市城市建设投资集团", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与资产运营", "intro": "丽水市属国有城市建设企业，承担市区基础设施和公共项目的投资建设。"}
 {"name": "财通证券", "industries": ["securities"], "business": "证券经纪、投资银行、资产管理与自营投资", "intro": "浙江省属综合性证券公司，前身为浙江财政证券公司，由浙江省金融控股有限公司控股，旗下有财通资管等子公司，并参股永安期货和财通基金。", "founded": 1993}
-{"name": "浙江省商业集团", "industries": ["retail", "trading", "real_estate"], "business": "商贸流通、商业地产与资产经营", "intro": "浙江省的国有商贸企业集团，由原省商业系统改组而来，从事商品流通和商业资产经营。"}
+{"name": "浙江省商业集团", "industries": ["retail", "trading", "real_estate"], "business": "高速公路服务区经营、能源供应与商贸流通", "intro": "由原浙江省商业厅转制设立的国有商贸企业，现为浙江省交通投资集团的全资子公司，以高速公路服务区的招商运营为主，兼营综合能源供应和商贸流通。"}
 {"name": "浙江省发展资产经营有限公司", "industries": ["asset_management", "conglomerate"], "business": "国有股权管理、资产经营与投资", "intro": "浙江省属的国有资产经营企业，从事国有股权持有、资产处置和投资业务。"}
 {"name": "杭州环境集团", "industries": ["environment"], "business": "生活垃圾填埋、处理与资源化利用", "intro": "杭州市的国有环境服务企业，长期运营天子岭垃圾处理场，从事生活垃圾处置、渗滤液处理和填埋气发电等业务。"}
 {"name": "杭州市燃气集团", "industries": ["utilities"], "business": "城市天然气输配、销售与燃气设施运营", "intro": "杭州市的城市燃气供应企业，隶属于杭州市城市建设投资集团，为市区居民和工商业用户供应管道天然气。"}
@@ -44,17 +44,17 @@
 {"name": "漳州发展", "industries": ["utilities", "power", "construction"], "business": "水务、新能源、数智科技与资本运营", "intro": "漳州市国资控股的上市公司，控股股东为福建漳龙集团，长期经营当地供水、污水处理业务，后拓展至光伏等新能源项目。"}
 {"name": "漳州市九龙江集团", "industries": ["conglomerate", "pharma", "chemicals"], "business": "医药、石化等产业的国有资本投资与经营", "intro": "漳州市属国有综合性集团，为中药企业片仔癀的控股股东，并参与古雷石化基地的产业投资与配套建设。"}
 {"name": "漳州市城市建设投资", "industries": ["construction", "real_estate"], "business": "城市基础设施投资、建设与开发", "intro": "漳州市属国有城市建设企业，承担当地市政设施和城市开发项目的投资与建设。"}
-{"name": "泉州市金融控股集团", "industries": ["other_finance", "private_equity"], "business": "地方金融股权投资、融资服务与基金管理", "intro": "泉州市属国有金融控股企业，从事金融机构股权投资，并为当地企业提供融资服务。"}
+{"name": "泉州市金融控股集团", "industries": ["other_finance", "private_equity"], "business": "金融服务、产业投资、建筑施工与房地产、城乡运营", "intro": "泉州市属国有综合性投资集团，现名泉州发展集团，由金融控股业务起步，业务扩展至资本管理、建筑施工、房地产、城乡运营和软件信息服务。"}
 {"name": "泉州文旅集团", "industries": ["travel", "culture"], "business": "文旅项目投资、景区与酒店经营", "intro": "泉州市属国有文化旅游企业，依托当地海上丝绸之路历史文化资源，从事文旅项目投资与经营。"}
 {"name": "莆田市国有资产投资集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "莆田市的国有资产投资平台，从事国有资本投资和市属资产的经营管理。"}
 {"name": "龙岩市国有资产投资经营集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "龙岩市的国有资产投资经营平台，持有并管理当地国有企业股权。"}
 {"name": "三明市投资发展集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "三明市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
-{"name": "南平武夷集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "南平市的国有资产投资平台，从事市属国有资本投资和资产管理。"}
+{"name": "南平武夷集团", "industries": ["conglomerate"], "business": "交通基础设施投资建设与城市公共交通运营", "intro": "南平市的国有交通企业，隶属南平武夷发展集团，参与高速公路、铁路等交通基础设施的投资建设，旗下南平公共交通有限公司运营延平中心城区公交。"}
 {"name": "宁德市国有资产投资经营集团", "industries": ["conglomerate"], "business": "国有资本投资、资产经营与产业投资", "intro": "宁德市的国有资产投资经营平台，从事市属国有资本投资，并持有当地国有企业股权。"}
 {"name": "山东重工集团", "industries": ["machinery", "auto", "auto_parts"], "business": "发动机、重型卡车、工程机械与农业装备", "intro": "山东省属装备制造集团，旗下有潍柴动力、中国重汽、山推股份、中通客车、潍柴雷沃等企业，并控股德国凯傲集团和意大利法拉帝。", "founded": 2009}
 {"name": "山东省人才发展集团", "industries": ["hr"], "business": "人才引进、人力资源服务与人才产业投资", "intro": "山东省属国有人力资源企业，为政府部门和企业提供人才招聘、培训、测评和人才项目服务。"}
 {"name": "山东铁路投资控股集团", "industries": ["transport", "construction"], "business": "铁路项目的投融资、建设管理与运营", "intro": "代表山东省出资参与省内铁路建设的国有企业，参与投资建设济青高铁、鲁南高铁等线路，并开发铁路沿线资源。"}
 {"name": "山东省科创集团", "industries": ["private_equity", "business_services"], "business": "科技成果转化、创业投资与科技服务", "intro": "山东省属国有科技投资企业，从事科技型企业投资、科技园区运营和技术成果转化服务。"}
 {"name": "山东省广电网络", "industries": ["media", "telecom"], "business": "有线电视网络建设、节目传输与宽带服务", "intro": "山东省有线电视网络的运营企业，向省内用户提供数字电视、宽带接入和政企信息化服务。"}
-{"name": "山东大众传媒", "industries": ["media", "advertising"], "business": "新闻资讯、报刊经营、新媒体与广告业务", "intro": "山东大众报业集团旗下的传媒企业，从事新媒体、广告和文化传播等经营业务。"}
+{"name": "山东大众传媒", "industries": ["media", "advertising"], "business": "互联网新闻信息服务、新媒体运营与广告业务", "intro": "大众报业集团控股的省属网络媒体企业，现名山东省互联网传媒集团，运营大众网和海报新闻客户端，并从事广告发布和舆情监测等业务。"}
 {"name": "山东高速投资", "industries": ["transport", "private_equity"], "business": "交通基础设施投资与股权投资", "intro": "山东高速集团旗下的投资企业，围绕交通基础设施及相关产业开展投资。"}

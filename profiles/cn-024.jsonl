@@ -26,20 +26,20 @@
 {"name": "中国化学工程", "industries": ["construction", "engineering", "chemicals"], "business": "化工、石化、煤化工工程承包与化工新材料生产", "intro": "中国化学工程集团由化学工业部所属设计施工单位发展而来，旗下有天辰、成达、五环、东华、赛鼎等工程公司，并投资己二腈、气凝胶等实业。", "founded": 1953}
 {"name": "中国天辰工程", "industries": ["engineering", "chemicals"], "business": "化工、石化、矿物工程的设计与总承包", "intro": "天辰公司位于天津，前身为化学工业部第一设计院，隶属于中国化学工程，承担纯碱、己内酰胺等项目，并在山东投资建设己二腈生产基地。", "founded": 1953}
 {"name": "中国五环工程", "industries": ["engineering", "chemicals"], "business": "煤气化、合成氨、磷复肥等化工工程设计与总承包", "intro": "五环公司位于武汉，前身为化学工业部第四设计院，隶属于中国化学工程，在煤气化、合成氨尿素和磷化工项目方面积累较多。", "founded": 1958}
-{"name": "中国成达工程", "industries": ["engineering", "chemicals"], "business": "天然气化工、氯碱、纯碱工程设计与总承包", "intro": "成达公司位于成都，前身为化学工业部第八设计院，隶属于中国化学工程，在印度尼西亚、越南等国承担化肥、纯碱和电站总承包项目。"}
+{"name": "中国成达工程", "industries": ["engineering", "chemicals"], "business": "天然气化工、氯碱、纯碱工程设计与总承包", "intro": "成达公司位于成都，前身为化学工业部第八设计院，隶属于中国化学工程，在印度尼西亚、越南等国承担化肥、纯碱和电站总承包项目。", "founded": 1958}
 {"name": "东华工程科技", "industries": ["engineering", "chemicals", "environment"], "business": "煤制乙二醇、钛白粉、磷化工与环保工程总承包", "intro": "东华科技位于合肥，前身为化学工业部第三设计院，隶属于中国化学工程，从事化工设计与总承包，并投资可降解材料等实业。", "founded": 1963}
 {"name": "华陆工程科技", "industries": ["engineering", "chemicals"], "business": "煤化工、多晶硅、石油化工工程设计与总承包", "intro": "华陆公司位于西安，前身为化学工业部第六设计院，隶属于中国化学工程，承担煤气化、有机硅和多晶硅项目，并参与气凝胶产业化。", "founded": 1965}
 {"name": "赛鼎工程", "industries": ["engineering", "chemicals", "coal"], "business": "煤制天然气、甲醇、焦化等煤化工工程设计", "intro": "赛鼎公司位于太原，前身为化学工业部第二设计院，隶属于中国化学工程，以碎煤加压气化、煤制天然气和焦炉气利用工程见长。", "founded": 1958}
 {"name": "中国化学工程第三建设", "industries": ["construction", "chemicals"], "business": "石油化工、煤化工装置的土建与安装施工", "intro": "中化三建隶属于中国化学工程，前身为化学工业部所属施工企业，长期以安徽为基地，承担化肥、煤化工、石化装置和大型储罐安装。"}
-{"name": "中国化学工程第七建设", "industries": ["construction", "chemicals"], "business": "石油化工、天然气化工装置施工与总承包", "intro": "中化七建位于成都，隶属于中国化学工程，前身为化学工业部所属施工企业，海外业务较多，承担了俄罗斯波罗的海化工综合体项目。"}
+{"name": "中国化学工程第七建设", "industries": ["construction", "chemicals"], "business": "石油化工、天然气化工装置施工与总承包", "intro": "中化七建位于成都，隶属于中国化学工程，前身为化学工业部所属施工企业，海外业务较多，承担了俄罗斯波罗的海化工综合体项目。", "founded": 1964}
 {"name": "中国化学工程第十一建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十一建位于河南开封，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化肥、煤化工和石油化工装置建设。"}
-{"name": "中国化学工程第十三建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十三建总部在河北，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化工、石化、市政和环保工程施工。"}
-{"name": "中国化学工程第十四建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十四建位于南京，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化工、石化装置和基础设施工程施工。"}
+{"name": "中国化学工程第十三建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十三建总部在河北，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化工、石化、市政和环保工程施工。", "founded": 1963}
+{"name": "中国化学工程第十四建设", "industries": ["construction", "chemicals"], "business": "化工、石化装置的土建、设备与管道安装", "intro": "中化十四建位于南京，隶属于中国化学工程，前身为化学工业部所属施工企业，承担化工、石化装置和基础设施工程施工。", "founded": 1966}
 {"name": "中国核工业建设", "industries": ["construction", "nuclear"], "business": "核电站核岛、国防军工与工业民用工程建设", "intro": "中国核建隶属于中核集团，承担了中国大陆绝大多数核电机组的核岛土建与安装，旗下有中核二三、中核五公司、中核华兴和中核二二等企业。"}
 {"name": "中核二三建设", "industries": ["construction", "nuclear"], "business": "核岛设备与管道安装、核电检修与工业安装", "intro": "中核二三位于北京，是中国核建旗下以核工程安装为主业的企业，承担大亚湾、岭澳等核电站的核岛安装，并从事石化和检修工程。", "founded": 1958}
 {"name": "中核五公司", "industries": ["construction", "nuclear"], "business": "核电站安装、核级管道预制与石化工程安装", "intro": "中核五公司位于上海，是中国核建的成员企业，参与秦山、三门等核电站的建设安装，也承担石化和工业安装工程。"}
 {"name": "中国核工业华兴建设", "industries": ["construction", "nuclear"], "business": "核电站土建、房屋建筑与市政工程施工", "intro": "中核华兴位于南京，是中国核建的成员企业，承担了大亚湾、岭澳、田湾等核电站的核岛土建施工，并从事公共建筑和基础设施工程。", "founded": 1958}
-{"name": "中国核工业第二二建设", "industries": ["construction", "nuclear"], "business": "核电站土建、房屋建筑与市政工程施工", "intro": "中核二二位于武汉，是中国核建的成员企业，承担秦山、昌江等核电站的土建工程，并从事工业与民用建筑、市政施工。", "founded": 1958}
+{"name": "中国核工业第二二建设", "industries": ["construction", "nuclear"], "business": "核电站土建、房屋建筑与市政工程施工", "intro": "中核二二位于武汉，是中国核建的成员企业，承担秦山、昌江等核电站的土建工程，并从事工业与民用建筑、市政施工。"}
 {"name": "中核坤华能源", "industries": ["power", "construction"], "business": "能源项目的投资与建设", "intro": "中核坤华能源隶属于中国核建，从事能源相关项目的投资建设。"}
 {"name": "中核勘察设计研究院", "industries": ["engineering", "nuclear"], "business": "核工程与民用工程的勘察、测绘和设计", "intro": "中核勘察设计研究院隶属于中国核工业系统，从事核设施和工业民用工程的岩土勘察、测绘与设计咨询。"}
 {"name": "中国建材集团", "industries": ["building_materials", "materials", "engineering"], "business": "水泥、石膏板、玻璃纤维、风电叶片与碳纤维", "intro": "中国建材集团由原中国建材与中材集团重组而成，旗下有天山股份、北新建材、中国巨石、中材科技、中复神鹰等企业，业务覆盖建材与无机新材料。", "founded": 1984, "standing": ["global500"]}

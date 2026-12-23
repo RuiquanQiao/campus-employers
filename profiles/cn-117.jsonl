@@ -15,7 +15,7 @@
 {"name": "通达信科", "industries": ["software"], "business": "办公自动化与协同办公软件", "intro": "通达信科以“通达OA”办公自动化软件为主要产品，向政府机关、企事业单位提供公文、流程和日程管理功能。"}
 {"name": "管家婆", "industries": ["software"], "business": "中小企业进销存、财务与客户管理软件", "intro": "“管家婆”是任我行软件旗下的中小企业管理软件品牌，产品以进销存与财务一体化管理为主，另有客户关系管理软件。"}
 {"name": "远光软件", "industries": ["software", "power"], "business": "电力企业集团财务、资产与能源管理软件", "intro": "远光软件主要为电网、发电等能源企业提供集团财务和经营管理软件，由国家电网下属企业控股。", "ownership": "state"}
-{"name": "朗新科技", "industries": ["software", "power", "internet"], "business": "电力营销系统、充电聚合与能源互联网平台", "intro": "朗新科技为电网企业建设用电营销系统，并运营“新电途”充电聚合平台，与支付宝合作提供生活缴费服务。"}
+{"name": "朗新科技", "industries": ["software", "power", "internet"], "business": "电力营销系统、充电聚合与能源互联网平台", "intro": "朗新科技为电网企业建设用电营销系统，并运营“新电途”充电聚合平台，与支付宝合作提供生活缴费服务。", "founded": 1996}
 {"name": "博思软件", "industries": ["software", "fintech"], "business": "财政票据、非税收入与公共采购软件", "intro": "博思软件以财政电子票据和非税收入管理系统起家，主要客户为各级财政部门、医院和学校，并建设政府采购平台。", "founded": 2001}
 {"name": "税友股份", "industries": ["software", "accounting"], "business": "税务系统开发与企业财税云服务", "intro": "税友股份为税务机关开发征管系统，并以“亿企赢”等品牌向企业和代账机构提供申报、合规与财税咨询服务。"}
 {"name": "百望云", "industries": ["software", "cloud", "accounting"], "business": "电子发票、税务管理与供应链协同服务", "intro": "百望云是百望股份的电子发票与票据数字化品牌，为集团企业提供开票、收票、税务风险管理和数据分析服务。", "founded": 2015}
@@ -32,7 +32,7 @@
 {"name": "优刻得", "industries": ["cloud", "ai"], "business": "公有云、私有部署、算力与数据中心服务", "intro": "优刻得即UCloud，由季昕华等人创办，是不隶属于大型互联网集团的云计算服务商，在乌兰察布等地建有数据中心。", "founded": 2012}
 {"name": "七牛云", "industries": ["cloud", "internet"], "business": "对象存储、CDN、音视频云与AI推理服务", "intro": "七牛云由许式伟创办，以对象存储服务起步，后扩展到点播、直播和实时音视频，主要服务互联网开发者。", "founded": 2011}
 {"name": "又拍云", "industries": ["cloud", "internet"], "business": "CDN加速、云存储与音视频处理服务", "intro": "又拍云源自图片分享网站“又拍网”的存储与加速技术，向互联网企业提供内容分发、云存储和安全服务。"}
-{"name": "易捷行云", "industries": ["cloud", "software"], "business": "私有云、超融合与云原生平台软件", "intro": "易捷行云即EasyStack，以开源OpenStack和Kubernetes技术为基础开发私有云产品，客户涉及政府、金融与能源行业。", "founded": 2014}
+{"name": "易捷行云", "industries": ["cloud", "software"], "business": "私有云、超融合与云原生平台软件", "intro": "易捷行云即EasyStack，以开源OpenStack和Kubernetes技术为基础开发私有云产品，客户涉及政府、金融与能源行业。"}
 {"name": "云轴科技", "industries": ["cloud", "software"], "business": "私有云、虚拟化与AI基础设施软件", "intro": "云轴科技以自主开发的“ZStack”云平台为核心产品，提供虚拟化、超融合和混合云软件，用于企业数据中心。", "founded": 2015}
 {"name": "灵雀云", "industries": ["cloud", "software"], "business": "容器平台、DevOps与微服务治理软件", "intro": "灵雀云即Alauda，基于Kubernetes开发企业级容器平台，客户涉及金融、制造和能源等行业。", "founded": 2014}
 {"name": "博云", "industries": ["cloud", "software"], "business": "容器云、DevOps与算力管理软件", "intro": "博云即BoCloud，开发容器云平台、云资源管理系统和人工智能基础设施软件，客户以金融与大型国有企业为主。", "founded": 2012}

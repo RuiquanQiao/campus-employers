@@ -4,7 +4,7 @@
 {"name": "法国再保险北京分公司", "industries": ["insurance"], "business": "财产与意外险、人寿与健康险的再保险", "intro": "法国再保险北京分公司是法国再保险集团（SCOR）在中国内地的经营机构，承接境内保险公司的财产险和人身险分保业务。", "founded": 2008}
 {"name": "东京海上日动火灾保险（中国）", "industries": ["insurance"], "business": "企业财产险、货运险、责任险、工程险与车险", "intro": "东京海上日动火灾保险（中国）是日本东京海上集团在境内的全资财产保险公司，1994年以上海分公司形式进入中国，主要服务日资等企业客户。", "founded": 1994}
 {"name": "三井住友海上火灾保险（中国）", "industries": ["insurance"], "business": "企业财产险、货运险、责任险与意外险", "intro": "三井住友海上火灾保险（中国）由日本MS&AD保险集团旗下的三井住友海上全额出资，2007年由上海分公司改制为独立法人，以日资企业为主要客户。"}
-{"name": "华泰财险", "industries": ["insurance"], "business": "车险、企业财产险、责任险、货运险与意外健康险", "intro": "华泰保险集团的全资财产保险子公司，承接了安达集团（Chubb）原在华财险公司安达保险的业务，面向企业和个人客户提供财产险、责任险和意外健康险。"}
+{"name": "华泰财险", "industries": ["insurance"], "business": "车险、企业财产险、责任险、货运险与意外健康险", "intro": "华泰保险集团的全资财产保险子公司，承接了安达集团（Chubb）原在华财险公司安达保险的业务，面向企业和个人客户提供财产险、责任险和意外健康险。", "founded": 1996}
 {"name": "汇丰人寿", "industries": ["insurance"], "business": "终身寿险、重疾保险、年金保险等人身保险", "intro": "汇丰人寿是汇丰集团在中国内地的全资寿险公司，初期为与国民信托合资，主要服务中高端客户的保障、养老和财富传承需求。", "founded": 2009}
 {"name": "中信信托", "industries": ["other_finance", "asset_management"], "business": "资产服务信托、资产管理信托、家族信托与慈善信托", "intro": "中信信托是中国中信集团旗下的信托公司，前身为1988年成立的中信兴业信托投资公司，家族信托、标品信托和资产证券化为其主要业务方向。", "founded": 1988}
 {"name": "平安信托", "industries": ["other_finance", "asset_management"], "business": "证券服务信托、保险金信托、家族信托与股权投资", "intro": "平安信托是中国平安保险集团旗下的信托公司，总部位于深圳，在保险金信托、家族信托和特殊资产服务等领域与集团内保险、银行业务协同。"}
@@ -25,7 +25,7 @@
 {"name": "英大信托", "industries": ["other_finance", "asset_management"], "business": "电力能源产业信托、供应链金融与资产证券化", "intro": "英大信托是国家电网旗下的信托公司，业务以电力能源产业链的资金信托、供应链金融和绿色金融为特色，总部位于北京。", "founded": 1987}
 {"name": "华宝信托", "industries": ["other_finance", "asset_management"], "business": "证券投资信托、企业年金、薪酬福利信托与产业金融", "intro": "华宝信托是中国宝武钢铁集团旗下的信托公司，总部位于上海，除信托业务外还具有企业年金管理资格，薪酬福利信托是其特色业务。", "founded": 1998}
 {"name": "长安信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、家族信托、慈善信托与资产证券化", "intro": "长安信托前身为1986年成立的西安市信托投资公司，曾名西安国际信托，西安市国有资本为其主要股东，较早开展慈善信托与家族信托业务。", "founded": 1986}
-{"name": "厦门国际信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、资产证券化、家族信托与固有投资", "intro": "厦门国际信托是厦门金圆投资集团旗下的国有信托公司，2002年设立，为南方基金的股东之一。", "founded": 2002}
+{"name": "厦门国际信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、资产证券化、家族信托与固有投资", "intro": "厦门国际信托是厦门金圆投资集团旗下的国有信托公司，前身为1985年成立的厦门经济特区财务公司，总部位于厦门，为南方基金的股东之一。", "founded": 1985}
 {"name": "北京国际信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、家族信托、养老与物业等服务信托", "intro": "北京国际信托成立于1984年，是北京市属国有背景的信托公司，业务包括资产管理信托、家族信托，并参与物业费信托等服务信托试点。", "founded": 1984}
 {"name": "中诚信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、资产证券化、家族信托与慈善信托", "intro": "中诚信托前身为1995年成立的中煤信托，中国人民保险集团为其第一大股东，并持有嘉实基金股权。", "founded": 1995}
 {"name": "紫金信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、资产证券化、家族信托与慈善信托", "intro": "紫金信托前身为1992年成立的南京市信托投资公司，2010年重新登记，由南京市属国有的紫金投资集团控股，日本三井住友信托银行参股。", "founded": 1992}
@@ -42,7 +42,7 @@
 {"name": "山西信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、财产信托与固有资金投资", "intro": "山西信托成立于1985年，总部位于太原，是山西金融投资控股集团旗下的省属国有信托公司，服务对象以省内企业和投资者为主。", "founded": 1985}
 {"name": "中原信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、资产服务信托与固有资金投资", "intro": "中原信托成立于1985年，总部位于郑州，由河南投资集团控股，是河南省属国有信托公司，并持有长城基金股权。", "founded": 1985}
 {"name": "长城新盛信托", "industries": ["other_finance", "asset_management"], "business": "不良资产相关信托、资金信托与资产证券化", "intro": "长城新盛信托是中国长城资产管理公司旗下的信托公司，围绕不良资产处置、重组等领域开展信托业务。"}
-{"name": "万向信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、家族信托、慈善信托与资产证券化", "intro": "万向信托是万向集团控股的民营信托公司，总部位于杭州，在慈善信托、自然保护类公益信托和家族信托方面开展业务。", "founded": 2012}
+{"name": "万向信托", "industries": ["other_finance", "asset_management"], "business": "资金信托、家族信托、慈善信托与资产证券化", "intro": "万向信托由中国万向控股有限公司控股，属“万向系”民营信托公司，总部位于杭州，在慈善信托、自然保护类公益信托和家族信托方面开展业务。", "founded": 2012}
 {"name": "国元信托", "industries": ["other_finance", "asset_management"], "business": "基础设施类资金信托、资产证券化与服务信托", "intro": "国元信托是安徽省属国有企业国元金融控股集团旗下的信托公司，总部位于合肥，业务以服务省内基础设施与实体企业为主。"}
 {"name": "中海信托", "industries": ["other_finance", "asset_management"], "business": "证券投资信托、资产证券化与能源产业信托", "intro": "中海信托成立于1988年，由中国海洋石油集团控股，总部位于上海，以证券类、资产证券化等信托业务为主。", "founded": 1988}
 {"name": "雪松国际信托", "industries": ["other_finance", "asset_management"], "business": "资金信托与财产信托", "intro": "公司前身为江西国际信托，后更名为中江国际信托，2019年雪松控股成为控股股东后改称雪松国际信托，注册地为南昌。"}

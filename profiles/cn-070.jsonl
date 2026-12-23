@@ -27,7 +27,7 @@
 {"name": "赛维时代", "industries": ["ecommerce", "fashion"], "business": "服饰、家居等自有品牌商品的跨境线上零售", "intro": "赛维时代主要通过亚马逊、沃尔玛等海外平台销售服装和非服饰类商品，拥有家居服品牌Ekouaer、男装品牌Coofandy等自有品牌。", "founded": 2012}
 {"name": "傲基股份", "industries": ["ecommerce", "furniture", "logistics"], "business": "家具家居类产品的跨境销售与海外物流服务", "intro": "傲基股份以跨境电商起步，通过亚马逊等海外平台销售自有品牌家具、家居及电动工具等产品，并向其他卖家提供大件商品的海外仓储物流服务。", "founded": 2010}
 {"name": "致欧科技", "industries": ["ecommerce", "furniture"], "business": "自有品牌家具、家居、宠物用品的研发与跨境销售", "intro": "致欧科技由宋川创办，主要通过亚马逊等平台向欧洲和北美消费者销售家居产品，旗下品牌有SONGMICS、VASAGLE和FEANDREA。", "founded": 2010}
-{"name": "通拓科技", "industries": ["ecommerce"], "business": "电子、家居等多品类商品的跨境出口零售", "intro": "通拓科技主要通过亚马逊、eBay、速卖通等第三方平台向海外消费者销售多品类商品，曾为上市公司华鼎股份的子公司。"}
+{"name": "通拓科技", "industries": ["ecommerce"], "business": "电子、家居等多品类商品的跨境出口零售", "intro": "通拓科技主要通过亚马逊、eBay、速卖通等第三方平台及自建平台TOMTOP向海外消费者销售多品类商品，曾属华鼎股份，后由华凯易佰收购。"}
 {"name": "华凯易佰", "industries": ["ecommerce"], "business": "汽车配件、家居、工业用品等商品的跨境出口零售", "intro": "华凯易佰前身为从事展馆设计的华凯创意，收购易佰网络后转以跨境电商为主业，通过亚马逊等平台销售商品，并向其他卖家提供运营服务。"}
 {"name": "跨境通", "industries": ["ecommerce"], "business": "跨境出口零售与母婴等商品的进口分销", "intro": "跨境通前身为服装企业百圆裤业，收购环球易购后转向跨境电商；其进口业务由子公司优壹电商经营，向国内渠道分销母婴等品类商品。"}
 {"name": "兰亭集势", "industries": ["ecommerce", "fashion"], "business": "服装等商品面向海外消费者的线上零售", "intro": "兰亭集势由郭去疾等人创办，是中国较早从事跨境出口零售的电商企业，以婚纱礼服定制销售起步，主要通过自营网站面向海外个人消费者。", "founded": 2007}

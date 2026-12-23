@@ -34,23 +34,23 @@
 {"name": "中信建投证券", "industries": ["securities", "asset_management"], "business": "投资银行、财富管理、机构交易与资产管理", "intro": "中信建投证券由中信证券与中国建银投资在重组华夏证券业务的基础上设立，以股权和债券承销业务见长，北京金控集团为第一大股东。", "founded": 2005}
 {"name": "东方证券", "industries": ["securities", "asset_management"], "business": "证券自营、资产管理、财富管理与投资银行", "intro": "东方证券是上海国资背景的证券公司，申能集团为第一大股东，以自营投资和资产管理见长，旗下设有东证资管，并为汇添富基金第一大股东。", "founded": 1998}
 {"name": "国信证券", "industries": ["securities", "asset_management"], "business": "财富管理与经纪、投资银行、投资交易与资产管理", "intro": "国信证券总部位于深圳，控股股东为深圳市投资控股有限公司，以“金太阳”交易平台服务个人投资者，并参股鹏华基金。", "founded": 1994}
-{"name": "兴业证券", "industries": ["securities", "asset_management"], "business": "财富管理、机构研究与销售、自营投资及海外业务", "intro": "兴业证券总部位于福州，为福建省国有资本控股的综合性证券公司，以证券研究和资产管理见长，控股兴证全球基金。"}
+{"name": "兴业证券", "industries": ["securities", "asset_management"], "business": "财富管理、机构研究与销售、自营投资及海外业务", "intro": "兴业证券总部位于福州，为福建省国有资本控股的综合性证券公司，以证券研究和资产管理见长，控股兴证全球基金。", "founded": 1991}
 {"name": "光大证券", "industries": ["securities", "asset_management"], "business": "财富管理、企业融资、机构客户与投资交易服务", "intro": "光大证券隶属中国光大集团，总部位于上海，旗下设有光大期货、光证资管和光大保德信基金，并在香港开展证券业务。", "founded": 1996}
 {"name": "平安证券", "industries": ["securities"], "business": "证券经纪与财富管理、投资银行、交易及资产管理", "intro": "平安证券是中国平安集团旗下的证券公司，依托集团客户资源和线上渠道开展零售经纪业务，在债券承销与交易领域亦有布局。", "founded": 1991}
 {"name": "国投证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、研究、资产管理与期货业务", "intro": "国投证券原名安信证券，总部位于深圳，是国家开发投资集团旗下国投资本的全资子公司，从事全牌照证券业务。", "founded": 2006}
-{"name": "华安证券", "industries": ["securities", "asset_management"], "business": "证券经纪、自营投资、投资银行与资产管理", "intro": "华安证券总部位于合肥，是安徽省属国有证券公司，营业网点以安徽为主，旗下设有华安期货，并参股华富基金。"}
+{"name": "华安证券", "industries": ["securities", "asset_management"], "business": "证券经纪、自营投资、投资银行与资产管理", "intro": "华安证券总部位于合肥，是安徽省属国有证券公司，营业网点以安徽为主，旗下设有华安期货，并参股华富基金。", "founded": 1991}
 {"name": "长江证券", "industries": ["securities", "asset_management"], "business": "证券经纪、融资融券、研究、投资银行与资产管理", "intro": "长江证券总部位于武汉，前身为湖北证券，研究业务在机构投资者中有较高认可度，旗下设有长江保荐、长江期货，并参股长信基金。", "founded": 1991}
-{"name": "方正证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资交易、资产管理、投资银行与研究", "intro": "方正证券总部位于长沙，隶属中国平安控股的新方正集团，以零售经纪和财富管理为主要业务，旗下设有方正中期期货和方正富邦基金。", "ownership": "private"}
+{"name": "方正证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资交易、资产管理、投资银行与研究", "intro": "方正证券总部位于长沙，隶属中国平安控股的新方正集团，以零售经纪和财富管理为主要业务，旗下设有方正中期期货和方正富邦基金。", "ownership": "private", "founded": 1988}
 {"name": "中泰证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资银行、资产管理与期货业务", "intro": "中泰证券原名齐鲁证券，总部位于济南，隶属山东能源集团，营业网点以山东为主，旗下控股万家基金和中泰期货。", "founded": 2001}
 {"name": "东吴证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资银行、投资交易与资产管理", "intro": "东吴证券总部位于苏州，控股股东为苏州国际发展集团，业务以江苏特别是苏州地区为重点，旗下设有东吴基金和东吴期货。", "founded": 1993}
 {"name": "国金证券", "industries": ["securities", "asset_management"], "business": "投资银行、财富管理、机构研究与自营投资", "intro": "国金证券总部位于成都，前身为成都证券，是民营资本控股的证券公司，投资银行和研究业务较有特色，曾推出互联网经纪产品“佣金宝”。", "founded": 1990}
 {"name": "西南证券", "industries": ["securities"], "business": "证券及期货经纪、投资银行、自营与资产管理", "intro": "西南证券总部位于重庆，由重庆市国有资本控股，是当地的综合性证券公司，并为银华基金的第一大股东。", "founded": 1999}
-{"name": "东北证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资银行、投资与销售交易、资产管理", "intro": "东北证券总部位于长春，吉林亚泰集团为第一大股东，旗下控股东方基金、渤海期货，并设有东证融汇资产管理公司。"}
+{"name": "东北证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资银行、投资与销售交易、资产管理", "intro": "东北证券总部位于长春，吉林亚泰集团为第一大股东，旗下控股东方基金、渤海期货，并设有东证融汇资产管理公司。", "founded": 1988}
 {"name": "华西证券", "industries": ["securities", "asset_management"], "business": "经纪及财富管理、信用业务、投资银行与资产管理", "intro": "华西证券总部位于成都，控股股东为泸州老窖集团，营业网点以四川为主，旗下设有华西期货和华西基金。"}
 {"name": "天风证券", "industries": ["securities", "asset_management"], "business": "证券经纪、投资银行、研究、自营与资产管理", "intro": "天风证券总部位于武汉，由湖北省属的宏泰集团控股，以证券研究业务为市场所知，并通过子公司开展私募股权投资和境外业务。", "founded": 2000}
-{"name": "国联民生证券", "industries": ["securities", "asset_management"], "business": "经纪及财富管理、投资银行、资产管理与证券投资", "intro": "国联民生证券由国联证券收购民生证券后更名而来，控股股东为无锡市国联发展集团，民生证券的加入增强了其投资银行业务，并控股国联基金。"}
+{"name": "国联民生证券", "industries": ["securities", "asset_management"], "business": "经纪及财富管理、投资银行、资产管理与证券投资", "intro": "国联民生证券由国联证券收购民生证券后更名而来，控股股东为无锡市国联发展集团，民生证券的加入增强了其投资银行业务，并控股国联基金。", "founded": 1992}
 {"name": "东兴证券", "industries": ["securities"], "business": "证券经纪、承销保荐、自营投资与资产管理", "intro": "东兴证券由中国东方资产管理公司发起设立，总部位于北京，营业网点在福建较为集中，旗下设有东兴基金和东兴期货。中金公司以换股方式对其吸收合并，股票已从上交所退市。", "founded": 2008}
-{"name": "第一创业证券", "industries": ["securities", "asset_management"], "business": "固定收益销售交易、资产管理、投资银行与经纪业务", "intro": "第一创业证券总部位于深圳，以固定收益业务和资产管理为特色，第一大股东为北京国有资本运营管理公司，旗下设有创金合信基金和一创投行。"}
+{"name": "第一创业证券", "industries": ["securities", "asset_management"], "business": "固定收益销售交易、资产管理、投资银行与经纪业务", "intro": "第一创业证券总部位于深圳，以固定收益业务和资产管理为特色，第一大股东为北京国有资本运营管理公司，旗下设有创金合信基金和一创投行。", "founded": 1993}
 {"name": "山西证券", "industries": ["securities", "asset_management"], "business": "财富管理、投资银行、资产管理与期货业务", "intro": "山西证券总部位于太原，由山西金融投资控股集团控股，营业网点以山西为主，旗下设有中德证券和格林大华期货。", "founded": 1988}
 {"name": "中原证券", "industries": ["securities"], "business": "证券经纪、信用业务、期货、投资银行与自营交易", "intro": "中原证券总部位于郑州，是注册于河南的法人证券公司，控股股东为河南投资集团，旗下设有中原期货，并在香港开展业务。", "founded": 2002}
 {"name": "西部证券", "industries": ["securities", "asset_management"], "business": "财富管理、自营投资、投资银行与资产管理", "intro": "西部证券总部位于西安，控股股东为陕西投资集团，营业网点以陕西为主，旗下设有西部期货并控股西部利得基金。", "founded": 2001}

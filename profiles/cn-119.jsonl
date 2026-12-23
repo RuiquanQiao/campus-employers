@@ -1,4 +1,4 @@
-{"name": "亚信集团", "industries": ["cybersecurity", "software"], "business": "终端安全、身份安全与威胁检测产品", "intro": "亚信集团的上市公司原名亚信安全，由亚信收购趋势科技中国业务后组建，以终端防病毒、云主机安全和威胁治理产品见长，客户以电信运营商为主。", "founded": 2015}
+{"name": "亚信集团", "industries": ["cybersecurity", "software"], "business": "运营商业务支撑软件、终端安全与威胁检测产品", "intro": "亚信集团原名亚信安全，由亚信收购趋势科技中国业务后组建，以终端防病毒、云主机安全和威胁治理产品起家，后控股亚信科技，业务扩展至电信运营商软件。", "founded": 2015}
 {"name": "微步在线", "industries": ["cybersecurity", "ai"], "business": "威胁情报、流量检测与终端检测响应产品", "intro": "微步在线由薛锋创办，以威胁情报社区X情报社区和威胁感知平台TDP为代表产品，向金融、能源等企业提供检测与响应服务。", "founded": 2015}
 {"name": "知道创宇", "industries": ["cybersecurity", "cloud"], "business": "云防护、网站安全监测与网络空间测绘", "intro": "知道创宇由赵伟创办，运营网络空间搜索引擎ZoomEye和漏洞社区Seebug，并提供“创宇盾”等网站云防护服务。", "founded": 2007}
 {"name": "长亭科技", "industries": ["cybersecurity", "software"], "business": "Web应用防火墙、漏洞管理与攻防服务", "intro": "长亭科技由清华大学蓝莲花战队成员等创办，代表产品为基于语义分析的“雷池”Web应用防火墙，后成为阿里云投资控股的企业。", "founded": 2014}
@@ -18,7 +18,7 @@
 {"name": "普元信息", "industries": ["software"], "business": "中间件、低代码平台与数据治理软件", "intro": "普元信息由刘亚东创办，以EOS低代码开发平台和数据中台产品为主，客户集中于银行、保险、制造和政务机构。", "founded": 2003}
 {"name": "博睿数据", "industries": ["software", "cloud"], "business": "应用性能监测与可观测性平台软件", "intro": "博睿数据由李凯、冯云彪等人创办，以网站和移动应用的用户体验监测起家，现提供一体化可观测平台Bonree ONE。", "founded": 2008}
 {"name": "开源中国", "industries": ["internet", "software"], "business": "开源技术社区与代码托管平台", "intro": "开源中国运营技术社区OSCHINA和代码托管平台Gitee（码云），后者供国内开发者与企业进行代码管理和协作。", "founded": 2008}
-{"name": "北森", "industries": ["software", "hr", "cloud"], "business": "人才测评、招聘与人力资源管理云软件", "intro": "北森由纪伟国、王朝晖创办，以人才测评业务起家，后发展为覆盖招聘、绩效、组织人事的人力资源云软件，校园招聘测评中较常见。"}
+{"name": "北森", "industries": ["software", "hr", "cloud"], "business": "人才测评、招聘与人力资源管理云软件", "intro": "北森由纪伟国、王朝晖创办，以人才测评业务起家，后发展为覆盖招聘、绩效、组织人事的人力资源云软件，校园招聘测评中较常见。", "founded": 2002}
 {"name": "Moka", "industries": ["software", "hr", "cloud"], "business": "招聘管理与人事管理云软件", "intro": "Moka由李国兴、赵欧伦创办，以招聘管理系统起步，后扩展至人事、薪酬与绩效管理，不少企业的校园招聘网申系统由其提供。", "founded": 2015}
 {"name": "销售易", "industries": ["software", "cloud"], "business": "销售、营销与服务一体化CRM云软件", "intro": "销售易由史彦泽创办，提供面向中大型企业的客户关系管理云服务，腾讯为其主要股东，产品与企业微信集成。", "founded": 2011}
 {"name": "纷享销客", "industries": ["software", "cloud"], "business": "连接型CRM与销售管理云软件", "intro": "纷享销客由罗旭创办，以移动销售管理软件起家，提供客户、渠道和订单管理功能，金蝶国际曾参与投资。", "founded": 2011}

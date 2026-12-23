@@ -26,7 +26,7 @@
 {"name": "京瓷中国", "industries": ["components", "electronics", "machinery"], "business": "精密陶瓷部件、电子元件、打印机与切削工具", "intro": "京瓷由稻盛和夫在日本京都创立，以精密陶瓷起家，业务涵盖半导体陶瓷封装、电容、打印复印设备和刀具；京瓷（中国）商贸负责其在中国的产品销售。"}
 {"name": "移远通信", "industries": ["telecom_equipment", "iot", "auto_parts"], "business": "蜂窝通信、定位、短距离等无线模组与天线", "intro": "移远通信由钱鹏鹤等人创办，是全球出货量居前的物联网蜂窝模组厂商，产品涵盖2G至5G、车规级、智能和卫星定位模组，用于汽车、支付终端和表计等。", "founded": 2010}
 {"name": "广和通", "industries": ["telecom_equipment", "iot"], "business": "物联网蜂窝无线通信模组及行业通信方案", "intro": "广和通以蜂窝通信模组为主业，在笔记本电脑内置蜂窝模组和支付终端模组领域占有较高份额，曾引入英特尔投资，并开发端侧AI模组与机器人方案。", "founded": 1999}
-{"name": "有方科技", "industries": ["telecom_equipment", "iot", "cloud"], "business": "物联网无线通信模组、终端与云基础设施产品", "intro": "有方科技以智能电网、智能表计等行业的无线通信模组起家，产品包括蜂窝模组和车联网终端，后增加云平台及算力服务器相关业务，总部位于深圳。", "founded": 2009}
+{"name": "有方科技", "industries": ["telecom_equipment", "iot", "cloud"], "business": "物联网无线通信模组、终端与云基础设施产品", "intro": "有方科技以智能电网、智能表计等行业的无线通信模组起家，产品包括蜂窝模组和车联网终端，后增加云平台及算力服务器相关业务，总部位于深圳。", "founded": 2006}
 {"name": "美格智能", "industries": ["telecom_equipment", "iot"], "business": "4G、5G智能模组、高算力模组与物联网终端", "intro": "美格智能原以精密模具为业，后转向无线通信，以集成操作系统与算力的智能模组见长，产品用于智能座舱、新零售、直播设备和机器人等场景。", "founded": 2007}
 {"name": "日海智能", "industries": ["telecom_equipment", "iot", "engineering"], "business": "物联网通信模组、通信机柜设备与通信工程服务", "intro": "日海智能以通信网络连接和机柜设备起家，后收购芯讯通和龙尚科技进入物联网模组领域，其中芯讯通后被出售；客户以通信运营商和设备商为主。"}
 {"name": "新大陆", "industries": ["payments", "iot", "software"], "business": "支付POS终端、条码识读设备、商户收单与行业软件", "intro": "新大陆由胡钢等人在福州创办，自主开发二维码识读芯片与引擎，生产支付终端，旗下国通星驿从事第三方支付收单，并承接数字政务和通信行业软件项目。", "founded": 1994}

@@ -16,7 +16,7 @@
 {"name": "中国电子科技集团公司第五十研究所", "industries": ["telecom_equipment", "defense", "research"], "business": "微波通信、雷达与特种电子设备研制", "intro": "中国电科五十所又称上海微波技术研究所，从事微波通信、专用无线通信和探测设备的研究与生产。"}
 {"name": "中国电子科技集团公司第五十四研究所", "industries": ["telecom_equipment", "aerospace", "defense", "research"], "business": "卫星通信、测控、导航与大型天线系统研制", "intro": "中国电科五十四所又称石家庄通信测控技术研究所，承担“中国天眼”馈源支撑等工程的研制，从事卫星通信与航天测控。", "founded": 1952}
 {"name": "中国电子科技集团公司第五十五研究所", "industries": ["semiconductor", "components", "defense", "research"], "business": "砷化镓、氮化镓、碳化硅器件与微系统研制", "intro": "中国电科五十五所又称南京电子器件研究所，从事固态功率器件、射频模块和光电显示器件研制，旗下有国博电子。", "founded": 1958}
-{"name": "中国电子科技集团公司第五十八研究所", "industries": ["semiconductor", "defense", "research"], "business": "集成电路设计、制版、制造与封装测试", "intro": "中国电科五十八所位于无锡，从事数字信号处理器、可编程逻辑器件等集成电路研制，并提供封装测试服务。", "founded": 1985}
+{"name": "中国电子科技集团公司第五十八研究所", "industries": ["semiconductor", "defense", "research"], "business": "集成电路设计、制版、制造与封装测试", "intro": "中国电科五十八所位于无锡，从事数字信号处理器、可编程逻辑器件等集成电路研制，并提供封装测试服务。"}
 {"name": "中国电子科技集团公司电子科学研究院", "industries": ["defense", "software", "research"], "business": "大型电子信息系统总体设计与顶层研究", "intro": "中国电科电子科学研究院是集团的系统总体研究单位，从事预警机等国家重大电子信息工程的总体设计与体系研究。", "founded": 1984}
 {"name": "中国电子科技集团公司航天信息应用技术重点实验室", "industries": ["aerospace", "telecom_equipment", "research"], "business": "航天测控、卫星数据传输与信息应用研究", "intro": "设在石家庄的中国电科重点实验室，从事航天测控通信、数据接收处理及卫星信息应用技术研究。"}
 {"name": "中电科芯片技术（集团）有限公司", "industries": ["semiconductor", "components", "defense"], "business": "模拟芯片、光电子、声表面波与微系统产品", "intro": "中电科芯片技术（集团）有限公司由中国电科在重庆的二十四、二十六、四十四所整合而成，涵盖模拟芯片、压电声光和光电三类专业。"}

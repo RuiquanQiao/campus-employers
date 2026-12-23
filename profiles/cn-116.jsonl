@@ -25,7 +25,7 @@
 {"name": "中国兵器工业第二一四研究所", "industries": ["semiconductor", "components", "defense", "research"], "business": "混合集成电路、微机电器件与微电子产品研制", "intro": "中国兵器工业第二一四研究所位于安徽蚌埠，从事微电子与微机电技术研究，生产混合集成电路和传感器件。"}
 {"name": "中国兵器工业第二一〇研究所", "industries": ["defense", "research", "consulting"], "business": "兵器科技信息、情报与发展战略研究", "intro": "中国兵器工业第二一〇研究所从事兵器领域的科技情报、信息资源、软科学研究和期刊出版工作。"}
 {"name": "中国兵器工业集团第五三研究所", "industries": ["materials", "defense", "testing", "research"], "business": "工程塑料、橡胶、复合材料与非金属材料研制", "intro": "中国兵器工业集团第五三研究所位于济南，从事非金属材料研究、标准物质研制和理化检测。"}
-{"name": "中国兵器工业集团第五二研究所", "industries": ["materials", "defense", "research"], "business": "装甲材料、金属材料与防护技术研究", "intro": "中国兵器工业集团第五二研究所从事金属及复合装甲材料、表面工程与材料检测技术研究，本部在包头，另有宁波、烟台等机构。"}
+{"name": "中国兵器工业集团第五二研究所", "industries": ["materials", "defense", "research"], "business": "装甲材料、金属材料与防护技术研究", "intro": "中国兵器工业集团第五二研究所从事金属及复合装甲材料、表面工程与材料检测技术研究，在宁波、包头和烟台设有科研机构。"}
 {"name": "中国兵器工业集团第五五研究所", "industries": ["defense", "research"], "business": "兵器领域的技术研究与产品研制", "intro": "中国兵器工业集团第五五研究所是中国兵器工业集团所属的科研单位，从事兵器领域的技术研究与产品研制，与同样称“第五十五研究所”的中国电子科技集团南京研究所并非同一单位。"}
 {"name": "兵器工业第二〇二研究所", "industries": ["defense", "machinery", "research"], "business": "火炮武器系统的研究与设计", "intro": "兵器工业第二〇二研究所又称西北机电工程研究所，从事自行火炮、高炮等火炮系统的总体设计与试验。"}
 {"name": "兵器工业第二〇三研究所", "industries": ["defense", "aerospace", "research"], "business": "战术导弹与制导武器系统研制", "intro": "兵器工业第二〇三研究所又称西安现代控制技术研究所，从事反坦克导弹等制导武器的总体设计与研制。"}
@@ -53,7 +53,7 @@
 {"name": "中国电子信息产业集团中国电子系统技术有限公司", "industries": ["engineering", "construction", "cloud", "software"], "business": "洁净室工程、政务云与数据治理服务", "intro": "中国电子系统技术有限公司隶属中国电子，从事半导体等高科技工业厂房洁净工程，以及现代数字城市和供热业务。"}
 {"name": "中国电子信息产业集团有限公司第十五研究所", "industries": ["software", "electronics", "research"], "business": "计算机与信息系统技术研究"}
 {"name": "中国软件评测中心", "industries": ["testing", "software", "research"], "business": "软件与信息系统测试、评估和认证服务", "intro": "中国软件评测中心隶属中国电子信息产业发展研究院（赛迪研究院），为政府和企业的信息系统、软件产品及智能网联产品提供第三方测评。", "founded": 1990}
-{"name": "武汉邮电科学研究院", "industries": ["telecom_equipment", "components", "research"], "business": "光通信技术研究与光通信设备、光纤研制", "intro": "武汉邮电科学研究院即烽火科技，1976年拉出中国较早的实用化光纤，现属中国信科集团，旗下有烽火通信和光迅科技。", "founded": 1974}
+{"name": "武汉邮电科学研究院", "industries": ["telecom_equipment", "components", "research"], "business": "光通信技术研究与光通信设备、光纤研制", "intro": "武汉邮电科学研究院1976年拉制出中国较早的实用化光纤，现属中国信科集团，为烽火科技集团的控股股东，旗下有烽火通信和光迅科技。", "founded": 1974}
 {"name": "电信科学技术研究院有限公司（大唐电信科技）", "industries": ["telecom_equipment", "semiconductor", "research"], "business": "移动通信标准、芯片与通信设备研发", "intro": "电信科学技术研究院又称大唐电信集团，提出TD-SCDMA第三代移动通信标准，现与武汉邮科院同属中国信科集团。", "founded": 1957}
 {"name": "中国联通研究院", "industries": ["telecom", "research", "ai"], "business": "通信网络、大数据与人工智能技术研究", "intro": "中国联通研究院是中国联通的技术研究机构，从事网络架构、5G与6G、算力网络和通信业务战略研究。"}
 {"name": "中国移动通信研究院", "industries": ["telecom", "research", "ai"], "business": "移动通信、网络与人工智能技术研究", "intro": "中国移动研究院是中国移动的技术研究机构，从事移动通信标准、云化无线接入网、物联网和人工智能研究。"}

@@ -17,7 +17,7 @@
 {"name": "申万菱信基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "申万菱信基金由申万宏源证券控股，日本三菱日联信托银行参股，总部位于上海，产品涵盖指数、量化、权益和固定收益基金。", "founded": 2004}
 {"name": "长城基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "长城基金总部位于深圳，长城证券为其第一大股东，产品涵盖货币、债券、权益和指数增强基金。", "founded": 2001}
 {"name": "财通基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "财通基金由财通证券等发起设立，总部位于上海，以参与上市公司定向增发的专户产品为主要特色，同时管理公募基金。", "founded": 2011}
-{"name": "浦银安盛基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "浦银安盛基金由上海浦东发展银行控股，法国安盛投资管理公司参股，总部位于上海，产品以货币、债券基金为主，兼有权益和指数基金。", "founded": 2007}
+{"name": "浦银安盛基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "浦银安盛基金由上海浦东发展银行控股，设立时引入法国安盛方面参股，已更名为浦银基金，总部位于上海，产品以货币、债券基金为主，兼有权益和指数基金。", "founded": 2007}
 {"name": "前海开源基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "前海开源基金注册于深圳前海，开源证券为其股东之一，实行员工持股，以主动权益和黄金、资源等主题产品为特色。", "founded": 2013}
 {"name": "民生加银基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "民生加银基金由中国民生银行控股，加拿大皇家银行参与发起，产品以债券基金为主，并管理权益类和基金中基金产品。", "founded": 2008}
 {"name": "国投瑞银基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "国投瑞银基金由国家开发投资集团旗下国投泰康信托与瑞银合资经营，总部位于深圳，管理有国投瑞银白银期货等特色产品。"}
@@ -35,7 +35,7 @@
 {"name": "汇丰晋信基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "汇丰晋信基金由汇丰环球投资管理与山西信托合资设立，总部位于上海，以主动权益投资为主，发行过国内较早的生命周期基金。", "founded": 2005}
 {"name": "中海基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "中海基金由中国海洋石油集团旗下的中海信托发起设立，总部位于上海，产品涵盖权益、债券和货币基金。", "founded": 2004}
 {"name": "宏利基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "泰达宏利基金已更名为宏利基金，原为天津泰达系企业与宏利金融的合资公司，后由加拿大宏利金融全资持有，总部位于北京。", "founded": 2002}
-{"name": "信达澳亚基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "信达澳亚基金已更名为信澳基金，由信达证券控股、澳大利亚方面股东参股，总部位于深圳，以新能源、科技等主动权益产品为市场所知。", "founded": 2006}
+{"name": "信达澳亚基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "信达澳亚基金原名信达澳银基金，由信达证券控股，设立时外方股东为澳大利亚联邦银行旗下公司，总部位于深圳，以新能源、科技等主动权益产品为市场所知。", "founded": 2006}
 {"name": "西部利得基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "西部利得基金由西部证券控股，总部位于上海，以固定收益、量化和指数增强产品为主要业务。", "founded": 2010}
 {"name": "方正富邦基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "方正富邦基金由方正证券控股，中国台湾地区的富邦证券投资信托公司参股，总部位于北京，产品涵盖指数、债券和货币基金。", "founded": 2011}
 {"name": "金鹰基金", "industries": ["asset_management"], "business": "公募基金与专户资产管理", "intro": "金鹰基金总部位于广州，产品涵盖主动权益、可转债、债券和货币基金，是广东较早成立的公募基金管理公司之一。", "founded": 2002}

@@ -13,12 +13,12 @@
 {"name": "华中数控", "industries": ["robotics", "machinery"], "business": "数控系统、伺服驱动、工业机器人与智能产线", "intro": "华中数控源自华中科技大学的数控技术成果，位于武汉，主要产品为“华中8型”等数控系统，旗下重庆华数机器人从事工业机器人业务。", "founded": 1994, "ownership": "private"}
 {"name": "广州数控", "industries": ["robotics", "machinery"], "business": "机床数控系统、伺服驱动与电机、工业机器人", "intro": "广州数控以“GSK”为品牌，是国内主要的机床数控系统生产企业之一，产品用于车床、铣床和加工中心，并生产工业机器人和全电动注塑机。", "founded": 1991}
 {"name": "杰瑞股份", "industries": ["machinery", "oil_gas", "power_equipment"], "business": "压裂、固井、天然气压缩设备与油气工程技术服务", "intro": "杰瑞股份位于烟台，由矿山设备配件贸易起步，发展为油气装备企业，产品包括电驱压裂设备和燃气轮机发电机组，业务遍及中东、北美等市场。", "founded": 1999}
-{"name": "天奇股份", "industries": ["machinery", "robotics", "battery"], "business": "汽车总装自动化输送线与废旧锂电池回收利用", "intro": "天奇股份位于无锡，以汽车制造用物流输送装备起家，业务延伸到风电铸件、报废汽车拆解装备和锂电池回收，并布局人形机器人应用。"}
-{"name": "音飞储存", "industries": ["machinery", "logistics", "robotics"], "business": "自动化立体仓库、高精密货架与穿梭车系统", "intro": "音飞储存位于南京，由货架制造商发展为智能仓储系统集成商，产品包括立体库货架、四向穿梭车和堆垛机，用于电商、制造和冷链等行业。", "founded": 2002, "ownership": "state"}
+{"name": "天奇股份", "industries": ["machinery", "robotics", "battery"], "business": "汽车总装自动化输送线与废旧锂电池回收利用", "intro": "天奇股份位于无锡，以汽车制造用物流输送装备起家，业务延伸到风电铸件、报废汽车拆解装备和锂电池回收，并布局人形机器人应用。", "founded": 1984}
+{"name": "音飞储存", "industries": ["machinery", "logistics", "robotics"], "business": "自动化立体仓库、高精密货架与穿梭车系统", "intro": "音飞储存位于南京，由货架制造商发展为智能仓储系统集成商，产品包括立体库货架、四向穿梭车和堆垛机，用于电商、制造和冷链等行业。", "ownership": "state"}
 {"name": "东杰智能", "industries": ["machinery", "logistics", "robotics"], "business": "智能物流输送、立体仓储与机械式停车设备", "intro": "东杰智能起步于太原，主要为汽车、工程机械等行业提供自动化输送和涂装生产线，旗下常州海登从事涂装系统业务。", "founded": 1995}
 {"name": "易事特", "industries": ["power_equipment", "battery", "solar"], "business": "UPS电源、光伏逆变器、储能系统和充电桩", "intro": "易事特位于东莞松山湖，以不间断电源起家，业务扩展到数据中心配套、光伏逆变器、储能和充电设施，产品以“EAST”为品牌。", "founded": 1989, "ownership": "state"}
 {"name": "济南二机床", "industries": ["machinery"], "business": "大型机械压力机、自动化冲压线和数控龙门铣床", "intro": "济南二机床是大型冲压设备制造商，为汽车厂提供伺服冲压线和高速冲压线，曾为福特汽车的美国工厂供货，并生产重型数控龙门镗铣床。", "founded": 1937}
-{"name": "合锻智能", "industries": ["machinery", "nuclear"], "business": "液压机、机械压力机、色选机与聚变装置部件", "intro": "合锻智能位于合肥，由合肥锻压机床厂发展而来，产品用于汽车冲压、复合材料成型等，旗下中科光电生产色选机，并参与聚变堆真空室制造。"}
+{"name": "合锻智能", "industries": ["machinery", "nuclear"], "business": "液压机、机械压力机、色选机与聚变装置部件", "intro": "合锻智能位于合肥，由合肥锻压机床厂发展而来，产品用于汽车冲压、复合材料成型等，旗下中科光电生产色选机，并参与聚变堆真空室制造。", "founded": 1951}
 {"name": "亚威股份", "industries": ["machinery"], "business": "数控折弯机、转塔冲床、激光切割机和卷板加工线", "intro": "亚威股份位于扬州江都，主要生产金属板材加工设备，产品包括数控折弯机、数控转塔冲床、平板及管材激光切割机和自动化生产线。", "founded": 1956}
 {"name": "邦德激光", "industries": ["machinery"], "business": "光纤激光切割机与激光切割自动化设备", "intro": "邦德激光总部位于济南，以“Bodor”为品牌，专注于金属板材和管材的光纤激光切割设备，产品销往全球多个国家和地区。", "founded": 2008}
 {"name": "兰石重装", "industries": ["machinery", "nuclear"], "business": "炼化加氢反应器、煤化工气化炉和核氢能源容器", "intro": "兰石重装是兰州兰石集团旗下的上市公司，主要制造大型压力容器，用于炼油、煤化工、核能和氢能，并生产快锻液压机组与板式换热器。", "founded": 1953}
