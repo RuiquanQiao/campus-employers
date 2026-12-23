@@ -1,6 +1,6 @@
 {
  "updated": "2026-12-23",
- "version": "2026-12-22T18:14:55Z",
+ "version": "2026-12-23T03:59:09Z",
  "countries": [
   {
    "code": "cn",
@@ -9,7 +9,7 @@
    "system": 1057,
    "logos": 4465,
    "intros": 7483,
-   "sha": "d8f20662dbbe"
+   "sha": "6cca8909e4a3"
   },
   {
    "code": "au",
@@ -18,7 +18,7 @@
    "system": 431,
    "logos": 3225,
    "intros": 3739,
-   "sha": "767499102cf2"
+   "sha": "9da8427be209"
   },
   {
    "code": "sg",
@@ -27,7 +27,7 @@
    "system": 101,
    "logos": 516,
    "intros": 583,
-   "sha": "c3c1e210102a"
+   "sha": "bf33abf837fe"
   },
   {
    "code": "hk",
@@ -36,7 +36,7 @@
    "system": 45,
    "logos": 321,
    "intros": 390,
-   "sha": "48a126c9cea9"
+   "sha": "599bdcf46de2"
   },
   {
    "code": "gb",
@@ -45,7 +45,7 @@
    "system": 548,
    "logos": 3803,
    "intros": 4064,
-   "sha": "84c87f362a17"
+   "sha": "36b07ada3018"
   },
   {
    "code": "us",
@@ -54,7 +54,7 @@
    "system": 1307,
    "logos": 4762,
    "intros": 5132,
-   "sha": "e82cd9fcddbb"
+   "sha": "18c4d74fb23c"
   },
   {
    "code": "jp",
@@ -63,7 +63,7 @@
    "system": 58,
    "logos": 3360,
    "intros": 3628,
-   "sha": "4993be2da695"
+   "sha": "2ce286e31508"
   },
   {
    "code": "de",
@@ -72,7 +72,7 @@
    "system": 247,
    "logos": 3733,
    "intros": 3984,
-   "sha": "dfc638e82b85"
+   "sha": "9ed7a3a612cc"
   }
  ],
  "industries": {

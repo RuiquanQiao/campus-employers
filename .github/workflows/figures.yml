@@ -1,0 +1,35 @@
+# The listed employers' figures, every Monday: yearly reports, market values, then the site's data. No AI.
+name: figures
+on:
+  schedule: [{cron: "20 21 * * 0"}]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: figures
+jobs:
+  figures:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: python scripts/finance.py --all
+      - run: python scripts/caps.py
+      - name: Nothing went missing
+        run: |
+          python - <<'P'
+          import json, subprocess
+          for f, k in (("data/finance.json", "revenue"), ("data/caps.json", "cap")):
+              old = json.loads(subprocess.check_output(["git", "show", "HEAD:" + f]))
+              now = json.load(open(f, encoding="utf-8"))
+              a, b = (sum(k in v for v in x.values()) for x in (old, now))
+              print(f, a, "->", b)
+              assert b > 0.95 * a, f"{f}: a source answered only in part; nothing is published"
+          P
+      - run: python scripts/build_site.py
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/finance.json data/caps.json docs/data
+          git diff --cached --quiet || (git commit -qm "chore: figures of the listed employers updated" && git push)

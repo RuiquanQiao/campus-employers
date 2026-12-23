@@ -2058,7 +2058,8 @@
 "full_name": "株式会社岩手銀行",
 "aliases": [
 "岩手銀行",
-"岩銀"
+"岩銀",
+"The Bank of Iwate"
 ],
 "nature": "jp.company",
 "industry": "Banking & Financial Services",
@@ -14102,7 +14103,8 @@
 "name": "ACKG",
 "full_name": "株式会社ACKグループ",
 "aliases": [
-"ACKグループ"
+"ACKグループ",
+"Oriental Consultants Holdings"
 ],
 "nature": "jp.company",
 "industry": "Real Estate, Construction & Engineering",
@@ -20223,7 +20225,8 @@
 "aliases": [
 "アダストリア",
 "Global Work",
-"niko and..."
+"niko and...",
+"AND ST HD"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -20256,7 +20259,8 @@
 "full_name": "株式会社ユナイテッドアローズ",
 "aliases": [
 "ユナイテッドアローズ",
-"UA"
+"UA",
+"Tabaya Holdings"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -23557,7 +23561,8 @@
 "aliases": [
 "ゲオ",
 "2nd STREET",
-"セカンドストリート"
+"セカンドストリート",
+"2nd RETAILING"
 ],
 "nature": "jp.company",
 "industry": "Consumer & Retail",
@@ -96735,7 +96740,8 @@
 "name": "GMO Research & AI",
 "full_name": "GMOリサーチ&AI株式会社",
 "aliases": [
-"GMOリサーチ"
+"GMOリサーチ",
+"GMO Product Platform"
 ],
 "nature": "jp.company",
 "industry": "Professional Services",
@@ -108192,7 +108198,8 @@
 "name": "CEC",
 "full_name": "株式会社シーイーシー",
 "aliases": [
-"シーイーシー"
+"シーイーシー",
+"Computer Engineering & Consulting"
 ],
 "nature": "jp.company",
 "industry": "Technology",
@@ -108798,7 +108805,9 @@
 {
 "name": "CIJ",
 "full_name": "株式会社CIJ",
-"aliases": [],
+"aliases": [
+"Computer Institute of Japan"
+],
 "nature": "jp.company",
 "industry": "Technology",
 "sub": "System integrator (independent)",
@@ -110001,7 +110010,7 @@
 "cities": [
 "Tokyo"
 ],
-"listed": "TSE 5261",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "https://career.photosynth.co.jp/",

@@ -11,6 +11,7 @@ import hashlib
 import json
 import sys
 import time
+import urllib.parse
 from pathlib import Path
 
 sys.path[:0] = [str(Path(__file__).resolve().parent)]
@@ -91,6 +92,9 @@ def main() -> int:
     f = ROOT / "dist" / "logos.json"   # scripts/logos_pick.py: homepage -> its picture in docs/logos/
     logos = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
     fin = json.loads((ROOT / "data" / "finance.json").read_text(encoding="utf-8"))
+    cf = ROOT / "data" / "caps.json"   # scripts/caps.py: the market values, later than the yearly reports' and for more exchanges
+    for k, v in (json.loads(cf.read_text(encoding="utf-8")) if cf.exists() else {}).items():
+        fin[k] = {**(fin.get(k) or {}), **v}
     wf = ROOT / "data" / "wikidata.json"
     wd = json.loads(wf.read_text(encoding="utf-8")) if wf.exists() else {}
     names = {x[0]: (x[1], x[2]) for x in (y.split("\t") for y in (ROOT / "data" / "industries.tsv").read_text(encoding="utf-8").splitlines())
@@ -103,7 +107,8 @@ def main() -> int:
         for r in recs:
             item = (wd.get(f"{f.stem}:{r['name']}") or {}).get("item")
             r["logo"] = (logos.get(r.get("website") or "") or logos.get(r.get("campus_site") or "")
-                         or logos.get(f"https://www.wikidata.org/wiki/{item}", ""))
+                         or logos.get(f"https://www.wikidata.org/wiki/{item}")
+                         or logos.get("https://baike.baidu.com/item/" + urllib.parse.quote(r["name"]), ""))
         group_logos(recs, marks)
         enrich(recs, f.stem, fin, wd, names)
         rows = [[r.get(k) or ([] if k in LISTS else {} if k == "facts" else "") for k in FIELDS]

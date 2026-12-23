@@ -42009,7 +42009,8 @@
 "name": "California Water Service",
 "full_name": "",
 "aliases": [
-"Cal Water"
+"Cal Water",
+"Watermark Utilities"
 ],
 "nature": "us.company",
 "industry": "Energy, Utilities & Materials",
@@ -55436,7 +55437,8 @@
 "name": "Lincoln Financial Group",
 "full_name": "Lincoln Financial Group",
 "aliases": [
-"林肯金融"
+"林肯金融",
+"Lincoln National Corporation"
 ],
 "nature": "us.company",
 "industry": "Banking & Financial Services",
@@ -74261,7 +74263,8 @@
 "name": "Modine Manufacturing",
 "full_name": "Modine Manufacturing Company",
 "aliases": [
-"Modine"
+"Modine",
+"Modexus Solutions"
 ],
 "nature": "us.company",
 "industry": "Technology",
@@ -85956,7 +85959,9 @@
 {
 "name": "Amwell",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"American Well Corporation"
+],
 "nature": "us.company",
 "industry": "Healthcare & Life Sciences",
 "sub": "Virtual care",

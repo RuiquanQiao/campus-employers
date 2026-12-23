@@ -571,7 +571,9 @@
 {
 "name": "第四范式",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"范式智能"
+],
 "nature": "cn.private",
 "industry": "人工智能与机器人",
 "sub": "企业级人工智能",
@@ -15993,7 +15995,9 @@
 {
 "name": "威海市商业银行",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"威海银行"
+],
 "nature": "cn.state_finance",
 "industry": "银行",
 "sub": "城商行",
@@ -32218,7 +32222,9 @@
 {
 "name": "中国石化炼化工程",
 "full_name": "中国石化炼化工程(集团)股份有限公司",
-"aliases": [],
+"aliases": [
+"中石化炼化工程"
+],
 "nature": "cn.central_soe",
 "industry": "央企",
 "sub": "工程设计施工",
@@ -58063,7 +58069,9 @@
 {
 "name": "希望教育",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"希教国际控股"
+],
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "民办教育",
@@ -59790,7 +59798,9 @@
 {
 "name": "飞鹤",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"中国飞鹤"
+],
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "乳制品",
@@ -63281,7 +63291,9 @@
 {
 "name": "利郎",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"中国利郎"
+],
 "nature": "cn.private",
 "industry": "消费、零售与服务业",
 "sub": "男装",
@@ -108154,7 +108166,8 @@
 "full_name": "爱普生（中国）有限公司",
 "aliases": [
 "Epson",
-"精工爱普生"
+"精工爱普生",
+"Seiko Epson"
 ],
 "nature": "cn.foreign",
 "industry": "外企（科技与工业）",
@@ -118934,7 +118947,9 @@
 {
 "name": "嘉和生物",
 "full_name": "嘉和生物药业有限公司",
-"aliases": [],
+"aliases": [
+"亿腾嘉和"
+],
 "nature": "cn.private",
 "industry": "医药与医疗",
 "sub": "创新药",
@@ -121826,7 +121841,8 @@
 "full_name": "华润凤凰医疗控股有限公司",
 "aliases": [
 "凤凰医疗",
-"凤凰医疗集团有限公司"
+"凤凰医疗集团有限公司",
+"华润医疗"
 ],
 "nature": "cn.private",
 "industry": "医药与医疗",
@@ -126594,7 +126610,8 @@
 "name": "映客",
 "full_name": "",
 "aliases": [
-"映客直播"
+"映客直播",
+"映宇宙"
 ],
 "nature": "cn.private",
 "industry": "互联网",
@@ -129057,7 +129074,8 @@
 "full_name": "",
 "aliases": [
 "百融云-W",
-"Baiguo"
+"Baiguo",
+"百融智能"
 ],
 "nature": "cn.private",
 "industry": "互联网",
@@ -156616,7 +156634,9 @@
 {
 "name": "西安民生集团",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"供销大集"
+],
 "nature": "cn.local_soe",
 "industry": "地方国企",
 "sub": "零售",
@@ -207796,7 +207816,7 @@
 "上海",
 "深圳"
 ],
-"listed": "纳斯达克 RYM",
+"listed": "",
 "scale": "",
 "funding": "",
 "campus_site": "",
@@ -216409,7 +216429,9 @@
 {
 "name": "儒意影视",
 "full_name": "",
-"aliases": [],
+"aliases": [
+"中国儒意"
+],
 "nature": "cn.private",
 "industry": "通信运营、传媒与教育",
 "sub": "影视",
@@ -218052,7 +218074,9 @@
 {
 "name": "天立教育",
 "full_name": "天立教育国际控股有限公司",
-"aliases": [],
+"aliases": [
+"天立国际控股"
+],
 "nature": "cn.private",
 "industry": "通信运营、传媒与教育",
 "sub": "民办教育",
