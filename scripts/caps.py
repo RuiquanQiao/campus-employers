@@ -3,17 +3,20 @@
     python scripts/caps.py          # every employer with a listing: data/caps.json
     python scripts/caps.py --odd    # and print the listings whose quoted name is another company's (renamed, or a wrong code)
 
-Tencent's quote page (qt.gtimg.cn: Shanghai, Shenzhen, Beijing, Hong Kong, New York, London, Tokyo) and the ASX's own
-(Sydney). An employer gets the value only when the quoted company bears its name. A value is a day's: scripts/build_site.py
+Tencent's quote page (qt.gtimg.cn: Shanghai, Shenzhen, Beijing, Hong Kong, New York, London, Tokyo), Naver's (Seoul) and
+the exchanges' own (Sydney, Toronto, Wellington; Euronext in Paris, Amsterdam and Milan: admitted shares x closing price). An employer gets the value only when the quoted company bears its name. A value is a day's: scripts/build_site.py
 writes its date beside it. An exchange that doesn't answer leaves the values read before.
 """
 from __future__ import annotations
 
 import concurrent.futures as cf
+import csv
+import io
 import json
 import re
 import sys
 import time
+import unicodedata
 import urllib.request
 from pathlib import Path
 
@@ -43,14 +46,24 @@ def codes(listed: str) -> list[str]:
             out.append("jp" + m.group(1))
         elif m := re.search(r"ASX[\s:：]+([A-Z0-9]{3})\b", part):
             out.append("au" + m.group(1))
+        elif m := re.search(r"(?:KRX|KOSPI|KOSDAQ|KONEX)\D{0,3}(\d[0-9A-Z]{5})\b", part):
+            out.append("kr" + m.group(1))
+        elif m := re.search(r"TSX(?:[ -]?V)?[\s:：]+([A-Z][A-Z0-9.\-]{0,8})\b", part):
+            out.append("ca" + m.group(1).replace("-", "."))
+        elif m := re.search(r"NZX[\s:：]+([A-Z0-9]{3})\b", part):
+            out.append("nz" + m.group(1))
+        elif m := re.search(r"(?:Euronext(?: Growth)? Milan|Borsa Italiana|Borsa)[\s:：]+([A-Z0-9]{2,6})\b", part):
+            out.append("it" + m.group(1))
+        elif m := re.search(r"(?:Euronext(?: Growth| Access)?(?: Paris| Amsterdam)?)[\s:：]+([A-Z0-9]{2,6})\b", part):
+            out.append("eu" + m.group(1))
     return list(dict.fromkeys(out))
 
 
-def get(url: str) -> bytes:
+def get(url: str, data: bytes | None = None, kind: str = "application/x-www-form-urlencoded") -> bytes:
     for wait in (0, 2, 5):
         time.sleep(wait)
         try:
-            with urllib.request.urlopen(urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0"}), timeout=20) as r:
+            with urllib.request.urlopen(urllib.request.Request(url, data, {"User-Agent": "Mozilla/5.0", **({"Content-Type": kind} if data else {})}), timeout=30) as r:
                 return r.read()
         except OSError:
             continue
@@ -87,16 +100,70 @@ def asx(code: str) -> dict[str, dict]:
     return {code: {"cap": round(num(d["marketCap"])), "cap_currency": "AUD", "cap_date": time.strftime("%Y-%m-%d"), "names": [d.get("displayName") or ""]}} if num(d.get("marketCap")) > 0 else {}
 
 
+def seoul(part: list[str]) -> dict[str, dict]:
+    try:
+        rows = json.loads(get("https://polling.finance.naver.com/api/realtime/domestic/stock/" + ",".join(c[2:] for c in part)) or b"{}").get("datas") or []
+    except ValueError:
+        return {}
+    return {"kr" + d["itemCode"]: {"cap": round(num(d.get("marketValueFullRaw"))), "cap_currency": "KRW", "cap_date": d["localTradedAt"][:10], "names": [d.get("stockName") or ""]} for d in rows if num(d.get("marketValueFullRaw")) > 0}
+
+
+def toronto(code: str) -> dict[str, dict]:
+    q = {"query": "query getQuoteBySymbol($symbol: String) { getQuoteBySymbol(symbol: $symbol) { name MarketCap datetime } }", "variables": {"symbol": code[2:]}}
+    try:
+        d = (json.loads(get("https://app-money.tmx.com/graphql", json.dumps(q).encode(), "application/json") or b"{}").get("data") or {}).get("getQuoteBySymbol") or {}
+    except ValueError:
+        return {}
+    return {code: {"cap": round(num(d["MarketCap"])), "cap_currency": "CAD", "cap_date": (d.get("datetime") or time.strftime("%Y-%m-%d"))[:10], "names": [d.get("name") or ""]}} if num(d.get("MarketCap")) > 0 else {}
+
+
+def wellington(codes_: list[str]) -> dict[str, dict]:
+    page, out = get("https://www.nzx.com/markets/NZSX").decode("utf-8", "replace"), {}
+    for c, body in re.findall(r'"code":"([A-Z0-9]{3})","type":"E"(.{0,900}?"capitalisation":\d+)', page):
+        cap, name, day = int(body.rsplit(":", 1)[1]), re.search(r'"issuerName":("(?:[^"\\]|\\.)*")', body), re.search(r'"lastUpdatedAt":"([\d-]{10})', body)
+        if "nz" + c in codes_ and cap and name and day:
+            out["nz" + c] = {"cap": cap, "cap_currency": "NZD", "cap_date": day.group(1), "names": [json.loads(name.group(1))]}
+    return out
+
+
+def euronext(codes_: list[str]) -> dict[str, dict]:
+    """The day's list gives symbol, ISIN and closing price; a security's own page the number of shares admitted."""
+    mics = {"Euronext Paris": "XPAR", "Euronext Amsterdam": "XAMS", "Euronext Milan": "MTAA", "Euronext Growth Paris": "ALXP", "Euronext Growth Milan": "EXGM"}
+    form = b"args[fe_type]=csv&args[fe_layout]=ver&args[fe_decimal_separator]=.&args[fe_date_format]=d/m/Y"
+    text, rows = get("https://live.euronext.com/en/pd_es/data/stocks/download?mics=dm_all_stock", form).decode("utf-8-sig", "replace"), {}
+    for f in csv.reader(io.StringIO(text), delimiter=";"):
+        market = next((m for m in mics if len(f) > 14 and m in f[3].split(", ")), "") or (len(f) > 14 and next((m for m in mics if f[3].startswith(m)), ""))
+        code = ("it" if "Milan" in market else "eu") + f[2] if market else ""   # LR is Legrand in Paris, Landi Renzo in Milan
+        if code in codes_ and f[4] == "EUR" and num(f[13]) > 0:
+            rows.setdefault(code, (f[0], f[1], mics[market], num(f[13]), f[14]))
+
+    def one(code: str) -> dict[str, dict]:
+        name, isin, mic, price, day = rows[code]
+        t = re.sub(r"<[^>]*>|\s+", " ", get(f"https://live.euronext.com/en/ajax/getFactsheetInfoBlock/STOCK/{isin}-{mic}/fs_tradinginfo_block").decode("utf-8", "replace"))
+        m, d = re.search(r"Admitted shares\s+([\d,]+)", t), day.split("/")
+        shares = int(m.group(1).replace(",", "")) if m else 0
+        return {code: {"cap": round(shares * price), "cap_currency": "EUR", "cap_date": "-".join(d[::-1]), "names": [name]}} if shares and len(d) == 3 else {}
+
+    out: dict[str, dict] = {}
+    with cf.ThreadPoolExecutor(4) as ex:
+        for x in ex.map(one, rows):
+            out.update(x)
+    return out
+
+
 def plain(s: object) -> str:
-    s = re.sub(r"[(（].*?[)）]", "", str(s or "")).casefold()
+    s = unicodedata.normalize("NFKD", re.sub(r"[(（].*?[)）]", "", str(s or "")))
+    s = unicodedata.normalize("NFC", re.sub(r"[\u0300-\u036f]", "", s)).casefold()   # L'Oréal, quoted as L'OREAL
+    s = re.sub(r"\b(class [a-c] )?(subordinate|non-|multiple )?\s*voting shares$", "", s)
+    s = re.sub(r"\bbco\b", "banco", re.sub(r"\bbca\b", "banca", re.sub(r"\bet\b|\band\b", "&", s)))
     s = re.sub(r"^\*?s?\*?st(?=[\u4e00-\u9fff])", "", s)   # an exchange's warning mark: *ST超华
-    s = re.sub(r"\b(the|incorporated|inc|corporation|corp|company|co|limited|ltd|plc|holdings?|group|llc|sa|nv|ag|se|class [a-c]|com)\b\.?", " ", s)
-    return re.sub(r"[\W_]+", "", re.sub(r"(股份)?有限(责任)?公司|控股|集团|股份|-sw$|-w$|-s$", "", s))
+    s = re.sub(r"\b(the|incorporated|inc|corporation|corp|company|co|limited|ltd|plc|holdings?|group|llc|sa|nv|ag|se|spa|bv|class [a-c]|com)\b\.?", " ", s)
+    return re.sub(r"[\W_]+", "", re.sub(r"(股份)?有限(责任)?公司|주식회사|㈜|控股|集团|股份|-sw$|-w$|-s$", "", s))
 
 
 def same(names: list, quoted: list) -> bool:
     a, b = {plain(x) for x in names} - {""}, {plain(x) for x in quoted} - {""}
-    return any(x == y or (min(len(x), len(y)) >= (2 if re.search(r"[\u4e00-\u9fff]", x + y) else 4) and (x.startswith(y) or y.startswith(x))) for x in a for y in b)
+    return any(x == y or (min(len(x), len(y)) >= (2 if re.search(r"[\u4e00-\u9fff\uac00-\ud7a3]", x + y) else 4) and (x.startswith(y) or y.startswith(x))) for x in a for y in b)
 
 
 def main() -> int:
@@ -104,11 +171,14 @@ def main() -> int:
     recs = [(f.stem, r, codes(r.get("listed") or "")) for f in sorted((ROOT / "dist").glob("??.json")) for r in json.loads(f.read_text(encoding="utf-8"))]
     recs = [x for x in recs if x[2]]
     every = sorted({c for _, _, cs in recs for c in cs})
-    ten, au = [c for c in every if c[:2] != "au"], [c for c in every if c[:2] == "au"]
+    of = {m: [c for c in every if c[:2] == m] for m in ("au", "kr", "ca", "nz", "eu", "it")}
+    ten = [c for c in every if c[:2] not in of]
     got: dict[str, dict] = {}
     with cf.ThreadPoolExecutor(4) as ex:
-        for x in [*ex.map(tencent, [ten[i:i + 60] for i in range(0, len(ten), 60)]), *ex.map(asx, au)]:
+        for x in [*ex.map(tencent, [ten[i:i + 60] for i in range(0, len(ten), 60)]), *ex.map(asx, of["au"]), *ex.map(toronto, of["ca"]), *ex.map(seoul, [of["kr"][i:i + 50] for i in range(0, len(of["kr"]), 50)])]:
             got.update(x)
+    got.update(wellington(of["nz"]))
+    got.update(euronext([*of["eu"], *of["it"]]))
     old = json.loads(OUT.read_text(encoding="utf-8")) if OUT.exists() else {}
     fin = json.loads((ROOT / "data" / "finance.json").read_text(encoding="utf-8"))   # matched there by its registered name
     out, odd = {}, []

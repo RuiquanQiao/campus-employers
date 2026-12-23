@@ -1,0 +1,3 @@
+Employers that belong in kr/pro and are not yet written:
+- Mid-sized accounting firms beyond the largest ten, tax corporations, appraisal corporations
+- Mid-sized law firms (Lin, D'Light, LKB, Hyun) and patent firms

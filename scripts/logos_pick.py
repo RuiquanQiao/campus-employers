@@ -156,6 +156,8 @@ def main() -> int:
                 at = domain(u if "google.com/s2" in p["url"] else p["url"])
                 hosts[d["webp"]].add(at.split(".")[0] if at in own else domain(u).split(".")[0])   # a CDN is no owner
     generic = {w for w, o in owners.items() if len(o) >= 3 and len(hosts[w]) >= 3}
+    wrong = {x.split("\t")[0] for x in (ROOT / "data" / "logos-not.txt").read_text(encoding="utf-8").splitlines()}
+    generic |= {w for w in owners if hashlib.sha1(base64.b64decode(w)).hexdigest()[:12] in wrong}   # judged by eye
     out = ROOT / "docs" / "logos"
     out.mkdir(parents=True, exist_ok=True)
     chosen, why = {}, collections.Counter()

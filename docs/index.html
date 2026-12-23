@@ -207,15 +207,15 @@ const T = {
     loading: "正在加载数据…", failed: "数据加载失败，请刷新页面重试。",
     d: { full_name: "全称", aliases: "别名", parent: "上级单位", cities: "招聘城市", scale: "规模", facts: "实力数据",
          hires: "招聘类型", roles: "常见岗位", system: "招聘系统", notes: "申请条件" },
-    sort: { "": "默认排序", cap: "市值由高到低", revenue: "营业收入由高到低", employees: "员工人数由多到少", founded: "成立时间由早到晚" },
-    pt: { listed: "上市情况", cap: "市值", revenue: "营业收入", employees: "员工人数", standing: "行业地位", growth: "营收增幅", profit: "净利润", assets: "总资产", founded: "成立年份" },
+    sort: { "": "默认排序", cap: "市值或估值由高到低", revenue: "营业收入由高到低", employees: "员工人数由多到少", founded: "成立时间由早到晚" },
+    pt: { listed: "上市情况", cap: "市值", valuation: "估值", funding: "融资阶段", revenue: "营业收入", employees: "员工人数", standing: "行业地位", growth: "营收增幅", profit: "净利润", assets: "总资产", founded: "成立年份" },
     trend: { fast: "营收高速增长", steady: "营收稳步增长", flat: "营收基本持平", down: "营收下滑" }, loss: "亏损",
     group: "以下经营数据为所属集团数据", undated: "未注明日期", asOf: d => d.length === 4 ? `${d} 年` : `截至 ${d}`, onYear: "较上年",
     by: (a) => `经营数据来源：${a}`, eastmoney: "东方财富",
-    footFigures: "实力数据中，上市公司的经营数据取自东方财富收录的年度报告，其他雇主取自 Wikidata，部分数据可能滞后数年，均以所标日期为准；市值取自各交易所延时行情，每周更新一次，为所标日期的数值。营收走势依据最近一个完整年度营业收入较上年的增幅划分：20% 及以上为高速增长，5% 至 20% 为稳步增长，-5% 至 5% 为基本持平，-5% 及以下为下滑；净利润为负时标注“亏损”。按金额排序时，不同币种按近似汇率折算。",
+    footFigures: "实力数据中，上市公司的经营数据取自东方财富收录的年度报告，其他雇主取自 Wikidata、百度百科及公开发布的企业榜单，来源见各雇主详情，部分数据可能滞后数年，均以所标日期为准；估值为榜单或融资报道所载数值，并非市场价格；市值取自各交易所延时行情，每周更新一次，为所标日期的数值。营收走势依据最近一个完整年度营业收入较上年的增幅划分：20% 及以上为高速增长，5% 至 20% 为稳步增长，-5% 至 5% 为基本持平，-5% 及以下为下滑；净利润为负时标注“亏损”。按金额排序时，不同币种按近似汇率折算。",
     foot1: "雇主名单、行业与介绍由 AI 依据行业知识整理，可能存在错漏；官网与招聘官网均由程序打开页面核实，未经核实的网址不予显示。招聘系统已识别的招聘官网，可在 Resume Studio 中直接扫描岗位。",
     foot2: (d) => `数据更新于 ${d}。如发现错漏，请在 <a href="${REPO}/issues">GitHub Issues</a> 提交；完整数据见 <a href="${REPO}/tree/main/dist">dist 目录</a>。`,
-    countries: { cn: "中国大陆", au: "澳大利亚", sg: "新加坡", hk: "中国香港", gb: "英国", us: "美国", jp: "日本", de: "德国" },
+    countries: { cn: "中国大陆", au: "澳大利亚", sg: "新加坡", hk: "中国香港", gb: "英国", us: "美国", jp: "日本", de: "德国", ca: "加拿大", nz: "新西兰", fr: "法国", nl: "荷兰", it: "意大利", kr: "韩国" },
     nature: { "cn.central_soe": "央企", "cn.local_soe": "地方国企", "cn.state_finance": "国有金融", "cn.private": "民营企业",
       "cn.foreign": "外资及合资", "cn.public": "事业单位", "cn.university": "高校及科研院所", "cn.civil": "党政机关",
       company: "企业", state: "国有企业", government: "政府机构", research: "高校及科研机构", nonprofit: "非营利组织" },
@@ -232,15 +232,15 @@ const T = {
     loading: "Loading data…", failed: "The data could not be loaded. Reload the page to try again.",
     d: { full_name: "Registered name", aliases: "Also known as", parent: "Parent", cities: "Hiring cities",
          scale: "Size", facts: "Strength", hires: "Hires", roles: "Typical roles", system: "Recruiting system", notes: "Eligibility" },
-    sort: { "": "Default order", cap: "Market value, high to low", revenue: "Revenue, high to low", employees: "Employees, most first", founded: "Founded, earliest first" },
-    pt: { listed: "Listing", cap: "Market value", revenue: "Revenue", employees: "Employees", standing: "Standing", growth: "Revenue growth", profit: "Net profit", assets: "Total assets", founded: "Founded" },
+    sort: { "": "Default order", cap: "Market value or valuation, high to low", revenue: "Revenue, high to low", employees: "Employees, most first", founded: "Founded, earliest first" },
+    pt: { listed: "Listing", cap: "Market value", valuation: "Valuation", funding: "Funding", revenue: "Revenue", employees: "Employees", standing: "Standing", growth: "Revenue growth", profit: "Net profit", assets: "Total assets", founded: "Founded" },
     trend: { fast: "Revenue growing fast", steady: "Revenue growing steadily", flat: "Revenue flat", down: "Revenue declining" }, loss: "loss-making",
     group: "Figures are the parent group's", undated: "Date not stated", asOf: d => d.length === 4 ? d : `as of ${d}`, onYear: "on the year before",
     by: (a) => `Source of the figures: ${a}`, eastmoney: "Eastmoney",
-    footFigures: "Listed companies' figures come from their annual reports as carried by Eastmoney, other employers' from Wikidata; some are several years old, so read each with its date. Market value comes from the exchanges' delayed quotes, renewed once a week, and is that of the date shown. The revenue trend follows the last full year's revenue against the year before: 20% or more is growing fast, 5% to 20% growing steadily, -5% to 5% flat, -5% or less declining; “loss-making” means net profit was negative. Sorting by amount converts currencies at approximate rates.",
+    footFigures: "Listed companies' figures come from their annual reports as carried by Eastmoney, other employers' from Wikidata, Baidu Baike and published rankings, named in each employer's details; some are several years old, so read each with its date. A valuation is the one a ranking or a report of a funding round gives, not a market price. Market value comes from the exchanges' delayed quotes, renewed once a week, and is that of the date shown. The revenue trend follows the last full year's revenue against the year before: 20% or more is growing fast, 5% to 20% growing steadily, -5% to 5% flat, -5% or less declining; “loss-making” means net profit was negative. Sorting by amount converts currencies at approximate rates.",
     foot1: "The employer list, industries and introductions are compiled by AI from industry knowledge and may contain mistakes; every homepage and careers site was opened and checked by a script, and no unverified address is shown. Careers sites whose recruiting system is identified can be scanned directly in Resume Studio.",
     foot2: (d) => `Updated ${d}. Report an error in <a href="${REPO}/issues">GitHub Issues</a>; the full data is in the <a href="${REPO}/tree/main/dist">dist folder</a>.`,
-    countries: { cn: "Mainland China", au: "Australia", sg: "Singapore", hk: "Hong Kong SAR", gb: "United Kingdom", us: "United States", jp: "Japan", de: "Germany" },
+    countries: { cn: "Mainland China", au: "Australia", sg: "Singapore", hk: "Hong Kong SAR", gb: "United Kingdom", us: "United States", jp: "Japan", de: "Germany", ca: "Canada", nz: "New Zealand", fr: "France", nl: "Netherlands", it: "Italy", kr: "South Korea" },
     nature: { "cn.central_soe": "Central SOE", "cn.local_soe": "Local SOE", "cn.state_finance": "State-owned finance",
       "cn.private": "Private", "cn.foreign": "Foreign & JV", "cn.public": "Public institution", "cn.university": "University & research",
       "cn.civil": "Government", company: "Company", state: "State-owned", government: "Government", research: "University & research",
@@ -356,7 +356,7 @@ function fillSelects() {
 // ---------------------------------------------------------------- how strong an employer is: `facts`, and the words for it
 const CURRENCY_ZH = { CNY: "元", USD: "美元", HKD: "港元", EUR: "欧元", GBP: "英镑", JPY: "日元", AUD: "澳元", SGD: "新加坡元", KRW: "韩元", CHF: "瑞士法郎", TWD: "新台币", CAD: "加元", INR: "印度卢比" };
 // approximate US dollars to one unit, for putting rows in order only: never shown, and not kept up to date
-const USD_ROUGHLY = { USD: 1, CNY: 0.14, HKD: 0.128, EUR: 1.15, GBP: 1.33, JPY: 0.0065, AUD: 0.66, SGD: 0.77, KRW: 0.0007, CHF: 1.25, TWD: 0.032, CAD: 0.72, INR: 0.0115 };
+const USD_ROUGHLY = { USD: 1, CNY: 0.14, HKD: 0.128, EUR: 1.15, GBP: 1.33, JPY: 0.0065, AUD: 0.66, SGD: 0.77, KRW: 0.0007, CHF: 1.25, TWD: 0.032, CAD: 0.72, NZD: 0.58, INR: 0.0115 };
 const STANDING = {   // id: 中文, English (as in Resume Studio's jobhunt/strength.py)
   global500: ["《财富》世界 500 强", "Fortune Global 500"], little_giant: ["专精特新“小巨人”", "National “Little Giant” firm"],
   single_champion: ["制造业单项冠军", "Manufacturing Single Champion"], sp500: ["标普 500 成份股", "S&P 500"], ftse100: ["富时 100 成份股", "FTSE 100"],
@@ -365,7 +365,7 @@ const STANDING = {   // id: 中文, English (as in Resume Studio's jobhunt/stren
   211: ["211 工程", "Project 211"], russell_group: ["罗素大学集团", "Russell Group"], group_of_eight: ["澳大利亚八校联盟", "Group of Eight"],
   ivy_league: ["常春藤联盟", "Ivy League"], big_four: ["四大会计师事务所", "Big Four"], mbb: ["MBB 战略咨询", "MBB"], magic_circle: ["魔术圈律所", "Magic Circle"],
 };
-const FIGURES = ["cap", "revenue", "employees", "profit", "assets", "growth"];
+const FIGURES = ["cap", "valuation", "revenue", "employees", "profit", "assets", "growth"];
 
 // 423701834000, CNY → 4,237 亿元 / CNY 423.7 billion
 function money(v, cur) {
@@ -383,10 +383,12 @@ function revenueTrend(growth, profit) {
 
 // a point in words: { v: its value, d: its date }, null when the employer has none
 function point(o, k) {
-  const f = o.facts || {}, at = v => ({ v, d: f.period || "" });
+  const f = o.facts || {}, at = v => ({ v, d: (f.src && f.src[k] || [f.period])[0] || "" });   // a figure from a published list has its own period
   switch (k) {
     case "listed": return o.listed ? { v: o.listed } : null;
     case "cap": return f.cap && f.cap_currency ? { v: money(f.cap, f.cap_currency), d: f.cap_date || "" } : null;
+    case "valuation": return f.valuation && f.valuation_currency ? at(money(f.valuation, f.valuation_currency)) : null;
+    case "funding": return f.funding ? at(f.funding) : null;
     case "revenue": case "profit": case "assets": return f[k] != null && f.currency ? at(money(f[k], f.currency)) : null;
     case "employees": return f.employees ? at(fmt(f.employees) + (lang === "zh" ? " 人" : "")) : null;
     case "growth": return f.growth == null ? null : at((f.growth > 0 ? "+" : "") + f.growth + "%");
@@ -396,7 +398,7 @@ function point(o, k) {
 }
 // the points a row shows, the most telling first: four, and its standing whatever else there is. Growth is in the trend.
 function topPoints(o) {
-  const all = ["listed", "cap", "revenue", "employees", "standing", "profit", "founded"].map(k => [k, point(o, k)]).filter(x => x[1]);
+  const all = ["listed", "cap", "valuation", "revenue", "employees", "funding", "standing", "profit", "founded"].map(k => [k, point(o, k)]).filter(x => x[1]);
   return all.filter(([k], i) => i < 4 || k === "standing");
 }
 const isGroup = f => !!(f && f.group && FIGURES.some(k => f[k] != null));
@@ -423,20 +425,27 @@ function figuresPage(f) {
   return [t().eastmoney, /^(SH|SZ|BJ)$/.test(m) && /^\d+$/.test(c) ? `${base}pc_hsf10/pages/index.html?type=web&code=${m}${c}`
     : m === "HK" && /^\d+$/.test(c) ? `${base}PC_HKF10/pages/home/index.html?type=web&code=${c}` : `${base}pc_usf10/pages/index.html?type=web&code=${encodeURIComponent(c)}`];
 }
+const SOURCES = { "baike.baidu.com": ["百度百科", "Baidu Baike"], "wikipedia.org": ["维基百科", "Wikipedia"] };
+function sourceName(u) {
+  const host = (/^https?:\/\/([^/]+)/.exec(u) || ["", ""])[1].replace(/^www\./, "");
+  const k = Object.keys(SOURCES).find(x => host === x || host.endsWith("." + x));
+  return k ? SOURCES[k][lang === "zh" ? 0 : 1] : host;
+}
 function figureGrid(o) {
-  const f = o.facts || {}, pts = ["listed", "cap", "revenue", "growth", "profit", "assets", "employees", "founded", "standing"].map(k => [k, point(o, k)]).filter(x => x[1]);
+  const f = o.facts || {}, pts = ["listed", "cap", "valuation", "funding", "revenue", "growth", "profit", "assets", "employees", "founded", "standing"].map(k => [k, point(o, k)]).filter(x => x[1]);
   if (!pts.length) return "";
-  const src = FIGURES.some(k => f[k] != null) && figuresPage(f);
+  const own = f.src || {}, src = [FIGURES.some(k => f[k] != null && !own[k]) && figuresPage(f), ...Object.values(own).map(([, u]) => [sourceName(u), u])]
+    .filter(x => x && /^https?:/.test(x[1])).filter((x, i, a) => a.findIndex(y => y[1] === x[1]) === i);
   const date = (k, p) => FIGURES.includes(k) ? `<span>${esc((k === "growth" ? t().onYear + (lang === "zh" ? "，" : ", ") : "") + (p.d ? t().asOf(p.d) : t().undated))}</span>` : "";
   return (isGroup(f) ? `<div class="ced-str-group">${esc(t().group)}</div>` : "")
     + `<dl class="ced-figs">${pts.map(([k, p]) => `<div${k === "standing" ? ' class="wide"' : ""}><dt>${esc(t().pt[k])}</dt><dd><b>${esc(p.v)}</b>${date(k, p)}</dd></div>`).join("")}</dl>`
-    + (src ? `<div class="ced-figs-by">${t().by(`<a href="${esc(src[1])}" target="_blank" rel="noopener">${esc(src[0])}</a>`)}</div>` : "");
+    + (src.length ? `<div class="ced-figs-by">${t().by(src.map(([n, u]) => `<a href="${esc(u)}" target="_blank" rel="noopener">${esc(n)}</a>`).join(lang === "zh" ? "、" : ", "))}</div>` : "");
 }
 
 // what a row is ordered by, larger first; null when it hasn't the figure
 function sortKey(o, by) {
   const f = o.facts || {}, usd = (v, c) => v != null && USD_ROUGHLY[c] ? v * USD_ROUGHLY[c] : null;
-  return by === "cap" ? (f.cap ? usd(f.cap, f.cap_currency) : null) : by === "revenue" ? usd(f.revenue, f.currency)
+  return by === "cap" ? (f.cap ? usd(f.cap, f.cap_currency) : f.valuation ? usd(f.valuation, f.valuation_currency) : null) : by === "revenue" ? usd(f.revenue, f.currency)
     : by === "employees" ? f.employees || null : by === "founded" && f.founded ? -f.founded : null;
 }
 
@@ -453,7 +462,7 @@ function filter() {
     const rank = o => (o.name.toLowerCase() === w || (o.aliases || []).some(a => a.toLowerCase() === w)) ? 0 : o.name.toLowerCase().startsWith(w) ? 1 : 2;
     rows = rows.map((o, i) => [rank(o), i, o]).sort((a, b) => a[0] - b[0] || a[1] - b[1]).map(x => x[2]);
   } else {   // those with figures first, the list's own order otherwise
-    const has = o => { const f = o.facts || {}; return f.cap || f.revenue != null || f.employees; };
+    const has = o => { const f = o.facts || {}; return f.cap || f.valuation || f.revenue != null || f.employees; };
     rows = [...rows.filter(has), ...rows.filter(o => !has(o))];
   }
   shown = PAGE;

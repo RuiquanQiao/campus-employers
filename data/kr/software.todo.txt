@@ -1,0 +1,3 @@
+Employers that belong in kr/software and are not yet written:
+- Group IT arms (Doosan Digital Innovation, AK, SeAH, Daesang, Samyang), Ssangyong Information & Communications
+- Smaller KOSDAQ software and security firms, Korean offices of foreign software firms (Fujitsu, NTT Data, Siemens Digital Industries Software)

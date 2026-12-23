@@ -25,12 +25,18 @@ unless someone already works there. This list is meant to be that someone.
 
 | Where | Employers | Careers site confirmed | Recruiting system known |
 |---|---|---|---|
-| Mainland China (`cn`) | 7,485 | 1,936 | 1,057 |
+| Mainland China (`cn`) | 8,112 | 2,603 | 1,438 |
 | Australia (`au`) | 3,742 | 2,203 | 431 |
 | United States (`us`) | 5,132 | 4,335 | 1,307 |
 | United Kingdom (`gb`) | 4,064 | 3,126 | 548 |
 | Japan (`jp`) | 3,628 | 3,185 | 58 |
 | Germany (`de`) | 3,984 | 3,155 | 247 |
+| South Korea (`kr`) | 2,097 | 736 | 59 |
+| France (`fr`) | 2,024 | 780 | 192 |
+| Canada (`ca`) | 2,015 | 1,238 | 494 |
+| Italy (`it`) | 1,983 | 571 | 140 |
+| Netherlands (`nl`) | 1,807 | 697 | 185 |
+| New Zealand (`nz`) | 1,040 | 567 | 94 |
 | Singapore (`sg`) | 583 | 366 | 101 |
 | Hong Kong (`hk`) | 390 | 180 | 45 |
 
@@ -66,6 +72,13 @@ may apply from the pages of 41 German employers first confirmed from search resu
 programme after all (a
 script cannot reopen browser-read pages, so their quotes are not in the counts above). 62 of the 263 still refuse
 the browser too (bot checks, or sites open only from inside Japan); they stay unconfirmed.
+
+**The six countries added last** (South Korea, France, Canada, Italy, the Netherlands, New Zealand; 2026-12-24) have had
+only the first steps: the employers, their homepages, owners, headquarters and the kinds of graduate hiring were
+written by a language model from what it knows. Every homepage was then opened by a script, those whose domain no longer
+exists or belongs to someone else were removed, the introductions of the employers that have a Wikipedia article were compared with it, and the
+doubtful entries were looked up one by one. Whether each one has a graduate or intern programme has not been checked on
+its own site, as it was for the countries above, and no careers site was found for many.
 
 How the check runs: `scripts/checks.py split <cc>` cuts a country into batches; `scripts/grad_pages.py` opens each
 employer's careers and graduate pages with no AI and keeps the sentences about an intake and about eligibility; an
@@ -116,8 +129,17 @@ writes the first good one to `docs/logos/`, at most 96 px, named by its content.
 or pirated video gives none. Employers left without one are looked for on their own careers site
 (`logos.py fetch --careers`) and, for large Chinese ones, as the icon of the App Store app that bears exactly their
 name (`scripts/logos_apps.py`), then in the file Wikidata names (`scripts/logos_wikidata.py`). A subsidiary with none takes its group's mark; `data/logos-groups.tsv` says by hand
-where the mark of a group is when its own site gave none. 26,313 of 29,008 employers have one (6,288 of 7,485 in
+where the mark of a group is when its own site gave none. 36,423 of 40,601 employers have one (6,532 of 8,112 in
 mainland China, where most of the rest have no homepage in the list). The logos are their owners' trademarks and are here only to identify the employers.
+
+**Figures.** Listed companies' come from their published filings (`scripts/finance.py`), with market value from the
+exchanges' delayed quotes (`scripts/caps.py`: mainland China, Hong Kong, the US, UK, Australia, Japan, Germany,
+Singapore, South Korea, Canada, New Zealand and Euronext's Paris, Amsterdam and Milan). For the others
+`scripts/figures.py` keeps what a published ranking, a report of a funding round or the company's card in Baidu Baike
+says, each with its period and page (`data/figures.tsv`, `src` in `docs/data/`): a name must match the employer's own
+exactly, two sources more than three times apart cancel each other, and nothing is estimated. Baidu Baike's revenues were compared
+with 752 listed companies' own reports first: 702 were within the difference of a year, 50 were not (most of another
+year, about 2% a wrong unit). 11563 of 40601 employers have a figure; the rest say nothing rather than guess.
 
 ## One employer
 
@@ -148,8 +170,8 @@ mainland China, where most of the rest have no homepage in the list). The logos 
 | `sources` | where each fact was read |
 | `checked` | the month the careers site was last confirmed |
 | `industries` | in `docs/data/` only: 1–4 ids of `data/industries.tsv`, the main one first; `industry` there is the main one's name. Ownership (央企, 地方国企…) is `nature`, never an industry |
-| `business`, `intro` | in `docs/data/` only: what it does in one phrase, and an introduction. Written by a language model from the employer's homepage text and general knowledge (`PROFILE_BRIEF.md`; kept in `profiles/`), not checked line by line: a mistake is worth an issue |
-| `facts` | in `docs/data/` only: `code`, `employees`, `period`, `currency`, `revenue`, `profit`, `assets`, `growth`, `cap` with its currency and date, from listed companies' published filings (`scripts/finance.py`); for the others, where Wikidata (CC0) has them, from the employer's own item, given in `item` (`scripts/wiki.py`); `founded` and `standing` from the profile; `group`: the figures are its parent group's |
+| `business`, `intro` | in `docs/data/` only: what it does in one phrase, and an introduction. Written by a language model from the employer's homepage text and general knowledge (`PROFILE_BRIEF.md`; kept in `profiles/`), then compared with Baidu Baike or Wikipedia where the employer has an article (about 6,200 in mainland China, 4,600 in the six countries added last): a mistake is worth an issue |
+| `facts` | in `docs/data/` only: `code`, `employees`, `period`, `currency`, `revenue`, `profit`, `assets`, `growth`, `cap` with its currency and date, from listed companies' published filings (`scripts/finance.py`); for the others, where Wikidata (CC0) has them, from the employer's own item, given in `item` (`scripts/wiki.py`); `valuation`, `funding` and other figures of unlisted ones from published lists, `src` giving each its period and page (`scripts/figures.py`); `founded` and `standing` from the profile; `group`: the figures are its parent group's |
 | `logo` | in `docs/data/` only: its picture's file name in `docs/logos/`, `""` when none was found |
 | `website` | the employer's official homepage, where the careers site is looked for |
 | `site_candidates` | careers addresses found or believed but not yet confirmed, best first |

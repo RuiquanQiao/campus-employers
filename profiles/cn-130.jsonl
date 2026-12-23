@@ -1,0 +1,631 @@
+{"name": "太平洋建设", "industries": ["construction", "real_estate"], "business": "公路、市政、水利等基础设施的投资与建设", "intro": "太平洋建设由严介和创办，以公路、市政、水利等基础设施的投资建设为主业，是民营建筑企业中规模较大的一家。", "founded": 1995}
+{"name": "苏商建设", "industries": ["construction"], "business": "基础设施与市政工程的投资、建设", "intro": "苏商建设集团由太平洋建设创始人严介和创办，总部位于上海，承接公路、市政和水利工程，并从事房地产开发，属民营建筑企业。", "founded": 2013}
+{"name": "新希望集团", "industries": ["agriculture", "food", "real_estate", "chemicals"], "business": "饲料、养殖、乳业、食品，以及地产、化工与投资", "intro": "新希望集团由刘永好等人创办，以饲料起家，旗下有新希望六和、新乳业等上市公司，业务从农牧食品延伸至地产、化工与金融投资。", "founded": 1982}
+{"name": "浙商中拓", "industries": ["trading", "logistics"], "business": "钢铁、矿石、能源化工等大宗商品的供应链集成服务", "intro": "浙商中拓是浙江省交通投资集团控股的上市公司，为制造业和工程企业提供钢材、矿石、煤炭、有色金属等大宗商品的采购、仓储物流与配送服务。", "founded": 1999}
+{"name": "亨通集团", "industries": ["telecom_equipment", "power_equipment", "components"], "business": "光纤光缆、电力电缆、海洋通信与海洋能源装备", "intro": "亨通集团总部位于苏州吴江，从光缆、电缆制造起家，产品覆盖光纤通信、智能电网与海底光缆，旗下上市公司为亨通光电。", "founded": 1991}
+{"name": "浪潮信息", "industries": ["cloud", "electronics", "ai"], "business": "通用服务器、AI 服务器、存储设备的研发、生产与销售", "intro": "浪潮信息是浪潮集团旗下的上市公司，主营通用服务器、人工智能服务器和存储产品，客户包括互联网公司、运营商和政企机构。", "founded": 1998}
+{"name": "新华联合冶金", "industries": ["steel"], "business": "钢铁冶炼与钢材轧制", "intro": "河北新华联合冶金控股集团位于沧州渤海新区，是覆盖烧结、炼铁、炼钢、热轧和冷轧的民营钢铁企业集团，旗下有沧州中铁装备制造材料有限公司等企业。"}
+{"name": "富冶集团", "industries": ["metals"], "business": "阴极铜冶炼及金、银等贵金属和硫酸的综合回收", "intro": "富冶集团位于杭州富阳，以铜冶炼为主业，主要产品是阴极铜，并在冶炼过程中回收金、银等稀贵金属和硫酸。", "founded": 1958}
+{"name": "其亚集团", "industries": ["metals", "solar", "power"], "business": "氧化铝、电解铝、炭素、工业硅与多晶硅的生产", "intro": "其亚集团以铝业起家，业务包括炭素、发电、氧化铝和电解铝，在新疆准东建有电解铝基地和高纯多晶硅项目。", "founded": 1990}
+{"name": "鑫达钢铁", "industries": ["steel"], "business": "钢铁冶炼、带钢等钢材的生产与销售", "intro": "河北鑫达钢铁集团位于唐山迁安，是当地的民营钢铁联合企业，从事炼铁、炼钢和轧材。", "founded": 2002}
+{"name": "新长江集团", "industries": ["steel", "shipping", "real_estate"], "business": "钢铁生产、港口物流、能源与地产等多元业务", "intro": "江苏新长江实业集团位于江阴夏港，由当地的村办企业发展而来，以钢铁为主业，兼营港口物流、地产等。"}
+{"name": "江铃集团", "industries": ["auto", "auto_parts"], "business": "轻型商用车、皮卡、新能源汽车及汽车零部件的制造", "intro": "江铃汽车集团总部位于南昌，旗下上市公司江铃汽车生产轻卡、皮卡和福特品牌车型，集团还经营新能源汽车、专用车与零部件业务。", "founded": 1947}
+{"name": "潞安矿业集团", "industries": ["coal", "chemicals"], "business": "煤炭的开采、洗选与销售", "intro": "潞安矿业集团位于山西长治，前身为潞安矿务局，以煤炭开采为主业，现属潞安化工集团，旗下上市公司为潞安环能。", "founded": 1959}
+{"name": "永荣控股", "industries": ["chemicals", "textiles", "logistics"], "business": "己内酰胺、锦纶切片、锦纶长丝的生产，兼营物流贸易", "intro": "永荣控股集团总部位于福州，围绕锦纶产业链布局己内酰胺、尼龙切片与民用锦纶丝，在莆田等地设有石化和化纤基地。", "founded": 1979}
+{"name": "盛隆冶金", "industries": ["steel"], "business": "热轧带肋钢筋、高速线材、热轧卷板等钢材的生产", "intro": "盛隆冶金位于广西防城港，是一家沿海布局的民营钢铁联合企业，产品包括螺纹钢、线材和热轧板卷。", "founded": 2003}
+{"name": "福建广源再生资源", "industries": ["environment", "trading"], "business": "废旧物资回收加工、生活垃圾环卫与餐厨垃圾处理", "intro": "福建广源再生资源回收有限公司位于福州，从事再生资源的分拣加工与销售，并承接生活垃圾环卫一体化和餐厨垃圾资源化处置业务。", "founded": 2013}
+{"name": "方大钢铁", "industries": ["steel"], "business": "建筑用钢、弹簧扁钢等钢材的冶炼与轧制", "intro": "江西方大钢铁集团隶属辽宁方大集团，由原南昌钢铁改制而来，旗下有方大特钢、九江钢铁、萍安钢铁等生产企业。", "founded": 1959}
+{"name": "多弗集团", "industries": ["conglomerate", "trading", "textiles"], "business": "制造业、贸易、投资、航空与文旅地产等多元业务", "intro": "多弗集团由雅洁锁业发展而来，业务涉及智能制造、贸易、投资与文旅地产，控股恒天海龙和民生国际两家上市公司。"}
+{"name": "川威集团", "industries": ["steel", "metals", "logistics"], "business": "含钒抗震钢筋等钢材及钒钛产品的生产，兼营物流、水泥", "intro": "川威集团前身是内江威远的钢铁厂，主要生产基地在四川威远，产品有含钒钢筋和钒制品，并涉足物流、水泥等业务。", "founded": 1929}
+{"name": "心里程集团", "industries": ["electronics", "education", "trading"], "business": "电子产品精密制造、教育信息化与产业投资", "intro": "心里程控股集团由彭国远创立，总部位于深圳，业务包括精密智能制造、智慧校园解决方案和投资置业。", "founded": 2007}
+{"name": "中电控股", "industries": ["power", "nuclear", "wind"], "business": "香港的发电与供电，以及中国内地、澳大利亚、印度的电力业务", "intro": "中电控股是香港两家电力公司之一的母公司，由嘉道理家族持股，在内地投资大亚湾核电站及风电、光伏等电力项目。", "founded": 1901}
+{"name": "恒信汽车", "industries": ["retail", "auto"], "business": "乘用车销售、维修保养与汽车金融等服务", "intro": "恒信汽车集团总部位于武汉，经营多个汽车品牌的授权经销店，提供新车销售、维修保养和二手车服务。"}
+{"name": "港陆钢铁", "industries": ["steel"], "business": "热轧卷板、带钢等钢材的生产与销售", "intro": "港陆钢铁位于唐山遵化，是集炼铁、炼钢、轧钢于一体的民营钢铁联合企业。", "founded": 2002}
+{"name": "创新新材", "industries": ["metals", "materials"], "business": "铝合金棒材、板带箔、铝杆线缆及型材的生产与销售", "intro": "创新新材的主要经营主体是位于山东邹平的创新金属，从事铝合金加工，产品用于消费电子、汽车、建筑和电力电缆。"}
+{"name": "中农集团", "industries": ["trading", "agriculture", "chemicals"], "business": "化肥、农药、种子等农业生产资料的进口、生产与分销", "intro": "中国农业生产资料集团隶属中华全国供销合作总社，经营化肥、农药和种子，承担国家化肥进口与储备业务。", "founded": 1982}
+{"name": "厦门路桥工程物资", "industries": ["trading", "building_materials"], "business": "钢材、水泥等大宗物资的贸易、仓储与供应链服务", "intro": "厦门路桥工程物资是厦门路桥建设集团的全资子公司，由工程物资供应起步，业务以钢材等大宗商品贸易为主，并提供仓储、加工配送等钢铁产业链服务。", "founded": 1994}
+{"name": "远大控股", "industries": ["trading", "agriculture"], "business": "能源化工、金属、农产品等大宗商品贸易，以及生物农药等", "intro": "远大产业控股以大宗商品贸易为主，商品涵盖塑料原料、液体化工、橡胶、金属和农产品，并发展油脂与生物农业业务。", "founded": 1994}
+{"name": "海科控股", "industries": ["oil_gas", "chemicals", "battery"], "business": "石油炼制、特种化学品、锂电池电解液溶剂与医药原料", "intro": "海科控股位于山东东营，由炼油业务起家，旗下上市公司海科新源生产碳酸酯类电解液溶剂，集团还从事特种化学品与医药原料生产。", "founded": 1988}
+{"name": "湖北农业发展集团", "industries": ["agriculture", "food", "trading"], "business": "粮食收储与流通、种业、农产品加工和农业产业投资", "intro": "湖北农业发展集团是湖北省属国有独资企业，与湖北农垦集团合署管理，从事现代种业、种养殖、农产品加工与贸易，旗下有上市公司润农节水。", "founded": 2021}
+{"name": "天津华北集团", "industries": ["metals"], "business": "铜杆、铜线等铜材的加工与销售", "intro": "天津华北集团位于天津，以铜材加工为主业，产品供应电线电缆等行业。", "founded": 1979}
+{"name": "兴华财富集团", "industries": ["steel"], "business": "钢铁冶炼与钢材生产，兼营钢铁电商、地产与矿产开发", "intro": "兴华财富集团由退役军人陈茂春于 1985 年创办，以钢铁冶炼为主业，兼营地产、矿产和码头仓储，旗下中联钢信从事钢铁电商业务。", "founded": 1985}
+{"name": "金纶高纤", "industries": ["textiles", "chemicals"], "business": "聚酯及涤纶短纤、长丝的生产与销售", "intro": "金纶高纤位于福州长乐，从事聚酯熔体直纺，主要产品是涤纶短纤和涤纶长丝。", "founded": 2003}
+{"name": "华勤橡胶", "industries": ["auto_parts", "chemicals"], "business": "轮胎、输送带等橡胶制品与钢丝制品的生产", "intro": "华勤橡胶工业集团位于济宁兖州，主要生产载重汽车轮胎、输送带和钢丝制品，曾先后与意大利倍耐力、德国大陆集团合资建厂。", "founded": 1989}
+{"name": "金岭集团", "industries": ["chemicals", "power"], "business": "烧碱、甲烷氯化物、环氧丙烷等化工产品的生产", "intro": "山东金岭集团位于东营广饶，以氯碱化工为主，产品包括烧碱、甲烷氯化物，并配套热电等业务。"}
+{"name": "爱施德", "industries": ["trading", "retail", "electronics"], "business": "手机等数码产品的分销与零售，代理苹果、荣耀等品牌", "intro": "爱施德总部位于深圳，是手机与数码产品的全国分销商，代理苹果、三星、荣耀等品牌，并经营零售门店和电商渠道。", "founded": 1998}
+{"name": "伊电集团", "industries": ["metals", "power"], "business": "火力发电、电解铝及铝板带箔加工", "intro": "伊电集团前身为伊川电力集团，位于洛阳伊川，以发电和电解铝为主业，并延伸至铝板带箔加工。"}
+{"name": "优合集团", "industries": ["logistics", "trading", "food"], "business": "进口肉类与冻品的通关、冷链仓储物流和供应链服务", "intro": "优合集团经营进口冻品服务平台，为肉类、水产等食品进口商提供采购、清关、冷链仓储和供应链管理服务。"}
+{"name": "渤海实业", "industries": ["food", "agriculture"], "business": "大豆压榨、食用油与豆粕生产，以及纤维素纤维制造", "intro": "山东渤海实业集团位于滨州博兴，以粮油加工和纤维素纤维制造为主业，在山东、广东湛江和广西北海等地设有生产基地。", "founded": 1995}
+{"name": "攀华集团", "industries": ["steel"], "business": "冷轧、镀锌、彩涂钢板的生产与销售", "intro": "攀华集团位于江苏张家港，生产冷轧、镀锌和彩涂板卷，在重庆等地设有生产基地，并在菲律宾投资钢铁项目。", "founded": 2001}
+{"name": "中铁集装箱", "industries": ["logistics", "transport"], "business": "铁路集装箱运输、多式联运与中欧班列经营", "intro": "中铁集装箱运输公司是国铁集团旗下的专业运输企业，经营铁路集装箱运输、多式联运，承担中欧班列的统一经营。", "founded": 2003}
+{"name": "三宝集团", "industries": ["steel"], "business": "建筑用钢等钢材的冶炼、轧制与销售", "intro": "三宝集团位于福建漳州，是当地的民营钢铁企业，主要生产建筑用钢材。"}
+{"name": "福佳集团", "industries": ["chemicals", "real_estate", "property_services"], "business": "对二甲苯等石化产品的生产，以及房地产开发与商业经营", "intro": "福佳集团总部位于大连，旗下福佳大化生产对二甲苯等芳烃产品，同时经营地产开发与商业。", "founded": 2000}
+{"name": "超聚变", "industries": ["cloud", "electronics", "ai", "software"], "business": "服务器、液冷整机柜等算力基础设施及配套软件", "intro": "超聚变承接原华为 x86 服务器业务，总部位于郑州，主要产品为 FusionServer 服务器、液冷整机柜和算力管理软件。", "founded": 2021}
+{"name": "万洋集团", "industries": ["real_estate", "property_services"], "business": "制造业产业园区“万洋众创城”的开发与运营", "intro": "万洋集团由温州起步，以“万洋众创城”为品牌，为中小制造企业开发和运营产业园区，园区分布于多个省份。", "founded": 2007}
+{"name": "龙信建设", "industries": ["construction"], "business": "房屋建筑施工、装配式建筑与住宅全装修", "intro": "龙信建设集团位于南通海门，以房屋建筑施工为主业，在装配式建筑和成品住宅装修方面开展较早。", "founded": 1958}
+{"name": "金雅福", "industries": ["metals", "retail", "trading"], "business": "黄金产品的加工、批发、零售与回收", "intro": "金雅福集团总部位于深圳，从事黄金的精炼加工、产品设计、批发零售与回收，并向银行等机构供应贵金属产品。", "founded": 2008}
+{"name": "双良集团", "industries": ["machinery", "solar", "chemicals"], "business": "溴化锂制冷机、空冷系统、多晶硅还原炉、单晶硅等", "intro": "双良集团位于江阴利港，以溴化锂中央空调起家，业务扩展至节能装备、光伏硅片和化工新材料，旗下上市公司为双良节能。", "founded": 1982}
+{"name": "太平鸟集团", "industries": ["fashion", "retail", "trading"], "business": "时尚服装的设计与零售，以及供应链贸易", "intro": "太平鸟集团总部位于宁波，由张江平创办，以太平鸟服装品牌为核心，同时经营贸易等业务。", "founded": 1996}
+{"name": "新鸥鹏集团", "industries": ["real_estate", "education"], "business": "房地产开发、教育与文旅业务", "intro": "新鸥鹏集团总部位于重庆，以房地产开发起步，将教育与地产项目结合发展。"}
+{"name": "永达汽车", "industries": ["retail", "auto"], "business": "宝马、保时捷等豪华品牌汽车的销售与售后服务", "intro": "永达汽车总部位于上海，主要经销宝马、保时捷、奥迪等品牌，提供新车销售、维修保养、二手车和汽车租赁服务。", "founded": 1992}
+{"name": "九羊集团", "industries": ["steel"], "business": "钢铁冶炼与轧制，兼营发电等业务", "intro": "山东九羊集团位于济南莱芜，以钢铁冶炼和钢材轧制为主业。", "founded": 1964}
+{"name": "国联股份", "industries": ["ecommerce", "trading", "software"], "business": "工业原材料的 B2B 电商与产业数字化服务", "intro": "国联股份旗下有国联资源网和涂多多、卫多多、玻多多等垂直电商平台，为化工、造纸、玻璃等行业提供线上集采与数字供应链服务。", "founded": 2002}
+{"name": "渤海租赁", "industries": ["other_finance", "aviation"], "business": "飞机租赁、集装箱租赁与融资租赁", "intro": "渤海租赁以飞机租赁为主业，通过境外子公司 Avolon 向各国航空公司提供飞机租赁服务，原为海航集团旗下企业。"}
+{"name": "鑫泰石化", "industries": ["oil_gas", "chemicals"], "business": "石油炼制，汽油、柴油与化工原料的生产", "intro": "淄博鑫泰石化位于山东淄博临淄，是一家地方炼油企业，生产成品油和石化原料。", "founded": 2005}
+{"name": "海天集团", "industries": ["machinery", "robotics"], "business": "注塑机、数控机床、压铸机与驱动系统的制造", "intro": "海天集团位于宁波北仑，由张静章创办，旗下海天国际生产注塑机，海天精工生产数控机床，两家公司均已上市。", "founded": 1966}
+{"name": "五江集团", "industries": ["beauty", "building_materials", "chemicals"], "business": "日用轻化、玻璃等产品的生产", "intro": "五江控股集团位于湖南娄底双峰，以轻化工起步，从事日用品、玻璃等产品的制造。"}
+{"name": "湖南黄金", "industries": ["metals"], "business": "黄金、锑、钨的勘探、开采、冶炼与加工", "intro": "湖南黄金是湖南黄金集团控股的上市公司，原名辰州矿业，主要产品为黄金、精锑、氧化锑和仲钨酸铵。", "founded": 2000}
+{"name": "宇通集团", "industries": ["auto", "machinery"], "business": "客车、卡车、环卫车辆与工程机械的制造", "intro": "宇通集团总部位于郑州，以客车制造著称，旗下有宇通客车、宇通重工和宇通商用车等企业。"}
+{"name": "力源粮油", "industries": ["food", "agriculture"], "business": "大米、食用油与饲料的生产，兼营畜禽养殖", "intro": "桂林力源粮油食品集团总部位于桂林，从事粮油加工、饲料生产和畜禽养殖等业务。"}
+{"name": "诚信集团", "industries": ["chemicals"], "business": "氰化钠及其衍生物、农药和医药中间体的生产", "intro": "河北诚信集团位于石家庄元氏，以氰化钠及其下游衍生物为主要产品，应用于黄金开采、医药、农药和染料等领域。", "founded": 1990}
+{"name": "伟星集团", "industries": ["building_materials", "textiles", "real_estate"], "business": "纽扣、拉链等服装辅料，塑料管道，以及房地产", "intro": "伟星集团起源于浙江临海的一家小型工厂，旗下有生产纽扣拉链的伟星股份和生产塑料管道的伟星新材两家上市公司。", "founded": 1976}
+{"name": "哈尔滨电气", "industries": ["power_equipment", "nuclear", "machinery"], "business": "水电、火电、核电机组及配套设备的研制与电站工程", "intro": "哈尔滨电气是哈电集团旗下的上市主体，下辖哈尔滨锅炉厂、汽轮机厂和电机厂，为水电、煤电、核电站提供主机设备。", "founded": 1994}
+{"name": "江润铜业", "industries": ["metals"], "business": "铜杆、铜线等铜材的生产与销售", "intro": "江苏江润铜业位于无锡宜兴，从事铜杆、铜线的加工，产品供应电线电缆行业。", "founded": 1989}
+{"name": "新华锦", "industries": ["trading", "social_care"], "business": "纺织品、发制品、食品等的进出口贸易，以及健康养老", "intro": "新华锦集团总部位于青岛，由山东多家省级外贸公司改制重组而成，经营进出口贸易、发制品和养老服务。", "founded": 2002}
+{"name": "大明国际", "industries": ["steel", "machinery"], "business": "不锈钢与碳钢材料的剪切加工、配送和零部件制造", "intro": "大明国际位于无锡，从事不锈钢和碳钢的加工配送，为机械、石化、能源装备等制造企业提供金属材料与零部件。", "founded": 1988}
+{"name": "海沧投资集团", "industries": ["trading", "real_estate", "business_services"], "business": "海沧区的供应链贸易、城市开发与产业投资", "intro": "厦门海沧投资集团是厦门市海沧区的国有企业，从事贸易、城市建设运营和产业投资。", "founded": 1994}
+{"name": "海外海集团", "industries": ["travel", "trading", "real_estate"], "business": "酒店经营、汽车交易市场运营、会展与房地产", "intro": "海外海集团总部位于杭州，经营海外海系列酒店，并运营杭州汽车城、盐城汽车产业园等专业市场，同时从事会展服务和房地产开发。", "founded": 1999}
+{"name": "德康农牧", "industries": ["agriculture", "food"], "business": "生猪、黄羽肉鸡的育种与养殖，以及饲料和屠宰", "intro": "德康农牧总部位于成都，采用自养与家庭农场合作的方式养殖生猪和黄羽肉鸡，并经营饲料与屠宰业务。"}
+{"name": "红豆集团", "industries": ["fashion", "auto_parts", "pharma"], "business": "服装、橡胶轮胎、生物医药与园区经营", "intro": "红豆集团位于无锡锡山，以红豆服装品牌为人所知，旗下还有通用股份的轮胎业务，并在柬埔寨参与开发西哈努克港经济特区。", "founded": 1957}
+{"name": "鑫汇冶金", "industries": ["steel"], "business": "钢铁冶炼与钢材生产", "intro": "鑫汇冶金位于邯郸武安，属新武安钢铁集团，从事钢铁冶炼与轧制。", "founded": 2000}
+{"name": "力勤资源", "industries": ["metals", "trading", "battery"], "business": "镍矿贸易、镍铁与镍钴化合物的冶炼生产", "intro": "力勤资源总部位于宁波，由镍矿贸易起步，在印度尼西亚奥比岛与当地伙伴建设湿法和火法镍冶炼项目。", "founded": 2009}
+{"name": "花园集团", "industries": ["pharma", "metals", "building_materials"], "business": "维生素 D3、铜箔、铜管、建材与木制品等", "intro": "花园集团位于浙江东阳花园村，旗下上市公司花园生物生产维生素 D3，集团还经营铜加工、新型建材和旅游等业务。"}
+{"name": "旭阳集团", "industries": ["chemicals", "coal"], "business": "焦炭、焦化产品与精细化工产品的生产和销售", "intro": "旭阳集团以焦炭生产为主业，在河北邢台、定州等地设有园区，并延伸生产己内酰胺、苯类等化工产品和氢能。", "founded": 1995}
+{"name": "富春江集团", "industries": ["telecom_equipment", "power_equipment", "environment"], "business": "光通信产品、电力电缆、热电联产与环保业务", "intro": "富春江通信集团位于杭州富阳，业务涵盖光纤光缆、电力电缆和热电环保，关联的上市公司有杭电股份。", "founded": 1985}
+{"name": "正大制管", "industries": ["steel"], "business": "焊接钢管、热镀锌钢管与方矩形管的生产", "intro": "正大制管集团位于邯郸，专业生产焊管、镀锌管和方矩管，产品用于建筑、钢结构和市政工程。", "founded": 2005}
+{"name": "农六师铝业", "industries": ["metals", "power"], "business": "电解铝、炭素的生产及配套发电", "intro": "新疆农六师铝业位于新疆五家渠，由信发集团投资建设，以电解铝生产为主业。", "founded": 2009}
+{"name": "物产环能", "industries": ["coal", "utilities", "trading"], "business": "煤炭贸易、热电联产与新能源业务", "intro": "物产环能是物产中大集团控股的上市公司，经营煤炭供应链，并在浙江嘉兴、桐乡等地运营热电联产企业。", "founded": 2000}
+{"name": "蛟龙集团", "industries": ["real_estate", "property_services"], "business": "蛟龙工业港等产业园区的开发、运营与商业配套", "intro": "蛟龙集团在成都开发和运营蛟龙工业港，园区位于青羊与双流，并配有海洋公园、商业等设施。"}
+{"name": "大全集团", "industries": ["power_equipment", "solar"], "business": "中低压成套电气设备、母线、轨道交通电气与多晶硅", "intro": "大全集团位于江苏扬中，以母线和成套开关设备著称，与西门子等公司设有合资企业，旗下大全能源生产高纯多晶硅。", "founded": 1965}
+{"name": "东阳光", "industries": ["components", "pharma", "chemicals", "metals"], "business": "电极箔、铝电解电容器、制冷剂等化工产品与医药", "intro": "东阳光集团以电子铝箔和电容器材料起家，业务扩展至氟化工、电池材料和制药，旗下有上市公司东阳光与东阳光药。", "founded": 1997}
+{"name": "联鑫控股", "industries": ["steel"], "business": "钢铁冶炼与钢材生产", "intro": "江苏联鑫控股集团位于盐城大丰港，前身可追溯至 1958 年建立的国营盐城市钢铁厂，核心企业为盐城市联鑫钢铁有限公司。", "founded": 1958}
+{"name": "国强镀锌", "industries": ["steel", "solar"], "business": "交通护栏、光伏支架、镀锌钢管等镀锌钢制品", "intro": "江苏国强镀锌位于常州溧阳，生产高速公路护栏、镀锌管、脚手架和光伏支架等产品。", "founded": 1998}
+{"name": "胜达集团", "industries": ["paper_packaging", "trading"], "business": "纸包装制品的生产，以及贸易、投资等业务", "intro": "胜达集团位于杭州萧山，由方吾校创办，以瓦楞纸箱等包装业务起家，旗下上市公司为大胜达。", "founded": 1983}
+{"name": "利时集团", "industries": ["furniture", "retail", "auto"], "business": "塑料家居用品制造、商业零售与汽车贸易", "intro": "利时集团总部位于宁波，由李立新创办，以塑料日用品出口起步，兼营百货零售和进口汽车业务。", "founded": 1993}
+{"name": "盈峰集团", "industries": ["environment", "entertainment", "asset_management"], "business": "智慧环卫装备与服务、影视文化、消费与投资业务", "intro": "盈峰集团由何剑锋创办，总部位于佛山顺德，旗下有盈峰环境、百纳千成和顾家家居等上市公司。", "founded": 1994}
+{"name": "华南物资", "industries": ["trading", "steel"], "business": "建筑用钢、钢坯、焦炭等生产资料的销售与加工", "intro": "华南物资集团总部位于重庆，从事钢材等生产资料的流通与加工配送。", "founded": 1994}
+{"name": "美欣达", "industries": ["environment", "textiles", "power"], "business": "固废处置、垃圾焚烧发电与纺织印染", "intro": "美欣达集团位于湖州，从印染业务起家，现以垃圾焚烧发电和固废资源化为主，关联的上市公司为旺能环境。", "founded": 1993}
+{"name": "龙成集团", "industries": ["steel", "materials"], "business": "特厚钢板、连铸保护材料与煤炭清洁利用", "intro": "龙成集团位于河南南阳西峡，生产中厚板和冶金辅料，并从事低阶煤分质利用技术的开发。", "founded": 1988}
+{"name": "中国铁物", "industries": ["trading", "rail_equipment", "logistics"], "business": "钢轨、油品等铁路物资的供应、运维服务与工程物流", "intro": "中国铁路物资股份隶属中国物流集团，为铁路建设和运营供应钢轨、柴油与装备物资，并提供钢轨运维服务。"}
+{"name": "瑞祥科技", "industries": ["payments", "ecommerce", "business_services"], "business": "商用预付卡、企业福利采购与数字营销服务", "intro": "瑞祥科技集团经营“瑞祥”预付卡及线上福利平台，为企业提供员工福利采购和消费服务。", "founded": 2008}
+{"name": "东方创业", "industries": ["trading", "logistics", "fashion"], "business": "纺织服装等商品的进出口贸易、现代物流与大健康业务", "intro": "东方创业是东方国际（集团）控股的上市公司，经营纺织品、服装等货物的进出口贸易，并开展国际货运代理业务。", "founded": 1998}
+{"name": "中超集团", "industries": ["power_equipment", "machinery"], "business": "电力电缆制造，以及高温合金精密铸件等业务", "intro": "江苏中超投资集团位于宜兴，旗下上市公司中超控股生产电力电缆，并投资航空发动机用高温合金铸件。", "founded": 1996}
+{"name": "中海化工", "industries": ["oil_gas", "chemicals"], "business": "石油炼制及化工产品的生产", "intro": "山东中海化工集团位于东营，前身是济南军区生产基地化工厂，后改制为民营企业，从事石油炼制和石化产品生产。", "founded": 1989}
+{"name": "玉昆钢铁", "industries": ["steel"], "business": "建筑用钢等钢材的冶炼与轧制", "intro": "玉昆钢铁集团位于云南玉溪，是云南的民营钢铁企业，并投资了云南玉昆足球俱乐部。", "founded": 2000}
+{"name": "华侨城A", "industries": ["travel", "real_estate"], "business": "主题公园、旅游度假区的经营与房地产开发", "intro": "华侨城 A 是华侨城集团控股的上市公司，运营欢乐谷、世界之窗、锦绣中华等主题公园，并从事住宅开发。", "founded": 1997}
+{"name": "华东重机", "industries": ["machinery", "trading"], "business": "集装箱岸桥、场桥等港口起重设备的制造", "intro": "华东重机位于无锡，生产岸边集装箱起重机、轨道式和轮胎式场桥，产品销往国内外港口。", "founded": 1993}
+{"name": "太极实业", "industries": ["semiconductor", "engineering"], "business": "半导体封装测试，以及电子高科技厂房的设计与总包", "intro": "太极实业由无锡市国资控股，旗下海太半导体为 SK 海力士提供封装测试服务，十一科技从事电子厂房与光伏电站的设计和总包。", "founded": 1966}
+{"name": "昆明交投", "industries": ["transport", "construction", "trading"], "business": "昆明市公路等交通基础设施的投资、建设与运营", "intro": "昆明市交通投资集团是昆明市属国有企业，负责市域公路等交通项目的投融资、建设和运营，并经营贸易等业务。", "founded": 2003}
+{"name": "临工集团", "industries": ["machinery"], "business": "挖掘机、装载机、高空作业平台、矿用卡车与叉车", "intro": "临工集团起源于临沂的机械厂，产品包括工程机械、矿山机械和高空作业设备，与沃尔沃建筑设备合资经营山东临工。", "founded": 1972}
+{"name": "西子联合", "industries": ["machinery", "power_equipment", "aerospace"], "business": "电梯部件、余热锅炉、航空零部件与立体车库的制造", "intro": "西子联合总部位于杭州，由王水福创办，从电梯制造起家，曾与奥的斯合资，旗下有西子洁能、西子航空等企业。", "founded": 1981}
+{"name": "美晨通讯", "industries": ["electronics"], "business": "手机、平板等移动终端的设计与制造", "intro": "江西美晨通讯是天珑移动的全资子公司和主要生产基地，位于南昌高新区，以 ODM 方式为海外市场的手机品牌设计和制造移动终端。", "founded": 2017}
+{"name": "国泰建设", "industries": ["construction"], "business": "房屋建筑与市政工程施工", "intro": "浙江国泰建设集团位于杭州萧山，从事房屋建筑和市政工程的总承包。", "founded": 1979}
+{"name": "广深铁路", "industries": ["transport"], "business": "广州至深圳等线路的铁路客运、货运与路网服务", "intro": "广深铁路由中国铁路广州局集团控股，经营广州、深圳之间的城际列车和长途列车，并向其他铁路公司提供运输服务。", "founded": 1996}
+{"name": "东吴黄金", "industries": ["retail", "metals"], "business": "金银精炼，黄金珠宝的设计、加工与销售", "intro": "东吴黄金集团位于苏州工业园区，从事金银精炼、珠宝设计生产和进出口贸易，并向银行渠道供应贵金属产品，是上海黄金交易所标准金锭供应商。", "founded": 2012}
+{"name": "新华海", "industries": ["retail", "trading", "electronics"], "business": "电脑、手机等数码产品的分销与零售", "intro": "新华海科技产业集团总部位于南京，从事电脑、手机等数码产品的分销和零售。"}
+{"name": "安泰集团", "industries": ["coal", "steel", "chemicals"], "business": "焦炭、型钢等产品的生产与销售", "intro": "山西安泰控股集团位于晋中介休，旗下上市公司安泰集团生产焦炭与 H 型钢。"}
+{"name": "阜丰集团", "industries": ["biotech", "food", "chemicals"], "business": "味精、氨基酸、黄原胶与淀粉糖等生物发酵产品", "intro": "阜丰集团总部位于山东莒南，以玉米为原料进行生物发酵，主要产品为谷氨酸钠、苏氨酸、赖氨酸和黄原胶。", "founded": 1999}
+{"name": "大象农牧", "industries": ["agriculture", "food"], "business": "肉鸡和生猪的繁育、养殖、饲料与屠宰加工", "intro": "锦绣大象农牧集团位于山西文水，以“公司+基地+农户”方式经营肉鸡和生猪养殖，业务从种禽繁育、饲料延伸至屠宰加工。", "founded": 1998}
+{"name": "源泰德润", "industries": ["steel"], "business": "方矩形钢管、圆管等结构钢管的生产与出口", "intro": "源泰德润位于天津静海大邱庄，专业生产方矩形钢管，产品用于钢结构建筑、机械和光伏支架。", "founded": 2002}
+{"name": "湖北港口集团", "industries": ["shipping", "logistics"], "business": "武汉、宜昌、荆州等长江港口的投资、建设与运营", "intro": "湖北港口集团由武汉港航发展集团等企业整合组建，负责湖北省内长江、汉江主要港口的运营和多式联运。", "founded": 2021}
+{"name": "远联钢铁", "industries": ["steel"], "business": "钢铁冶炼，热轧带钢、镀锌板、彩涂板等钢材的生产", "intro": "赤峰远联钢铁位于内蒙古赤峰红山经济开发区，从事钢铁冶炼和压延加工，产品有热轧带钢、镀锌板、硅钢和彩涂板。", "founded": 2002}
+{"name": "宝业湖北建工", "industries": ["construction"], "business": "房屋建筑与市政工程施工总承包", "intro": "宝业湖北建工集团由宝业集团重组原湖北建工集团而成，总部位于武汉，承接房屋建筑和市政工程。"}
+{"name": "山东科达集团", "industries": ["construction", "real_estate"], "business": "公路、桥梁等基础设施施工与房地产开发", "intro": "山东科达集团位于东营，从事路桥等基础设施建设和房地产开发。", "founded": 1984}
+{"name": "宝来工贸", "industries": ["steel"], "business": "高频直缝焊接钢管、热镀锌钢管的生产与钢材贸易", "intro": "天津市宝来工贸位于静海区大邱庄镇，生产直缝焊接钢管和热镀锌钢管，兼营钢材深加工与出口，旗下有宝来钢业。", "founded": 1991}
+{"name": "找塑料网", "industries": ["ecommerce", "trading"], "business": "塑料、化工原料的线上交易、物流与供应链服务", "intro": "运营主体上海塑来信息技术有限公司属卓尔智联集团，平台现以“化塑汇”为品牌，为塑料、化工企业提供原料交易、仓储物流和供应链服务。", "founded": 2015}
+{"name": "福州产投集团", "industries": ["private_equity", "trading"], "business": "产业投资、供应链管理与园区运营", "intro": "福州市产业投资集团是福州城市建设投资集团的全资子公司，负责福州产业投资母基金的运作，并经营供应链和产业园区业务。", "founded": 2020}
+{"name": "欧龙汽车", "industries": ["retail", "auto"], "business": "多品牌汽车的销售、维修与配套服务", "intro": "欧龙汽车贸易集团由林建忠在温州创办，在浙江、江苏、山东等地经营奔驰、比亚迪等品牌的授权经销店，业务还包括二手车、配件供应和汽车检测。", "founded": 1995}
+{"name": "卓钢链", "industries": ["ecommerce", "trading", "steel"], "business": "钢材的线上交易、供应链与数字化服务", "intro": "卓钢链是卓尔智联旗下的钢铁行业 B2B 平台，由西本新干线等共同持股，提供钢材交易、供应链管理、仓储物流与数据资讯服务。", "founded": 2018}
+{"name": "宜昌城发集团", "industries": ["construction", "utilities", "trading"], "business": "宜昌市的城市建设、公用事业与产业投资", "intro": "宜昌城发控股集团是宜昌市属国有企业，从事城市基础设施建设、公共服务运营和产业投资。"}
+{"name": "鑫荣懋", "industries": ["food", "logistics", "agriculture"], "business": "水果的种植、进口、分销与配送", "intro": "鑫荣懋总部位于深圳，曾与佳沃的水果业务合并，向商超和其他零售渠道供应国产与进口水果。", "founded": 1998}
+{"name": "钦州港片区开投集团", "industries": ["real_estate", "trading", "shipping"], "business": "自贸区钦州港片区的开发建设、贸易与产业投资", "intro": "该集团是广西自贸试验区钦州港片区的国有开发企业，承担片区基础设施建设、贸易和产业投资。", "founded": 2013}
+{"name": "昊源化工", "industries": ["chemicals"], "business": "尿素、甲醇、二甲醚、苯乙烯等化工产品的生产", "intro": "安徽昊源化工集团位于阜阳，以煤为原料生产合成氨、尿素、甲醇等，并延伸至苯乙烯等产品。", "founded": 1970}
+{"name": "泰豪集团", "industries": ["defense", "power_equipment", "culture"], "business": "军工信息化装备、发电机组、智能电力与文化创意", "intro": "泰豪集团总部位于南昌，在江西省与清华大学的合作中设立，旗下上市公司泰豪科技生产通信指挥车、发电机组等产品。"}
+{"name": "万友汽车", "industries": ["retail", "auto"], "business": "长安、阿维塔、沃尔沃等品牌汽车的销售与售后服务", "intro": "万友汽车总部位于重庆，是中国长安汽车集团旗下的汽车销售服务企业，经营长安、深蓝、阿维塔、长安福特、沃尔沃、奥迪等品牌。"}
+{"name": "小商品城", "industries": ["property_services", "trading", "ecommerce"], "business": "义乌国际商贸城的开发经营、数字贸易与配套服务", "intro": "小商品城由义乌国资控股，开发和经营义乌国际商贸城，并运营线上平台 Chinagoods 和跨境支付业务。", "founded": 1993}
+{"name": "永安资本", "industries": ["other_finance", "trading"], "business": "期现结合贸易、场外衍生品与做市业务", "intro": "永安资本是永安期货的风险管理子公司，为实体企业提供基差贸易、仓单服务、场外期权等风险管理服务。", "founded": 2013}
+{"name": "富森供应链", "industries": ["logistics", "trading"], "business": "进出口代理、采购执行与供应链服务", "intro": "富森供应链位于深圳，为电子等行业客户提供进出口通关、采购和物流服务。", "founded": 2002}
+{"name": "嘉悦物产", "industries": ["trading"], "business": "能源化工、黑色金属、农产品等大宗商品贸易", "intro": "嘉悦物产集团总部位于杭州，从事能源化工、黑色金属和农产品贸易，以期货与现货结合的方式为上下游客户提供风险管理服务。", "founded": 2017}
+{"name": "泰普森", "industries": ["sports", "furniture"], "business": "户外折叠家具、帐篷与露营用品的设计和制造", "intro": "泰普森集团在浙江德清设有生产基地，为海外品牌和零售商制造户外家具、帐篷与渔具用品。", "founded": 1991}
+{"name": "洛阳国晟集团", "industries": ["private_equity", "trading", "business_services"], "business": "洛阳市的城市开发与运营、产业投资和资源开发", "intro": "洛阳国晟投资控股集团是洛阳市属国有独资企业，由原洛阳城投集团、城乡建投等企业重组而成，承担城市开发运营和产业投资职能。", "founded": 2007}
+{"name": "康大集团", "industries": ["food", "agriculture"], "business": "兔肉、禽肉、调理食品等的养殖、加工与出口", "intro": "青岛康大集团位于青岛西海岸，以兔肉加工出口见长，同时生产禽肉和冷冻调理食品。", "founded": 1992}
+{"name": "润华集团", "industries": ["retail", "auto", "property_services"], "business": "汽车销售服务、零售、物业与文旅", "intro": "润华集团总部位于济南，以汽车经销为主业，兼营超市零售和物业服务。", "founded": 1990}
+{"name": "辉隆集团", "industries": ["trading", "chemicals", "agriculture"], "business": "化肥、农药的分销，以及精细化工产品的生产", "intro": "辉隆由安徽省供销社控股，核心企业辉隆股份经营化肥、农药的连锁分销，并生产薄荷醇等精细化工产品。"}
+{"name": "华源医药", "industries": ["pharma", "trading", "logistics"], "business": "药品、医疗器械的批发与配送", "intro": "安徽华源医药集团位于阜阳太和，从事药品和医疗器械的批发配送。", "founded": 1953}
+{"name": "漳州交通发展集团", "industries": ["transport", "construction", "trading"], "business": "交通建设、道路运输、工贸建材、物流与地产", "intro": "漳州市交通发展集团是漳州市属国有企业，从事公路等交通设施建设运营，并开展贸易业务。", "founded": 2011}
+{"name": "嘉晟集团", "industries": ["trading", "logistics"], "business": "外贸代理、进出口与供应链综合服务", "intro": "嘉晟集团总部位于厦门，为中小外贸企业提供进出口代理、报关和供应链金融等服务。", "founded": 2002}
+{"name": "福建外贸中心集团", "industries": ["trading", "business_services", "travel"], "business": "进出口贸易、现代农林、健康养老与城市综合服务", "intro": "中国（福建）对外贸易中心集团是福建省属国有企业，由原省级外贸机构发展而来，后与福建天成集团重组，经营综合贸易、农林、养老和城市服务等业务。", "founded": 1989}
+{"name": "天禾农资", "industries": ["trading", "agriculture"], "business": "化肥、农药、种子的分销与植保技术服务", "intro": "天禾农资由广东省供销社控股，在华南等地经营农资配送网络，向种植户提供化肥、农药和农技服务。", "founded": 1952}
+{"name": "天津现代集团", "industries": ["real_estate", "property_services", "travel"], "business": "房地产开发、商业与酒店经营", "intro": "天津现代集团总部位于天津，从事房地产开发和商业、酒店物业的经营。", "founded": 1995}
+{"name": "捷通达汽车", "industries": ["retail", "auto"], "business": "多品牌汽车的销售与售后服务", "intro": "捷通达汽车集团总部位于天津，经营多个汽车品牌的授权经销店。"}
+{"name": "华茂集团", "industries": ["education", "trading", "real_estate"], "business": "教学仪器与益智学具、学校教育、贸易与文化艺术", "intro": "华茂集团位于宁波，由徐万茂创办，以教学具生产起家，兴办华茂外国语学校，并经营贸易和艺术教育业务。", "founded": 1971}
+{"name": "福建人力集团", "industries": ["hr"], "business": "招聘、人才测评、劳务与人力资源外包等服务", "intro": "福建省人力资源发展集团是福建省属的国有人力资源服务企业。", "founded": 2003}
+{"name": "国任保险", "industries": ["insurance"], "business": "车险、企业财产险、责任险、健康险等财产保险", "intro": "国任财产保险原名信达财产保险，总部位于深圳，由深圳市投资控股公司控股，经营车险与非车险业务。", "founded": 2009}
+{"name": "广开控股", "industries": ["private_equity", "securities", "real_estate"], "business": "科技投资、证券金融与产业园区的开发运营", "intro": "广州开发区控股集团是广州市黄埔区、广州开发区的国有企业，控股粤开证券，并投资和运营科技园区。", "founded": 1998}
+{"name": "仙鹤股份", "industries": ["paper_packaging"], "business": "烟草配套用纸、装饰原纸、标签离型用纸等特种纸", "intro": "仙鹤股份位于浙江衢州，生产装饰原纸、热敏纸、格拉辛纸、食品包装纸等特种纸，并在广西和湖北建设浆纸基地。", "founded": 1997}
+{"name": "恒林股份", "industries": ["furniture"], "business": "办公椅、沙发、按摩椅等坐具与系统办公家具", "intro": "恒林家居位于浙江安吉，以办公椅制造出口见长，收购了瑞士办公家具企业 Lista Office，并发展跨境电商。", "founded": 1998}
+{"name": "圣都整装", "industries": ["construction", "furniture"], "business": "住宅整体装修的设计、施工与主材供应", "intro": "圣都家居装饰起步于杭州，主营家庭整装，门店分布于浙江、江苏等地，后被贝壳收购，成为其家装业务的组成部分。", "founded": 2002}
+{"name": "联华华商", "industries": ["retail"], "business": "“世纪联华”等超市、大卖场的经营", "intro": "杭州联华华商集团在浙江经营“世纪联华”大卖场、标准超市和生鲜门店，由联华超市与杭州当地商业企业合资发展而来。", "founded": 2001}
+{"name": "江南新材", "industries": ["metals", "components", "materials"], "business": "铜球、氧化铜粉等 PCB 电镀用铜基材料", "intro": "江南新材位于江西鹰潭，主要生产铜球和氧化铜粉，用于印制电路板的电镀工序，客户为 PCB 制造企业。", "founded": 2007}
+{"name": "同福集团", "industries": ["food", "catering"], "business": "碗粥等方便食品的生产与餐饮连锁", "intro": "同福集团以“同福”碗粥产品为人所知，从事方便食品生产与餐饮经营。"}
+{"name": "北人集团", "industries": ["retail"], "business": "百货、超市、电器与珠宝等零售连锁", "intro": "北国人百集团是石家庄市属国有控股商贸企业，由北国商城与人百集团合并组建，在河北经营北国商城、先天下广场、北国超市和北国电器等业态。", "founded": 2000}
+{"name": "永杰新材", "industries": ["metals", "battery"], "business": "锂电池用、车辆船舶与电子电器用铝板带箔", "intro": "永杰新材位于杭州钱塘区，生产铝板带和铝箔，产品用于锂电池集流体与壳体、汽车轻量化和消费电子。", "founded": 2003}
+{"name": "杭电股份", "industries": ["power_equipment", "telecom_equipment"], "business": "电力电缆、特高压导线、光纤光缆与锂电铜箔", "intro": "杭电股份位于杭州富阳，为电网供应高压电缆和导线，并生产光棒、光纤和锂电铜箔，与富春江集团关联。", "founded": 1958}
+{"name": "兴业合金", "industries": ["metals", "materials"], "business": "铜合金板带的生产与销售", "intro": "兴业合金位于宁波杭州湾新区，生产锡磷青铜、锌白铜等铜板带材，用于连接器、引线框架与电子元件。", "founded": 1985}
+{"name": "恒兴集团", "industries": ["conglomerate", "trading", "real_estate"], "business": "贸易、矿产、地产与投资等业务", "intro": "厦门恒兴集团由柯希平创办，从事贸易、地产和股权投资，曾是紫金矿业的早期股东。", "founded": 1994}
+{"name": "浙江医药", "industries": ["pharma", "chemicals"], "business": "维生素 E、维生素 A 等营养品，以及抗感染类药物", "intro": "浙江医药的主要产品为合成与天然维生素 E、维生素 A、辅酶 Q10，制剂有来立信、来可信等抗感染药品，生产基地位于新昌、绍兴。", "founded": 1997}
+{"name": "中新建能源矿业", "industries": ["coal", "metals", "trading"], "business": "油气、煤炭等矿产的勘查开发，成品油销售与电力业务", "intro": "中新建能源矿业由新疆生产建设兵团国资委控股，总部位于阿拉尔，是兵团整合能源矿产业务组建的国有企业。", "founded": 2023}
+{"name": "东华链条", "industries": ["machinery", "auto_parts"], "business": "工业链条、汽车链条、农机链条与链轮的制造", "intro": "东华链条总部位于杭州余杭，生产工业传动链、输送链和汽车链条，收购了德国 KÖBO 等链条企业。", "founded": 1991}
+{"name": "渤海人寿", "industries": ["insurance"], "business": "人寿保险、年金保险、健康保险与意外险", "intro": "渤海人寿总部位于天津，由渤海租赁等企业发起设立，原属海航系，经天津国资增资后转为国有控股，经营寿险、年金险、健康险和意外险业务。", "founded": 2014}
+{"name": "华统股份", "industries": ["food", "agriculture"], "business": "生猪养殖与屠宰、生鲜肉、火腿和酱卤制品", "intro": "华统股份位于浙江义乌，从生猪屠宰起步，产品以生鲜猪肉为主，兼有金华火腿和家禽，并向上游发展生猪养殖与饲料。", "founded": 2001}
+{"name": "江苏有线", "industries": ["telecom", "media"], "business": "有线电视、宽带接入与数据专线业务", "intro": "江苏有线整合江苏省内各市的有线电视网络，向居民和政企客户提供数字电视、宽带和信息化服务。", "founded": 2008}
+{"name": "中力股份", "industries": ["machinery", "robotics", "battery"], "business": "电动叉车、搬运车与智能搬运机器人的制造", "intro": "中力股份位于浙江安吉，专注电动仓储叉车，较早推广锂电搬运车产品，并开发智能搬运机器人。", "founded": 2007}
+{"name": "华达新材", "industries": ["steel", "building_materials"], "business": "热镀锌铝板、彩色涂层板的生产与销售", "intro": "华达新材位于杭州富阳，生产热镀锌铝板和彩涂板，用于建筑、家电和电梯等领域。", "founded": 2003}
+{"name": "台华新材", "industries": ["textiles", "materials"], "business": "锦纶长丝、坯布与功能性成品面料", "intro": "台华新材位于浙江嘉兴，拥有从锦纶纺丝、织造到染整的产业链，产品有尼龙 66 和再生尼龙长丝，用于户外与运动服装。", "founded": 2001}
+{"name": "东睦股份", "industries": ["materials", "auto_parts", "electronics"], "business": "粉末冶金结构件、软磁复合材料与金属注射成形零件", "intro": "东睦股份位于宁波，生产汽车和家电用粉末冶金零件，并从事软磁材料和折叠屏铰链等金属注射成形产品。", "founded": 1958}
+{"name": "景兴纸业", "industries": ["paper_packaging", "beauty"], "business": "牛皮箱板纸、瓦楞原纸、纸箱与生活用纸", "intro": "景兴纸业位于浙江平湖，以工业包装用纸为主，生活用纸品牌为“品萱”，并在马来西亚建设再生浆和造纸基地。", "founded": 1984}
+{"name": "永茂泰", "industries": ["auto_parts", "metals"], "business": "汽车用铸造铝合金与铝合金零部件", "intro": "永茂泰位于上海青浦，生产铸造再生铝合金和发动机、新能源汽车用铝合金零部件，客户为整车与零部件企业。", "founded": 2002}
+{"name": "民生医药", "industries": ["pharma", "food"], "business": "维矿类 OTC 药品、大输液与化学制剂", "intro": "民生医药的前身可追溯至 1926 年创办的同春药房，以“21 金维他”多维元素片著称，旗下民生健康已上市。", "founded": 1926}
+{"name": "荣安地产", "industries": ["real_estate", "construction"], "business": "住宅开发与代建、物业服务", "intro": "荣安地产总部位于宁波，由王久芳创办，以住宅开发为主业，项目集中在浙江。", "founded": 1995}
+{"name": "壹连科技", "industries": ["battery", "components", "auto_parts"], "business": "电芯连接组件、动力传输组件与信号传输组件", "intro": "壹连科技位于深圳，生产动力电池模组用的电芯连接组件和线束，客户包括宁德时代等电池与整车企业。", "founded": 2011}
+{"name": "永艺股份", "industries": ["furniture"], "business": "办公椅、沙发、按摩椅及功能座椅配件", "intro": "永艺股份位于浙江安吉，专注人体工学座椅，为海外品牌提供设计制造，并经营自有品牌“永艺”，在越南等地设有工厂。", "founded": 2001}
+{"name": "伟星股份", "industries": ["textiles", "fashion"], "business": "纽扣、拉链、金属制品等服饰辅料", "intro": "伟星股份是伟星集团旗下的上市公司，生产纽扣、拉链、织带等服饰辅料，拥有“SAB”品牌，向国内外服装品牌供货。", "founded": 1988}
+{"name": "嘉欣丝绸", "industries": ["textiles", "fashion", "trading"], "business": "丝绸面料、服装的生产与进出口，以及丝绸供应链", "intro": "嘉欣丝绸位于浙江嘉兴，从事丝绸服装的设计制造与出口，并运营金蚕网茧丝绸交易平台和自有品牌“金三塔”。", "founded": 1999}
+{"name": "子不语", "industries": ["ecommerce", "fashion"], "business": "服饰、鞋履的跨境电商销售", "intro": "子不语总部位于杭州，通过亚马逊、Temu 等第三方平台向海外消费者销售自主设计的服饰和鞋履。", "founded": 2011}
+{"name": "冠盛股份", "industries": ["auto_parts", "battery"], "business": "等速万向节、传动轴总成、轮毂单元等汽车后市场零件", "intro": "冠盛股份位于温州，主营汽车传动系统零部件，自有品牌为“GSP”，产品主要面向海外汽车售后市场。", "founded": 1985}
+{"name": "巨匠建设", "industries": ["construction"], "business": "房屋建筑、市政工程施工总承包", "intro": "巨匠建设位于浙江桐乡，承接住宅、商业、工业厂房和市政工程的施工总承包。", "founded": 1965}
+{"name": "矽力杰", "industries": ["semiconductor"], "business": "电源管理芯片等模拟集成电路的设计", "intro": "矽力杰在杭州设有主要研发与运营中心，股票在台湾证券交易所上市，产品为 DC/DC、LED 驱动、电池管理等电源芯片。", "founded": 2008}
+{"name": "卡倍亿", "industries": ["auto_parts", "components"], "business": "汽车用低压线、高压线与数据传输线缆", "intro": "卡倍亿位于宁波宁海，生产符合国际车企标准的汽车线缆，经线束厂商供应大众、特斯拉等整车企业。", "founded": 2004}
+{"name": "新湖集团", "industries": ["real_estate", "private_equity"], "business": "房地产开发、金融与高科技投资", "intro": "新湖集团由黄伟创办，总部位于杭州，从事地产开发和股权投资，旗下的新湖中宝后更名为衢州发展。", "founded": 1994}
+{"name": "长鸿高科", "industries": ["chemicals", "materials"], "business": "SBS、SEBS 等热塑性弹性体与可降解塑料 PBAT", "intro": "长鸿高科位于宁波北仑，生产苯乙烯类热塑性弹性体，用于道路沥青改性、鞋材等领域，并生产可降解塑料。", "founded": 2012}
+{"name": "豪悦护理", "industries": ["beauty", "paper_packaging"], "business": "婴儿纸尿裤、成人失禁用品与女性卫生用品", "intro": "豪悦护理位于杭州余杭，为国内外品牌代工纸尿裤和经期裤，自有品牌有“希望宝宝”“答菲”等，并收购了丝宝护理的“洁婷”。", "founded": 2008}
+{"name": "灵康控股", "industries": ["pharma"], "business": "抗感染、消化系统类等化学药制剂的生产与销售", "intro": "灵康控股旗下的上市公司灵康药业在海南设有生产基地，产品以注射剂等处方药为主。", "founded": 2003}
+{"name": "盛泰集团", "industries": ["textiles", "fashion"], "business": "针织与梭织面料、衬衫等成衣的制造", "intro": "盛泰集团位于浙江嵊州，从事纺纱、面料、印染到成衣的生产，为海外服装品牌代工，在越南等地设有工厂。", "founded": 2007}
+{"name": "久祺股份", "industries": ["sports", "trading"], "business": "成人自行车、儿童自行车与助力电动自行车的设计和销售", "intro": "久祺股份总部位于杭州，从事自行车整车的设计、生产与出口，并通过跨境电商销售自有品牌产品。", "founded": 2000}
+{"name": "盘兴数智", "industries": ["cloud", "software"], "business": "面向企业的在线 SaaS 软件与数智营销服务", "intro": "盘兴数智位于杭州，通过线上渠道向政企客户提供 SaaS 软件服务和数字化营销解决方案。", "founded": 2017}
+{"name": "王力安防", "industries": ["building_materials", "iot"], "business": "安全门、智能锁与木门的制造和销售", "intro": "王力安防位于浙江永康，以“王力”品牌防盗门和智能门锁为人所知，产品经经销商和工程渠道销售。", "founded": 2005}
+{"name": "华旺科技", "industries": ["paper_packaging"], "business": "可印刷装饰原纸与素色装饰原纸，兼营木浆贸易", "intro": "华旺科技位于杭州临安，生产人造板饰面用装饰原纸，在杭州和马鞍山设有生产基地。", "founded": 2009}
+{"name": "宝鼎科技", "industries": ["components", "metals", "machinery"], "business": "覆铜板与电子铜箔、黄金矿采选及大型铸锻件", "intro": "宝鼎科技以船用大型铸锻件起家，后由山东招金集团控股，收购金宝电子和河西金矿，业务转向覆铜板、铜箔与黄金开采。", "founded": 1999}
+{"name": "大明电子", "industries": ["auto_parts", "components"], "business": "驾驶辅助、座舱中控、门窗控制等汽车电子开关系统", "intro": "大明电子位于温州乐清，向整车企业供应组合开关、中控面板、门窗控制器等车身电子电器产品。", "founded": 1989}
+{"name": "中国白银集团", "industries": ["metals", "retail"], "business": "银锭制造、贵金属交易与黄金珠宝设计销售", "intro": "中国白银集团总部位于香港，从事银锭生产和贵金属交易，并通过“金猫银猫”平台与线下门店销售白银及黄金珠宝。", "founded": 2002}
+{"name": "天成自控", "industries": ["auto_parts", "aerospace"], "business": "乘用车、工程机械、商用车与飞机座椅", "intro": "天成自控位于浙江天台，生产工程机械、商用车和乘用车座椅，并通过英国子公司 Acro 生产飞机经济舱座椅。", "founded": 1992}
+{"name": "新化股份", "industries": ["chemicals"], "business": "脂肪胺、有机溶剂、香料香精与电子化学品", "intro": "新化股份位于杭州建德，前身是新安江化肥厂，主要产品为异丙胺等低碳脂肪胺、异丙醇和合成香料，并开展锂萃取业务。", "founded": 1967}
+{"name": "诺邦股份", "industries": ["textiles", "beauty"], "business": "水刺非织造材料、湿巾等护理用品", "intro": "诺邦股份位于杭州余杭，由杭州老板实业集团控股，生产水刺无纺布，旗下国光公司代工湿巾产品。", "founded": 2002}
+{"name": "博汇股份", "industries": ["oil_gas", "chemicals"], "business": "沥青助剂、芳烃油、白油等特种油品", "intro": "博汇股份位于宁波镇海，以燃料油深加工为主业，产品有重芳烃、白油和沥青助剂，后由无锡国资控股。", "founded": 2005}
+{"name": "正裕工业", "industries": ["auto_parts"], "business": "汽车悬架减震器、橡胶减震制品与密封件", "intro": "正裕工业位于浙江玉环，主要生产汽车悬架系统减震器，销往海外售后市场，并发展整车配套业务。", "founded": 1990}
+{"name": "安邦护卫", "industries": ["business_services"], "business": "金融押运、综合安防与安全应急服务", "intro": "安邦护卫是浙江省属国有安保企业，为银行提供现金押运和金库服务，并经营涉案财物管理、安防和应急业务。", "founded": 2006}
+{"name": "金达控股", "industries": ["textiles"], "business": "亚麻纱线的生产与销售", "intro": "金达控股位于浙江海盐，主营亚麻纱，产品出口意大利等纺织市场，并在埃塞俄比亚投资建厂。"}
+{"name": "健盛集团", "industries": ["textiles", "sports"], "business": "棉袜、运动袜与无缝内衣的制造", "intro": "健盛集团总部位于杭州，为优衣库、迪卡侬、彪马等品牌代工袜子和无缝服饰，在浙江江山和越南设有工厂。", "founded": 1993}
+{"name": "华光新材", "industries": ["materials", "metals"], "business": "银钎料、铜基钎料等中温硬钎料的研发和生产", "intro": "华光新材位于杭州余杭，生产银钎料和铜基钎料，用于制冷空调、电子电力、新能源汽车等行业的焊接。", "founded": 1995}
+{"name": "环宇建科", "industries": ["construction"], "business": "房屋建筑施工与建筑工业化", "intro": "环宇建筑科技位于绍兴，从事房屋建筑等工程的施工总承包。", "founded": 2000}
+{"name": "铁流股份", "industries": ["auto_parts"], "business": "汽车离合器、传动系统部件与高精密零部件", "intro": "铁流股份位于杭州余杭，以“铁流”牌商用车离合器起家，并购德国 Geiger 后增加高精密金属零部件业务。", "founded": 2009}
+{"name": "晋亿实业", "industries": ["machinery", "rail_equipment"], "business": "螺栓、螺母等紧固件与高铁扣件系统", "intro": "晋亿实业位于浙江嘉善，由台湾蔡氏家族投资设立，生产各类紧固件，并为高速铁路供应扣件系统。", "founded": 1995}
+{"name": "英飞特", "industries": ["components", "power_equipment"], "business": "LED 照明驱动电源及照明控制产品", "intro": "英飞特总部位于杭州滨江，主营户外与工业照明用 LED 驱动电源，收购了欧司朗的数字系统欧亚业务。", "founded": 2007}
+{"name": "众合科技", "industries": ["rail_equipment", "software", "semiconductor"], "business": "城市轨道交通信号系统、自动售检票系统与半导体硅片", "intro": "众合科技源自浙江大学体系，主营地铁信号系统和自动售检票系统，旗下海纳半导体生产单晶硅材料。", "founded": 1999}
+{"name": "晨光电缆", "industries": ["power_equipment"], "business": "高中低压电力电缆、导线与特种电缆", "intro": "晨光电缆位于浙江平湖，主要生产高压、中压和低压交联电缆，客户以国家电网等电力企业为主。", "founded": 1984}
+{"name": "慧博云通", "industries": ["software", "ai"], "business": "软件研发外包、专业技术服务与产品解决方案", "intro": "慧博云通为互联网、通信和金融等行业的企业提供软件开发、测试与技术服务，在北京等城市设有交付中心。", "founded": 2009}
+{"name": "中泽精密", "industries": ["battery", "components"], "business": "锂电池等领域的精密结构件制造", "intro": "浙江中泽精密科技从事锂电池精密结构件的研发与生产。"}
+{"name": "大胜达", "industries": ["paper_packaging"], "business": "瓦楞纸箱、纸板、精品酒盒与环保纸浆模塑", "intro": "大胜达是胜达集团旗下的上市公司，位于杭州萧山，为饮料、家电、快递等行业供应瓦楞包装，并生产酒类包装盒。", "founded": 2004}
+{"name": "卡罗特", "industries": ["furniture", "ecommerce"], "business": "炒锅、煎锅等炊具与厨房用品的设计和线上销售", "intro": "卡罗特以可拆卸手柄锅具为人所知，早期为海外品牌代工，后以自有品牌“CAROTE”经由亚马逊、沃尔玛等渠道在海外销售。", "founded": 2007}
+{"name": "百合花", "industries": ["chemicals"], "business": "偶氮、喹吖啶酮等有机颜料及中间体", "intro": "百合花集团位于杭州钱塘区，生产用于油墨、涂料和塑料着色的有机颜料，并与科莱恩等企业设有合资公司。", "founded": 1989}
+{"name": "热威股份", "industries": ["appliances", "auto_parts", "components"], "business": "家电用、商用与新能源汽车用电热元件和组件", "intro": "热威股份位于杭州滨江，生产洗衣机、洗碗机等家电使用的电热管和加热组件，并向新能源汽车热管理领域供货。", "founded": 2002}
+{"name": "东尼电子", "industries": ["components", "semiconductor", "solar"], "business": "超微细导体、医用线束、极耳与碳化硅衬底", "intro": "东尼电子位于浙江湖州，生产用于无线充电、音圈马达的超微细合金线材，并涉及医疗线束、电池极耳和碳化硅衬底。", "founded": 2008}
+{"name": "奇精机械", "industries": ["appliances", "auto_parts", "machinery"], "business": "洗衣机离合器、洗碗机零件与汽车动力总成零部件", "intro": "奇精机械位于宁波宁海，以洗衣机离合器为主要产品，向海尔、惠而浦等家电企业供货，由宁波市属国企控股。", "founded": 1996}
+{"name": "富岭股份", "industries": ["paper_packaging"], "business": "塑料餐饮具、生物降解材料餐具与纸制品", "intro": "富岭股份位于浙江温岭，向肯德基、麦当劳等海外连锁餐饮供应一次性餐具、吸管和纸杯，并在美国和印尼设厂。", "founded": 1992}
+{"name": "华润集团", "industries": ["conglomerate", "retail", "power", "pharma"], "business": "消费品、电力、燃气、地产、医药等多元业务", "intro": "华润集团是总部设在香港的中央企业，前身为 1938 年成立的联和行，旗下有华润啤酒、华润电力、华润置地、华润燃气和华润三九等企业。", "founded": 1938}
+{"name": "长源纺织", "industries": ["textiles"], "business": "混纺纱等纺织用纱的研发、生产与销售", "intro": "福建长源纺织位于福州长乐，是民营纺纱企业，主要产品为“皓光”牌功能性混纺纱线，供下游织造和服装面料企业使用。", "founded": 2006}
+{"name": "信发集团", "industries": ["metals", "power", "chemicals"], "business": "氧化铝、电解铝、碳素、烧碱与自备热电", "intro": "信发集团位于山东聊城茌平，由热电起家，形成发电供热、氧化铝、电解铝和氯碱化工相互配套的产业链，在山西、广西、新疆等地也有生产基地。", "founded": 1972}
+{"name": "冀南钢铁", "industries": ["steel"], "business": "生铁、粗钢与钢材的生产和销售", "intro": "冀南钢铁集团位于河北邯郸武安，由文丰钢铁与金鼎重工联合组建，后整合裕华钢铁、兴华钢铁等企业，产品有中厚板、热轧卷板和螺纹钢。", "founded": 2014}
+{"name": "万洲国际", "industries": ["food", "agriculture"], "business": "包装肉制品、生鲜猪肉和生猪养殖", "intro": "万洲国际是双汇发展的控股股东，业务分布在中国、美国和欧洲，旗下品牌包括双汇和美国的史密斯菲尔德（Smithfield）。"}
+{"name": "山东招金集团", "industries": ["metals"], "business": "黄金的勘探、开采、选冶、精炼与深加工", "intro": "山东招金集团位于有“中国金都”之称的招远，由招远市国资控股，业务覆盖黄金产业链，旗下上市公司为招金矿业。", "founded": 1974}
+{"name": "中升集团", "industries": ["retail"], "business": "乘用车经销、维修保养、二手车与汽车用品", "intro": "中升集团从大连起步，是全国性的汽车经销商集团，以奔驰、雷克萨斯、丰田、奥迪等豪华和中高端品牌的 4S 店为主。"}
+{"name": "弘润石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与石油化工产品的生产", "intro": "弘润石化位于山东潍坊青州，是山东的地方炼油企业之一，主要产品为汽油、柴油和石油化工原料。", "founded": 1997}
+{"name": "中基集团", "industries": ["trading", "logistics"], "business": "进出口贸易、大宗商品贸易与外贸供应链服务", "intro": "中基宁波集团前身为宁波的外贸企业，业务包括机电等产品的进出口、大宗商品贸易以及面向中小外贸企业的通关、物流等服务。", "founded": 1985}
+{"name": "协鑫集团", "industries": ["solar", "power", "materials", "battery"], "business": "光伏材料与组件、电力、天然气和储能", "intro": "协鑫集团由朱共山创立，以电力起家，后进入多晶硅和光伏领域，旗下上市公司有协鑫科技、协鑫集成和协鑫能科。", "founded": 1990}
+{"name": "荣程集团", "industries": ["steel", "trading", "logistics"], "business": "钢铁冶炼与轧制，兼营贸易物流和文化健康产业", "intro": "荣程集团是天津的民营钢铁企业，生产线材、带钢、棒材等产品，并经营大宗商品贸易、物流及文化健康产业。", "founded": 2001}
+{"name": "大东海集团", "industries": ["steel"], "business": "建筑钢材等钢铁产品的冶炼与轧制", "intro": "大东海实业集团是福建福州的民营钢铁企业，在长乐、罗源一带设有钢铁生产基地，产品以建筑用钢为主。"}
+{"name": "鲁清石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油及烯烃等石化产品的生产", "intro": "鲁清石化位于山东寿光，由地方炼油企业发展而来，业务从成品油延伸至乙烯等化工原料。", "founded": 2000}
+{"name": "鑫海控股", "industries": ["oil_gas", "chemicals"], "business": "石油炼制，成品油、沥青等石化产品的生产", "intro": "鑫海控股集团位于河北沧州渤海新区，是河北的民营炼化企业，旗下鑫海化工从事原油加工和石化产品生产。"}
+{"name": "中景石化", "industries": ["chemicals", "materials"], "business": "丙烷脱氢制丙烯、聚丙烯与 BOPP 薄膜", "intro": "中景石化是中国软包装集团在大陆的主要产业平台，生产基地位于福清江阴，形成丙烷、丙烯、聚丙烯到薄膜的产业链。"}
+{"name": "太行钢铁", "industries": ["steel"], "business": "钢铁冶炼与薄规格热轧板带等钢材生产", "intro": "太行钢铁集团位于河北邯郸武安，由多家钢铁企业整合重组并搬迁建设而成，建有 ESP 无头轧制生产线。"}
+{"name": "宁波富邦", "industries": ["conglomerate", "metals", "food", "real_estate"], "business": "铝材等工业制造、食品、房地产与商贸", "intro": "宁波富邦控股集团由宁波多家原国有工业企业改制重组而来，业务涉及铝加工、肉类食品、房地产和投资。", "founded": 2002}
+{"name": "融汇物产", "industries": ["trading", "logistics", "steel"], "business": "港口物流与大宗商品贸易，煤电化能源与高端制造", "intro": "融汇物产是济宁市属国有企业，由济宁能源发展集团重组更名而来，从煤矿起家，依托京杭大运河发展港口、航运和大宗商品贸易。"}
+{"name": "立业集团", "industries": ["power_equipment", "securities"], "business": "电力设备制造、证券投资与实业投资", "intro": "立业集团由林立创立，总部位于深圳，从电力设备制造起家，后拓展至金融与新能源，是华林证券的控股股东。", "founded": 1995}
+{"name": "横店集团", "industries": ["conglomerate", "components", "pharma", "entertainment"], "business": "磁性材料与电子、医药化工、影视文旅", "intro": "横店集团由徐文荣在浙江东阳横店创办，以横店影视城闻名，旗下上市公司有横店东磁、普洛药业、英洛华、得邦照明和横店影视等。", "founded": 1975}
+{"name": "东方润安", "industries": ["steel"], "business": "钢铁冶炼与轧制，电梯导轨和铜材的制造", "intro": "东方润安集团是江苏常州的民营制造企业，业务分为钢铁、导轨和铜业三个板块，其中导轨产品用于电梯。", "founded": 2012}
+{"name": "新疆中泰集团", "industries": ["chemicals", "textiles", "agriculture"], "business": "氯碱化工、粘胶纤维、纺织与现代农业", "intro": "新疆中泰集团为自治区国有企业，依托当地煤炭、原盐资源发展氯碱化工，并延伸至粘胶纤维和纺纱，旗下上市公司为中泰化学。", "founded": 1958}
+{"name": "东恒石油", "industries": ["oil_gas", "trading"], "business": "汽油、柴油等石油产品的批发与贸易", "intro": "东恒石油位于杭州，是民营成品油流通企业，主要从事石油产品的批发业务。", "founded": 1998}
+{"name": "天元锰业", "industries": ["metals", "chemicals"], "business": "电解金属锰及相关材料的生产与销售", "intro": "天元锰业位于宁夏中卫中宁县，由贾天将创办，以电解金属锰为主业，产品主要用于钢铁和合金冶炼。", "founded": 2003}
+{"name": "广西国控集团", "industries": ["conglomerate", "trading"], "business": "国有资本运营，农业、产业投资与职业教育", "intro": "广西国控资本运营集团由广西农垦集团于 2025 年改组而来，是自治区直属的国有资本运营公司，承担国有股权管理和产业投资职能。"}
+{"name": "大秦铁路", "industries": ["transport"], "business": "铁路煤炭运输及其他货运、客运服务", "intro": "大秦铁路经营连接山西大同与河北秦皇岛的大秦线，该线是西煤东运的主要通道，公司由中国铁路太原局集团控股。", "founded": 2004}
+{"name": "锦江集团", "industries": ["metals", "environment", "chemicals"], "business": "氧化铝与电解铝、垃圾焚烧发电和化工", "intro": "杭州锦江集团起步于临安，较早从事生活垃圾焚烧发电，后进入氧化铝、电解铝等有色金属领域，与上海的锦江国际集团并无隶属关系。", "founded": 1983}
+{"name": "西部矿业集团", "industries": ["metals", "chemicals"], "business": "铜、铅、锌等矿产采选冶炼与盐湖化工", "intro": "西部矿业集团为青海省属国有企业，由锡铁山铅锌矿发展而来，旗下上市公司西部矿业经营西藏玉龙铜矿等矿山。"}
+{"name": "晋钢集团", "industries": ["steel"], "business": "钢铁冶炼、热轧板带与建筑钢材的生产", "intro": "晋钢集团位于山西晋城，是当地的民营钢铁企业，产品包括热轧卷板、螺纹钢等。"}
+{"name": "胜星集团", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与化工产品的生产", "intro": "胜星集团位于山东东营广饶县，是山东的民营炼油化工企业，主要从事石油炼制和石化产品销售。"}
+{"name": "修正药业", "industries": ["pharma"], "business": "中成药、化学药与保健品的研发、生产和销售", "intro": "修正药业由修涞贵在吉林通化创立，以胃药“斯达舒”和“修正”品牌为公众所知，产品涵盖中成药、化学药和大健康产品。", "founded": 1995}
+{"name": "上海钢联", "industries": ["internet", "trading", "steel"], "business": "大宗商品资讯与数据服务、钢材在线交易", "intro": "上海钢联运营“我的钢铁网”，向钢铁、有色、能源、农产品等行业提供价格和数据，旗下钢银电商从事钢材在线交易。", "founded": 2000}
+{"name": "振石集团", "industries": ["materials", "metals", "logistics"], "business": "玻璃纤维织物、镍铁与不锈钢及物流", "intro": "振石集团由张毓强创办，总部位于浙江桐乡，是玻璃纤维企业中国巨石的重要股东，生产风电用玻纤织物，并在印尼经营镍铁。", "founded": 1989}
+{"name": "大冶有色", "industries": ["metals"], "business": "铜矿采选、冶炼及金、银等伴生金属回收", "intro": "大冶有色位于湖北黄石，是国家“一五”时期建设的铜工业基地之一，隶属中国有色矿业集团，拥有矿山和铜冶炼厂。"}
+{"name": "宏旺集团", "industries": ["steel", "materials"], "business": "不锈钢冷轧薄板、硅钢的生产与表面加工", "intro": "宏旺集团总部位于广东佛山，从事不锈钢冷轧、表面加工和硅钢生产，在肇庆、湖南等地设有基地，产品用于家电、电机和建筑装饰。"}
+{"name": "建邦集团", "industries": ["steel"], "business": "钢铁冶炼与线材、螺纹钢等钢材的生产", "intro": "建邦集团位于山西侯马，是民营钢铁企业，产品以线材和螺纹钢为主。", "founded": 1988}
+{"name": "汇福粮油", "industries": ["food", "agriculture"], "business": "大豆压榨、食用油精炼与豆粕生产", "intro": "汇福粮油集团位于河北三河，从事大豆加工，主要产品为大豆油、豆粕及大豆蛋白，旗下食用油品牌为“汇福”。", "founded": 1999}
+{"name": "垦利石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与石化产品的生产", "intro": "垦利石化集团位于山东东营垦利区，前身为垦利县炼油厂，是当地的炼化企业，除石油加工外还经营化工、纺织、热电和酿酒业务。", "founded": 1970}
+{"name": "湖南省矿产资源集团", "industries": ["metals"], "business": "黄金、锑、钨等矿产的勘查、开采与冶炼", "intro": "湖南省矿产资源集团以湖南有色产业投资集团为主体组建，是省属矿产资源开发平台，为湖南黄金集团的控股股东。", "founded": 2024}
+{"name": "稻花香集团", "industries": ["food", "logistics"], "business": "浓香型等白酒酿造，兼营配套包装与物流", "intro": "稻花香集团位于湖北宜昌夷陵区，以“稻花香”白酒闻名，旗下还有关公坊等酒类品牌。", "founded": 1982}
+{"name": "大汉集团", "industries": ["trading", "real_estate", "logistics"], "business": "钢材等大宗商品流通、汽车销售与城镇开发", "intro": "大汉控股集团由傅胜龙在湖南娄底起步创办，总部位于长沙，以钢材贸易和县域城镇开发为主要业务。", "founded": 1992}
+{"name": "千喜鹤", "industries": ["catering", "food"], "business": "机关、学校、企业等单位的食堂团餐服务", "intro": "千喜鹤总部位于石家庄，以团体餐饮服务为主业，承接部队、机关、高校和企业的食堂经营，并涉及食品加工与配送，曾为北京冬奥会供餐。", "founded": 2002}
+{"name": "卧龙集团", "industries": ["power_equipment", "machinery", "real_estate"], "business": "电机及驱动控制、新能源与房地产", "intro": "卧龙控股集团由陈建成在浙江上虞创办，以电机制造为核心，旗下上市公司有卧龙电驱和卧龙新能。", "founded": 1984}
+{"name": "青岛西海岸海控集团", "industries": ["real_estate", "construction", "trading"], "business": "产业投资、园区建设运营、资产与股权管理", "intro": "海洋控股集团是青岛西海岸新区直属的国有独资公司，以科技园区建设和产业投资为主，重点投向光电半导体、新能源新材料等领域，并控股上市公司。", "founded": 2018}
+{"name": "漳龙集团", "industries": ["conglomerate", "trading", "real_estate"], "business": "供应链贸易、片区开发与产业投资", "intro": "漳龙集团是漳州市属国有企业，前身与市政府在香港设立的窗口公司有关，业务涉及贸易、房地产和基础设施建设。", "founded": 2001}
+{"name": "万通海欣", "industries": ["oil_gas", "chemicals"], "business": "石油炼制，兼营能源、港口仓储、物流与投资", "intro": "万通海欣控股集团位于山东东营，由当地石化企业组成，旗下万通石化从事原油加工。"}
+{"name": "石横特钢", "industries": ["steel"], "business": "锚杆钢、铁塔角钢、螺纹钢等钢材的生产", "intro": "石横特钢位于山东泰安肥城，由原地方国有钢厂改制而来，以矿用锚杆钢和铁塔用角钢等产品见长。"}
+{"name": "通州建总", "industries": ["construction"], "business": "房屋建筑工程总承包及装饰、安装施工", "intro": "通州建总集团位于江苏南通通州区，是南通建筑企业群体中的一员，以房屋建筑施工总承包为主业。"}
+{"name": "日善电脑配件", "industries": ["components", "electronics"], "business": "消费电子产品金属结构件的制造", "intro": "日善电脑配件位于浙江嘉善，生产手机等电子产品的金属机壳与结构件，现属立讯精密体系。"}
+{"name": "华宏集团", "industries": ["textiles", "machinery", "environment"], "business": "涤纶短纤等化学纤维及再生资源装备制造", "intro": "华宏实业集团位于江苏江阴周庄镇，以化学纤维起家，旗下上市公司华宏科技生产金属再生资源加工设备并从事稀土回收。", "founded": 1989}
+{"name": "丰利石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与石化产品的生产", "intro": "丰利石化位于河南濮阳范县，前身为范县石油化工厂，是河南的地方炼油企业。", "founded": 1979}
+{"name": "港铁公司", "industries": ["transport", "real_estate"], "business": "城市轨道交通运营与铁路沿线物业开发", "intro": "港铁公司营运香港的铁路网络，以“铁路加物业”模式著称，并通过京港地铁、港铁轨道交通（深圳）等参与内地地铁运营。", "founded": 1975}
+{"name": "香港中华煤气", "industries": ["utilities", "power"], "business": "燃气生产与供应、水务及可再生能源", "intro": "香港中华煤气是香港的管道燃气供应商，也是当地历史最久的公用事业公司之一，内地城市燃气业务以“港华”品牌经营。", "founded": 1862}
+{"name": "龙腾特钢", "industries": ["steel"], "business": "特殊钢冶炼与球扁钢、棒材等型材的生产", "intro": "龙腾特钢位于江苏常熟，生产船用球扁钢、工程机械用型钢、磨球钢等特殊钢产品。", "founded": 1993}
+{"name": "恒源石化", "industries": ["oil_gas", "chemicals"], "business": "原油加工、成品油与石化产品的生产", "intro": "恒源石化位于山东德州临邑县，由地方国有炼厂发展而来，曾收购壳牌在马来西亚的炼油公司，即现在的马来西亚恒源炼油。", "founded": 1970}
+{"name": "天工集团", "industries": ["steel", "materials", "machinery"], "business": "高速钢、模具钢、切削工具与钛合金", "intro": "天工集团位于江苏丹阳，由朱小坤创办，从钻头等工具制造延伸至工模具钢和钛合金材料，旗下有港股上市公司天工国际。"}
+{"name": "三钢集团", "industries": ["steel"], "business": "钢铁冶炼，建筑用钢、中厚板等钢材的生产", "intro": "三钢集团位于福建三明，是福建省属钢铁企业，旗下上市公司为三钢闽光，钢材使用“闽光”品牌。", "founded": 1958}
+{"name": "银河娱乐", "industries": ["travel", "entertainment"], "business": "博彩娱乐、酒店、会展与度假村经营", "intro": "银河娱乐集团由吕志和家族创办，是澳门的博彩经营商之一，旗下有综合度假城“澳门银河”和澳门星际酒店。"}
+{"name": "中哲集团", "industries": ["fashion", "trading"], "business": "服装品牌经营、化工产品与大宗商品贸易", "intro": "中哲控股集团位于浙江宁波，由杨和荣创办，从服装外贸起步，旗下有男装品牌 GXG，并经营化工等大宗商品贸易。", "founded": 2007}
+{"name": "信利康", "industries": ["logistics", "trading", "components"], "business": "电子元器件等产品的进出口通关、物流与供应链服务", "intro": "信利康是深圳的供应链服务企业，主要为电子信息行业客户代办进出口通关、仓储配送和结算。", "founded": 2003}
+{"name": "澳森特钢", "industries": ["steel"], "business": "优特钢棒材、线材等钢材的冶炼与轧制", "intro": "澳森特钢集团位于河北辛集，是民营钢铁企业，产品以优特钢线材和棒材为主。", "founded": 2002}
+{"name": "正凯集团", "industries": ["materials", "textiles", "trading"], "business": "瓶级聚酯切片、纺织与贸易", "intro": "正凯集团位于杭州，由沈志刚创办，由纺织业务起步，旗下上市公司万凯新材生产瓶级聚酯切片。", "founded": 1992}
+{"name": "蒙泰集团", "industries": ["coal", "power", "metals"], "business": "煤炭开采、热电联产与铝产品生产", "intro": "蒙泰集团位于内蒙古鄂尔多斯，由煤炭业务起步，形成煤炭、发电、电解铝到铝合金深加工相衔接的产业链，并涉足现代农牧业。", "founded": 2001}
+{"name": "天行云", "industries": ["ecommerce", "trading", "logistics"], "business": "进口消费品的跨境分销与供应链服务", "intro": "天行云是深圳的跨境供应链企业，向电商平台和零售渠道供应海外消费品。", "founded": 2015}
+{"name": "程力汽车", "industries": ["auto"], "business": "洒水车、环卫车、冷藏车、消防车等专用汽车制造", "intro": "程力汽车集团位于有“中国专用汽车之都”之称的湖北随州，生产多个品类的专用车和改装车。", "founded": 2004}
+{"name": "建滔集团", "industries": ["components", "chemicals", "real_estate"], "business": "覆铜面板、印刷线路板、化工产品与物业投资", "intro": "建滔集团由张国荣等人在香港创办，生产基地主要在内地，旗下建滔积层板是主要的覆铜面板制造商。", "founded": 1988}
+{"name": "天洁集团", "industries": ["environment", "machinery"], "business": "除尘设备等环保装备与重工机械制造", "intro": "天洁集团位于浙江诸暨，业务以环保装备为主，旗下天洁环境从事电除尘器等大气污染治理设备的制造。", "founded": 1995}
+{"name": "铜锣湾集团", "industries": ["property_services", "retail", "real_estate"], "business": "购物中心、商业广场的开发、招商与运营管理", "intro": "铜锣湾集团由陈智创办，总部位于深圳，是内地较早引入购物中心业态的企业，以“铜锣湾广场”品牌经营商业项目。"}
+{"name": "金峰水泥", "industries": ["building_materials"], "business": "水泥熟料、水泥及相关建材的生产与销售", "intro": "金峰水泥集团位于江苏溧阳，依托当地石灰石资源生产水泥熟料和水泥，产品主要供应长三角地区。", "founded": 2000}
+{"name": "中农网", "industries": ["ecommerce", "agriculture", "trading"], "business": "食糖、茧丝等农产品的线上交易与供应链服务", "intro": "中农网总部位于深圳，围绕食糖、茧丝等大宗农产品提供电子交易、仓储物流等产业链服务。", "founded": 2010}
+{"name": "南通化工轻工", "industries": ["trading", "chemicals"], "business": "化工原料、轻工产品的批发与仓储分销", "intro": "南通化工轻工位于江苏南通，由原物资流通系统企业发展而来，以甲醇、乙二醇等液体化工品贸易为主。", "founded": 1963}
+{"name": "大亚集团", "industries": ["furniture", "paper_packaging", "metals"], "business": "人造板、木地板、包装印刷与铝箔等制造", "intro": "大亚科技集团位于江苏丹阳，由陈兴康创办，从包装材料起步，旗下大亚圣象拥有“圣象”地板和“大亚”人造板品牌。", "founded": 1978}
+{"name": "均瑶集团", "industries": ["aviation", "food", "education", "banking"], "business": "航空运输、乳酸菌饮品、教育与金融服务", "intro": "均瑶集团由王均瑶兄弟从温州包机业务创立，旗下有吉祥航空、均瑶健康、爱建集团和世外教育，并参与发起上海华瑞银行。", "founded": 1991}
+{"name": "徐钢集团", "industries": ["steel"], "business": "钢铁冶炼与热轧钢材的生产", "intro": "徐钢集团位于江苏徐州，由当地钢铁企业整合搬迁而来，从事钢铁冶炼和轧制。", "founded": 2003}
+{"name": "唐山东华钢铁", "industries": ["steel"], "business": "钢铁冶炼与型钢、带钢等钢材的生产", "intro": "东华钢铁位于河北唐山丰南区，是当地的民营钢铁联合企业。"}
+{"name": "兴惠化纤", "industries": ["textiles"], "business": "涤纶长丝与化纤面料的生产、印染", "intro": "兴惠化纤集团位于杭州萧山，从事化学纤维和纺织品生产，属萧山化纤纺织产业集群的企业。"}
+{"name": "方远集团", "industries": ["construction", "real_estate", "materials"], "business": "建筑施工、房地产开发与新材料制造", "intro": "方远集团位于浙江台州，由建筑施工起家，业务扩展至市政路桥、房地产开发和制造业投资。", "founded": 1979}
+{"name": "南通建工", "industries": ["construction"], "business": "房屋建筑、市政等工程的施工总承包", "intro": "南通建工集团由南通市属国有建筑企业改制而来，从事国内外房屋建筑和市政工程施工。", "founded": 1952}
+{"name": "青岛经控集团", "industries": ["real_estate", "construction", "private_equity"], "business": "园区开发建设、产业投资与城市运营", "intro": "青岛经控集团是青岛西海岸新区的区属国有企业，承担开发区建设、园区运营和产业投资，控股胜华新材与台海玛努尔核电设备公司。", "founded": 2019}
+{"name": "金鹰集团", "industries": ["retail", "real_estate", "property_services"], "business": "高端百货、购物中心与商业地产开发", "intro": "金鹰国际集团由王恒创办，总部位于南京，以南京新街口的金鹰百货起家，在江苏等地经营百货和“金鹰世界”购物中心。", "founded": 1992}
+{"name": "香农芯创", "industries": ["semiconductor", "components", "trading"], "business": "存储芯片等电子元器件分销与企业级存储产品", "intro": "香农芯创原名聚隆科技，从洗衣机减速离合器制造转向半导体，经联合创泰代理销售 SK 海力士等品牌的存储芯片。", "founded": 1998}
+{"name": "浙江中南集团", "industries": ["construction", "entertainment", "real_estate"], "business": "建筑施工、幕墙钢结构、动漫与房地产", "intro": "浙江中南建设集团由吴建荣创办，总部位于杭州滨江，以建筑和幕墙施工为主业，旗下中南卡通从事动画制作，与江苏的中南置地无关。", "founded": 1984}
+{"name": "富卫集团", "industries": ["insurance"], "business": "人寿、健康等保险产品的销售与承保", "intro": "富卫集团由李泽楷旗下的盈科拓展集团创立，总部位于香港，在香港、泰国、日本、越南、菲律宾等亚洲市场经营保险业务。", "founded": 2013}
+{"name": "红太阳集团", "industries": ["chemicals", "agriculture"], "business": "农药原药及制剂、化肥等农用化学品", "intro": "红太阳集团由杨寿海在南京高淳创办，以农药为主业，产品包括吡啶类中间体和除草剂、杀虫剂，旗下上市公司为红太阳股份。"}
+{"name": "福星集团", "industries": ["metals", "real_estate", "machinery"], "business": "钢丝绳、钢帘线等金属制品与房地产开发", "intro": "福星集团位于湖北汉川沉湖镇，由乡镇企业发展而来，生产钢丝绳、子午轮胎钢帘线等，旗下上市公司福星股份兼营房地产。"}
+{"name": "泰开集团", "industries": ["power_equipment"], "business": "高压开关、变压器、互感器等输变电设备制造", "intro": "泰开集团位于山东泰安，产品覆盖高中低压开关设备、变压器和电力电子装置，主要供应电网和发电企业。", "founded": 2002}
+{"name": "无锡朝阳集团", "industries": ["retail", "agriculture"], "business": "农副产品批发市场的经营管理与超市零售", "intro": "无锡朝阳集团以农副产品流通为主业，旗下有朝阳农产品大市场和天惠超市，从事蔬菜、水果、粮油的批发与零售。", "founded": 1998}
+{"name": "深圳特区建工集团", "industries": ["construction", "engineering"], "business": "建筑、市政、轨道交通等工程的施工与建筑工业化", "intro": "特区建工集团是深圳市属国有建筑企业，由市属多家施工企业整合组建，承担深圳的市政与公共建筑项目。", "founded": 2019}
+{"name": "泉州发展集团", "industries": ["conglomerate", "trading"], "business": "综合金融服务、资本投资、建筑施工、房地产与城乡运营", "intro": "泉州发展集团是泉州市属国有企业，前身为泉州市金融控股集团，业务由金融服务和国有资本投资扩展到建筑、地产、城乡运营和信息技术服务。", "founded": 2017}
+{"name": "荣民集团", "industries": ["real_estate", "property_services"], "business": "住宅与商业地产开发、商业项目运营", "intro": "荣民集团由史贵禄创办，总部位于西安，由房地产开发起步，在西安开发住宅和商业综合体项目。"}
+{"name": "济源钢铁", "industries": ["steel"], "business": "优特钢棒材、线材的冶炼与轧制", "intro": "济源钢铁位于河南济源，由原地方国有钢厂改制而来，产品以优特钢棒线材为主，用于汽车、轴承和机械零部件。", "founded": 1958}
+{"name": "酒钢宏兴", "industries": ["steel"], "business": "碳钢、不锈钢等钢铁产品的冶炼与轧制", "intro": "酒钢宏兴是酒钢集团的钢铁业务上市公司，在嘉峪关、兰州榆中等地设有生产基地，产品包括板材、棒线材和不锈钢。", "founded": 1999}
+{"name": "城建发展", "industries": ["real_estate"], "business": "住宅与商业地产开发、保障性住房建设", "intro": "城建发展是北京城建集团旗下的房地产上市公司，项目以北京为主，参与多处棚户区改造和住宅开发。", "founded": 1998}
+{"name": "呈钢集团", "industries": ["steel"], "business": "钢铁冶炼与建筑钢材的生产", "intro": "呈钢集团位于云南曲靖，是云南的民营钢铁企业，产品以建筑用钢为主。", "founded": 2004}
+{"name": "腾达建设", "industries": ["construction", "real_estate"], "business": "市政桥梁、公路与轨道交通工程施工", "intro": "腾达建设从浙江台州起步，以市政路桥和地铁盾构施工为主业，工程集中在上海、杭州、台州等长三角城市。", "founded": 1995}
+{"name": "华地国际", "industries": ["retail"], "business": "百货商店、购物中心与超市经营", "intro": "华地国际控股总部位于无锡，在江苏、安徽、浙江等地经营“八佰伴”“华地百货”和“大统华”超市，曾在香港上市，后私有化退市。", "founded": 1996}
+{"name": "山鹰国际", "industries": ["paper_packaging", "environment"], "business": "箱板瓦楞纸、纸板纸箱与再生纤维回收", "intro": "山鹰国际由马鞍山山鹰纸业发展而来，现为吴明武家族控制，业务覆盖废纸回收、包装原纸和纸箱制造。"}
+{"name": "泸州发展集团", "industries": ["conglomerate", "construction"], "business": "城市与产业投资、国有资产经营", "intro": "泸州发展控股集团是四川泸州的市属国有企业，承担当地的投资建设和国有资产经营。"}
+{"name": "双星集团", "industries": ["auto_parts", "machinery", "environment"], "business": "轮胎、橡胶机械与废旧橡塑循环利用", "intro": "双星集团前身为制鞋企业，曾以“双星”运动鞋闻名，后转以轮胎为主业，是韩国锦湖轮胎的控股股东。", "founded": 1921}
+{"name": "源耀农业", "industries": ["agriculture", "food"], "business": "发酵豆粕等饲料原料与饲料的生产、贸易", "intro": "源耀农业位于上海，从事饲料蛋白原料的生产和农产品原料供应，主要服务饲料和养殖企业。", "founded": 2003}
+{"name": "淮海控股", "industries": ["auto", "battery"], "business": "电动三轮车、摩托车等小型车辆与电池", "intro": "淮海控股集团由安继文创办，位于江苏徐州，主要生产电动和燃油三轮车、两轮车，产品销往东南亚、南亚等海外市场。", "founded": 1990}
+{"name": "吉利百矿", "industries": ["metals", "coal", "power"], "business": "铝土矿、电解铝、煤炭与发电", "intro": "吉利百矿集团位于广西百色，前身为当地煤炭企业，形成煤、电、铝相互配套的业务，后由吉利控股集团重组。"}
+{"name": "沐甜科技", "industries": ["ecommerce", "agriculture", "trading"], "business": "食糖产业资讯、线上交易与供应链服务", "intro": "沐甜科技由广西糖网与昆商糖网合并组建，围绕食糖产业提供行情资讯、现货交易和仓储配送服务，客户主要为制糖和用糖企业。"}
+{"name": "胜华电缆", "industries": ["power_equipment"], "business": "电力电缆、架空导线等电线电缆的制造", "intro": "胜华电缆总部位于上海浦东，生产高中低压电力电缆等产品，用于电网和工程建设。"}
+{"name": "顺鑫控股", "industries": ["food", "agriculture", "real_estate"], "business": "白酒、猪肉等食品生产与农产品流通", "intro": "顺鑫控股是北京顺义区的国有企业，旗下上市公司顺鑫农业拥有“牛栏山”白酒和“鹏程”肉食品牌。", "founded": 1994}
+{"name": "滔搏", "industries": ["retail", "fashion", "sports"], "business": "运动鞋服品牌的零售与会员运营", "intro": "滔搏由百丽国际的运动业务分拆而来，在全国经营耐克、阿迪达斯等品牌的门店，是主要的运动鞋服零售商。"}
+{"name": "万向三农", "industries": ["agriculture", "food"], "business": "种业、饮料食品、远洋渔业等农业投资与经营", "intro": "万向三农集团由鲁冠球家族设立，经营农业相关产业，旗下有承德露露、万向德农两家上市公司。", "founded": 2000}
+{"name": "河北高速集团", "industries": ["transport"], "business": "高速公路的投资、运营、养护与服务区经营", "intro": "河北高速公路集团是河北省属国有企业，由原河北省高速公路管理局改制设立，负责省内高速公路的投资、建设、运营和服务区经营。", "founded": 2019}
+{"name": "理文造纸", "industries": ["paper_packaging"], "business": "箱板原纸、瓦楞芯纸、卫生纸与木浆", "intro": "理文造纸由香港李氏家族创办，在东莞、常熟、重庆等地设有造纸基地，在越南、马来西亚也有工厂。", "founded": 1994}
+{"name": "贵港钢铁", "industries": ["steel"], "business": "钢铁冶炼与建筑钢材的生产", "intro": "贵港钢铁集团位于广西贵港，临西江水运通道，产品以建筑用钢材为主。", "founded": 1958}
+{"name": "玉锋集团", "industries": ["food", "pharma", "agriculture"], "business": "玉米淀粉、淀粉糖、玉米油与维生素 B12", "intro": "玉锋实业集团位于河北宁晋，以玉米深加工为主业，产品从淀粉、淀粉糖延伸至维生素 B12 等医药原料。", "founded": 2000}
+{"name": "广州轻工集团", "industries": ["conglomerate", "beauty", "trading", "sports"], "business": "日化、电池、文体用品等轻工消费品与贸易", "intro": "广州轻工工贸集团是广州市属国有企业，拥有双鱼体育用品、虎头电池等老字号品牌，并经营进出口贸易。"}
+{"name": "重庆万达薄板", "industries": ["steel"], "business": "冷轧薄板、镀锌板与彩涂板的生产", "intro": "重庆万达薄板位于重庆涪陵，生产冷轧和镀层薄板，产品用于家电、建筑等行业。", "founded": 2009}
+{"name": "鸿路钢构", "industries": ["construction", "steel"], "business": "钢结构构件、围护产品的制造与装配式建筑", "intro": "鸿路钢构由商晓波创办，专注钢结构制造加工，在安徽、湖北、重庆等地设有生产基地，产品用于厂房、场馆和桥梁。", "founded": 2002}
+{"name": "仙福钢铁", "industries": ["steel"], "business": "钢铁冶炼与建筑钢材的生产", "intro": "仙福钢铁位于云南玉溪新平县，是云南的民营钢铁企业，产品以建筑用钢为主。", "founded": 2001}
+{"name": "徽商集团", "industries": ["trading", "retail", "logistics"], "business": "大宗商品贸易、商业零售与物流", "intro": "徽商集团是安徽省属商贸流通企业，由原省级物资、商业系统企业重组而来，与徽商银行并非同一机构。"}
+{"name": "淄博商厦", "industries": ["retail"], "business": "百货、超市、家电零售与汽车销售服务", "intro": "淄博商厦是山东淄博的商贸企业，经营购物中心、超市和家电连锁，并代理保时捷、宝马、奥迪等品牌的汽车 4S 店。"}
+{"name": "金渠集团", "industries": ["metals"], "business": "黄金采选、冶炼与贵金属加工", "intro": "金渠集团位于河南三门峡，依托小秦岭金矿资源从事黄金的开采和冶炼加工。"}
+{"name": "明泉集团", "industries": ["chemicals"], "business": "尿素、甲醇、复合肥等煤化工产品", "intro": "明泉集团位于济南章丘，由原明水化肥厂发展而来，生产尿素等氮肥和甲醇类化工产品。", "founded": 1958}
+{"name": "黑猫集团", "industries": ["chemicals", "coal"], "business": "炭黑、焦炭与焦油加工等化工产品", "intro": "黑猫集团是景德镇市属国有企业，前身为焦化煤气总厂，旗下上市公司黑猫股份生产轮胎用炭黑。", "founded": 1983}
+{"name": "利源集团", "industries": ["coal", "utilities", "chemicals"], "business": "焦炭、煤气供应与煤化工产品", "intro": "利源集团位于河南安阳，以炼焦为主业，利用焦炉煤气供应燃气并生产化工产品。"}
+{"name": "三友集团", "industries": ["chemicals", "textiles"], "business": "纯碱、粘胶短纤维、PVC 与有机硅", "intro": "三友集团位于唐山曹妃甸，由原唐山碱厂发展而来，旗下上市公司三友化工以纯碱和粘胶短纤维为主要产品。"}
+{"name": "凤宝管业", "industries": ["steel", "oil_gas"], "business": "石油套管、管线管等无缝钢管的生产", "intro": "凤宝管业位于河南林州，隶属凤宝集团，具备从炼铁、炼钢到轧管、热处理的全流程，产品以油井管、管线管和高压锅炉管为主。", "founded": 2007}
+{"name": "古雷石化", "industries": ["chemicals", "oil_gas"], "business": "乙烯及下游合成材料、有机化工原料的生产", "intro": "古雷石化位于福建漳州古雷半岛，由福建炼油化工有限公司与台资旭腾投资合资建设，是两岸合作的炼化一体化项目。", "founded": 2016}
+{"name": "瑞立集团", "industries": ["auto_parts"], "business": "商用车气压制动系统、电控制动等汽车零部件", "intro": "瑞立集团由张晓平在浙江瑞安创办，以商用车制动系统为核心产品，旗下瑞立科密从事防抱死等主动安全系统。", "founded": 1987}
+{"name": "海天国际", "industries": ["machinery"], "business": "注塑机的研发、制造与销售", "intro": "海天国际由张静章家族创办，总部位于宁波北仑，旗下有“海天”“长飞亚”等注塑机品牌，与机床企业海天精工同属海天集团。", "founded": 1966}
+{"name": "天星医药", "industries": ["pharma", "logistics"], "business": "药品、医疗器械的批发与配送", "intro": "天星医药前身为合肥市医药公司，由南京医药与合肥市产业投资控股集团共同持股，在安徽省内开展药品、医疗器械的批发配送和零售。", "founded": 1955}
+{"name": "银丰集团", "industries": ["trading", "agriculture", "logistics"], "business": "棉花等农产品的收购、贸易与仓储物流", "intro": "银丰集团是湖北供销集团的全资企业，前身为省级棉花专营公司，经营棉花的收购加工、贸易和物流，并涉及棉纺织与农产品批发市场。", "founded": 1950}
+{"name": "金诚信", "industries": ["metals", "construction", "engineering"], "business": "矿山工程建设、采矿运营管理与矿产资源开发", "intro": "金诚信以地下金属矿山的建井和采矿承包服务起家，在赞比亚、刚果（金）等国承接项目，并自有铜矿、磷矿。", "founded": 1997}
+{"name": "兰天集团", "industries": ["retail"], "business": "汽车销售、维修保养与汽车相关服务", "intro": "兰天集团位于长沙，是湖南的汽车经销企业，代理多个乘用车品牌。", "founded": 1997}
+{"name": "蓝池集团", "industries": ["retail"], "business": "汽车销售、维修保养、二手车与汽车服务", "intro": "蓝池集团由河北邢台起步，是区域性汽车经销商集团，经营多个乘用车品牌的 4S 店。", "founded": 1998}
+{"name": "江西金控集团", "industries": ["other_finance", "private_equity"], "business": "融资担保、融资租赁、基金等地方金融业务", "intro": "江西省金融控股集团是江西省属国有金融控股企业，控股或参股江西银行、赣州银行、恒邦保险等机构，并经营担保、租赁和基金等业务。", "founded": 2015}
+{"name": "四川农资集团", "industries": ["trading", "agriculture"], "business": "化肥、农药、种子等农业生产资料的流通", "intro": "四川省供销农资集团属四川省供销社系统，从事化肥等农业生产资料的采购、储备和配送。", "founded": 1986}
+{"name": "东信营销", "industries": ["advertising", "internet"], "business": "互联网广告投放与数字营销服务", "intro": "东信时代总部位于深圳，代理主流互联网媒体的广告投放，为游戏、电商等行业的客户提供营销服务。", "founded": 2006}
+{"name": "航民股份", "industries": ["textiles", "fashion", "power"], "business": "纺织品印染、黄金饰品加工与热电", "intro": "航民股份位于杭州萧山航民村，由村集体企业发展而来，以印染为传统主业，旗下航民百泰从事黄金首饰加工。", "founded": 1998}
+{"name": "宝石花家园", "industries": ["property_services"], "business": "住宅、办公、厂区物业与后勤服务", "intro": "宝石花家园由中国石油“三供一业”分离移交改革而来，后由碧桂园生活服务集团控股，主要为油田矿区和石油企业社区提供物业、供热等服务。", "founded": 2018}
+{"name": "淄博财金集团", "industries": ["private_equity", "other_finance"], "business": "政府产业基金、股权投资与国有资本运营", "intro": "淄博市财金控股集团由淄博市财政局全资持有，前身为淄博市金融控股有限公司，业务涉及金融、类金融和实体产业投资。", "founded": 2012}
+{"name": "绿原国资", "industries": ["conglomerate", "agriculture"], "business": "国有资本投资运营、农业与商贸", "intro": "绿原国资是新疆生产建设兵团第二师的国有资本投资运营平台，业务围绕当地农业和产业投资展开。"}
+{"name": "青岛开投集团", "industries": ["construction", "real_estate"], "business": "基础设施建设、园区运营、城市服务、贸易与康养文旅", "intro": "开投集团是青岛西海岸新区的区属国有企业，承担区内基础设施、城市更新和园区的投资建设，并控股显示材料上市公司瑞联新材。", "founded": 2017}
+{"name": "震裕科技", "industries": ["auto_parts", "machinery", "battery"], "business": "级进冲压模具、电机铁芯与动力电池结构件", "intro": "震裕科技位于宁波宁海，由电机铁芯冲压模具起步，后进入动力电池壳体、顶盖业务，客户包括宁德时代等。", "founded": 1994}
+{"name": "广州纺织工贸", "industries": ["textiles", "trading", "property_services"], "business": "纺织服装贸易、制造与物业园区经营", "intro": "广州纺织工贸集团隶属广州轻工集团，由原纺织工业系统重组而来，经营纺织品贸易，拥有“利工民”品牌，并运营 TIT 创意园。"}
+{"name": "中达联合", "industries": ["construction", "steel"], "business": "不锈钢管与特种合金、仓储货架、建筑施工和热电", "intro": "中达联合控股集团位于浙江海盐，由百步手工业联合社发展而来，旗下中达新材生产特种合金与不锈钢管，中达货架生产置物架，另有建筑和热电业务。"}
+{"name": "润建股份", "industries": ["telecom", "power", "cloud"], "business": "通信网络建设与维护、算力和数字化管维", "intro": "润建股份由李建国创办，以通信网络建设和代维服务起家，客户以运营商为主，业务扩展至能源网络和算力服务。", "founded": 2003}
+{"name": "浙北大厦", "industries": ["retail"], "business": "百货、购物中心与超市经营", "intro": "浙北大厦集团是浙江湖州的本地商业零售企业，在湖州及所属县区经营百货商场、超市。", "founded": 1987}
+{"name": "凯喜雅", "industries": ["textiles", "trading"], "business": "丝绸及纺织服装生产、进出口与大宗贸易", "intro": "凯喜雅源自浙江省丝绸进出口企业，总部位于杭州，经营丝绸面料、服装和家纺，并开展国际贸易。", "founded": 1950}
+{"name": "大昌汽车集团", "industries": ["retail"], "business": "汽车销售、维修保养与汽车服务", "intro": "大昌汽车集团位于太原，从汽车修理起步，代理一汽奥迪、广汽丰田等品牌，并经营汽车租赁、保险和酒店等业务。", "founded": 1983}
+{"name": "众安集团", "industries": ["real_estate", "property_services"], "business": "住宅与商业地产开发、物业与商业运营", "intro": "众安集团由施侃成在杭州萧山创办，以浙江等长三角地区的住宅开发为主，与互联网保险公司众安在线没有关系。", "founded": 1997}
+{"name": "路港集团", "industries": ["construction"], "business": "公路、桥梁、港口与市政工程施工", "intro": "福建路港集团位于福建泉州，以公路、桥梁等交通基础设施的施工总承包为主业。"}
+{"name": "佳惠超市", "industries": ["retail", "logistics"], "business": "连锁超市、百货与农产品冷链物流", "intro": "佳惠位于湖南怀化，以连锁超市为主业，门店分布在湘西及周边的市县和乡镇。", "founded": 1999}
+{"name": "广西农投集团", "industries": ["power", "agriculture", "utilities"], "business": "糖业、水务与县域能源等农业农村领域投资经营", "intro": "广西农村投资集团是在原广西水利电业集团基础上组建的自治区国有企业，经营制糖、供水和县域电力，控股上市公司广西农投糖业（原南宁糖业）。", "founded": 2015}
+{"name": "镇海石化物流", "industries": ["logistics"], "business": "石化产品的公路运输、仓储与配送", "intro": "镇海石化物流位于宁波镇海，由镇海炼化的运输业务改制而来，主要承运成品油和液体化工品。"}
+{"name": "湖州交投集团", "industries": ["transport", "construction", "logistics"], "business": "公路、水运等交通基础设施的投资、建设与运营", "intro": "湖州交投集团是湖州市属国有企业，承担当地公路、公交、港航等交通项目的投资和运营。", "founded": 1994}
+{"name": "乐歌", "industries": ["furniture", "ecommerce", "logistics"], "business": "升降桌、升降支架等人体工学产品与海外仓", "intro": "乐歌由项乐宏创办，总部位于宁波，以线性驱动升降桌为主要产品，海外品牌为 FlexiSpot，并在美国等地经营海外仓。", "founded": 2002}
+{"name": "伟明环保", "industries": ["environment", "power", "materials"], "business": "生活垃圾焚烧发电、环保设备与镍材料", "intro": "伟明环保由项光明等人在温州创办，自主制造焚烧炉等设备并投资运营垃圾发电厂，后进入印尼镍冶炼等新材料业务。", "founded": 2001}
+{"name": "国邦医药", "industries": ["pharma", "chemicals"], "business": "抗生素原料药、动物保健品与医药中间体", "intro": "国邦医药由邱家军等人创办，在浙江上虞和山东潍坊设有生产基地，主要产品有大环内酯类、喹诺酮类原料药和氟苯尼考。", "founded": 1996}
+{"name": "海利得", "industries": ["materials", "textiles"], "business": "涤纶工业长丝、轮胎帘子布与石塑地板", "intro": "海利得位于浙江海宁，生产安全带丝、安全气囊丝等车用涤纶工业丝，以及灯箱布、天花膜等塑胶材料，在越南设有工厂。", "founded": 2001}
+{"name": "浙江永强", "industries": ["furniture"], "business": "户外休闲家具、遮阳伞与帐篷的制造和出口", "intro": "浙江永强位于临海，由谢氏家族创办，户外家具产品主要销往欧洲和北美，客户多为大型连锁零售商。", "founded": 1992}
+{"name": "聚合顺", "industries": ["materials", "chemicals"], "business": "聚酰胺 6（尼龙 6）切片的研发与生产", "intro": "聚合顺位于杭州钱塘区，产品为纤维级、工程塑料级和薄膜级尼龙切片，供应化纤、改性塑料与食品包装膜企业。", "founded": 2013}
+{"name": "福达合金", "industries": ["materials", "metals", "components"], "business": "银基电触头等电接触材料的研发与制造", "intro": "福达合金位于浙江温州，产品用于继电器、断路器、接触器等低压电器，客户为电器制造企业。", "founded": 1994}
+{"name": "华鼎股份", "industries": ["textiles", "materials"], "business": "民用锦纶长丝的研发、生产与销售", "intro": "华鼎股份位于浙江义乌，生产差别化锦纶长丝，用于运动服、内衣、羽绒服等面料。", "founded": 2002}
+{"name": "咸亨国际", "industries": ["trading", "instruments"], "business": "电力、铁路等行业的工器具和仪器设备供应", "intro": "咸亨国际总部位于杭州，向国家电网等能源、交通企业集约化供应工器具与仪器仪表，并自产部分电力工具。", "founded": 2008}
+{"name": "金洲管道", "industries": ["steel"], "business": "镀锌钢管、钢塑复合管与油气输送管", "intro": "金洲管道位于浙江湖州，产品用于给排水、消防、燃气和油气输送，使用“金洲”品牌。", "founded": 1981}
+{"name": "富特科技", "industries": ["auto_parts", "power_equipment"], "business": "车载充电机、DC/DC 变换器等高压电源系统", "intro": "富特科技位于浙江安吉，专注新能源汽车高压电源，产品包括车载充电机及其集成产品，客户为整车企业。", "founded": 2011}
+{"name": "捷昌驱动", "industries": ["machinery", "furniture", "medical_devices"], "business": "线性驱动器、控制系统等升降调节部件", "intro": "捷昌驱动由胡仁昌创办，位于浙江新昌，产品用于升降桌、医疗床和智能家居等，主要供应海外家具与医疗设备企业。", "founded": 2000}
+{"name": "涛涛车业", "industries": ["auto", "sports"], "business": "全地形车、电动高尔夫球车与电动滑板车", "intro": "涛涛车业由曹马涛创办，位于浙江缙云，产品主要销往北美，自有品牌包括 DENAGO。", "founded": 2015}
+{"name": "金石资源", "industries": ["metals", "chemicals"], "business": "萤石矿的开采、选矿与氟化工原料生产", "intro": "金石资源由王锦华创办，总部位于杭州，以萤石为主业，并与包钢股份合作开发白云鄂博伴生萤石资源。", "founded": 2001}
+{"name": "大叶股份", "industries": ["machinery"], "business": "割草机、打草机等园林动力机械的制造", "intro": "大叶股份位于浙江余姚，主要生产各类割草机，产品出口欧美，兼营代工与自有品牌。", "founded": 2001}
+{"name": "兄弟科技", "industries": ["chemicals", "pharma"], "business": "维生素、皮革化学品、香精香料与原料药", "intro": "兄弟科技位于浙江海宁，主要产品有维生素 K3、B1、B3、B5，在江西彭泽、江苏盐城等地设有生产基地。", "founded": 1991}
+{"name": "福元医药", "industries": ["pharma", "medical_devices"], "business": "心血管、皮肤病等领域的化学药与医疗器械", "intro": "福元医药总部位于北京，产品涵盖心血管、慢性肾病、皮肤病和消化系统用药，由新和成控股集团控股。", "founded": 1999}
+{"name": "富春染织", "industries": ["textiles"], "business": "色纱的染整、生产与销售", "intro": "富春染织由何培富创办，位于安徽芜湖，采用筒子纱染色工艺，先染后售，产品主要用于袜类、毛巾等针织品。", "founded": 2002}
+{"name": "明泰控股", "industries": ["auto_parts"], "business": "汽车用螺栓、螺母等高强度紧固件的制造", "intro": "明泰控股位于浙江温州，以汽车紧固件为主要产品，供应整车和零部件企业。", "founded": 2001}
+{"name": "山子高科", "industries": ["auto_parts", "real_estate"], "business": "汽车安全气囊气体发生器、动力总成、电动物流车与半导体封装材料", "intro": "山子高科原名银亿股份，曾以房地产为主业，收购美国 ARC 和比利时邦奇动力后转向汽车零部件，破产重整后又进入新能源整车与半导体封装材料领域。"}
+{"name": "旺能环境", "industries": ["environment", "power"], "business": "生活垃圾焚烧、餐厨垃圾处理与再生资源利用", "intro": "旺能环境是美欣达集团旗下的环保上市公司，在浙江、河南等地投资运营生活垃圾焚烧发电和餐厨垃圾处理项目。"}
+{"name": "浙文影业", "industries": ["entertainment", "textiles"], "business": "影视剧投资制作与精纺纱线、面料生产", "intro": "浙文影业原名鹿港文化，从毛纺业务起家后进入影视行业，现由浙江省文化产业投资集团控股，两项业务并行。"}
+{"name": "富佳股份", "industries": ["appliances"], "business": "吸尘器、扫地机器人等清洁小家电的制造", "intro": "富佳股份位于浙江余姚，以代工方式为 Shark 等品牌生产吸尘器及无刷电机等部件。", "founded": 2002}
+{"name": "嘉兴燃气", "industries": ["utilities"], "business": "管道天然气销售与燃气工程施工", "intro": "嘉兴燃气是浙江嘉兴的城市管道燃气经营企业，在市区等特许经营区域供气，并参与独山港液化天然气接收站建设。", "founded": 1998}
+{"name": "温州城建集团", "industries": ["construction"], "business": "房屋建筑与市政工程施工", "intro": "温州城建集团股份有限公司是浙江温州的建筑施工企业，从事房屋建筑和市政工程承包。", "founded": 1988}
+{"name": "嘉利股份", "industries": ["auto_parts"], "business": "汽车和摩托车灯具的研发与制造", "intro": "嘉利股份位于浙江丽水，主要产品为汽车前照灯、尾灯等车灯总成，客户为国内整车企业，由横店集团旗下的得邦照明控股。"}
+{"name": "福斯达", "industries": ["machinery"], "business": "空气分离设备、天然气液化等深冷装置", "intro": "福斯达位于杭州临平，主要产品为空分设备，用于冶金、化工等行业的氧、氮、氩制取，部分项目出口海外。", "founded": 2000}
+{"name": "惠康科技", "industries": ["appliances", "machinery"], "business": "制冰机等制冷设备的研发、生产与销售", "intro": "惠康科技位于宁波慈溪，以民用和商用制冰机为主要产品，主要销往海外市场。", "founded": 2001}
+{"name": "福莱新材", "industries": ["materials", "paper_packaging"], "business": "广告喷墨打印材料、标签材料与功能膜", "intro": "福莱新材由夏厚君创办，位于浙江嘉善，以涂布复合技术为基础，产品用于广告、标签印刷和消费电子。", "founded": 2009}
+{"name": "中泰股份", "industries": ["machinery", "utilities"], "business": "板翅式换热器、冷箱等深冷设备与城市燃气", "intro": "中泰股份位于杭州富阳，为煤化工、石化和天然气液化项目提供深冷技术设备，并经营燃气业务。", "founded": 2006}
+{"name": "家联科技", "industries": ["materials", "paper_packaging"], "business": "塑料餐饮具、可降解制品与家居用品", "intro": "家联科技位于宁波镇海，生产一次性餐具、耐用家居用品和生物降解餐具，供应国内外餐饮连锁和零售企业。", "founded": 2009}
+{"name": "双箭股份", "industries": ["materials", "machinery", "social_care"], "business": "橡胶输送带的研发、生产与销售", "intro": "双箭股份位于浙江桐乡，产品用于矿山、港口、钢铁和水泥行业的物料输送，并在当地经营养老服务。", "founded": 1986}
+{"name": "镇洋发展", "industries": ["chemicals"], "business": "烧碱、氯化石蜡、MIBK 与聚氯乙烯", "intro": "镇洋发展位于宁波镇海，由原浙江善高化学、宁波东港电化发展而来，是浙江省交通投资集团旗下的氯碱化工企业。", "founded": 2004}
+{"name": "尖峰集团", "industries": ["building_materials", "pharma"], "business": "水泥生产与药品研发、制造和流通", "intro": "尖峰集团位于浙江金华，由金华水泥厂发展而来，以水泥和医药为两大主业，药品包括眼科和心血管用药。", "founded": 1958}
+{"name": "春光科技", "industries": ["appliances", "materials"], "business": "吸尘器软管、配件与清洁电器整机", "intro": "春光科技由陈正明等人创办，位于浙江金华，从吸尘器软管配件起步，后延伸至整机代工，在越南、马来西亚设厂。", "founded": 2000}
+{"name": "钱江水利", "industries": ["utilities", "environment"], "business": "自来水生产供应与污水处理", "intro": "钱江水利总部位于杭州，在浙江舟山、丽水、永康、兰溪等地经营供水和污水处理，控股股东为中国水务投资有限公司。", "founded": 1998}
+{"name": "东方通信", "industries": ["telecom_equipment", "electronics"], "business": "专网通信设备、金融自助设备与智能制造服务", "intro": "东方通信前身为杭州通信设备厂，曾是国产手机的早期制造商，现以集群专网通信和银行自助设备为主，隶属中国电科。", "founded": 1958}
+{"name": "汇嘉时代", "industries": ["retail"], "business": "百货商场、购物中心与超市经营", "intro": "汇嘉时代由潘锦海创办，在乌鲁木齐、昌吉、库尔勒等新疆城市经营百货、购物中心和超市。", "founded": 2008}
+{"name": "杭齿前进", "industries": ["machinery", "shipbuilding", "wind"], "business": "船用齿轮箱、工程机械变速箱与风电齿轮箱", "intro": "杭齿前进位于杭州萧山，前身为杭州齿轮箱厂，以船用齿轮箱最为知名，产品还用于工程机械、农机和风电。", "founded": 1960}
+{"name": "嘉益股份", "industries": ["furniture"], "business": "不锈钢真空保温器皿的设计与制造", "intro": "嘉益股份位于浙江金华武义县，为 Stanley 等海外品牌代工保温杯，产品主要销往北美。", "founded": 2004}
+{"name": "宏华数科", "industries": ["machinery", "textiles", "software"], "business": "纺织数码喷墨印花设备与墨水", "intro": "宏华数科由金小团创办，总部位于杭州，将计算机喷墨技术用于纺织印花，产品包括数码直喷印花机、转移印花机和配套墨水。", "founded": 1992}
+{"name": "湖州燃气", "industries": ["utilities"], "business": "管道天然气销售与燃气设施安装", "intro": "湖州燃气是浙江湖州的城市管道燃气经营企业，在吴兴、南浔等区域供应天然气，并开展配套安装和分布式光伏业务。"}
+{"name": "永贵电器", "industries": ["components", "rail_equipment", "auto_parts"], "business": "轨道交通、新能源汽车等领域用连接器", "intro": "永贵电器位于浙江天台，由轨道车辆连接器起步，后拓展至新能源汽车高压连接器、充电枪和军工连接器。", "founded": 1973}
+{"name": "一彬科技", "industries": ["auto_parts"], "business": "汽车塑料内外饰件、金属件与模具", "intro": "一彬科技位于宁波慈溪，生产副仪表板、门立柱饰板、空调出风口等汽车零部件，供应合资与自主品牌整车厂。", "founded": 2006}
+{"name": "长华集团", "industries": ["auto_parts"], "business": "汽车紧固件与冲压焊接件的研发、制造", "intro": "长华集团由王长土家族创办，位于宁波慈溪，为东风本田、一汽大众等整车厂供应紧固件和冲焊件。", "founded": 1993}
+{"name": "创源股份", "industries": ["culture", "sports", "paper_packaging"], "business": "纸质文具、手工益智品与运动健身用品", "intro": "创源股份位于宁波北仑，以时尚文具和手工益智产品的设计、制造和出口为主，并经营跨境电商运动用品。", "founded": 2001}
+{"name": "兆龙互连", "industries": ["components", "telecom_equipment"], "business": "数据电缆、专用电缆与连接产品", "intro": "兆龙互连位于浙江德清，生产网线、数据中心高速电缆和工业电缆及连接组件，产品较多销往海外。", "founded": 1993}
+{"name": "围海股份", "industries": ["construction", "engineering"], "business": "海堤、水库、河道等水利工程施工", "intro": "围海股份位于宁波，以海堤和围垦工程施工见长，工程类型还包括水库、城市防洪和市政项目。", "founded": 1988}
+{"name": "光智科技", "industries": ["materials", "semiconductor", "components"], "business": "红外光学材料、红外探测器与高性能铝合金", "intro": "光智科技前身为哈尔滨的中飞股份，由先导科技集团入主后转向红外光学，主要基地在安徽滁州，产品用于红外热成像。", "founded": 2006}
+{"name": "建业股份", "industries": ["chemicals"], "business": "低碳脂肪胺、增塑剂与电子化学品", "intro": "建业股份位于浙江建德，由冯烈创办，主要产品为低碳脂肪胺，用于农药、医药和水处理，并生产超纯氨。", "founded": 1999}
+{"name": "欧伦电气", "industries": ["appliances"], "business": "除湿机、空调等空气处理电器的研发与制造", "intro": "欧伦电气以“欧伦”品牌经营除湿机等空气处理电器，产品分家用和工商用两类，并有出口业务。"}
+{"name": "晋南钢铁", "industries": ["steel"], "business": "钢铁冶炼、钢材轧制，以及焦化与化工产品", "intro": "晋南钢铁集团位于山西临汾曲沃县，以钢铁生产为主业，利用焦化和钢铁生产的副产煤气制造乙二醇、液化天然气等化工产品。", "founded": 2014}
+{"name": "昆山联滔电子", "industries": ["components", "electronics"], "business": "连接器、线缆组件等消费电子零部件的制造", "intro": "联滔电子位于江苏昆山，是立讯精密旗下的主要生产企业之一，产品供应消费电子品牌客户。", "founded": 2004}
+{"name": "中国中信集团", "industries": ["conglomerate", "banking", "securities", "metals"], "business": "综合金融、先进智造、先进材料、新消费和新型城镇化业务", "intro": "1979 年由荣毅仁创办的中央企业，旗下有中信银行、中信证券、中信特钢、中信戴卡、中信出版等企业，业务横跨金融与实业。", "founded": 1979}
+{"name": "联想控股", "industries": ["conglomerate", "private_equity", "electronics"], "business": "产业运营与产业投资，涉及信息技术、新材料、农业食品等", "intro": "联想集团的主要股东，由中国科学院计算技术研究所的科研人员创办的企业发展而来，旗下还有联泓新科、佳沃集团等企业。", "founded": 1984}
+{"name": "海尔集团", "industries": ["appliances", "iot", "medical_devices", "conglomerate"], "business": "智慧家庭、大健康和产业互联网业务", "intro": "总部位于青岛，以冰箱起家，旗下有海尔智家、海尔生物医疗、盈康生命等企业，以及海尔、卡萨帝、卡奥斯等品牌。", "founded": 1984}
+{"name": "海亮集团", "industries": ["metals", "education", "agriculture"], "business": "有色金属材料制造、基础教育和生态农业", "intro": "起家于浙江诸暨的民营企业集团，旗下海亮股份生产铜管、铜棒等铜加工材，另有海亮教育和明康汇生态农业等业务。", "founded": 1989}
+{"name": "通威集团", "industries": ["solar", "agriculture", "food"], "business": "水产与畜禽饲料、高纯晶硅、太阳能电池及组件", "intro": "由刘汉元在四川眉山创办，从渔用饲料起步，后进入光伏行业，核心企业为上市公司通威股份。", "founded": 1986}
+{"name": "复星国际", "industries": ["conglomerate", "pharma", "insurance", "travel"], "business": "健康、快乐、富足、智造等板块的产业运营与投资", "intro": "由郭广昌等复旦大学毕业生创办，旗下有复星医药、豫园股份、复星旅文和葡萄牙保险公司 Fidelidade 等企业。", "founded": 1992}
+{"name": "卓尔智联", "industries": ["trading", "ecommerce", "logistics"], "business": "农产品、化工塑料、钢材等大宗商品的线上交易与供应链服务", "intro": "由阎志创办，以武汉汉口北国际商品交易中心起步，旗下有卓尔购、中农网、化塑汇、卓钢链等交易平台。"}
+{"name": "浙江省兴合集团", "industries": ["trading", "agriculture", "retail"], "business": "农资流通、商贸服务等供销社系统业务", "intro": "浙江省供销合作社联合社的社有资产运营企业，旗下有浙农控股集团等企业，在农资、汽车销售等流通领域经营。", "founded": 1992}
+{"name": "新奥集团", "industries": ["utilities", "oil_gas", "software"], "business": "天然气贸易与分销、能源服务及产业数智化", "intro": "由王玉锁在河北廊坊创办，从城市燃气起步，旗下有新奥能源、新奥股份等上市公司。", "founded": 1989}
+{"name": "普阳钢铁", "industries": ["steel"], "business": "中厚板、带钢等钢材的冶炼与轧制", "intro": "位于河北邯郸武安市阳邑镇的民营钢铁联合企业。", "founded": 1992}
+{"name": "齐成石化", "industries": ["oil_gas", "chemicals"], "business": "石油炼制与石油化工产品的生产和销售", "intro": "位于山东东营广饶县的民营炼化企业，旗下有山东齐成石油化工有限公司。"}
+{"name": "双胞胎集团", "industries": ["agriculture", "food"], "business": "猪饲料的研发、生产与销售，以及生猪养殖", "intro": "总部位于江西南昌的农牧企业，以“双胞胎”牌乳猪料、猪饲料知名，后向生猪养殖延伸，并参与了正邦科技的重整。", "founded": 1998}
+{"name": "海航航空集团", "industries": ["aviation"], "business": "航空客货运输及相关保障服务", "intro": "辽宁方大集团旗下的航空企业集团，成员包括海南航空、首都航空、天津航空、西部航空、祥鹏航空等航空公司。"}
+{"name": "鹏飞集团", "industries": ["coal", "chemicals", "auto"], "business": "煤炭采选、焦化、现代煤化工及氢能", "intro": "位于山西吕梁孝义市的民营能源企业，从煤焦业务起步，近年向氢气制取、加氢站和氢能重卡延伸。", "founded": 1993}
+{"name": "河北省物流产业集团", "industries": ["logistics", "trading"], "business": "大宗商品贸易、现代物流及再生资源业务", "intro": "河北省属国有流通企业，总部位于石家庄，经营钢材、矿产等生产资料贸易，并提供仓储、加工和运输服务。", "founded": 2004}
+{"name": "广西北部湾国际港务集团", "industries": ["shipping", "logistics", "trading"], "business": "港口投资运营、物流、临港工业与园区开发", "intro": "广西自治区直属国有企业，经营钦州、防城港、北海等沿海港口，旗下有上市公司北部湾港，并投资马来西亚关丹港。", "founded": 2007}
+{"name": "富海集团", "industries": ["oil_gas", "chemicals"], "business": "石油炼制、化工产品生产及油品销售", "intro": "位于山东东营的民营能源化工企业集团，拥有东营华联石化和联合石化两处炼化生产基地，并经营加油加气站和化工新材料业务。"}
+{"name": "华泰集团", "industries": ["paper_packaging", "chemicals"], "business": "新闻纸、文化纸等纸品及氯碱化工产品的生产与销售", "intro": "位于山东东营广饶县大王镇，以新闻纸知名，旗下有上市公司华泰股份。", "founded": 1976}
+{"name": "汇能集团", "industries": ["coal", "power", "chemicals"], "business": "煤炭开采、火力发电和煤制天然气等煤化工业务", "intro": "总部位于内蒙古鄂尔多斯的民营煤电企业，旗下有煤矿、电厂和煤制天然气项目。", "founded": 2001}
+{"name": "齐润集团", "industries": ["oil_gas", "chemicals"], "business": "石油炼制与石油化工产品的生产和销售", "intro": "位于山东东营广饶县的民营炼化企业，核心企业为山东齐润化工。"}
+{"name": "九江线材", "industries": ["steel"], "business": "线材、带钢等钢材的冶炼与轧制", "intro": "位于河北唐山迁安市的民营钢铁联合企业，以线材为主要产品。", "founded": 2002}
+{"name": "裕华钢铁", "industries": ["steel"], "business": "钢铁冶炼与轧制，产品包括带钢、盘条等", "intro": "位于河北邯郸武安市的民营钢铁联合企业。", "founded": 2003}
+{"name": "远大物产集团", "industries": ["trading"], "business": "塑料、化工、能源、金属等大宗商品的国内外贸易", "intro": "总部位于浙江宁波的大宗商品贸易企业，以现货贸易结合期货套期保值经营，是上市公司远大控股的主要子公司。", "founded": 1994}
+{"name": "太阳控股集团", "industries": ["paper_packaging"], "business": "浆、纸及纸制品的生产与销售", "intro": "太阳纸业的控股集团，位于山东济宁兖州区。"}
+{"name": "南方金属", "industries": ["metals"], "business": "铅、锌、铜、锑、锡等有色金属的冶炼与综合回收", "intro": "位于广西河池南丹县的民营有色金属企业，又称“南方有色”，从事铅锌等金属冶炼，并开展矿山开采和冶炼废渣的资源化利用。", "founded": 1996}
+{"name": "玖龙纸业", "industries": ["paper_packaging"], "business": "箱板纸、瓦楞纸、白板纸等包装用纸的生产与销售", "intro": "由张茵等人创办，以回收废纸为原料生产包装纸，在东莞、太仓、重庆、天津及越南等地设有造纸基地。", "founded": 1995}
+{"name": "金诚石化", "industries": ["oil_gas", "chemicals"], "business": "石油炼制，聚烯烃新材料与专用化学品的生产", "intro": "位于山东淄博桓台县马桥镇的民营炼化企业，以原油加工为基础，向高端聚烯烃材料和专用化学品延伸。", "founded": 1992}
+{"name": "新金钢铁", "industries": ["steel"], "business": "钢铁冶炼与高速线材、热轧卷板的生产", "intro": "位于河北邯郸武安市的民营钢铁联合企业。", "founded": 1993}
+{"name": "兰州新区商贸物流投资集团", "industries": ["trading", "logistics"], "business": "国内外贸易、仓储物流与铝材加工", "intro": "兰州新区管委会直属的国有独资企业，依托当地综合保税区和铁路口岸经营贸易与仓储物流，并开行国际货运班列，兼营铝材加工。", "founded": 2017}
+{"name": "金利金铅", "industries": ["metals"], "business": "铅、锌、金、银等有色金属和贵金属的冶炼与销售", "intro": "位于河南济源的有色金属冶炼企业，以铅冶炼为主业，并综合回收金、银等金属。"}
+{"name": "华龙集团", "industries": ["oil_gas", "chemicals"], "business": "石油炼制与石油化工产品的生产和销售", "intro": "位于山东东营广饶县的炼化企业。", "founded": 1996}
+{"name": "中国黄金珠宝", "industries": ["retail", "fashion", "metals"], "business": "黄金、K 金、铂金和钻石首饰的研发、销售与品牌加盟", "intro": "中国黄金集团旗下的黄金珠宝零售企业，经营“中国黄金”品牌门店，主要产品为投资金条和黄金首饰。"}
+{"name": "鲁丽集团", "industries": ["steel", "building_materials"], "business": "钢铁冶炼与轧制，板材及木业产品制造", "intro": "位于山东寿光侯镇的民营企业集团，业务包括钢铁和定向刨花板等木业产品。", "founded": 1985}
+{"name": "三花控股集团", "industries": ["components", "auto_parts", "machinery"], "business": "制冷空调控制元器件与汽车热管理部件的研发和制造", "intro": "起步于浙江新昌的民营制造企业，核心企业为三花智控，产品包括四通换向阀、电子膨胀阀和新能源汽车热管理部件。", "founded": 1984}
+{"name": "博赛集团", "industries": ["metals", "materials"], "business": "铝土矿开采及氧化铝、铝产品和耐火材料原料生产", "intro": "总部位于重庆的民营矿业企业，由袁志伦创办，在南川、万州设有生产基地，并在圭亚那、加纳经营铝土矿。", "founded": 1994}
+{"name": "金龙铜管", "industries": ["metals", "materials"], "business": "空调与制冷用精密铜管的研发、生产与销售", "intro": "起源于河南新乡，后将总部迁至重庆，生产空调制冷用内螺纹铜管，并在墨西哥、美国设有工厂。", "founded": 1987}
+{"name": "彬县煤炭", "industries": ["coal"], "business": "煤炭开采，兼营发电、煤化工、建材与物流", "intro": "位于陕西咸阳彬州市（原彬县），前身为彬县百子沟煤矿，后改制为民营企业，以煤炭开采为主，向发电和煤化工延伸。", "founded": 1956}
+{"name": "兵团建工集团", "industries": ["construction", "engineering"], "business": "房屋建筑、公路、水利等工程施工与建材业务", "intro": "新疆生产建设兵团第十一师所属的国有建筑企业，由兵团建筑工程师发展而来，承担房屋、公路、水利等工程，旗下有上市公司北新路桥。"}
+{"name": "宗申产业集团", "industries": ["auto", "machinery", "auto_parts"], "business": "摩托车、通用动力、航空发动机和电动车的研发与制造", "intro": "由左宗申在重庆创办，从摩托车发动机起步，旗下有宗申动力，产品包括摩托车、通用机械和小型航空发动机。", "founded": 1982}
+{"name": "中成控股集团", "industries": ["construction", "real_estate", "chemicals"], "business": "建筑施工、热电、化工、房地产开发与投资", "intro": "位于浙江绍兴的民营企业集团，以中成建工的建筑施工业务起步。"}
+{"name": "金澳科技", "industries": ["oil_gas", "chemicals"], "business": "石油炼制，成品油与化工产品的生产、销售及储运", "intro": "位于湖北潜江的民营炼化企业，主要产品有汽油、柴油、聚丙烯和液化气，并经营油品贸易与储运。", "founded": 1998}
+{"name": "德赛集团", "industries": ["electronics", "battery", "components", "auto_parts"], "business": "汽车电子、电池、显示与智能硬件等产品的研发与制造", "intro": "总部位于广东惠州的电子信息企业集团，由惠州市属企业发展而来，与德赛西威、德赛电池同出一系。", "founded": 1983}
+{"name": "四川九洲投资控股集团", "industries": ["electronics", "defense", "telecom_equipment"], "business": "雷达与空管、数字电视、光电线缆等电子设备的研发与制造", "intro": "位于四川绵阳的地方国有军工电子企业，前身是国营第 783 厂，旗下有上市公司四川九洲。", "founded": 1958}
+{"name": "博长控股集团", "industries": ["steel"], "business": "钢铁冶炼与钢材轧制", "intro": "位于湖南冷水江市，核心企业为冷水江钢铁（冷钢）。"}
+{"name": "升华集团", "industries": ["chemicals", "building_materials", "trading"], "business": "化工、木业等制造业务与大宗商品贸易", "intro": "位于浙江湖州德清县的民营企业集团，曾创办升华拜克与“云峰”板材等企业和品牌。"}
+{"name": "长江实业集团", "industries": ["real_estate", "property_services", "utilities"], "business": "物业发展与投资、酒店、飞机租赁、英式酒馆及基建业务", "intro": "由李嘉诚创办的长江集团成员，总部位于香港，经营物业发展与投资、酒店及基建权益，拥有英国酒馆集团 Greene King。", "founded": 1950}
+{"name": "瑞茂通", "industries": ["trading", "logistics"], "business": "煤炭等大宗商品的供应链管理与贸易", "intro": "以煤炭供应链起步的民营企业，业务扩展至石油化工、农产品等大宗商品，并参与易煤网平台。", "founded": 2000}
+{"name": "左海控股集团", "industries": ["retail", "trading", "food"], "business": "公路、铁路、轨道等交通基础设施的投融资、建设与运营", "intro": "福州市属国有企业，前身为福州交通建设投资集团，除交通基础设施外，还从事物流园区开发、智能交通、供应链金融和房地产投资。", "founded": 2013}
+{"name": "洛阳工业控股集团", "industries": ["conglomerate", "trading"], "business": "工业领域的国有资本投资、产业运营与产业服务", "intro": "洛阳市国资委履行出资人职责的国有资本投资运营公司，由国宏集团、万基集团等资源整合组建，负责市属工业资产的投资和运营。"}
+{"name": "广西现代物流集团", "industries": ["logistics", "trading"], "business": "大宗商品供应链、再生资源回收利用与汽车综合服务", "intro": "广西自治区直属国有物流企业，由广西物资集团等企业整合而来。"}
+{"name": "先导科技集团", "industries": ["materials", "metals", "semiconductor"], "business": "硒、碲、镓、锗、铟等稀散金属及其化合物、靶材和光电材料", "intro": "由朱世会创办，以稀散金属提纯起步，产品包括靶材、化合物半导体衬底和红外材料，用于显示、光伏和半导体领域。", "founded": 2003}
+{"name": "浙农股份", "industries": ["agriculture", "retail", "pharma"], "business": "化肥、农药等农业生产资料流通，汽车销售与医药业务", "intro": "浙江省供销社系统的流通企业，经营农资、汽车销售，并拥有华通医药，前身可追溯至 1952 年的农资供应机构。", "founded": 1952}
+{"name": "安丰钢铁", "industries": ["steel"], "business": "钢铁冶炼与钢材轧制", "intro": "位于河北秦皇岛昌黎县的民营钢铁联合企业。", "founded": 1999}
+{"name": "浙江交科", "industries": ["construction", "engineering"], "business": "公路、桥梁、隧道等交通基础设施施工与养护", "intro": "前身为化工企业江山化工，重组注入浙江交工后转为交通工程施工企业，由浙江省交通投资集团控股。"}
+{"name": "沃得集团", "industries": ["machinery"], "business": "收割机、拖拉机、工程机械和锻压设备的研发与制造", "intro": "位于江苏丹阳的民营机械企业，旗下沃得农机以履带式水稻联合收割机知名。", "founded": 1988}
+{"name": "天大集团", "industries": ["steel", "machinery"], "business": "无缝钢管、家电零部件与塑料复合包装制品的制造", "intro": "位于安徽天长市的民营企业集团，旗下天大石油管材生产油井管等无缝钢管，另有企业制造家电用塑料件、制冷件和复合包装。", "founded": 1986}
+{"name": "烘熔钢铁", "industries": ["steel"], "business": "钢铁冶炼与钢材轧制", "intro": "位于河北邯郸武安市冶陶镇的钢铁联合企业，由普阳钢铁控股，生产环节包括焦化、烧结、炼铁、炼钢和轧钢。", "founded": 2003}
+{"name": "合肥建投", "industries": ["utilities", "transport", "private_equity"], "business": "城市基础设施投资、公用事业运营和战略性新兴产业投资", "intro": "合肥市属国有投资运营企业，参与投资京东方合肥项目、晶合集成、蔚来等，旗下还有百货、水务、公交等业务。", "founded": 2006}
+{"name": "三钢闽光", "industries": ["steel"], "business": "螺纹钢、线材、中厚板等钢材的冶炼与轧制", "intro": "福建三钢集团旗下的钢铁上市公司，生产基地位于三明、泉州等地，使用“闽光”品牌。", "founded": 2001}
+{"name": "鑫岳集团", "industries": ["chemicals"], "business": "环氧丙烷、烧碱、丁二醇等化工产品及石油化工", "intro": "位于山东滨州无棣县的民营化工企业集团，将石油化工与盐化工结合经营，产品有环氧丙烷、烧碱和 1,4-丁二醇，并自营热电。", "founded": 2005}
+{"name": "雅鹿集团", "industries": ["fashion", "textiles"], "business": "羽绒服、男装等服装的生产与销售", "intro": "位于江苏太仓的服装企业，以“雅鹿”牌羽绒服和男装知名。", "founded": 1972}
+{"name": "百宏集团", "industries": ["textiles", "chemicals", "materials"], "business": "涤纶长丝、聚酯薄膜等聚酯产品的生产与销售", "intro": "位于福建泉州晋江市的化纤企业，旗下百宏实业在港交所上市，在越南设有生产基地。"}
+{"name": "山东颐养健康集团", "industries": ["healthcare", "social_care", "medical_devices"], "business": "医院与医疗服务、养老、医疗器械及健康管理", "intro": "山东省属医养健康产业企业，现名山东健康集团，由省属企业的医疗机构整合组建，经营医院和养老服务，旗下有上市公司新华医疗。", "founded": 2018}
+{"name": "万丰奥特控股集团", "industries": ["auto_parts", "aerospace", "machinery", "robotics"], "business": "铝合金与镁合金汽车部件、通用飞机和智能装备", "intro": "由陈爱莲在浙江新昌创办，以铝合金车轮起步，旗下万丰奥威收购了钻石飞机。", "founded": 1994}
+{"name": "文丰钢铁", "industries": ["steel"], "business": "钢铁冶炼与中厚板轧制，氧化铝生产与港口物流", "intro": "河北的民营企业集团，从钢铁业务起步，旗下唐山文丰特钢生产钢材，河北文丰新材料生产氧化铝，并在海外开发矿产资源。", "founded": 2002}
+{"name": "奥德集团", "industries": ["utilities", "oil_gas"], "business": "天然气管道输送、城市燃气供应与燃气工程", "intro": "总部位于山东临沂的民营燃气企业，投资建设城市燃气管网并供应天然气，同时承接燃气工程、销售燃气设备，并涉足电力供应。", "founded": 2005}
+{"name": "太阳纸业", "industries": ["paper_packaging", "materials"], "business": "文化用纸、包装用纸、生活用纸和溶解浆的生产与销售", "intro": "由李洪信在山东兖州创办，形成山东、广西和老挝三大基地，在老挝经营林浆纸一体化项目。", "founded": 1982}
+{"name": "香驰控股", "industries": ["food", "agriculture"], "business": "大豆和玉米加工，植物油、大豆蛋白、果葡糖浆的生产", "intro": "位于山东滨州博兴县，由 1989 年创建的粮油加工厂发展而来，从事大豆和玉米精深加工，食用油品牌有“天下五谷”。", "founded": 1989}
+{"name": "神驰控股", "industries": ["oil_gas", "chemicals"], "business": "石油炼制与石油化工产品的生产和销售", "intro": "位于山东东营的民营炼化企业，核心企业为神驰化工。", "founded": 1993}
+{"name": "淮河能源股份", "industries": ["power", "logistics", "coal"], "business": "火力发电、铁路运输和煤炭贸易", "intro": "淮河能源控股集团旗下的上市公司，前身为芜湖港，主要经营淮南矿区铁路运输、发电和售电业务。", "founded": 2000}
+{"name": "江苏吴中集团", "industries": ["conglomerate", "real_estate", "education"], "business": "房地产、金融服务、汽车销售、供水与教育等业务", "intro": "位于苏州的民营企业集团，1992 年组建，经营住宅地产、高端汽车销售、供水和金融服务，并涉足教育、酒店文旅和康养。", "founded": 1992}
+{"name": "中金石化", "industries": ["chemicals", "oil_gas"], "business": "对二甲苯、纯苯等芳烃产品的生产与销售", "intro": "荣盛石化的子公司，位于宁波石化经济技术开发区，主要装置为芳烃联合装置，产品供应下游 PTA 生产。", "founded": 2004}
+{"name": "震雄铜业", "industries": ["metals", "materials"], "business": "电工圆铜线、镀锡圆铜线等铜导体的生产与销售", "intro": "震雄铜业集团位于江苏昆山，生产铜线和镀锡铜线等导体材料，在包头和泰国也设有基地，产品用于高铁机车、电子器件和医疗设备。", "founded": 1993}
+{"name": "电讯盈科", "industries": ["telecom", "media", "software"], "business": "固网、移动通信、宽带、收费电视与流媒体业务", "intro": "总部位于香港，由李泽楷担任主席，旗下香港电讯经营电信业务，另有 Now TV、ViuTV 和流媒体平台 Viu。"}
+{"name": "新濠国际", "industries": ["travel", "entertainment"], "business": "综合度假村、酒店与博彩娱乐业务", "intro": "由何猷龙领导，通过新濠博亚娱乐经营澳门新濠天地、新濠影汇，以及菲律宾和塞浦路斯的综合度假村。", "founded": 1910}
+{"name": "碧桂园生活服务集团", "industries": ["property_services"], "business": "住宅与商业物业管理、社区增值服务", "intro": "碧桂园服务的主要境内经营主体，总部位于广东佛山顺德。", "founded": 2004}
+{"name": "亚新钢铁", "industries": ["steel"], "business": "钢铁冶炼与钢材轧制", "intro": "位于江苏连云港灌南县的民营钢铁联合企业，涵盖烧结、炼铁、炼钢和轧钢工序，2025 年与杭钢集团合资。", "founded": 2009}
+{"name": "江南电缆", "industries": ["power_equipment"], "business": "电力电缆、电气装备用电线电缆和裸电线的生产与销售", "intro": "位于江苏宜兴官林镇的电线电缆企业，使用“五彩”品牌，母公司江南集团在港交所上市。", "founded": 1985}
+{"name": "月星集团", "industries": ["retail", "furniture", "real_estate"], "business": "家居商场、购物中心的开发与运营", "intro": "由丁佐宏创办，经营月星家居连锁卖场，并在上海等地开发和运营环球港购物中心。", "founded": 1988}
+{"name": "三木集团", "industries": ["chemicals", "materials"], "business": "涂料用合成树脂、溶剂的生产，兼营铜材与电缆", "intro": "位于江苏宜兴的民营化工企业，以涂料用合成树脂为主要产品。"}
+{"name": "镔鑫钢铁", "industries": ["steel"], "business": "螺纹钢等建筑用钢材的冶炼与轧制", "intro": "位于江苏连云港赣榆区的民营钢铁企业。", "founded": 2008}
+{"name": "西安高科集团", "industries": ["real_estate", "construction", "property_services"], "business": "城市与园区开发、房地产、建筑及建材业务", "intro": "西安高新区所属的国有企业集团，参与西安高新技术产业开发区的开发建设，旗下有天地源等企业。", "founded": 1992}
+{"name": "中新钢铁", "industries": ["steel"], "business": "热轧、冷轧等钢材的冶炼与加工", "intro": "位于江苏徐州的民营钢铁企业，由当地钢铁企业整合而来。"}
+{"name": "夏商集团", "industries": ["retail", "food", "trading", "travel"], "business": "农产品批发市场、商品零售、酒店旅游和汽车销售", "intro": "厦门市属国有商贸流通企业，经营农副产品批发市场、超市、酒店和黄金香肉松等食品老字号。", "founded": 1993}
+{"name": "华芳集团", "industries": ["textiles"], "business": "棉纺、毛纺织物的生产与销售", "intro": "位于江苏张家港的民营纺织企业集团，产品包括棉织布和精纺呢绒。", "founded": 1975}
+{"name": "亚通石化", "industries": ["oil_gas", "chemicals"], "business": "石油炼制与石油化工产品的生产和销售", "intro": "位于山东东营港经济开发区的民营炼化企业，建有催化裂化、丙烷脱氢和环氧丙烷等装置，并从事润滑油加工和油品仓储。", "founded": 2002}
+{"name": "冠丰冶金", "industries": ["steel"], "business": "钢铁冶炼与钢材生产", "intro": "位于河北邯郸武安市，是冀南钢铁集团的成员企业，从事黑色金属冶炼和压延加工。", "founded": 2007}
+{"name": "博洋集团", "industries": ["fashion", "textiles", "retail"], "business": "家用纺织品和服装的设计、生产与销售", "intro": "位于浙江宁波的家纺服饰企业，旗下有博洋家纺、唐狮、艾夫斯、果壳等品牌。", "founded": 1958}
+{"name": "庆华集团", "industries": ["coal", "chemicals"], "business": "煤炭开采、焦化与煤制天然气等煤化工业务", "intro": "由霍庆华创办的民营能源企业，在内蒙古、宁夏、青海、新疆等地设有煤炭和煤化工项目。", "founded": 2000}
+{"name": "鲁北集团", "industries": ["chemicals", "building_materials", "metals"], "business": "磷复肥、水泥、钛白粉、盐化工等产品的生产与销售", "intro": "位于山东滨州无棣县，以石膏制硫酸联产水泥的循环经济模式知名，旗下有上市公司鲁北化工。", "founded": 1977}
+{"name": "法尔胜泓昇集团", "industries": ["materials", "metals", "telecom_equipment"], "business": "钢丝、钢丝绳、缆索和光通信产品的研发与制造", "intro": "由江阴的制绳企业发展而来，产品用于桥梁缆索、起重与电梯等领域，旗下有上市公司法尔胜。", "founded": 1964}
+{"name": "金浦集团", "industries": ["chemicals", "real_estate"], "business": "钛白粉、环氧丙烷等化工产品的生产及投资业务", "intro": "总部位于江苏南京的民营企业集团，旗下有上市公司金浦钛业。", "founded": 2003}
+{"name": "信阳钢铁", "industries": ["steel"], "business": "建筑用钢材的冶炼与轧制", "intro": "安阳钢铁集团系统的钢铁企业，位于河南信阳。", "founded": 1970}
+{"name": "兴达投资集团", "industries": ["chemicals", "materials"], "business": "可发性聚苯乙烯（EPS）等泡沫塑料原料的生产与销售", "intro": "位于江苏无锡的民营化工企业，以可发性聚苯乙烯为主要产品。"}
+{"name": "安徽天康集团", "industries": ["instruments", "power_equipment", "medical_devices"], "business": "自动化仪表、电线电缆、光缆及医疗器械的生产与销售", "intro": "位于安徽滁州天长市的民营制造企业，以热电偶等工业仪表和仪表电缆起步。", "founded": 1974}
+{"name": "新阳科技集团", "industries": ["chemicals", "materials"], "business": "不饱和聚酯树脂、可发性聚苯乙烯等化工材料的生产与销售", "intro": "位于江苏常州的化工企业集团，主要产品为不饱和聚酯树脂、苯乙烯、苯酐和顺酐，用于玻璃钢、涂料和塑料等行业。"}
+{"name": "潞宝集团", "industries": ["coal", "chemicals"], "business": "焦炭、焦化副产品深加工及化工新材料", "intro": "位于山西长治潞城区的民营煤化工企业，从焦化业务向苯加氢、己内酰胺、锦纶等产品延伸。", "founded": 1994}
+{"name": "卫华集团", "industries": ["machinery"], "business": "桥式、门式起重机及减速机等物料搬运装备的研发与制造", "intro": "位于河南新乡长垣市的起重机械企业，产品包括桥门式起重机、港口起重机和电动葫芦。", "founded": 1988}
+{"name": "时捷集团", "industries": ["components", "semiconductor", "trading"], "business": "半导体等电子元器件的分销", "intro": "总部位于香港的电子元器件分销企业，向中国内地和亚洲的电子产品制造商供应芯片等器件。"}
+{"name": "北方铜业", "industries": ["metals"], "business": "铜矿开采、选矿、冶炼及铜箔等铜加工业务", "intro": "山西中条山有色金属集团旗下的铜业上市公司，拥有铜矿峪矿，借壳南风化工上市。"}
+{"name": "诸城外贸", "industries": ["food", "agriculture"], "business": "肉鸡养殖、屠宰加工及食品生产与销售", "intro": "位于山东诸城的农牧食品企业，业务以肉鸡的养殖、屠宰和加工为主，产品使用“尽美”品牌，并供应出口市场。"}
+{"name": "荣信集团", "industries": ["coal", "chemicals"], "business": "焦炭、甲醇的生产与煤焦油深加工", "intro": "位于山东济宁邹城市的民营煤化工企业，由山东荣信煤化发展而来，以炼焦为基础，利用焦化副产品生产甲醇并加工煤焦油。", "founded": 2007}
+{"name": "高义钢铁", "industries": ["steel"], "business": "钢铁冶炼与钢材轧制", "intro": "位于山西运城新绛县的民营钢铁企业。", "founded": 2008}
+{"name": "万向控股", "industries": ["other_finance", "private_equity", "insurance"], "business": "金融与产业投资，参股信托、保险、期货等机构", "intro": "与万向集团同属鲁氏家族的投资控股企业，总部位于上海，旗下及参股企业包括万向信托、民生人寿等金融机构。", "founded": 2001}
+{"name": "香港交易所", "industries": ["payments", "securities"], "business": "证券与衍生品的交易、结算及市场数据服务", "intro": "经营香港的证券和期货市场及其结算所，并拥有伦敦金属交易所，与上海、深圳的交易所合作运行沪深港通。", "founded": 2000}
+{"name": "天柱钢铁", "industries": ["steel"], "business": "H 型钢、钢板桩与热轧带钢等钢材的冶炼和轧制", "intro": "位于唐山海港经济开发区的民营钢铁企业，由唐山市区搬迁而来，具备烧结、炼铁、炼钢和轧钢全流程，产品以热轧型钢和带钢为主。"}
+{"name": "澳博控股", "industries": ["travel", "entertainment"], "business": "娱乐场、酒店与综合度假村的经营", "intro": "源自何鸿燊创办的澳门旅游娱乐公司，经营葡京、新葡京和路氹的上葡京综合度假村。"}
+{"name": "宝来钢业", "industries": ["steel"], "business": "高频焊管、消防钢管等管材的生产与销售", "intro": "宝来工贸旗下的钢管制造企业，位于天津静海区大邱庄镇，产品以高频焊管和消防钢管为主，出口中东、东南亚和南美。", "founded": 2013}
+{"name": "天圣控股集团", "industries": ["textiles", "chemicals"], "business": "化纤、织造、印染、化工，兼营新能源与房地产", "intro": "位于浙江绍兴的民营企业集团，以化纤和纺织为主业，业务从化工原料、化纤延伸到织造和印染，并涉足房地产与贸易。"}
+{"name": "精达股份", "industries": ["materials", "power_equipment", "components"], "business": "漆包铜线、漆包铝线等特种电磁线的研发与制造", "intro": "位于安徽铜陵的电磁线企业，产品用于家电压缩机、新能源汽车电机和变压器，并涉及镀银铜线和超导带材。", "founded": 1990}
+{"name": "金东纸业", "industries": ["paper_packaging"], "business": "铜版纸等文化用纸的生产与销售", "intro": "印尼金光集团 APP 在中国投资的造纸企业，位于江苏镇江大港，以铜版纸为主要产品。", "founded": 1997}
+{"name": "砂之船", "industries": ["retail", "real_estate"], "business": "奥特莱斯商场的开发与运营", "intro": "由徐荣灿在重庆创办，以“超级奥莱”为定位运营多座奥特莱斯，旗下砂之船房托在新加坡交易所上市。"}
+{"name": "华立集团", "industries": ["pharma", "instruments", "materials", "iot"], "business": "医药、能源物联网（电能表）和新材料产业", "intro": "以余杭的电能表厂起步的民营企业，旗下有华正新材、健民集团和华立科技等企业。", "founded": 1970}
+{"name": "浙富控股", "industries": ["environment", "power_equipment", "nuclear"], "business": "危险废物处理与再生资源回收，水轮发电机组和核电控制棒驱动机构制造", "intro": "由孙毅创办，以水电设备起步，收购申联环保后转向危险废物无害化与金属资源化利用。", "founded": 2004}
+{"name": "钢城集团", "industries": ["steel", "materials", "environment"], "business": "冶金辅料、钢材加工、资源综合利用等业务", "intro": "由攀钢的附属集体企业发展而来，位于四川攀枝花，为钢铁生产提供配套产品和服务。"}
+{"name": "祥丰集团", "industries": ["chemicals"], "business": "磷矿开采，磷肥、复合肥与精细磷化工产品", "intro": "位于云南安宁的民营磷化工企业，由安宁复合肥原料厂发展而来，业务从磷矿开采延伸至磷复肥、合成氨和精细磷化工。", "founded": 1988}
+{"name": "春秋旅游", "industries": ["travel"], "business": "国内游、出境游与入境游等旅行社业务", "intro": "由王正华在上海创办的旅行社，后投资设立春秋航空，以散客旅游业务和包机业务著称。", "founded": 1981}
+{"name": "新天绿能", "industries": ["wind", "oil_gas", "utilities"], "business": "风力发电和天然气输配、销售", "intro": "河北建投集团旗下的清洁能源上市公司，经营风电场和天然气管网，并建设唐山 LNG 接收站。", "founded": 2010}
+{"name": "博汇集团", "industries": ["chemicals", "paper_packaging", "oil_gas"], "business": "石油化工等化工产品的生产与销售", "intro": "位于山东淄博桓台县的企业集团，曾是博汇纸业的控股股东，后将其控制权转让给金光纸业。", "founded": 1992}
+{"name": "力博集团", "industries": ["metals", "materials"], "business": "铜基、铝基精深加工材料与电力线缆的生产", "intro": "位于浙江绍兴柯桥的民营金属加工企业，采用上引、连续挤压工艺生产无氧铜材，在绍兴和江西鹰潭设有生产基地。", "founded": 1988}
+{"name": "科元集团", "industries": ["chemicals", "oil_gas"], "business": "精细化工产品、热塑性弹性体与可降解材料", "intro": "位于浙江宁波的民营化工企业集团，控股上市公司长鸿高科，在宁波、嵊州、防城港和贺州等地设有生产基地。"}
+{"name": "信誉楼", "industries": ["retail"], "business": "百货商场的经营", "intro": "由张洪瑞在河北黄骅创办的百货零售企业，门店主要分布在河北、山东，以岗位股形式的员工持股制度知名。", "founded": 1984}
+{"name": "安徽省港航集团", "industries": ["shipping", "logistics"], "business": "港口、航道与内河航运的投资运营", "intro": "安徽省属国有企业，整合省内沿江、沿淮港口资源组建。", "founded": 2018}
+{"name": "特驱集团", "industries": ["agriculture", "food", "education"], "business": "饲料生产与生猪养殖", "intro": "位于四川成都的农牧企业，由王德根等创办，与华西希望系企业渊源较深。"}
+{"name": "宝业集团", "industries": ["construction", "real_estate", "building_materials"], "business": "建筑施工、房地产开发与建筑工业化", "intro": "由庞宝根在浙江绍兴杨汛桥创办，较早发展建筑工业化和装配式建筑，在香港上市。", "founded": 1974}
+{"name": "宏川集团", "industries": ["logistics", "trading", "chemicals"], "business": "石化产品仓储物流与化工品供应链服务", "intro": "由林海川在广东东莞创办，旗下宏川智慧经营石化储罐和码头仓储业务。", "founded": 1993}
+{"name": "中财管道", "industries": ["building_materials", "materials"], "business": "PVC、PPR、PE 等塑料管道的研发、生产与销售", "intro": "浙江中财集团旗下的塑料管道企业，位于浙江绍兴新昌县，产品用于家装、市政和建筑给排水。", "founded": 1995}
+{"name": "三江化工", "industries": ["chemicals"], "business": "环氧乙烷、乙二醇、聚丙烯和表面活性剂的生产与销售", "intro": "位于浙江嘉兴港区的民营化工企业，以环氧乙烷为主要产品，母公司中国三江精细化工在港交所上市。", "founded": 2003}
+{"name": "泛糖科技", "industries": ["ecommerce", "trading", "agriculture"], "business": "食糖现货交易与供应链服务的产业互联网平台", "intro": "位于广西南宁的国有控股糖业互联网企业，运营泛糖产业互联网平台，提供食糖现货交易、订单农业、仓储物流和产业研究服务。", "founded": 2017}
+{"name": "利泰集团", "industries": ["retail", "auto"], "business": "汽车销售、维修与售后服务", "intro": "总部位于广东佛山，是利泰集团有限公司的全资子公司，在广东、江西等地经营奔驰、宝马、奥迪等燃油车品牌和多个新能源品牌的门店。", "founded": 2003}
+{"name": "江苏省燃料集团", "industries": ["trading", "coal", "logistics"], "business": "煤炭、燃料油、成品油与金属材料的贸易及仓储", "intro": "江苏省苏豪控股集团旗下的国有商贸企业，总部位于南京，经营煤炭、油品和金属材料贸易，兼营仓储运输与进出口。", "founded": 1989}
+{"name": "中钢网", "industries": ["ecommerce", "steel", "trading"], "business": "钢材现货的线上交易与资讯服务", "intro": "由姚红超创办的钢铁电商平台，总部位于河南郑州，提供钢材交易、行情资讯和供应链服务。", "founded": 2009}
+{"name": "天保控股", "industries": ["real_estate", "utilities", "logistics"], "business": "园区开发、公用事业与物流业务", "intro": "天津港保税区的国有企业，旗下有天保基建、天保能源等上市公司，从事区域开发、能源供应和物流服务。", "founded": 1999}
+{"name": "建国汽车", "industries": ["retail", "auto"], "business": "汽车销售、维修与售后服务", "intro": "总部位于四川成都的汽车经销企业，经营多个品牌的 4S 店。", "founded": 1996}
+{"name": "吉旗物联", "industries": ["logistics", "iot", "software"], "business": "公路货运的数字化与网络货运服务", "intro": "G7 易流体系内的网络货运企业，依托车载物联网设备和软件服务公路货运。"}
+{"name": "飞南资源", "industries": ["environment", "metals"], "business": "含铜等有色金属危险废物的处置与资源化利用", "intro": "位于广东肇庆四会市的环保企业，从工业危险废物中回收铜、金、银、钯等金属。", "founded": 2008}
+{"name": "鸿粤集团", "industries": ["retail", "auto"], "business": "汽车销售、维修与售后服务", "intro": "总部位于广州白云区的汽车经销企业，代理宾利、法拉利、雷克萨斯、奔驰、红旗和问界等品牌，门店分布于广东、安徽、河北等地。", "founded": 1997}
+{"name": "盈峰环境", "industries": ["environment", "machinery", "robotics"], "business": "环卫车辆与装备制造、城市环卫服务及固废处理", "intro": "盈峰集团旗下的环保上市公司，由何剑锋控制，收购中联环境后以环卫装备和环卫服务为主业。"}
+{"name": "邦泰集团", "industries": ["real_estate", "property_services"], "business": "住宅房地产开发与物业服务", "intro": "起步于四川的民营房地产企业，项目主要分布在四川、重庆、云南、贵州等地。", "founded": 2007}
+{"name": "聚玻", "industries": ["ecommerce", "building_materials"], "business": "面向玻璃加工行业的线上采购与供应链服务", "intro": "位于浙江杭州的玻璃行业产业互联网企业。"}
+{"name": "长城科技", "industries": ["materials", "power_equipment", "components"], "business": "漆包圆线、漆包扁线等电磁线的研发与制造", "intro": "位于浙江湖州的电磁线企业，产品用于电机、压缩机和新能源汽车驱动电机。"}
+{"name": "滕头集团", "industries": ["construction", "agriculture", "travel"], "business": "园林绿化、生态农业、旅游等产业", "intro": "浙江宁波奉化滕头村的村办集体企业集团，滕头村以生态村建设知名，曾入选上海世博会城市最佳实践区。", "founded": 1988}
+{"name": "兴龙集团", "industries": ["real_estate", "retail"], "business": "房地产开发、工业制造、商业连锁、文旅与康养", "intro": "中秦兴龙总部位于河北秦皇岛，是以房地产开发为主的民营企业集团，业务还包括工业制造、商业连锁、旅游研学和健康养老。", "founded": 1990}
+{"name": "宁波东南物流", "industries": ["logistics", "shipping"], "business": "货运代理、集装箱运输、仓储与船舶代理", "intro": "宁波舟山港体系内的综合物流企业，经营海运与空运货代、船舶代理、保税物流、危险品储运和海铁联运，在多地设有分支机构。", "founded": 2008}
+{"name": "河南蓝天集团", "industries": ["utilities", "oil_gas"], "business": "天然气管道输送与城市燃气供应", "intro": "位于河南驻马店的民营能源企业，旗下蓝天燃气经营河南省内天然气长输管线和城市燃气。", "founded": 1986}
+{"name": "江苏凤凰新华书店集团", "industries": ["media", "retail", "culture"], "business": "图书、教材发行与文化消费服务", "intro": "凤凰传媒旗下的图书发行企业，经营江苏全省的新华书店门店和教材发行网络。", "founded": 1953}
+{"name": "海程邦达", "industries": ["logistics", "shipping", "aviation"], "business": "国际货运代理、关务、仓储与精密设备物流", "intro": "由唐海创办，总部位于山东青岛，提供海运、空运和铁路货代服务，并为半导体等行业提供精密设备物流。", "founded": 2009}
+{"name": "嘉化能源", "industries": ["chemicals", "utilities", "materials"], "business": "脂肪醇、氯碱、磺化医药中间体、聚氯乙烯和蒸汽的生产与销售", "intro": "位于浙江嘉兴港区的化工上市公司，由管建忠控制，与三江化工同处一个园区并供应蒸汽。"}
+{"name": "南菱汽车", "industries": ["retail", "auto"], "business": "汽车销售、维修与售后服务", "intro": "总部位于广东广州的汽车经销企业，代理二十余个汽车品牌，业务还包括零配件供应、二手车交易与出口、汽车出行服务。", "founded": 1999}
+{"name": "绿滋肴", "industries": ["retail", "food"], "business": "江西特产与休闲食品的连锁零售及生产", "intro": "总部位于江西南昌的特产零售企业，在江西各地经营“绿滋肴”特产连锁店。"}
+{"name": "全福元", "industries": ["retail"], "business": "百货、超市、家电等门店的经营", "intro": "位于山东寿光的商业零售企业，门店主要分布在潍坊及周边地区。"}
+{"name": "广州南方投资集团", "industries": ["conglomerate"], "business": "多元化投资与经营业务", "intro": "", "founded": 1999}
+{"name": "五洲特纸", "industries": ["paper_packaging"], "business": "食品包装纸、格拉辛纸、转印纸等特种纸的研发、生产与销售", "intro": "由赵磊家族创办的特种纸企业，在浙江衢州、江西湖口和湖北汉川设有生产基地。", "founded": 2008}
+{"name": "东莞水务集团", "industries": ["utilities", "environment"], "business": "供水、污水处理与水环境治理", "intro": "东莞市属国有独资企业，在原东莞市水务集团基础上组建，负责全市供水、污水处理以及水务和环境项目的投资建设。", "founded": 2002}
+{"name": "百色农林投资发展集团", "industries": ["agriculture", "trading"], "business": "国家储备林建设、林业经营、农业投资与土地整治", "intro": "广西百色市属国有独资企业，由当地金融投资和农业投资企业整合组建，承担国家储备林项目建设，并经营农业、土地整治和口岸物流业务。", "founded": 2022}
+{"name": "珍岛集团", "industries": ["software", "advertising", "ai"], "business": "营销与销售类 SaaS 软件及线上广告投放服务", "intro": "由赵绪龙在上海创办，面向企业提供 T 云、珍客等营销和客户管理软件，关联上市主体为迈富时。", "founded": 2009}
+{"name": "爱柯迪", "industries": ["auto_parts", "machinery"], "business": "汽车铝合金精密压铸件的研发与制造", "intro": "由张建成创办，产品用于雨刮、转向、动力和新能源汽车三电系统，客户包括博世、法雷奥等零部件企业。", "founded": 2003}
+{"name": "话机世界", "industries": ["retail", "electronics"], "business": "手机连锁零售、移动转售与增值电信业务", "intro": "起步于浙江余姚的手机连锁零售企业，门店主要分布在浙江、安徽，是首批获得移动通信转售业务试点批文的虚拟运营商之一。", "founded": 1994}
+{"name": "永冠新材", "industries": ["materials", "chemicals"], "business": "布基、纸基、膜基等胶粘带产品的研发、生产与销售", "intro": "由吕新民创办的胶带制造企业，总部位于上海青浦，在江西设有生产基地，产品以出口为主。", "founded": 2002}
+{"name": "信质集团", "industries": ["auto_parts", "power_equipment"], "business": "汽车发电机、驱动电机、电动车和家电电机的定子与转子铁芯", "intro": "位于浙江台州，产品包括汽车发电机定子、新能源汽车驱动电机定转子和电动自行车轮毂电机部件。", "founded": 1990}
+{"name": "香山股份", "industries": ["auto_parts", "instruments", "electronics"], "business": "家用与商用电子秤，汽车智能座舱部件与充配电产品", "intro": "以中山的衡器制造起步，拥有“香山”“Camry”品牌，收购均胜群英后进入汽车零部件行业。", "founded": 1975}
+{"name": "海控南科", "industries": ["machinery", "business_services", "cloud"], "business": "高空作业平台等工程设备租赁与算力服务", "intro": "原名华铁应急，由胡丹锋创办，以建筑支护设备和高空作业平台租赁为主业，控股权后转至海南省国资。", "founded": 2008}
+{"name": "永泰运", "industries": ["logistics", "chemicals"], "business": "化工品的跨境物流供应链与危险品仓储服务", "intro": "位于浙江宁波，为化工企业提供货代、危化品仓储、道路运输和报关等跨境物流服务。", "founded": 2002}
+{"name": "耐乐铜业", "industries": ["metals", "materials"], "business": "热管用无氧铜管、空调与制冷用铜管的生产", "intro": "江西耐乐铜业位于鹰潭余江区，专业生产精密铜管，产品用于散热模组、空调制冷、通信设备和新能源汽车。", "founded": 2003}
+{"name": "富春环保", "industries": ["power", "environment", "utilities"], "business": "热电联产与固体废物协同处置", "intro": "位于浙江杭州富阳区，以污泥和垃圾焚烧发电、供热为主业，控股权由富春江集团转至南昌市国资。", "founded": 2003}
+{"name": "新澳股份", "industries": ["textiles"], "business": "毛精纺纱线、羊绒纱线和羊毛毛条的研发、生产与销售", "intro": "由沈建华创办，位于浙江桐乡崇福镇，生产羊毛针织用纱，并在宁夏经营羊绒业务。", "founded": 1991}
+{"name": "千年舟", "industries": ["building_materials", "furniture"], "business": "装饰板材、定制家居用板与木作产品的生产和销售", "intro": "由陆铜华创办的板材企业，位于浙江杭州，经营“千年舟”品牌生态板、OSB 等家装板材。", "founded": 1999}
+{"name": "嘉澳环保", "industries": ["chemicals", "environment"], "business": "环保增塑剂、生物柴油和生物航煤的研发与生产", "intro": "由沈健创办，位于浙江桐乡，利用废弃油脂生产生物柴油，并在连云港建设可持续航空燃料项目。", "founded": 2003}
+{"name": "三维股份", "industries": ["materials", "chemicals", "rail_equipment"], "business": "橡胶输送带、V 带、轨道交通混凝土制品和 BDO 等化工产品", "intro": "由叶继跃在浙江三门创办，以橡胶胶带起步，后进入轨枕、涤纶纤维和可降解材料领域。", "founded": 1990}
+{"name": "德昌股份", "industries": ["appliances", "auto_parts", "power_equipment"], "business": "吸尘器等小家电代工及汽车转向、制动电机的研发与制造", "intro": "位于浙江余姚，为 TTI、HOT 等海外品牌代工吸尘器和个护电器，并生产 EPS 无刷电机。", "founded": 2002}
+{"name": "华康股份", "industries": ["food", "chemicals"], "business": "木糖醇、山梨糖醇、麦芽糖醇、果葡糖浆等产品的生产与销售", "intro": "位于浙江衢州开化县的糖醇企业，木糖醇供应箭牌、不凡帝范梅勒等食品企业。", "founded": 2001}
+{"name": "广宇集团", "industries": ["real_estate", "trading"], "business": "房地产开发与大宗贸易", "intro": "由王鹤鸣创办的杭州房地产企业，项目主要位于浙江，由原国有房地产公司改制而来。", "founded": 1984}
+{"name": "永创智能", "industries": ["machinery", "robotics"], "business": "包装设备、智能包装生产线和包装材料的研发与制造", "intro": "由吕婕、罗邦毅夫妇创办，产品包括装箱机、捆扎机和液态食品灌装生产线，用于饮料、乳品和白酒等行业。", "founded": 2002}
+{"name": "新亚电子", "industries": ["components", "power_equipment"], "business": "消费电子、工业控制、数据线等精细电子线材的研发与制造", "intro": "位于浙江乐清北白象镇的线材企业，收购中德电缆后扩展至通信线缆和新能源线缆。", "founded": 1987}
+{"name": "金固股份", "industries": ["auto_parts", "materials"], "business": "钢制车轮及低碳轮毂的研发、生产与销售", "intro": "位于浙江杭州富阳区的车轮制造企业，开发“阿凡达”低碳车轮，由孙金国、孙锋峰父子创办。", "founded": 1996}
+{"name": "球冠电缆", "industries": ["power_equipment"], "business": "中高压电力电缆、电气装备用电线电缆的研发与制造", "intro": "位于浙江宁波北仑的电缆企业，产品主要供应电网和轨道交通等领域。", "founded": 1990}
+{"name": "温州宏丰", "industries": ["materials", "power_equipment", "metals"], "business": "电接触功能复合材料、硬质合金和铜箔的研发与制造", "intro": "由陈晓创办，产品用于低压电器触点，后拓展至硬质合金工具和锂电铜箔。", "founded": 1997}
+{"name": "衢州发展", "industries": ["real_estate", "private_equity"], "business": "房地产开发与金融、科技企业股权投资", "intro": "原名新湖中宝，由黄伟创办，控股权转至衢州市国资后更名，持有多家金融和科技企业股权。", "founded": 1993}
+{"name": "华临集团", "industries": ["construction"], "business": "混凝土预制构件生产与装配式建筑设计施工", "intro": "华临绿建科技位于杭州临平区，由邹华创立，从事装配式建筑技术研发和预制构件生产，参与余杭大剧院等项目建设。", "founded": 2016}
+{"name": "匠心家居", "industries": ["furniture", "appliances"], "business": "智能电动沙发、智能电动床及其配件的研发、生产与销售", "intro": "由李小勤创办，位于江苏常州，使用 MotoMotion 品牌，产品主要销往美国，并在越南设有工厂。", "founded": 2002}
+{"name": "大东方", "industries": ["retail", "healthcare", "food"], "business": "百货零售、食品餐饮与儿科等医疗服务", "intro": "由无锡商业大厦发展而来，经营大东方百货和三凤桥熟食品牌，由均瑶集团控股，近年转向医疗健康业务。", "founded": 1998}
+{"name": "哈尔斯", "industries": ["furniture", "retail"], "business": "不锈钢真空保温器皿的研发、生产与销售", "intro": "由吕强在浙江永康创办，经营哈尔斯、SIGG 等品牌，并为海外保温杯品牌代工。", "founded": 1995}
+{"name": "金卡智能", "industries": ["instruments", "iot", "software"], "business": "智能燃气表、气体流量计、智能水表及公用事业软件系统", "intro": "以 IC 卡燃气表起步，收购天信仪表后扩展至工商业流量计，为燃气和水务企业提供物联网计量系统。", "founded": 2004}
+{"name": "乔路铭", "industries": ["auto_parts"], "business": "汽车内饰件、外饰件的研发、生产与销售", "intro": "位于浙江温州瑞安的汽车饰件企业，产品包括内外饰件及配套模具，客户有比亚迪、吉利、蔚来和零跑等整车企业。", "founded": 2018}
+{"name": "绿城管理", "industries": ["real_estate", "engineering"], "business": "政府代建、商业代建等房地产项目开发管理服务", "intro": "绿城中国旗下的代建企业，以输出品牌和开发管理服务为模式，2020 年在香港上市。", "founded": 2010}
+{"name": "麒盛科技", "industries": ["furniture", "iot"], "business": "智能电动床及其配套产品的研发、生产与销售", "intro": "由唐国海创办，位于浙江嘉兴，国内使用“舒福德”品牌，海外客户包括泰普尔丝涟、舒达席梦思等床具企业。", "founded": 2005}
+{"name": "天元宠物", "industries": ["retail", "trading"], "business": "猫爬架、宠物窝垫、玩具等用品的生产销售及宠物食品分销", "intro": "由薛元潮创办，位于浙江杭州，向海外供应宠物用品，在国内代理销售境外宠物食品品牌。", "founded": 2003}
+{"name": "同富股份", "industries": ["furniture", "retail"], "business": "保温杯、玻璃杯等杯壶产品的设计、生产与销售", "intro": "位于浙江杭州的杯壶企业，自有“TOMIC 特美刻”品牌，并为海外品牌代工。"}
+{"name": "康盛股份", "industries": ["appliances", "auto_parts", "auto"], "business": "冰箱、空调用制冷管路及其配件，新能源商用车", "intro": "位于浙江淳安县，以制冷用钢管、铝管起步，旗下中植一客从事新能源客车制造。", "founded": 2002}
+{"name": "森林包装", "industries": ["paper_packaging"], "business": "原纸、瓦楞纸板与纸箱等包装产品的生产和销售", "intro": "位于浙江温岭的包装企业，以废纸为原料，形成从造纸到纸箱、数码印刷包装的产业链。", "founded": 1998}
+{"name": "银都股份", "industries": ["machinery", "appliances"], "business": "商用餐饮制冷设备、西厨设备和自助餐设备的研发与制造", "intro": "由周俊杰创办，位于浙江杭州临平区，自有品牌 Atosa 主要面向欧美市场销售。", "founded": 2003}
+{"name": "松原安全", "industries": ["auto_parts"], "business": "汽车安全带总成、安全气囊和方向盘的研发与制造", "intro": "由胡铲明创办，位于浙江余姚，为吉利、奇瑞、长城等整车企业配套安全带和气囊产品。", "founded": 2001}
+{"name": "云中马", "industries": ["textiles", "materials"], "business": "人造革合成革用革基布的研发、生产与销售", "intro": "位于浙江丽水松阳县，生产经编和纬编两个系列的革基布，用于鞋、箱包和家具用合成革。", "founded": 2010}
+{"name": "华众车载", "industries": ["auto_parts"], "business": "汽车内外饰塑料零部件的研发与制造", "intro": "由周敏峰家族创办，位于浙江宁波象山，为一汽、上汽等整车企业供应内外饰件。", "founded": 1993}
+{"name": "均普智能", "industries": ["robotics", "machinery"], "business": "汽车、医疗与消费品行业自动化生产线的研发与集成", "intro": "均胜集团旗下的智能装备企业，由收购德国普瑞自动化等海外公司发展而来，在德国、奥地利、美国等地设有基地。", "founded": 2017}
+{"name": "绿田机械", "industries": ["machinery"], "business": "汽油发电机组、水泵、高压清洗机的研发与制造", "intro": "由罗昌国创办，位于浙江台州路桥区，产品以发电机组和高压清洗机为主，主要出口海外。", "founded": 2002}
+{"name": "利尔达", "industries": ["iot", "components"], "business": "物联网模块与系统方案，以及 IC 等电子元器件增值分销", "intro": "由叶文光创办，位于浙江杭州，代理 TI、意法半导体等厂商芯片，并开发 LoRa、NB-IoT 等无线模组。", "founded": 2001}
+{"name": "大丰实业", "industries": ["machinery", "culture", "construction"], "business": "舞台机械、灯光音响、座椅和看台等文体场馆设施的研发与集成", "intro": "由丰华家族在浙江余姚创办，为剧院、体育馆和春晚等舞台提供机械设备，并投资运营剧院。", "founded": 1991}
+{"name": "天新药业", "industries": ["pharma", "chemicals"], "business": "维生素 B6、B1、生物素、叶酸等单体维生素的生产与销售", "intro": "由许江南创办，位于江西乐平，以维生素 B6 和 B1 为主要产品，用于饲料、医药和食品。", "founded": 2004}
+{"name": "久盛电气", "industries": ["power_equipment"], "business": "矿物绝缘类防火电缆、电加热电缆的研发与制造", "intro": "由张建华创办，位于浙江湖州，防火类特种电缆用于建筑、轨道交通和核电等领域。", "founded": 2004}
+{"name": "泰鸿万立", "industries": ["auto_parts"], "business": "汽车冲压、焊接结构件与功能件的研发、生产与销售", "intro": "位于浙江台州，为吉利、长城、沃尔沃等整车企业配套车身结构件和支架类零件。", "founded": 2005}
+{"name": "震元股份", "industries": ["pharma", "retail"], "business": "药品批发、连锁零售、原料药与制剂生产", "intro": "绍兴市国资控股的医药企业，前身为创办于 1752 年的震元堂药店，经营医药流通、震元制药和健康服务。", "founded": 1752}
+{"name": "荣晟环保", "industries": ["paper_packaging"], "business": "瓦楞原纸、牛皮箱板纸和瓦楞纸板的生产与销售", "intro": "由冯荣华创办，位于浙江平湖，以废纸为原料生产包装用纸，并对外供应蒸汽。", "founded": 1998}
+{"name": "尤夫股份", "industries": ["textiles", "materials"], "business": "涤纶工业长丝、浸胶帘子布等产业用纤维材料的生产与销售", "intro": "位于浙江湖州，产品用于安全带、轮胎帘子布和输送带等，曾重整并引入新的控股股东。", "founded": 2003}
+{"name": "戈尔德", "industries": ["auto_parts"], "business": "汽车减震器等悬架部件的研发与制造", "intro": "位于浙江温州瑞安的汽车悬架零部件企业，以减振器为主要产品，提供汽车悬架系统的配套产品，品种覆盖多种车型。", "founded": 2008}
+{"name": "星帅尔", "industries": ["appliances", "components", "solar"], "business": "冰箱压缩机用起动器、保护器，温控器和光伏组件", "intro": "由楼月根创办，位于浙江杭州富阳区，以制冷压缩机保护与起动装置为主业，后收购富乐新能源进入光伏组件领域。", "founded": 2002}
+{"name": "优云科技", "industries": ["cloud", "software"], "business": "云计算与数据中心服务", "intro": "位于浙江杭州的云计算服务企业。"}
+{"name": "豪恩集团", "industries": ["electronics", "auto_parts", "iot"], "business": "汽车电子、安防、照明与声学等电子产品的研发与制造", "intro": "总部位于广东深圳的电子制造企业集团，旗下豪恩汽电从事汽车智能驾驶感知系统业务。", "founded": 1995}
+{"name": "大众交通", "industries": ["transport", "travel", "other_finance"], "business": "出租汽车、汽车租赁、旅游及房地产等业务", "intro": "前身为 1988 年成立的上海大众出租汽车公司，经营“大众出租”车队、汽车租赁和酒店等业务，由杨国平领导。", "founded": 1988}
+{"name": "亿得新材", "industries": ["chemicals", "textiles"], "business": "分散染料、酸性染料、活性染料等纺织染料的研发与生产", "intro": "位于浙江的染料企业，产品用于纺织品印染。"}
+{"name": "慕尚集团", "industries": ["fashion", "retail"], "business": "男装及休闲服饰的设计、营销与销售", "intro": "位于浙江宁波的服装企业，主品牌为男装 GXG，另有 gxg jeans、gxg.kids 等品牌。", "founded": 2007}
+{"name": "美力科技", "industries": ["auto_parts", "machinery"], "business": "悬架弹簧、稳定杆、动力系统弹簧等产品的研发与制造", "intro": "由章碧鸿创办，位于浙江新昌，生产汽车悬架弹簧和稳定杆，并收购德国弹簧企业 Ahle 的业务。", "founded": 1990}

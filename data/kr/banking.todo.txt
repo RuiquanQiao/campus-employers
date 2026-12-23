@@ -1,0 +1,5 @@
+Employers that belong in kr/banking and are not yet written:
+- Smaller savings banks (JT, Yegaram, Sangsangin, Kiwoom YES, Woori Financial, BNK, IBK Savings Bank)
+- Card network firms (KOVAN, KOCES, KIS Information & Communication), Toyota / Volkswagen / RCI financial services
+- Other Seoul branches of foreign banks (ING, Societe Generale, Credit Agricole CIB, ANZ, UOB, OCBC, Agricultural Bank of China)
+- Regional credit guarantee foundations (Busan, Incheon, Daegu, Gyeongnam and others), which recruit separately

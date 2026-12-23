@@ -1,0 +1,4 @@
+Employers that belong in kr/finance and are not yet written:
+- Real estate trusts (Koreit competitors: Woori, Shinhan, Mugunghwa, Kyobo Asset Trust), smaller asset managers and private equity firms
+- Foreign brokers' Seoul offices (CLSA, BofA Securities, Citigroup Global Markets, HSBC Securities, Societe Generale Securities)
+- Reinsurers' Seoul offices (Munich Re, Swiss Re, Hannover Re), large insurance agencies (GA Korea, Hanwha Life Financial Service)
