@@ -116,7 +116,7 @@ writes the first good one to `docs/logos/`, at most 96 px, named by its content.
 or pirated video gives none. Employers left without one are looked for on their own careers site
 (`logos.py fetch --careers`) and, for large Chinese ones, as the icon of the App Store app that bears exactly their
 name (`scripts/logos_apps.py`), then in the file Wikidata names (`scripts/logos_wikidata.py`). A subsidiary with none takes its group's mark; `data/logos-groups.tsv` says by hand
-where the mark of a group is when its own site gave none. 24,185 of 29,008 employers have one (4,465 of 7,485 in
+where the mark of a group is when its own site gave none. 26,313 of 29,008 employers have one (6,288 of 7,485 in
 mainland China, where most of the rest have no homepage in the list). The logos are their owners' trademarks and are here only to identify the employers.
 
 ## One employer
