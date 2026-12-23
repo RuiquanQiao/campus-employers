@@ -3,12 +3,15 @@ year founded. No AI.
 
     python scripts/logos_baike.py cards       # every employer of cn and hk: .cache/baike/cards.jsonl
     python scripts/logos_baike.py pictures    # the picture of those with no logo: .cache/logos/fetch-baike.jsonl
+    python scripts/logos_baike.py sieve       # takes off the ones that are no logo
 
 A card is taken only when it is about the employer: its title, or the company name in it, is one of the employer's own
 names, and it describes an organisation. Four requests at a time. It carries on where it stopped.
+Not a logo: Baike's own stand-in (the name over a pale violet skyline) and a photo (its edge has no one colour).
 """
 from __future__ import annotations
 
+import base64
 import concurrent.futures as cf
 import hashlib
 import html
@@ -104,6 +107,47 @@ def run(todo: list, work, path, at_once: int = 4) -> None:
                     print(n, "of", len(todo), flush=True)
 
 
+LOOK = """async (xs) => Promise.all(xs.map(async ([type, b64]) => { try {
+  const img = new Image(); img.src = `data:${type};base64,${b64}`; await img.decode();
+  const k = Math.min(1, 96 / Math.max(img.width, img.height)), W = Math.max(4, Math.round(img.width * k)), H = Math.max(4, Math.round(img.height * k));
+  const cv = document.createElement("canvas"); cv.width = W; cv.height = H;
+  const g = cv.getContext("2d", { willReadFrequently: true }); g.fillStyle = "#fff"; g.fillRect(0, 0, W, H); g.imageSmoothingQuality = "high"; g.drawImage(img, 0, 0, W, H);
+  const p = g.getImageData(0, 0, W, H).data, at = (x, y) => p.slice(4 * (y * W + x), 4 * (y * W + x) + 3), edge = [];
+  for (let x = 0; x < W; x++) edge.push(at(x, 1), at(x, H - 2));
+  for (let y = 0; y < H; y++) edge.push(at(1, y), at(W - 2, y));
+  let one = 0;
+  for (let i = 0; i < edge.length; i += 7) one = Math.max(one, edge.filter((q) => Math.abs(q[0] - edge[i][0]) + Math.abs(q[1] - edge[i][1]) + Math.abs(q[2] - edge[i][2]) < 36).length / edge.length);
+  const tones = new Set(); let violet = 0;
+  for (let i = 0; i < p.length; i += 4) {
+    tones.add((p[i] >> 4) * 256 + (p[i + 1] >> 4) * 16 + (p[i + 2] >> 4));
+    if (p[i + 2] >= 225 && p[i + 2] - p[i] > 8 && p[i] > 170 && Math.abs(p[i] - p[i + 1]) < 14) violet++;
+  }
+  return violet / (W * H) > 0.5 ? "stand-in" : (one < 0.6 && tones.size > 110) || (one < 0.66 && tones.size > 215) ? "photo" : "";
+} catch (e) { return "does not open"; } }))"""
+
+
+def sieve(path) -> None:
+    from logos_pick import browser_path
+    from playwright.sync_api import sync_playwright
+    rows, why = read(path), {}
+    has = [r for r in rows if r["pictures"]]
+    with sync_playwright() as p:
+        b = p.chromium.launch(executable_path=browser_path())
+        try:
+            page = b.new_context(offline=True).new_page()
+            for i in range(0, len(has), 100):
+                part = has[i:i + 100]
+                got = page.evaluate(LOOK, [[r["pictures"][0]["type"], base64.b64encode((WORK / "raw" / r["pictures"][0]["sha"]).read_bytes()).decode()] for r in part])
+                for r, w in zip(part, got):
+                    if w:
+                        r["pictures"], r["not"] = [], w
+                        why[w] = why.get(w, 0) + 1
+        finally:
+            b.close()
+    path.write_text("".join(json.dumps(r, ensure_ascii=False) + "\n" for r in rows), encoding="utf-8")
+    print(f"{len(has) - sum(why.values())} of {len(has)} pictures kept; not a logo: {why}")
+
+
 def main() -> int:
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
     HOME.mkdir(parents=True, exist_ok=True)
@@ -117,6 +161,9 @@ def main() -> int:
         run(todo, lambda k: look(k[0], recs[k]), CARDS)
         return 0
     out = WORK / "fetch-baike.jsonl"
+    if sys.argv[1:] == ["sieve"]:
+        sieve(out)
+        return 0
     done = {x["website"] for x in read(out)}
     cards = {(c["cc"], c["name"]): c["card"] for c in read(CARDS) if c.get("card")}
     todo = [(page_of(recs[k]), c) for k, c in cards.items() if k in recs and k in bare and c["image"] and page_of(recs[k]) not in done]

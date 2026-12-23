@@ -30,7 +30,10 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(Path(__file__).resolve().parent), str(ROOT.parent / "resume-studio")]
-from jobhunt.logos import candidates, is_vendor, raster_size, sniff  # noqa: E402
+try:
+    from jobhunt.logos import candidates, is_vendor, raster_size, sniff  # noqa: E402
+except ModuleNotFoundError:   # only fetching needs Resume Studio beside this repo; building the site does not
+    pass
 from verify_sites import CTX, LOOSE, UA, decode, names  # noqa: E402
 
 WORK = ROOT / ".cache" / "logos"
